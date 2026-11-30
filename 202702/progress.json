@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796021640819,
-  "lastUpdated": 1796022315608,
+  "lastUpdated": 1796022375859,
   "totalSubjects": 188,
   "totalCourses": 4538,
   "subjects": [
@@ -18791,19 +18791,25 @@
     "ESE",
     "EALC",
     "ECON",
-    "EDUC"
+    "EDUC",
+    "EPOL",
+    "ERAM",
+    "EDPR",
+    "EPSY",
+    "ECE",
+    "ES"
   ],
   "partialSubjects": {
-    "EPOL": {
-      "completed": 25,
-      "total": 49,
+    "ENG": {
+      "completed": 8,
+      "total": 21,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1568,
-    "failedCourses": 9,
+    "successfulCourses": 1749,
+    "failedCourses": 10,
     "rateLimitCount": 0
   }
 }
