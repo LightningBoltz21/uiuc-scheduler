@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796021640819,
-  "lastUpdated": 1796022680742,
+  "lastUpdated": 1796022740787,
   "totalSubjects": 188,
   "totalCourses": 4538,
   "subjects": [
@@ -18833,19 +18833,30 @@
     "HUM",
     "IE",
     "INFO",
-    "IS"
+    "IS",
+    "IB",
+    "ITAL",
+    "JAPN",
+    "ARTJ",
+    "JS",
+    "JOUR",
+    "KOR",
+    "LER",
+    "LA",
+    "LAT",
+    "LAST"
   ],
   "partialSubjects": {
-    "IB": {
-      "completed": 14,
-      "total": 39,
+    "LLS": {
+      "completed": 6,
+      "total": 30,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2685,
-    "failedCourses": 15,
+    "successfulCourses": 2863,
+    "failedCourses": 16,
     "rateLimitCount": 0
   }
 }
