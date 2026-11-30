@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796021640819,
-  "lastUpdated": 1796023245809,
+  "lastUpdated": 1796023305735,
   "totalSubjects": 188,
   "totalCourses": 4538,
   "subjects": [
@@ -18903,19 +18903,25 @@
     "SWAH",
     "SE",
     "TE",
-    "TMGT"
+    "TMGT",
+    "THEA",
+    "TAM",
+    "TRST",
+    "TURK",
+    "UKR",
+    "UP"
   ],
   "partialSubjects": {
-    "THEA": {
-      "completed": 17,
-      "total": 87,
+    "VCM": {
+      "completed": 39,
+      "total": 40,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 4333,
-    "failedCourses": 24,
+    "successfulCourses": 4518,
+    "failedCourses": 25,
     "rateLimitCount": 0
   }
 }
