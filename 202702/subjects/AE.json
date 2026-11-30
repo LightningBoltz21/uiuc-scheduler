@@ -1,7 +1,7 @@
 {
   "subject": "AE",
-  "scrapedAt": 1796021795679,
-  "courseCount": 40,
+  "scrapedAt": 1796021821402,
+  "courseCount": 41,
   "courses": {
     "AE 199": [
       "Undergraduate Open Seminar",
@@ -2403,6 +2403,190 @@
       [],
       "Independent theoretical and experimental projects in aerospace engineering.",
       []
+    ],
+    "AE 598": [
+      "Special Topics",
+      {
+        "AAO": [
+          "56934",
+          [
+            [
+              12,
+              "TR",
+              "410B1 Engineering Hall",
+              27,
+              [
+                "Ornik, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AOL": [
+          "69582",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Ornik, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "EDO": [
+          "57625",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Tsukamoto, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "EDS": [
+          "46225",
+          [
+            [
+              11,
+              "TR",
+              "313 Mumford Hall",
+              18,
+              [
+                "Tsukamoto, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "HTM": [
+          "60837",
+          [
+            [
+              13,
+              "TR",
+              "403B2 Engineering Hall",
+              27,
+              [
+                "Panerai, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "HTO": [
+          "66279",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Panerai, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "LOD": [
+          "66378",
+          [
+            [
+              54,
+              "TR",
+              "162 Education Building",
+              28,
+              [
+                "Kearney, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "LOO": [
+          "52688",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Kearney, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in aerospace engineering intended to augment existing formal courses. Topics and prerequisites vary for each section. See Class Schedule or departmental course information for both.",
+      []
     ]
   },
   "caches": {
@@ -2460,7 +2644,8 @@
       "1600 - 1750",
       "1530 - 1700",
       "0830 - 0950",
-      "1500 - 1650"
+      "1500 - 1650",
+      "1230 - 1420"
     ],
     "dateRanges": [],
     "scheduleTypes": [
@@ -2594,6 +2779,10 @@
       {
         "lat": 40.1108856,
         "long": -88.2269806
+      },
+      {
+        "lat": 40.1020773,
+        "long": -88.2296394
       }
     ],
     "finalDates": [],
