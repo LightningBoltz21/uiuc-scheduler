@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796021640819,
-  "lastUpdated": 1796022875688,
+  "lastUpdated": 1796022940535,
   "totalSubjects": 188,
   "totalCourses": 4538,
   "subjects": [
@@ -18859,19 +18859,23 @@
     "MDVL",
     "MICR",
     "MILS",
-    "GRKM"
+    "GRKM",
+    "MCB",
+    "MIP",
+    "MUSE",
+    "MUS"
   ],
   "partialSubjects": {
-    "MCB": {
-      "completed": 38,
-      "total": 54,
+    "MUSC": {
+      "completed": 52,
+      "total": 120,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3237,
-    "failedCourses": 18,
+    "successfulCourses": 3412,
+    "failedCourses": 19,
     "rateLimitCount": 0
   }
 }
