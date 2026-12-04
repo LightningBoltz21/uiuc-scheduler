@@ -81,6 +81,12 @@ export default function CombinationContainer({
             >
               Reset Sections
             </Button>
+            {sortedCombinations.length === 0 && (
+              <div className="no-combinations-text">
+                No combination fits. Some of these courses or selected sections
+                overlap, so try removing a course or resetting sections.
+              </div>
+            )}
             <div className="scroller">
               <AutoSizer>
                 {({ width, height }): React.ReactElement => (

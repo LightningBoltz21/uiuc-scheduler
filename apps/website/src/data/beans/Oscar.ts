@@ -259,11 +259,16 @@ export default class Oscar {
         !excludedCrns.includes(section.crn);
       const isPinned = (section: Section): boolean =>
         pinnedCrns.includes(section.crn);
-      const hasConflict = (section: Section, ignoreCrn?: string): boolean =>
+      // Sections of the same course are never treated as conflicting with
+      // each other: UIUC lists some lectures and their discussions/labs in
+      // the same time slot (CS 233, PHYS 211), and unpinned sections of a
+      // course are not checked against each other either. Checking only the
+      // pinned ones made pinning a suggested combination leave zero results.
+      const hasConflict = (section: Section): boolean =>
         [...pinnedCrns, ...crns].some((crn) => {
-          if (ignoreCrn && crn === ignoreCrn) return false;
           const crnSection = this.findSection(crn);
           if (crnSection === undefined) return false;
+          if (crnSection.course === section.course) return false;
           return hasConflictBetween(crnSection, section);
         }) ||
         events.some((event) =>
@@ -307,7 +312,7 @@ export default class Oscar {
             );
 
             options.forEach((lab) => {
-              if (hasConflict(lab, isPinned(lab) ? lab.crn : undefined)) return;
+              if (hasConflict(lab)) return;
               const updatedCrns = isPinned(lab)
                 ? nextCrns
                 : [...nextCrns, lab.crn];
@@ -340,10 +345,7 @@ export default class Oscar {
         } else if (pinnedOnlyLecture) {
           addLectureWithLabs(pinnedOnlyLecture);
         } else if (pinnedOnlyLab) {
-          onlyLectures.filter(isIncluded).forEach((lecture) => {
-            if (hasConflictBetween(lecture, pinnedOnlyLab)) return;
-            addLectureWithLabs(lecture);
-          });
+          onlyLectures.filter(isIncluded).forEach(addLectureWithLabs);
         } else {
           onlyLectures.filter(isIncluded).forEach(addLectureWithLabs);
           allInOnes.filter(isIncluded).forEach((section) => {
