@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796626417941,
-  "lastUpdated": 1796626696578,
+  "lastUpdated": 1796626766643,
   "totalSubjects": 188,
   "totalCourses": 4547,
   "subjects": [
@@ -18783,19 +18783,30 @@
     "AHS",
     "ARAB",
     "ARCH",
-    "ART"
+    "ART",
+    "ARTD",
+    "ARTE",
+    "ARTF",
+    "ARTH",
+    "ARTS",
+    "AAS",
+    "ASST",
+    "ASTR",
+    "ATMS",
+    "BASQ",
+    "BIOC"
   ],
   "partialSubjects": {
-    "ARTD": {
-      "completed": 11,
-      "total": 23,
+    "BIOE": {
+      "completed": 33,
+      "total": 34,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 484,
-    "failedCourses": 3,
+    "successfulCourses": 681,
+    "failedCourses": 4,
     "rateLimitCount": 0
   }
 }
