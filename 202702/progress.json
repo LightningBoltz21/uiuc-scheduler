@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796626417941,
-  "lastUpdated": 1796626826437,
+  "lastUpdated": 1796626886493,
   "totalSubjects": 188,
   "totalCourses": 4547,
   "subjects": [
@@ -18803,19 +18803,28 @@
     "BULG",
     "BUS",
     "BADM",
-    "BDI"
+    "BDI",
+    "BTW",
+    "CHP",
+    "CDB",
+    "CGGE",
+    "CHBE",
+    "CHEM",
+    "CHIN",
+    "CEE",
+    "CLCV"
   ],
   "partialSubjects": {
-    "BTW": {
-      "completed": 5,
-      "total": 10,
+    "CLE": {
+      "completed": 17,
+      "total": 78,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 852,
-    "failedCourses": 5,
+    "successfulCourses": 1042,
+    "failedCourses": 6,
     "rateLimitCount": 0
   }
 }
