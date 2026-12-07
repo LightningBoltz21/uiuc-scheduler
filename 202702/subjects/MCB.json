@@ -1,7 +1,7 @@
 {
   "subject": "MCB",
-  "scrapedAt": 1796627626656,
-  "courseCount": 26,
+  "scrapedAt": 1796627656723,
+  "courseCount": 54,
   "courses": {
     "MCB 101": [
       "Intro Microbiology Laboratory",
@@ -3661,6 +3661,1069 @@
       [],
       "Survey of molecular and cellular mechanisms involved in development and growth of animals, as well as recent advancement in stem cell and Regenerative medicine research. Topics to be covered include fertilization and early cell lineage, body axis formation, gastrulation, neural induction and patterning, segmentation, and other aspects of pattern formation including organogenesis and limb development, as well as embryonic stem cells, induced pluripotent stem cells, adult stem cells, regeneration and regenerative medicine.",
       []
+    ],
+    "MCB 432": [
+      "Computing in Molecular Biology",
+      {
+        "A": [
+          "34395",
+          [
+            [
+              8,
+              "TR",
+              "4101 Materials Science & Eng Bld",
+              24,
+              [
+                "Ho, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examination of computational aspects of biology with an emphasis on the relationships between biological questions and their recastings as mathematical or logical problems. Topics are drawn from biochemistry, genetics, molecular sequence analysis, and molecular structure.",
+      []
+    ],
+    "MCB 430": [
+      "Molecular Microbiology",
+      {
+        "A": [
+          "34392",
+          [
+            [
+              9,
+              "MWF",
+              "1051 Lincoln Hall",
+              0,
+              [
+                "Huang, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Modern contributions to the science of microbiology; emphasizes the structure, function, and synthesis of informational macromolecules and on the role microorganisms have played in molecular biology.",
+      []
+    ],
+    "MCB 424": [
+      "Microbial Biochemistry",
+      {
+        "A": [
+          "34340",
+          [
+            [
+              5,
+              "MWF",
+              "1020 Wymer Hall",
+              2,
+              [
+                "Metcalf, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examines the biochemical ecology of diverse microbial groups with emphasis on anaerobic systems.",
+      []
+    ],
+    "MCB 434": [
+      "Food & Industrial Microbiology",
+      {
+        "L": [
+          "33040",
+          [
+            [
+              14,
+              "TR",
+              "W109 Turner Hall",
+              2,
+              [
+                "Miller, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as FSHN 471. See FSHN 471.",
+      []
+    ],
+    "MCB 433": [
+      "Virology & Viral Pathogenesis",
+      {
+        "LEC": [
+          "49871",
+          [
+            [
+              101,
+              "TR",
+              "2506 Vet Med Basic Sciences Bldg",
+              40,
+              [
+                "Rock, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as PATH 433. See PATH 433.",
+      []
+    ],
+    "MCB 438": [
+      "Virology",
+      {
+        "A": [
+          "78980",
+          [
+            [
+              4,
+              "TR",
+              "430 Armory",
+              3,
+              [
+                "Aravamudan, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Viruses are intimately involved in the lives of all major life forms and impose enormous public health and economic burdens upon human society. This course will focus on the common fundamental biological concepts that underlie and connect the replication strategies of diverse virus families and will examine host interactions between viruses and the host influence infection outcome. Group discussion of primary literature will be used to illustrate experimental approaches for exploring fundamental questions in virology.",
+      []
+    ],
+    "MCB 442": [
+      "Comparative Immunobiology",
+      {
+        "A": [
+          "40265",
+          [
+            [
+              8,
+              "TR",
+              "1020 Wymer Hall",
+              2,
+              [
+                "Steelman, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as ANSC 450 and PATH 410. See ANSC 450.",
+      []
+    ],
+    "MCB 450": [
+      "Introductory Biochemistry",
+      {
+        "A": [
+          "39216",
+          [
+            [
+              16,
+              "TR",
+              "0027/1025 Campus Instructional Facility",
+              5,
+              [
+                "Chen, L",
+                "Fratti, R",
+                "Smith, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Chemistry and metabolism of carbohydrates, lipids, proteins, nucleic acids, vitamins, and coenzymes and their relation to the regulation and processes of organisms, cells, and subcellular components.",
+      []
+    ],
+    "MCB 446": [
+      "Physical Biochemistry",
+      {
+        "AL1": [
+          "31586",
+          [
+            [
+              16,
+              "TR",
+              "62 Krannert Art Museum",
+              41,
+              [
+                "Zhang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as CHEM 472 and BIOC 446. See BIOC 446.",
+      []
+    ],
+    "MCB 460": [
+      "Neuroanatomy Laboratory",
+      {
+        "ABA": [
+          "78079",
+          [
+            [
+              23,
+              "T",
+              "216 Burrill Hall",
+              36,
+              [
+                "Toma, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          40,
+          0,
+          [],
+          -1
+        ],
+        "ABB": [
+          "74493",
+          [
+            [
+              118,
+              "W",
+              "216 Burrill Hall",
+              36,
+              [
+                "Toma, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          40,
+          0,
+          [],
+          -1
+        ],
+        "ABC": [
+          "76011",
+          [
+            [
+              127,
+              "R",
+              "216 Burrill Hall",
+              36,
+              [
+                "Toma, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          40,
+          0,
+          [],
+          -1
+        ],
+        "ABD": [
+          "78080",
+          [
+            [
+              119,
+              "F",
+              "216 Burrill Hall",
+              36,
+              [
+                "Toma, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          40,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "77969",
+          [
+            [
+              13,
+              "M",
+              "2310 Everitt Laboratory",
+              27,
+              [
+                "Toma, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Laboratory course emphasizing the fundamentals of neuroanatomy. The major sensory, motor, and integrative neural systems of the human brain are explored. Based on an understanding of normal neural connections and brain function, the anatomical and physiological bases for multiple neurological disorders are also discussed. Primary literature and clinical case studies will inform discussions throughout the course.",
+      []
+    ],
+    "MCB 465": [
+      "Human Metabolic Disease",
+      {
+        "A": [
+          "63456",
+          [
+            [
+              15,
+              "TR",
+              "157 Noyes Laboratory",
+              30,
+              [
+                "Anakk, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examination of the molecular and physiological basis of human metabolic disease. Disruption of metabolic and energy homeostasis plays key roles leading to metabolic disorders. We will examine how lipid/glucose levels and energy balance are controlled in health and how they are abnormally regulated in disease sates. In addition, we will cover current topics related to control of metabolism including aging and circadian rhythms. Methodologies leading to scientific discoveries and potential preventive and therapeutic agents will also be discussed.",
+      []
+    ],
+    "MCB 462": [
+      "Integrative Neuroscience",
+      {
+        "A": [
+          "60201",
+          [
+            [
+              0,
+              "MWF",
+              "1000 Lincoln Hall",
+              0,
+              [
+                "Gillette, M",
+                "Gillette, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Employs integrative, multi-level systems approaches to nervous system and behavior. Focuses on neural circuits in sensory integration, pattern generation, the integration of sensation, internal states and learning in behavioral decision, the neuronal natures of pain, sleep, and biological rhythms, neuroeconomics, new vistas in neural modeling and interfacing brain and machine. Students are presented in neuroethological contexts of evolution and the economics of behavior and physiology.",
+      []
+    ],
+    "MCB 466": [
+      "Neuro & Molecular Pharmacology",
+      {
+        "A": [
+          "72081",
+          [
+            [
+              14,
+              "TR",
+              "151 Loomis Laboratory",
+              29,
+              [
+                "Nelson, E",
+                "Tsai, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to fundamental principles of pharmacology that provides a comprehensive understanding of the principles and concepts applied to modern pharmacology, including pharmacokinetics, pharmacodynamics, neuropharmacology, toxicology, drug development and clinical trials, and drugs targeting various diseases. Emphasis is placed on the mechanisms of action. The course will cover several classes of drugs, including anti-infective agents, autonomic/central nervous system modulators, neuropharmacology, anti-cancer therapeutics and drugs targeting the major organ systems of the body. In an active learning style, case studies and sample MCAT questions will be used to bring relevance to covered topics. This course is ideal for those interested in pharmacology, neuropharmacology, pharmacy, medicine, veterinary medicine, nursing, kinesiology, or graduate school in the life sciences.",
+      []
+    ],
+    "MCB 480": [
+      "Eukaryotic Cell Signaling",
+      {
+        "A": [
+          "31781",
+          [
+            [
+              16,
+              "TR",
+              "114 Transportation Building",
+              21,
+              [
+                "Chen, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "General principles of molecular signaling regulating membrane, cytoplasmic, and nuclear events in eukaryotic cells with emphasis on mammalian systems. Contemporary methods of investigation and the principles of identifying and solving problems related to signal transduction will be emphasized.",
+      []
+    ],
+    "MCB 468": [
+      "Cancer Pathophysiology",
+      {
+        "AL1": [
+          "78097",
+          [
+            [
+              0,
+              "MWF",
+              "156 Henry Administration Bldg",
+              19,
+              [
+                "Bolton, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Abnormalities that occur at the molecular and cellular level manifest as pathologies affecting the onset and progression of various forms of cancer. This course focuses on the pathophysiology of common human cancers and the genetic and environmental factors that influence malignant invasion and metastasis. The involvement of these biological factors in cancer development, diagnosis, prevention, and management will be examined throughout the course integrating basic science and clinical aspects central to oncology.",
+      []
+    ],
+    "MCB 492": [
+      "Senior Thesis",
+      {
+        "40720": [
+          "40720",
+          [
+            [
+              3,
+              "",
+              "TBA",
+              2,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Research conducted under the direction of a faculty member in the School of Molecular and Cellular Biology. Normally, the student enrolls in MCB 492 during the last semester on campus prior to graduation. In the semester preceding enrollment, interested students should consult with their faculty advisors concerning enrollment procedures. A minimum of 3 credit hours is required, and a thesis must be presented for credit to be received. Successful completion of MCB 492 is required in order to be eligible for graduation with distinction in MCB.",
+      []
+    ],
+    "MCB 529": [
+      "Special Topics in Cell and Developmental Biology",
+      {
+        "BA1": [
+          "78465",
+          [
+            [
+              128,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              22,
+              [
+                "Gillette, R",
+                "Gribkova, E",
+                "Zhai, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BA2": [
+          "78493",
+          [
+            [
+              128,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              22,
+              [
+                "Gillette, R",
+                "Gribkova, E",
+                "Zhai, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "GSD": [
+          "51948",
+          [
+            [
+              15,
+              "M",
+              "7 Burrill Hall",
+              36,
+              [
+                "Sokac, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          11,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Discussion of current topics of interest in higher eukaryotic cellular and molecular biology, development, neurobiology; seminar or lecture format. Topics vary.",
+      []
+    ],
+    "MCB 493": [
+      "Special Topics Mol Cell Biol",
+      {
+        "FMO": [
+          "53506",
+          [
+            [
+              80,
+              "TR",
+              "136 Loomis Laboratory",
+              29,
+              [
+                "Zhao, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "MTB": [
+          "60519",
+          [
+            [
+              9,
+              "MWF",
+              "5 Burrill Hall",
+              36,
+              [
+                "Zhang, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "NMI": [
+          "60482",
+          [
+            [
+              15,
+              "TR",
+              "2200 Sidney Lu Mech Engr Bldg",
+              25,
+              [
+                "Sweeney, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "PDE": [
+          "70561",
+          [
+            [
+              125,
+              "W",
+              "485C Burrill Hall",
+              36,
+              [
+                "Beal, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          40,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Discussion of current topics of interest within the broad domain of molecular and cellular biology; seminar or lecture format. Topics vary.",
+      []
+    ],
+    "MCB 530": [
+      "Reproductive Physiol Seminar",
+      {
+        "F1": [
+          "37735",
+          [
+            [
+              10,
+              "W",
+              "3526 Vet Med Basic Sciences Bldg",
+              40,
+              [
+                "Bagchi, I",
+                "Yang, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Presentation and discussion of current literature as well as graduate student and staff research proposals and findings in reproductive physiology.",
+      []
+    ],
+    "MCB 543": [
+      "Interdisciplinary Approaches to Neuroscience II",
+      {
+        "IAN": [
+          "68545",
+          [
+            [
+              51,
+              "MW",
+              "106B3 Engineering Hall",
+              17,
+              [
+                "Tomaszycki, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as NEUR 543 and PSYC 543. See NEUR 543.",
+      []
+    ],
+    "MCB 545": [
+      "Functional Genomics in Principle and Practice",
+      {
+        "A": [
+          "67488",
+          [
+            [
+              36,
+              "MW",
+              "122 1203 1/2 W Nevada",
+              42,
+              [
+                "VanBortle, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Experimental and analytical foundations of functional genomics, tailored to experimental biologists who are using high-throughput sequencing technologies to analyze function in animal genomes. Lectures cover experimental methods and tools available for bioinformatics analysis; students will gain experience in the use of online or command-line bioinformatics tools through weekly assignments. Advanced knowledge in eukaryotic molecular genetics is needed but bioinformatics skills are not required.",
+      []
+    ],
+    "MCB 561": [
+      "Mechanisms Viral Pathogenesis",
+      {
+        "A": [
+          "79151",
+          [
+            [
+              31,
+              "T",
+              "TBA",
+              2,
+              [
+                "Fang, Y",
+                "Jarosinski, K",
+                "Rowland, R",
+                "Wang, L",
+                "Yoo, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as PATH 519. See PATH 519.",
+      []
+    ],
+    "MCB 581": [
+      "Laboratory Rotation I",
+      {
+        "10583": [
+          "10583",
+          [
+            [
+              3,
+              "",
+              "TBA",
+              2,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Laboratory research methods; familiarization of first-year graduate students with experimental methods used in molecular and cellular biology research. Required of all first-year students entering MCB. Meets first five weeks of each term.",
+      []
+    ],
+    "MCB 571": [
+      "Bioinformatics",
+      {
+        "A1": [
+          "61911",
+          [
+            [
+              4,
+              "TR",
+              "136 Loomis Laboratory",
+              29,
+              [
+                "Zhao, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as ANSC 543, CHBE 571, and STAT 530. See CHBE 571.",
+      []
+    ],
+    "MCB 583": [
+      "Laboratory Rotation III",
+      {
+        "10002": [
+          "10002",
+          [
+            [
+              3,
+              "",
+              "TBA",
+              2,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Laboratory research methods; familiarization of first-year graduate students with experimental methods used in molecular and cellular biology research. Required of all first-year students entering MCB. Meets third five weeks of each term.",
+      []
+    ],
+    "MCB 582": [
+      "Laboratory Rotation II",
+      {
+        "10001": [
+          "10001",
+          [
+            [
+              3,
+              "",
+              "TBA",
+              2,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Laboratory research methods; familiarization of first-year graduate students with experimental methods used in molecular and cellular biology research. Required of all first-year students entering MCB. Meets second five weeks of each term.",
+      []
+    ],
+    "MCB 585": [
+      "Current Topics in Microbiology",
+      {
+        "A": [
+          "53111",
+          [
+            [
+              13,
+              "W",
+              "140 Henry Administration Bldg",
+              19,
+              [
+                "Brooke, C",
+                "Grant, N",
+                "Hatoum, A",
+                "Imlay, J",
+                "Kieffer, C",
+                "Kuzminov, A",
+                "Martinez Vargas, P",
+                "Mera, P",
+                "Metcalf, W",
+                "Olsen, G",
+                "Qin, W",
+                "Slauch, J",
+                "Wilson, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Discussions, reviews, and appraisal of special topics in microbiology and molecular biology; seminar or lecture. Topics vary.",
+      []
+    ],
+    "MCB 291": [
+      "Undergraduate Research Scholars",
+      {
+        "A": [
+          "79003",
+          [
+            [
+              0,
+              "T",
+              "TBA",
+              2,
+              [
+                "Fitz-Henley, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to the professional practices, expectations, and skills essential for success in research. Topics include research ethics, data management, scientific literacy, scientific communication and presentation, time management, self-efficacy, and other aspects of the research process. Designed to complement the laboratory experience, the course aims to enhance student engagement and foster a community of undergraduate scholars. It is intended for undergraduate students participating in funded research opportunities in the School of Molecular and Cellular Biology.",
+      []
     ]
   },
   "caches": {
@@ -3791,7 +4854,9 @@
       "1400 - 1750",
       "0900 - 1250",
       "1300 - 1650",
-      "1000 - 1350"
+      "1000 - 1350",
+      "0930 - 1220",
+      "1630 - 1730"
     ],
     "dateRanges": [],
     "scheduleTypes": [
@@ -4004,6 +5069,18 @@
       {
         "lat": 40.10593795776367,
         "long": -88.2270736694336
+      },
+      {
+        "lat": 40.092875494224195,
+        "long": -88.22082220247309
+      },
+      {
+        "lat": 40.101862,
+        "long": -88.231737
+      },
+      {
+        "lat": 40.105587640130146,
+        "long": -88.22025111416733
       }
     ],
     "finalDates": [],
