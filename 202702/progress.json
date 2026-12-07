@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796626417941,
-  "lastUpdated": 1796627326515,
+  "lastUpdated": 1796627386505,
   "totalSubjects": 188,
   "totalCourses": 4547,
   "subjects": [
@@ -18857,19 +18857,25 @@
     "GLBL",
     "GC",
     "GRK",
-    "HT"
+    "HT",
+    "HK",
+    "HBSE",
+    "HEBR",
+    "HNDI",
+    "HIST",
+    "HORT"
   ],
   "partialSubjects": {
-    "HK": {
-      "completed": 47,
-      "total": 122,
+    "HDFS": {
+      "completed": 32,
+      "total": 44,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2313,
-    "failedCourses": 13,
+    "successfulCourses": 2494,
+    "failedCourses": 14,
     "rateLimitCount": 0
   }
 }
