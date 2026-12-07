@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796626417941,
-  "lastUpdated": 1796627871726,
+  "lastUpdated": 1796627936534,
   "totalSubjects": 188,
   "totalCourses": 4547,
   "subjects": [
@@ -18920,19 +18920,29 @@
     "PSYC",
     "QUEC",
     "RST",
-    "MBA"
+    "MBA",
+    "REL",
+    "RHET",
+    "RMLG",
+    "RUSS",
+    "REES",
+    "SCAN",
+    "SLAV",
+    "SOCW",
+    "SOC",
+    "SAME"
   ],
   "partialSubjects": {
-    "REL": {
-      "completed": 0,
-      "total": 21,
+    "SPAN": {
+      "completed": 16,
+      "total": 43,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3954,
-    "failedCourses": 22,
+    "successfulCourses": 4131,
+    "failedCourses": 23,
     "rateLimitCount": 0
   }
 }
