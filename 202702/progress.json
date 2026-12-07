@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796626417941,
-  "lastUpdated": 1796626636406,
+  "lastUpdated": 1796626696578,
   "totalSubjects": 188,
   "totalCourses": 4547,
   "subjects": [
@@ -18777,19 +18777,25 @@
     "ACE",
     "ACES",
     "AFAS",
-    "AIS"
+    "AIS",
+    "ANSC",
+    "ANTH",
+    "AHS",
+    "ARAB",
+    "ARCH",
+    "ART"
   ],
   "partialSubjects": {
-    "ANSC": {
-      "completed": 13,
-      "total": 52,
+    "ARTD": {
+      "completed": 11,
+      "total": 23,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 324,
-    "failedCourses": 2,
+    "successfulCourses": 484,
+    "failedCourses": 3,
     "rateLimitCount": 0
   }
 }
