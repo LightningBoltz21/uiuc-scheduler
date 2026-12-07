@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1796626417941,
-  "lastUpdated": 1796627386505,
+  "lastUpdated": 1796627446493,
   "totalSubjects": 188,
   "totalCourses": 4547,
   "subjects": [
@@ -18863,19 +18863,24 @@
     "HEBR",
     "HNDI",
     "HIST",
-    "HORT"
+    "HORT",
+    "HDFS",
+    "DTX",
+    "HUM",
+    "IE",
+    "INFO"
   ],
   "partialSubjects": {
-    "HDFS": {
-      "completed": 32,
-      "total": 44,
+    "IS": {
+      "completed": 111,
+      "total": 114,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2494,
-    "failedCourses": 14,
+    "successfulCourses": 2680,
+    "failedCourses": 15,
     "rateLimitCount": 0
   }
 }
