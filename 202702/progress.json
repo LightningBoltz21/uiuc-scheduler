@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797254788461,
+  "lastUpdated": 1797254853682,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18896,19 +18896,27 @@
     "SOCW",
     "SOC",
     "SAME",
-    "SPAN"
+    "SPAN",
+    "SPED",
+    "SHS",
+    "STAT",
+    "SBC",
+    "SWAH",
+    "SE",
+    "TE",
+    "TMGT"
   ],
   "partialSubjects": {
-    "SPED": {
-      "completed": 17,
-      "total": 24,
+    "THEA": {
+      "completed": 27,
+      "total": 87,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 4169,
-    "failedCourses": 24,
+    "successfulCourses": 4345,
+    "failedCourses": 25,
     "rateLimitCount": 0
   }
 }

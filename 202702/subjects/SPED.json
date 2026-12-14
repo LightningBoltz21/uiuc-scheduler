@@ -1,7 +1,7 @@
 {
   "subject": "SPED",
-  "scrapedAt": 1797254788458,
-  "courseCount": 17,
+  "scrapedAt": 1797254818554,
+  "courseCount": 24,
   "courses": {
     "SPED 210": [
       "Universal Design in Society",
@@ -578,6 +578,260 @@
       [],
       "Supervised practice in one or more settings in which students with disabilities are served; practicum settings may include day, residential, special, and regular schools which serve students with disabilities.",
       []
+    ],
+    "SPED 575": [
+      "Mixed Method Inquiry",
+      {
+        "A": [
+          "69663",
+          [
+            [
+              25,
+              "T",
+              "166 Education Building",
+              5,
+              [
+                "Stone, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as EPSY 575. See EPSY 575.",
+      []
+    ],
+    "SPED 526": [
+      "Collaborative Leaders in Special Education",
+      {
+        "A": [
+          "34565",
+          [
+            [
+              57,
+              "W",
+              "323 Education Building",
+              5,
+              [
+                "Carey, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Course provides special educators and other professionals with skills and strategies to assume a leader/change agent role in their schools. Participants focus on effective leadership, collaborative practices, and innovative programs in special education that create unique learning environments, ultimately impacting all stakeholders (student with and without disabilities, teachers, families). Course readings, lectures, and activities address how leaders in the field affect change in special education through grant writing, professional development, and the implementation and evaluation of innovative programs and practices.",
+      []
+    ],
+    "SPED 566": [
+      "Leadership in Early Childhood Special Education",
+      {
+        "A": [
+          "34656",
+          [
+            [
+              57,
+              "W",
+              "323 Education Building",
+              5,
+              [
+                "Carey, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Program issues and research on the efficacy of various program models for young children with special needs from infancy to six; implications for program organization variables such as space, personnel roles, and curriculum",
+      []
+    ],
+    "SPED 590": [
+      "Seminar for Advanced Students",
+      {
+        "ECS": [
+          "34875",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Hardy, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "LBS": [
+          "46301",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Andrews, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Seminar in the education of individuals with disabilities; open only to persons who have been admitted for graduate study.",
+      []
+    ],
+    "SPED 585": [
+      "Individual Differences: B to 6",
+      {
+        "A": [
+          "55853",
+          [
+            [
+              57,
+              "M",
+              "ONLINE",
+              0,
+              [
+                "Allen, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examines major developmental themes in young children from birth to six. Emphasizes individual differences resulting from environmental and biological factors that influence development, including those resulting from disabilities. Focuses on integration among multiple domains of development.",
+      []
+    ],
+    "SPED 591": [
+      "Field Study and Thesis Seminar",
+      {
+        "10090": [
+          "10090",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "47934",
+          [
+            [
+              61,
+              "M",
+              "288A Education Building",
+              5,
+              [
+                "Zarate, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Planning field studies and thesis problems by graduate students; students present their studies at each of four stages: (1) the inception, delimitation, tentative design stage; (2) the proposed design stage; (3) the revised design stage; and (4) the final design stage. Students are expected to analyze all presentations critically.",
+      []
+    ],
+    "SPED 595": [
+      "Independent Study",
+      {
+        "10087": [
+          "10087",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Self-directive, independent study, that is, develops the individual's ability as an independent student and enables the student to pursue needed study in a field in which appropriate courses are not being offered during a given term.",
+      []
     ]
   },
   "caches": {
@@ -642,7 +896,8 @@
       "1600 - 1850",
       "1800 - 1950",
       "1300 - 1450",
-      "1900 - 2050"
+      "1900 - 2050",
+      "1600 - 1750"
     ],
     "dateRanges": [],
     "scheduleTypes": [
