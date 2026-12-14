@@ -1,7 +1,7 @@
 {
   "subject": "IE",
-  "scrapedAt": 1797254208700,
-  "courseCount": 15,
+  "scrapedAt": 1797254241622,
+  "courseCount": 28,
   "courses": {
     "IE 310": [
       "Deterministic Models in Optimization",
@@ -996,6 +996,630 @@
       [],
       "Teaches students both the core concepts and underlying mechanics of, step by step, message by message, bit for bit, exactly how trillions of dollars in notional value are automatically traded daily around the globe, whether it is stocks, bonds, options, futures, currencies, crypto, etc. High Frequency Trading will provide students with an exciting introduction both to the modern world of automated finance and to many exciting technologies that power it. Where does the \"actual\" real-time price of a particular asset come from at any point in time? How exactly is it being calculated and by who or what? Is there even a single price or are there multiple, and are any of those prices actually correct? Just how fast can modern traders process market data or execute trades and how do they accomplish this?",
       []
+    ],
+    "IE 498": [
+      "Special Topics",
+      {
+        "C1": [
+          "64380",
+          [
+            [
+              8,
+              "TR",
+              "TBA",
+              1,
+              [
+                "Ray Chaudhury, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "C2": [
+          "64385",
+          [
+            [
+              8,
+              "TR",
+              "TBA",
+              1,
+              [
+                "Ray Chaudhury, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "MM": [
+          "70964",
+          [
+            [
+              32,
+              "TR",
+              "331 Armory",
+              31,
+              [
+                "Murphy, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in industrial engineering intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
+    ],
+    "IE 497": [
+      "Independent Study",
+      {
+        "10441": [
+          "10441",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent study of advanced problems related to industrial engineering.",
+      []
+    ],
+    "IE 488": [
+      "Responsible Conduct of Research",
+      {
+        "A": [
+          "78854",
+          [
+            [
+              37,
+              "M",
+              "336 Davenport Hall",
+              17,
+              [
+                "Jones, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Policies and practices for the responsible and ethical conduct of research, including ethical foundations, research integrity and misconduct, risk assessment, authorship and publication ethics, data management, conflicts of interest, and research with human and animal subjects.",
+      []
+    ],
+    "IE 511": [
+      "Integer Programming",
+      {
+        "B": [
+          "67013",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Sreenivas, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "L": [
+          "34285",
+          [
+            [
+              7,
+              "TR",
+              "106B3 Engineering Hall",
+              11,
+              [
+                "Sreenivas, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Optimization of linear systems over discrete decision domains. Topics to be covered include Modeling, Polyhedral theory, Integral Polyhedra, Totally Unimodular Matrices, Total Dual Integrality, Computational Complexity, Cutting plane method, Branch and Bound method, and Lagrangian Dual. Structured integer programs involving Matchings, Knapsack, Cuts and Matroids will be studied as applications.",
+      []
+    ],
+    "IE 514": [
+      "Optimization Methods for Large-Scale, Network-Based Systems",
+      {
+        "A": [
+          "68842",
+          [
+            [
+              8,
+              "TR",
+              "3018 Campus Instructional Facility",
+              24,
+              [
+                "Marla, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "79132",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Marla, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The course will cover topics related to optimization over large-scale networks. We will look at data-driven methodologies by which very large-scale optimization problems, primarily integer programs, can be solved. We will consider motivations from application areas such as airline scheduling, vehicle routing, and communications. Topics covered include shortest paths; multi-commodity flows; decomposition techniques; Lagrangean relaxation; set-covering and set-partitioning problems (with special characteristics); column generation and branch-and-price and cut; composite variables; large-scale neighborhood search techniques; modeling robustness and uncertainty; stochastic modeling in large-scale integer programs; data-driven optimization. The course will include real-world modeling examples from applications including vehicle routing, freight logistics, and airline schedule planning.",
+      []
+    ],
+    "IE 519": [
+      "Combinatorial Optimization",
+      {
+        "A": [
+          "70395",
+          [
+            [
+              10,
+              "TR",
+              "3101 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Chandrasekaran, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "79133",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Chandrasekaran, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The course will cover a series of topics in combinatorial optimization. The emphasis will be on polyhedral theory, structural results and their applications to designing algorithms. Specific topics to be covered include: Matchings, b-matchings, T-joins, T-cuts, Arborescences, Branchings, Matroids, Matroid Intersection, Polymatroids, Submodular Functions, Directed Cuts, Multi-flows.",
+      []
+    ],
+    "IE 525": [
+      "Stochastic Calculus & Numerical Models in Finance",
+      {
+        "A": [
+          "54714",
+          [
+            [
+              160,
+              "TR",
+              "301 Noyes Laboratory",
+              6,
+              [
+                "Xu, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "73216",
+          [
+            [
+              161,
+              "U",
+              "ONLINE",
+              1,
+              [
+                "Che, C Che, C"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              162,
+              "U",
+              "ONLINE",
+              1,
+              [
+                "Che, C Che, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Basic theory of stochastic differential equations and numerical techniques for their analysis with applications to financial modeling. Brownian motion, martingales, stochastic integration, Ito's formula, stochastic differential equations, partial differential equations, simulation methods for derivatives pricing, finite-difference techniques for Black-Scholes equations and options pricing, Monte Carlo methods, variance reduction techniques, and sensitivity calculations.",
+      []
+    ],
+    "IE 527": [
+      "MSFE Professional Development",
+      {
+        "MSE": [
+          "63360",
+          [
+            [
+              5,
+              "T",
+              "204 Transportation Building",
+              16,
+              [
+                "Feng, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Preparing MSFE students for successful careers in financial engineering. Topics include financial engineering career paths, MSFE concentrations and electives, preparing resumes and cover letters, interview procedures and preparation, networking, and job offer and salary negotiation. Lectures will be supplemented with seminars given by MSFE alumni, MSFE practicum project sponsors, and practitioners. They will give insights on financial markets, employment opportunities, market trends, internship and full-time job searching, and much more.",
+      []
+    ],
+    "IE 531": [
+      "Algorithms for Data Analytics",
+      {
+        "AD": [
+          "65476",
+          [
+            [
+              12,
+              "TR",
+              "2233 Everitt Laboratory",
+              20,
+              [
+                "Etesami, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "67012",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Etesami, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "This course will introduce the student to a set of algorithms for data analytics which include: hashing, indexes, caching; algorithms for structured datasets; streaming data modes; PageRank algorithms for market-basket models; clustering algorithms; and case studies. Prerequisite: IE 411, CS 225. ISE graduate students and students enrolled in the Master of Science in Advanced Analytics (MCAA) are eligible to take the course.",
+      []
+    ],
+    "IE 583": [
+      "MSFE Practicum Project",
+      {
+        "A": [
+          "75697",
+          [
+            [
+              40,
+              "F",
+              "1047 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Feng, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Application of mathematical, statistical, computing, machine learning and data analytics tools to a real life financial engineering team project sponsored by the industry. Projects in each semester are different and may require different skill sets. Regular meetings with the sponsor required.",
+      []
+    ],
+    "IE 590": [
+      "Seminar",
+      {
+        "ONL": [
+          "69440",
+          [
+            [
+              1,
+              "F",
+              "ONLINE",
+              1,
+              [
+                "Dong, R",
+                "Jones, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "Z": [
+          "34286",
+          [
+            [
+              1,
+              "F",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Dong, R",
+                "Jones, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Presentation and discussion of significant developments in industrial engineering.",
+      []
+    ],
+    "IE 597": [
+      "Independent Study",
+      {
+        "10445": [
+          "10445",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent study of advanced problems related to industrial engineering.",
+      []
+    ],
+    "IE 598": [
+      "Special Topics",
+      {
+        "AMR": [
+          "66113",
+          [
+            [
+              9,
+              "TR",
+              "106B6 Engineering Hall",
+              11,
+              [
+                "Kim, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "GTO": [
+          "70691",
+          [
+            [
+              12,
+              "TR",
+              "3117 Everitt Laboratory",
+              20,
+              [
+                "Garg, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "OU": [
+          "47494",
+          [
+            [
+              8,
+              "TR",
+              "205 Gregory Hall",
+              4,
+              [
+                "Hanasusanto, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in industrial engineering intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
     ]
   },
   "caches": {
@@ -1159,7 +1783,10 @@
       "1130 - 1245",
       "1900 - 2030",
       "1430 - 1620",
-      "1100 - 1240"
+      "1100 - 1240",
+      "1300 - 1440",
+      "0900 - 1040",
+      "1200 - 1340"
     ],
     "dateRanges": [],
     "scheduleTypes": [
