@@ -1,7 +1,7 @@
 {
   "subject": "LLS",
-  "scrapedAt": 1797254343624,
-  "courseCount": 27,
+  "scrapedAt": 1797254368844,
+  "courseCount": 31,
   "courses": {
     "LLS 100": [
       "Intro Latina/Latino Studies",
@@ -1235,6 +1235,149 @@
       },
       [],
       null,
+      []
+    ],
+    "LLS 590": [
+      "Independent Study",
+      {
+        "46522": [
+          "46522",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent study on special topics not treated in regularly scheduled courses.",
+      []
+    ],
+    "LLS 495": [
+      "Senior Honors Thesis",
+      {
+        "54582": [
+          "54582",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Research project leading to a thesis.",
+      []
+    ],
+    "LLS 490": [
+      "Research and Writing Seminar",
+      {
+        "A": [
+          "67411",
+          [
+            [
+              70,
+              "T",
+              "TBA",
+              1,
+              [
+                "Martinez, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          15,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "This capstone seminar, designed for advanced majors in LLS, will guide students through the process of writing a senior research paper relevant to the field of Latina/Latino Studies. Students will develop research skills through discussions, writing exercises, and workshops.",
+      []
+    ],
+    "LLS 596": [
+      "Graduate Seminar in LLS",
+      {
+        "GRS": [
+          "51274",
+          [
+            [
+              143,
+              "R",
+              "TBA",
+              1,
+              [
+                "Rosas, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          15,
+          0,
+          [],
+          -1
+        ],
+        "NF": [
+          "47295",
+          [
+            [
+              108,
+              "M",
+              "150 English Building",
+              7,
+              [
+                "Flores, N",
+                "Maroun, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examination of specific topics in Latina/Latino Studies. Topics vary.",
       []
     ]
   },
