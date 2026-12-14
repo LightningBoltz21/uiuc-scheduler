@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797254088656,
+  "lastUpdated": 1797254148427,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18814,19 +18814,27 @@
     "FSHN",
     "FR",
     "GSD",
-    "GWS"
+    "GWS",
+    "GGIS",
+    "GEOL",
+    "GER",
+    "GMC",
+    "GLBL",
+    "GC",
+    "GRK",
+    "HT"
   ],
   "partialSubjects": {
-    "GGIS": {
-      "completed": 33,
-      "total": 40,
+    "HK": {
+      "completed": 83,
+      "total": 121,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2166,
-    "failedCourses": 13,
+    "successfulCourses": 2351,
+    "failedCourses": 14,
     "rateLimitCount": 0
   }
 }

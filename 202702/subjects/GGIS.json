@@ -1,7 +1,7 @@
 {
   "subject": "GGIS",
-  "scrapedAt": 1797254088654,
-  "courseCount": 33,
+  "scrapedAt": 1797254114961,
+  "courseCount": 40,
   "courses": {
     "GGIS 106": [
       "Geographies of Globalization",
@@ -1610,6 +1610,568 @@
       [],
       "Detailed examination and discussion of the methods of initiating and executing research projects in human or physical geography (taught in separate sections); requires students to write a research proposal of a quality suitable for a graduate thesis.",
       []
+    ],
+    "GGIS 590": [
+      "Graduate Independent Study",
+      {
+        "74403": [
+          "74403",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent research project or thesis topic development to be supervised by Geography & GIS faculty advisor.",
+      []
+    ],
+    "GGIS 517": [
+      "Geospatial Visualization & Analytics",
+      {
+        "MS": [
+          "74204",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Portelli, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "74197",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Portelli, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces theories, methods, and emerging technologies of geovisualization and visual analytics within the context of cyberGIS and geospatial data science. Students engage with open-source mapping and visualization libraries to design interactive applications that communicate both geospatial data and the results of spatial analysis. Coursework emphasizes critical evaluation of visualization approaches and the development of advanced skills for building modern geospatial visualization applications.",
+      []
+    ],
+    "GGIS 495": [
+      "Advanced Topics in Geography",
+      {
+        "JW": [
+          "75452",
+          [
+            [
+              10,
+              "TR",
+              "1020 Natural History Building",
+              27,
+              [
+                "Wang, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "JW2": [
+          "74195",
+          [
+            [
+              10,
+              "TR",
+              "1020 Natural History Building",
+              27,
+              [
+                "Wang, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "SZ": [
+          "79209",
+          [
+            [
+              136,
+              "MW",
+              "2084 Natural History Building",
+              27,
+              [
+                "Zaragocin, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Explores special topics not covered in regularly scheduled Geography courses.",
+      []
+    ],
+    "GGIS 598": [
+      "Graduate Capstone Project",
+      {
+        "74405": [
+          "74405",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Major individual project that demonstrates the student's ability to solve an advanced geospatial problem or develop a GIS-based application. Student will work closely with a faculty capstone advisor to determine the project focus and expected outcome(s).",
+      []
+    ],
+    "GGIS 595": [
+      "Graduate Seminar",
+      {
+        "MS": [
+          "78868",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lin, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "78867",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lin, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Graduate-level exploration of a topic in Geography & GIS that is not covered by an existing course. Topics and instructors vary by semester.",
+      []
+    ],
+    "GGIS 593": [
+      "Geography & GIS Colloquium",
+      {
+        "FRI": [
+          "74200",
+          [
+            [
+              150,
+              "F",
+              "2049 Natural History Building",
+              27,
+              [
+                "Zaragocin, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          15,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Weekly research presentations by invited speakers and Geography & GIS PhD students on a wide range of topics. Required for all GGIS graduate (excluding PSM) students.",
+      []
+    ],
+    "GGIS 599": [
+      "Thesis Research",
+      {
+        "BJJ": [
+          "75024",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Jefferson, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "BLR": [
+          "75029",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Rhoads, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "CD": [
+          "75022",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Diao, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "DW": [
+          "75032",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Wilson, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "JLB": [
+          "75018",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Best, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "JLC": [
+          "75020",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Cidell, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "MAK": [
+          "75025",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Kolak, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "MJL": [
+          "75026",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lara, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "NAA": [
+          "75017",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Alvarado, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "SCB": [
+          "75019",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Butcher, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "SW": [
+          "75031",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Wang, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "SZ": [
+          "75030",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Zaragocin, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "TF": [
+          "75027",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Ford, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual research under supervision of members of the faculty in their respective fields.",
+      []
     ]
   },
   "caches": {
@@ -1763,7 +2325,8 @@
       "1100 - 1245",
       "0900 - 1145",
       "1300 - 1545",
-      "1530 - 1750"
+      "1530 - 1750",
+      "1500 - 1600"
     ],
     "dateRanges": [],
     "scheduleTypes": [
