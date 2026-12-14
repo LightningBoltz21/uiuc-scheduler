@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797254718627,
+  "lastUpdated": 1797254788461,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18891,19 +18891,24 @@
     "RMLG",
     "RUSS",
     "REES",
-    "SCAN"
+    "SCAN",
+    "SLAV",
+    "SOCW",
+    "SOC",
+    "SAME",
+    "SPAN"
   ],
   "partialSubjects": {
-    "SLAV": {
-      "completed": 0,
-      "total": 7,
+    "SPED": {
+      "completed": 17,
+      "total": 24,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3997,
-    "failedCourses": 23,
+    "successfulCourses": 4169,
+    "failedCourses": 24,
     "rateLimitCount": 0
   }
 }
