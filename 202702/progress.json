@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797254028463,
+  "lastUpdated": 1797254088656,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18808,19 +18808,25 @@
     "ENVS",
     "ENSU",
     "EURO",
-    "EXP"
+    "EXP",
+    "FIN",
+    "FAA",
+    "FSHN",
+    "FR",
+    "GSD",
+    "GWS"
   ],
   "partialSubjects": {
-    "FIN": {
-      "completed": 58,
-      "total": 68,
+    "GGIS": {
+      "completed": 33,
+      "total": 40,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1969,
-    "failedCourses": 12,
+    "successfulCourses": 2166,
+    "failedCourses": 13,
     "rateLimitCount": 0
   }
 }
