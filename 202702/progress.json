@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797253913441,
+  "lastUpdated": 1797253973462,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18795,19 +18795,24 @@
     "EDUC",
     "EPOL",
     "ERAM",
-    "EDPR"
+    "EDPR",
+    "EPSY",
+    "ECE",
+    "ES",
+    "ENG",
+    "ETMA"
   ],
   "partialSubjects": {
-    "EPSY": {
-      "completed": 10,
-      "total": 32,
+    "ENGL": {
+      "completed": 6,
+      "total": 65,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1627,
-    "failedCourses": 10,
+    "successfulCourses": 1800,
+    "failedCourses": 11,
     "rateLimitCount": 0
   }
 }
