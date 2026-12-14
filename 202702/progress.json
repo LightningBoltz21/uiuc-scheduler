@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797253663641,
+  "lastUpdated": 1797253723428,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18773,19 +18773,23 @@
     "CHP",
     "CDB",
     "CGGE",
-    "CHBE"
+    "CHBE",
+    "CHEM",
+    "CHIN",
+    "CEE",
+    "CLCV"
   ],
   "partialSubjects": {
-    "CHEM": {
-      "completed": 3,
-      "total": 56,
+    "CLE": {
+      "completed": 46,
+      "total": 79,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 904,
-    "failedCourses": 6,
+    "successfulCourses": 1072,
+    "failedCourses": 7,
     "rateLimitCount": 0
   }
 }
