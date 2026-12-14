@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797253973462,
+  "lastUpdated": 1797254028463,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18800,19 +18800,27 @@
     "ECE",
     "ES",
     "ENG",
-    "ETMA"
+    "ETMA",
+    "ENGL",
+    "ESL",
+    "EIL",
+    "ENT",
+    "ENVS",
+    "ENSU",
+    "EURO",
+    "EXP"
   ],
   "partialSubjects": {
-    "ENGL": {
-      "completed": 6,
-      "total": 65,
+    "FIN": {
+      "completed": 58,
+      "total": 68,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1800,
-    "failedCourses": 11,
+    "successfulCourses": 1969,
+    "failedCourses": 12,
     "rateLimitCount": 0
   }
 }
