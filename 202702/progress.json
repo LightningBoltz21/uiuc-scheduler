@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797253723428,
+  "lastUpdated": 1797253788681,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18777,19 +18777,25 @@
     "CHEM",
     "CHIN",
     "CEE",
-    "CLCV"
+    "CLCV",
+    "CLE",
+    "CIC",
+    "CMN",
+    "CB",
+    "CWL",
+    "CSE"
   ],
   "partialSubjects": {
-    "CLE": {
-      "completed": 46,
-      "total": 79,
+    "CS": {
+      "completed": 42,
+      "total": 92,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1072,
-    "failedCourses": 7,
+    "successfulCourses": 1260,
+    "failedCourses": 8,
     "rateLimitCount": 0
   }
 }

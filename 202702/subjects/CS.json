@@ -1,0 +1,7332 @@
+{
+  "subject": "CS",
+  "scrapedAt": 1797253788679,
+  "courseCount": 42,
+  "courses": {
+    "CS 102": [
+      "Little Bits to Big Ideas",
+      {
+        "AB1": [
+          "63230",
+          [
+            [
+              26,
+              "T",
+              "101 901 W Oregon",
+              10,
+              [
+                "Kashinath, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "63231",
+          [
+            [
+              72,
+              "W",
+              "101 901 W Oregon",
+              10,
+              [
+                "Kashinath, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "63232",
+          [
+            [
+              28,
+              "R",
+              "122 1203 1/2 W Nevada",
+              39,
+              [
+                "Kamtikar, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "63225",
+          [
+            [
+              0,
+              "MWF",
+              "2055 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Cunningham, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as INFO 102. See INFO 102.",
+      []
+    ],
+    "CS 101": [
+      "Intro Computing: Engrg & Sci",
+      {
+        "AL1": [
+          "31018",
+          [
+            [
+              37,
+              "MW",
+              "AUD Foellinger Auditorium",
+              30,
+              [
+                "Fowler, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AYA": [
+          "31115",
+          [
+            [
+              44,
+              "M",
+              "432 Armory",
+              31,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYB": [
+          "31116",
+          [
+            [
+              40,
+              "T",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYC": [
+          "31117",
+          [
+            [
+              17,
+              "T",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYD": [
+          "31118",
+          [
+            [
+              39,
+              "T",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYE": [
+          "58967",
+          [
+            [
+              48,
+              "T",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYF": [
+          "31119",
+          [
+            [
+              40,
+              "W",
+              "432 Armory",
+              31,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYG": [
+          "31120",
+          [
+            [
+              40,
+              "W",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYH": [
+          "31122",
+          [
+            [
+              17,
+              "W",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYI": [
+          "31123",
+          [
+            [
+              44,
+              "W",
+              "131 Animal Sciences Laboratory",
+              40,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYJ": [
+          "31121",
+          [
+            [
+              40,
+              "R",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYK": [
+          "31124",
+          [
+            [
+              17,
+              "R",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYL": [
+          "31125",
+          [
+            [
+              39,
+              "R",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYM": [
+          "58968",
+          [
+            [
+              48,
+              "R",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYN": [
+          "31126",
+          [
+            [
+              43,
+              "F",
+              "1035 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYO": [
+          "62100",
+          [
+            [
+              17,
+              "F",
+              "432 Armory",
+              31,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYQ": [
+          "62102",
+          [
+            [
+              39,
+              "F",
+              "432 Armory",
+              31,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYR": [
+          "62103",
+          [
+            [
+              48,
+              "F",
+              "432 Armory",
+              31,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYS": [
+          "31020",
+          [
+            [
+              46,
+              "F",
+              "1043 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYT": [
+          "72066",
+          [
+            [
+              42,
+              "F",
+              "1043 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Fundamental principles, concepts, and methods of computing, with emphasis on applications in the physical sciences and engineering. Basic problem solving and programming techniques; fundamental algorithms and data structures; use of computers in solving engineering and scientific problems. Intended for engineering and science majors.",
+      []
+    ],
+    "CS 105": [
+      "Intro Computing: Non-Tech",
+      {
+        "AL1": [
+          "31127",
+          [
+            [
+              31,
+              "MF",
+              "0027/1025 Campus Instructional Facility",
+              24,
+              [
+                "Zilles, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AYA": [
+          "31131",
+          [
+            [
+              7,
+              "T",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYB": [
+          "31132",
+          [
+            [
+              10,
+              "T",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYC": [
+          "31136",
+          [
+            [
+              11,
+              "T",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYD": [
+          "31135",
+          [
+            [
+              8,
+              "T",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYE": [
+          "31134",
+          [
+            [
+              12,
+              "T",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYF": [
+          "31137",
+          [
+            [
+              8,
+              "W",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYG": [
+          "31138",
+          [
+            [
+              12,
+              "W",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYH": [
+          "31139",
+          [
+            [
+              10,
+              "F",
+              "101 901 W Oregon",
+              10,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYJ": [
+          "31141",
+          [
+            [
+              12,
+              "R",
+              "70B Wohlers Hall",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Computing as an essential tool of academic and professional activities. Functions and interrelationships of computer system components: hardware, systems and applications software, and networks. Widely used application packages such as spreadsheets and databases. Concepts and practice of programming for the solution of simple problems in different application areas. Intended for non-science and non-engineering majors.",
+      []
+    ],
+    "CS 107": [
+      "Data Science Discovery",
+      {
+        "L1": [
+          "70340",
+          [
+            [
+              1,
+              "MWF",
+              "THEAT Lincoln Hall",
+              3,
+              [
+                "Findley, K",
+                "McPherson, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "L2": [
+          "75731",
+          [
+            [
+              2,
+              "MWF",
+              "THEAT Lincoln Hall",
+              3,
+              [
+                "Findley, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "Y01": [
+          "70341",
+          [
+            [
+              10,
+              "R",
+              "2018 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y02": [
+          "70344",
+          [
+            [
+              11,
+              "R",
+              "2018 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y03": [
+          "70345",
+          [
+            [
+              8,
+              "W",
+              "2036 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y04": [
+          "70346",
+          [
+            [
+              12,
+              "W",
+              "2018 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y05": [
+          "70347",
+          [
+            [
+              10,
+              "R",
+              "1047 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y06": [
+          "70348",
+          [
+            [
+              11,
+              "R",
+              "3018 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y07": [
+          "70349",
+          [
+            [
+              8,
+              "W",
+              "2018 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y08": [
+          "70350",
+          [
+            [
+              12,
+              "W",
+              "3018 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y09": [
+          "70352",
+          [
+            [
+              7,
+              "R",
+              "1047 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y10": [
+          "70342",
+          [
+            [
+              10,
+              "R",
+              "106B6 Engineering Hall",
+              11,
+              [
+                "Littlefield, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y11": [
+          "70343",
+          [
+            [
+              11,
+              "R",
+              "2036 Campus Instructional Facility",
+              24,
+              [
+                "Khirwadkar, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y12": [
+          "70351",
+          [
+            [
+              8,
+              "R",
+              "2036 Campus Instructional Facility",
+              24,
+              [
+                "Korkmaz, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y13": [
+          "74100",
+          [
+            [
+              10,
+              "R",
+              "164 Noyes Laboratory",
+              6,
+              [
+                "Zhang, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y14": [
+          "74101",
+          [
+            [
+              11,
+              "R",
+              "69 English Building",
+              7,
+              [
+                "Zhang, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y15": [
+          "74102",
+          [
+            [
+              10,
+              "R",
+              "11 Psychology Building",
+              8,
+              [
+                "Tsiamalos, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y16": [
+          "74103",
+          [
+            [
+              11,
+              "R",
+              "11 Psychology Building",
+              8,
+              [
+                "Chen, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y17": [
+          "74104",
+          [
+            [
+              8,
+              "W",
+              "304 Noyes Laboratory",
+              6,
+              [
+                "Jarrold, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y18": [
+          "74105",
+          [
+            [
+              12,
+              "W",
+              "301 Noyes Laboratory",
+              6,
+              [
+                "Jarrold, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y19": [
+          "74106",
+          [
+            [
+              7,
+              "R",
+              "300 Noyes Laboratory",
+              6,
+              [
+                "Bao, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y20": [
+          "74107",
+          [
+            [
+              10,
+              "R",
+              "1035 Campus Instructional Facility",
+              24,
+              [
+                "Zhou, X"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y21": [
+          "76950",
+          [
+            [
+              8,
+              "W",
+              "11 Psychology Building",
+              8,
+              [
+                "Korkmaz, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y22": [
+          "76953",
+          [
+            [
+              9,
+              "R",
+              "2078 Natural History Building",
+              27,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y23": [
+          "76956",
+          [
+            [
+              12,
+              "F",
+              "G32 Literatures, Cultures, & Ling",
+              9,
+              [
+                "Adeline, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y24": [
+          "76959",
+          [
+            [
+              9,
+              "R",
+              "69 English Building",
+              7,
+              [
+                "Littlefield, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y25": [
+          "76962",
+          [
+            [
+              9,
+              "R",
+              "2036 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y26": [
+          "76965",
+          [
+            [
+              8,
+              "F",
+              "0018 Campus Instructional Facility",
+              24,
+              [
+                "Shimgekar, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "Y27": [
+          "76968",
+          [
+            [
+              12,
+              "F",
+              "G36 Literatures, Cultures, & Ling",
+              9,
+              [
+                "Zhou, X"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as IS 107 and STAT 107. See STAT 107.",
+      []
+    ],
+    "CS 124": [
+      "Introduction to Computer Science I",
+      {
+        "AL1": [
+          "71571",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          12,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "71572",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          12,
+          0,
+          [],
+          -1
+        ],
+        "AYF": [
+          "71578",
+          [
+            [
+              2,
+              "T",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYG": [
+          "71579",
+          [
+            [
+              2,
+              "T",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYH": [
+          "71580",
+          [
+            [
+              4,
+              "T",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYI": [
+          "71581",
+          [
+            [
+              4,
+              "T",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYJ": [
+          "71582",
+          [
+            [
+              31,
+              "T",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYK": [
+          "71583",
+          [
+            [
+              31,
+              "T",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYL": [
+          "71584",
+          [
+            [
+              37,
+              "T",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "WWC": [
+          "78397",
+          [
+            [
+              73,
+              "M",
+              "TBA",
+              1,
+              [
+                "Lewis, C Lewis, C Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              74,
+              "R",
+              "TBA",
+              1,
+              [
+                "Lewis, C Lewis, C Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lewis, C Lewis, C Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Basic concepts in computing and fundamental techniques for solving computational problems. Intended as a first course for computer science majors and others with a deep interest in computing.",
+      []
+    ],
+    "CS 128": [
+      "Introduction to Computer Science II",
+      {
+        "ADA": [
+          "73640",
+          [
+            [
+              7,
+              "F",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADB": [
+          "73641",
+          [
+            [
+              10,
+              "F",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADC": [
+          "73643",
+          [
+            [
+              11,
+              "F",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADD": [
+          "73644",
+          [
+            [
+              8,
+              "F",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADE": [
+          "73680",
+          [
+            [
+              12,
+              "F",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADF": [
+          "73683",
+          [
+            [
+              15,
+              "F",
+              "1214 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADG": [
+          "73719",
+          [
+            [
+              7,
+              "F",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADH": [
+          "71597",
+          [
+            [
+              10,
+              "F",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADI": [
+          "71598",
+          [
+            [
+              11,
+              "F",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADJ": [
+          "71599",
+          [
+            [
+              8,
+              "F",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADK": [
+          "71600",
+          [
+            [
+              12,
+              "F",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADO": [
+          "73720",
+          [
+            [
+              7,
+              "F",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADP": [
+          "74349",
+          [
+            [
+              10,
+              "F",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADR": [
+          "74353",
+          [
+            [
+              8,
+              "F",
+              "1043 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADS": [
+          "74354",
+          [
+            [
+              12,
+              "F",
+              "1043 Sidney Lu Mech Engr Bldg",
+              18,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADT": [
+          "74355",
+          [
+            [
+              75,
+              "R",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "71594",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Nowak, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          12,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "71595",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Nowak, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          12,
+          0,
+          [],
+          -1
+        ],
+        "BDA": [
+          "71596",
+          [
+            [
+              27,
+              "F",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "BDB": [
+          "71606",
+          [
+            [
+              8,
+              "F",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "BDC": [
+          "71604",
+          [
+            [
+              26,
+              "F",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "BDD": [
+          "71605",
+          [
+            [
+              28,
+              "F",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "BDE": [
+          "71601",
+          [
+            [
+              15,
+              "F",
+              "2406 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "BL1": [
+          "74356",
+          [
+            [
+              1,
+              "MWF",
+              "180 Bevier Hall",
+              13,
+              [
+                "Legende, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BL2": [
+          "71603",
+          [
+            [
+              1,
+              "MWF",
+              "180 Bevier Hall",
+              13,
+              [
+                "Legende, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of CS 124. More advanced concepts in computing and techniques and approaches for solving computational problems.",
+      []
+    ],
+    "CS 173": [
+      "Discrete Structures",
+      {
+        "ADA": [
+          "48264",
+          [
+            [
+              1,
+              "M",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADB": [
+          "48265",
+          [
+            [
+              2,
+              "M",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADC": [
+          "48266",
+          [
+            [
+              3,
+              "M",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADD": [
+          "71614",
+          [
+            [
+              31,
+              "M",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Fleck, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "39311",
+          [
+            [
+              30,
+              "TR",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Fleck, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "61102",
+          [
+            [
+              30,
+              "TR",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Fleck, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BDA": [
+          "61915",
+          [
+            [
+              26,
+              "T",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BDB": [
+          "61916",
+          [
+            [
+              26,
+              "R",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BL1": [
+          "50094",
+          [
+            [
+              3,
+              "MWF",
+              "141 Wohlers Hall",
+              0,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BL2": [
+          "50093",
+          [
+            [
+              3,
+              "MWF",
+              "141 Wohlers Hall",
+              0,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BL3": [
+          "31187",
+          [
+            [
+              4,
+              "MWF",
+              "141 Wohlers Hall",
+              0,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BL4": [
+          "48263",
+          [
+            [
+              4,
+              "MWF",
+              "141 Wohlers Hall",
+              0,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "[IAI Code: CS915] Discrete mathematical structures frequently encountered in the study of Computer Science. Sets, propositions, Boolean algebra, induction, recursion, relations, functions, and graphs.",
+      []
+    ],
+    "CS 199": [
+      "Undergraduate Open Seminar in Computer Science",
+      {
+        "12": [
+          "58977",
+          [
+            [
+              18,
+              "MW",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "124": [
+          "54574",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "128": [
+          "56371",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Nowak, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "173": [
+          "68270",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Gonzalez, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "196": [
+          "68271",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "225": [
+          "61879",
+          [
+            [
+              18,
+              "M",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Erickson, J",
+                "Solomon, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "341": [
+          "59374",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Angrave, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "CAO": [
+          "48739",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lewis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "CP": [
+          "45351",
+          [
+            [
+              26,
+              "TR",
+              "3217 Everitt Laboratory",
+              20,
+              [
+                "Challen, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "E28": [
+          "31200",
+          [
+            [
+              76,
+              "MTWR",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Nowak, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "STR": [
+          "46657",
+          [
+            [
+              77,
+              "W",
+              "ARR Siebel Center for Comp Sci",
+              5,
+              [
+                "Amato, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "UAI": [
+          "65871",
+          [
+            [
+              25,
+              "TR",
+              "3217 Everitt Laboratory",
+              20,
+              [
+                "Challen, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "UGA": [
+          "70000",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Gertner, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Approved for Letter and S/U grading. May be repeated.",
+      []
+    ],
+    "CS 210": [
+      "Ethical & Professional Issues",
+      {
+        "AL1": [
+          "31205",
+          [
+            [
+              0,
+              "MW",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Cunningham, R",
+                "Watkins, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "CSP": [
+          "69452",
+          [
+            [
+              78,
+              "F",
+              "702 200 S Wacker",
+              1,
+              [
+                "Winter, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Ethics for the computing profession. Ethical decision-making; licensing; intellectual property, freedom of information, and privacy.",
+      []
+    ],
+    "CS 211": [
+      "Ethical and Professional Conduct",
+      {
+        "CSP": [
+          "73691",
+          [
+            [
+              78,
+              "F",
+              "702 200 S Wacker",
+              1,
+              [
+                "Winter, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "EPC": [
+          "71616",
+          [
+            [
+              0,
+              "MWF",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Cunningham, R",
+                "Watkins, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Navigating the complex ethical and professional landscape of the computing professional: privacy, intellectual property, cybersecurity, and freedom of speech. Hands-on exercises, assignments, and discussions in which students analyze current events from perspectives in both philosophical and professional ethics. Writing professionally and technically in several writing assignments requiring peer review, workshops, and multiple rounds of editing and revising.",
+      []
+    ],
+    "CS 222": [
+      "Software Design Lab",
+      {
+        "SDL": [
+          "71617",
+          [
+            [
+              4,
+              "F",
+              "0027/1025 Campus Instructional Facility",
+              24,
+              [
+                "Woodley, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Design and implementation of novel software solutions. Problem identification and definition; idea generation and evaluation; and software implementation, testing, and deployment. Emphasizes software development best practices—including framework selection, code review, documentation, appropriate library usage, project management, continuous integration and testing, and teamwork.",
+      []
+    ],
+    "CS 225": [
+      "Data Structures",
+      {
+        "AL1": [
+          "31208",
+          [
+            [
+              2,
+              "MWF",
+              "AUD Foellinger Auditorium",
+              30,
+              [
+                "Erickson, J",
+                "Solomon, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "59777",
+          [
+            [
+              2,
+              "MWF",
+              "AUD Foellinger Auditorium",
+              30,
+              [
+                "Erickson, J",
+                "Solomon, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AYA": [
+          "31234",
+          [
+            [
+              40,
+              "R",
+              "3031 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYC": [
+          "31222",
+          [
+            [
+              17,
+              "R",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYD": [
+          "31225",
+          [
+            [
+              17,
+              "R",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYE": [
+          "31227",
+          [
+            [
+              39,
+              "R",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYF": [
+          "31229",
+          [
+            [
+              39,
+              "R",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYG": [
+          "31231",
+          [
+            [
+              48,
+              "R",
+              "4029 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AYH": [
+          "59778",
+          [
+            [
+              48,
+              "R",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Data abstractions: elementary data structures (lists, stacks, queues, and trees) and their implementation using an object-oriented programming language. Solutions to a variety of computational problems such as search on graphs and trees. Elementary analysis of algorithms.",
+      []
+    ],
+    "CS 233": [
+      "Computer Architecture",
+      {
+        "AL1": [
+          "61689",
+          [
+            [
+              40,
+              "TR",
+              "0035 Campus Instructional Facility",
+              24,
+              [
+                "Stoica, B",
+                "Youn, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "70584",
+          [
+            [
+              40,
+              "TR",
+              "0035 Campus Instructional Facility",
+              24,
+              [
+                "Stoica, B",
+                "Youn, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BL1": [
+          "61827",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Stoica, B",
+                "Youn, C Stoica, B",
+                "Youn, C"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              40,
+              "TR",
+              "ONLINE",
+              1,
+              [
+                "Stoica, B",
+                "Youn, C Stoica, B",
+                "Youn, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BL2": [
+          "70586",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Stoica, B",
+                "Youn, C Stoica, B",
+                "Youn, C"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              40,
+              "TR",
+              "ONLINE",
+              1,
+              [
+                "Stoica, B",
+                "Youn, C Stoica, B",
+                "Youn, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Fundamentals of computer architecture: digital logic design, working up from the logic gate level to understand the function of a simple computer; machine-level programming to understand implementation of high-level languages; performance models of modern computer architectures to enable performance optimization of software; hardware primitives for parallelism and security.",
+      []
+    ],
+    "CS 277": [
+      "Algorithms and Data Structures for Data Science",
+      {
+        "AL1": [
+          "74116",
+          [
+            [
+              26,
+              "MWF",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Srimath Tirumala, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "74357",
+          [
+            [
+              26,
+              "MWF",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Srimath Tirumala, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to elementary concepts in algorithms and classical data structures with a focus on their applications in Data Science. Topics include algorithm analysis (ex: Big-O notation), elementary data structures (ex: lists, stacks, queues, trees, and graphs), basics of discrete algorithm design principles (ex: greedy, divide and conquer, dynamic programming), and discussion of discrete and continuous optimization.",
+      []
+    ],
+    "CS 307": [
+      "Modeling and Learning in Data Science",
+      {
+        "ADA": [
+          "73189",
+          [
+            [
+              30,
+              "F",
+              "4025 Campus Instructional Facility",
+              24,
+              [
+                "Fagen-Ulmschneider, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADB": [
+          "78904",
+          [
+            [
+              25,
+              "F",
+              "1302 Everitt Laboratory",
+              20,
+              [
+                "Fagen-Ulmschneider, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADC": [
+          "78905",
+          [
+            [
+              26,
+              "F",
+              "1302 Everitt Laboratory",
+              20,
+              [
+                "Fagen-Ulmschneider, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "71618",
+          [
+            [
+              30,
+              "TR",
+              "2079 Natural History Building",
+              27,
+              [
+                "Fagen-Ulmschneider, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "73190",
+          [
+            [
+              30,
+              "TR",
+              "2079 Natural History Building",
+              27,
+              [
+                "Fagen-Ulmschneider, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "79226",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Fagen-Ulmschneider, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          12,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to the use of classical approaches in data modeling and machine learning in the context of solving data-centric problems. A broad coverage of fundamental models is presented, including linear models, unsupervised learning, supervised learning, and deep learning. A significant emphasis is placed on the application of the models in Python and the interpretability of the results.",
+      []
+    ],
+    "CS 340": [
+      "Introduction to Computer Systems",
+      {
+        "ICS": [
+          "74117",
+          [
+            [
+              27,
+              "TR",
+              "100 Materials Science & Eng Bld",
+              22,
+              [
+                "Tychonievich, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Basics of computer systems. Number representations, assembly/machine language, abstract models of processors (fetch/execute, memory hierarchy), processes/process control, simple memory management, file I/O and directories, network programming, usage of cloud services.",
+      []
+    ],
+    "CS 341": [
+      "System Programming",
+      {
+        "ADA": [
+          "74119",
+          [
+            [
+              7,
+              "R",
+              "ARR Digital Computer Laboratory",
+              37,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADB": [
+          "74120",
+          [
+            [
+              10,
+              "R",
+              "ARR Digital Computer Laboratory",
+              37,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADC": [
+          "74121",
+          [
+            [
+              11,
+              "R",
+              "ARR Digital Computer Laboratory",
+              37,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADD": [
+          "74122",
+          [
+            [
+              8,
+              "R",
+              "ARR Digital Computer Laboratory",
+              37,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADE": [
+          "74123",
+          [
+            [
+              12,
+              "R",
+              "ARR Digital Computer Laboratory",
+              37,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADF": [
+          "74124",
+          [
+            [
+              15,
+              "R",
+              "ARR Digital Computer Laboratory",
+              37,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADG": [
+          "74125",
+          [
+            [
+              11,
+              "W",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADH": [
+          "74126",
+          [
+            [
+              8,
+              "W",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ADI": [
+          "74127",
+          [
+            [
+              12,
+              "W",
+              "0218 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "74118",
+          [
+            [
+              0,
+              "MWF",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Angrave, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "ALO": [
+          "78976",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Angrave, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "CSP": [
+          "75350",
+          [
+            [
+              13,
+              "",
+              "Illini Center",
+              1,
+              [
+                "Angrave, L Angrave, L"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Angrave, L Angrave, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Basics of system programming, including POSIX processes, process control, inter-process communication, synchronization, signals, simple memory management, file I/O and directories, shell programming, socket network programming, RPC programming in distributed systems, basic security mechanisms, and standard tools for systems programming such as debugging tools.",
+      []
+    ],
+    "CS 357": [
+      "Numerical Methods I",
+      {
+        "CSP": [
+          "75351",
+          [
+            [
+              13,
+              "",
+              "Illini Center",
+              1,
+              [
+                "Silva, M Silva, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              79,
+              "R",
+              "ONLINE",
+              1,
+              [
+                "Silva, M Silva, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "M": [
+          "61476",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Silva, M Silva, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              27,
+              "TR",
+              "ONLINE",
+              1,
+              [
+                "Silva, M Silva, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "N": [
+          "50106",
+          [
+            [
+              27,
+              "TR",
+              "0035 Campus Instructional Facility",
+              24,
+              [
+                "Silva, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Fundamentals of numerical methods for students in science and engineering; floating-point computation, systems of linear equations, approximation of functions and integrals, the single nonlinear equation, and the numerical solution of ordinary differential equations; various applications in science and engineering; programming exercises and use of high quality mathematical library routines.",
+      []
+    ],
+    "CS 361": [
+      "Probability & Statistics for Computer Science",
+      {
+        "ADA": [
+          "65086",
+          [
+            [
+              0,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADB": [
+          "65087",
+          [
+            [
+              1,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADC": [
+          "65083",
+          [
+            [
+              2,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADD": [
+          "65084",
+          [
+            [
+              3,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADE": [
+          "65085",
+          [
+            [
+              4,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADF": [
+          "68207",
+          [
+            [
+              31,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADG": [
+          "70266",
+          [
+            [
+              37,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ADH": [
+          "70268",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "65082",
+          [
+            [
+              24,
+              "TR",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Liu, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to probability theory and statistics with applications to computer science. Topics include: visualizing datasets, summarizing data, basic descriptive statistics, conditional probability, independence, Bayes theorem, random variables, joint and conditional distributions, expectation, variance and covariance, central limit theorem. Markov inequality, Chebyshev inequality, law of large numbers, Markov chains, simulation, the PageRank algorithm, populations and sampling, sample mean, standard error, maximum likelihood estimation, Bayes estimation, hypothesis testing, confidence intervals, linear regression, principal component analysis, classification, and decision trees.",
+      []
+    ],
+    "CS 374": [
+      "Introduction to Algorithms & Models of Computation",
+      {
+        "AL1": [
+          "65088",
+          [
+            [
+              24,
+              "TR",
+              "THEAT Lincoln Hall",
+              3,
+              [
+                "Fox, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AYA": [
+          "65089",
+          [
+            [
+              2,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYB": [
+          "65090",
+          [
+            [
+              3,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYC": [
+          "65091",
+          [
+            [
+              4,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYD": [
+          "65092",
+          [
+            [
+              31,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYE": [
+          "65093",
+          [
+            [
+              37,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYF": [
+          "65094",
+          [
+            [
+              35,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYG": [
+          "65095",
+          [
+            [
+              4,
+              "WF",
+              "4101 Materials Science & Eng Bld",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYH": [
+          "65096",
+          [
+            [
+              31,
+              "WF",
+              "4101 Materials Science & Eng Bld",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYJ": [
+          "65097",
+          [
+            [
+              0,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYK": [
+          "65098",
+          [
+            [
+              1,
+              "WF",
+              "1304 Siebel Center for Comp Sci",
+              36,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AYL": [
+          "65835",
+          [
+            [
+              37,
+              "WF",
+              "4101 Materials Science & Eng Bld",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BL1": [
+          "67005",
+          [
+            [
+              27,
+              "TR",
+              "3039 Campus Instructional Facility",
+              24,
+              [
+                "Alabi, D",
+                "Luo, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BYB": [
+          "67951",
+          [
+            [
+              2,
+              "WF",
+              "2015 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BYC": [
+          "67953",
+          [
+            [
+              3,
+              "WF",
+              "2015 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BYD": [
+          "67957",
+          [
+            [
+              4,
+              "WF",
+              "2015 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BYE": [
+          "67949",
+          [
+            [
+              31,
+              "WF",
+              "2015 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BYF": [
+          "67955",
+          [
+            [
+              37,
+              "WF",
+              "2015 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BYG": [
+          "67959",
+          [
+            [
+              35,
+              "WF",
+              "2015 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CSP": [
+          "67963",
+          [
+            [
+              80,
+              "F",
+              "406 200 S Wacker",
+              1,
+              [
+                "Alabi, D Alabi, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Alabi, D Alabi, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Analysis of algorithms, major paradigms of algorithm design including recursive algorithms, divide-and-conquer algorithms, dynamic programming, greedy algorithms, and graph algorithms. Formal models of computation including finite automata and Turing machines. Limitations of computation arising from fundamental notions of algorithm and from complexity-theoretic constraints. Reductions, undecidability and NP-completeness.",
+      []
+    ],
+    "CS 397": [
+      "Individual Study",
+      {
+        "14855": [
+          "14855",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "May be repeated. Prerequisite: Consent of instructor.",
+      []
+    ],
+    "CS 402": [
+      "Accelerated Fundamentals of Computing II",
+      {
+        "AF2": [
+          "73186",
+          [
+            [
+              27,
+              "TR",
+              "ONLINE",
+              1,
+              [
+                "Williams, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides an accelerated introduction to class-based program design and the design of abstractions that support the design of reusable software and libraries. It reviews typical object-oriented concepts such as information hiding, encapsulation, polymorphism, inheritance, composition, and common design patterns. The course will also covers exception handling, database programming, and concurrent programming.",
+      []
+    ],
+    "CS 403": [
+      "Accelerated Fundamentals of Algorithms II",
+      {
+        "AF3": [
+          "73187",
+          [
+            [
+              25,
+              "TR",
+              "ONLINE",
+              1,
+              [
+                "Gertner, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The second class in a sequence of two classes that introduces students to the theoretical foundations of computer science. Topics include major paradigms of algorithm design divide and conquer, greedy, recursive, and dynamic programming; solving recurrences and analysis of divide and conquer algorithms; graph algorithms; formal models of computations like finite state automata and Turing machines; reductions.",
+      []
+    ],
+    "CS 407": [
+      "Cryptography",
+      {
+        "GR": [
+          "79192",
+          [
+            [
+              30,
+              "WF",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Heath, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "UG": [
+          "76035",
+          [
+            [
+              30,
+              "WF",
+              "0216 Siebel Center for Comp Sci",
+              36,
+              [
+                "Heath, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 410": [
+      "Text Information Systems",
+      {
+        "B3": [
+          "76033",
+          [
+            [
+              26,
+              "TR",
+              "0035 Campus Instructional Facility",
+              24,
+              [
+                "Robles Granda, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "B4": [
+          "46259",
+          [
+            [
+              26,
+              "TR",
+              "0035 Campus Instructional Facility",
+              24,
+              [
+                "Robles Granda, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BU": [
+          "46258",
+          [
+            [
+              26,
+              "TR",
+              "0035 Campus Instructional Facility",
+              24,
+              [
+                "Robles Granda, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Theory, design, and implementation of text-based information systems. Text analysis, retrieval models (e.g., Boolean, vector space, probabilistic), text categorization, text filtering, clustering, retrieval system design and implementation, and applications to web information management.",
+      []
+    ],
+    "CS 411": [
+      "Database Systems",
+      {
+        "CSP": [
+          "69453",
+          [
+            [
+              27,
+              "R",
+              "404 200 S Wacker",
+              1,
+              [
+                "Chang, K Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Chang, K Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DS3": [
+          "69921",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS4": [
+          "67992",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "G3": [
+          "40658",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              25,
+              "MW",
+              "ONLINE",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "G4": [
+          "31355",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              25,
+              "MW",
+              "ONLINE",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC3": [
+          "69361",
+          [
+            [
+              27,
+              "R",
+              "404 200 S Wacker",
+              1,
+              [
+                "Chang, K Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Chang, K Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "69362",
+          [
+            [
+              27,
+              "R",
+              "404 200 S Wacker",
+              1,
+              [
+                "Chang, K Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Chang, K Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SA": [
+          "49410",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              25,
+              "MW",
+              "ONLINE",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "U3": [
+          "31352",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              25,
+              "MW",
+              "ONLINE",
+              1,
+              [
+                "Alawini, A Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examination of the logical organization of databases: the entity-relationship model; the hierarchical, network, and relational data models and their languages. Functional dependencies and normal forms. Design, implementation, and optimization of query languages; security and integrity; concurrency control, and distributed database systems.",
+      []
+    ],
+    "CS 412": [
+      "Introduction to Data Mining",
+      {
+        "CSP": [
+          "65881",
+          [
+            [
+              13,
+              "",
+              "ARR Illini Center",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DS3": [
+          "65867",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS4": [
+          "68208",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "MC3": [
+          "67009",
+          [
+            [
+              13,
+              "",
+              "ARR Illini Center",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "67010",
+          [
+            [
+              13,
+              "",
+              "ARR Illini Center",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "P3": [
+          "69829",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "P4": [
+          "63462",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "PU": [
+          "63461",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Tahboub, R Tahboub, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Concepts, techniques, and systems of data warehousing and data mining. Design and implementation of data warehouse and on-line analytical processing (OLAP) systems; data mining concepts, methods, systems, implementations, and applications.",
+      []
+    ],
+    "CS 413": [
+      "Intro to Combinatorics",
+      {
+        "E13": [
+          "60844",
+          [
+            [
+              3,
+              "MWF",
+              "103 Transportation Building",
+              16,
+              [
+                "Li, X"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "E14": [
+          "60845",
+          [
+            [
+              3,
+              "MWF",
+              "103 Transportation Building",
+              16,
+              [
+                "Li, X"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as MATH 413. See MATH 413.",
+      []
+    ],
+    "CS 415": [
+      "Game Development",
+      {
+        "CSP": [
+          "76058",
+          [
+            [
+              13,
+              "",
+              "Illini Center",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GG": [
+          "74907",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              24,
+              "T",
+              "ONLINE",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GU": [
+          "74906",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              24,
+              "T",
+              "ONLINE",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "76059",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Shaffer, E Shaffer, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "A team and project-based course on the technical aspects of video game development and game engine internals: geometric modeling, game physics and AI, shader programming, real-time physically based rendering, and software engineering practices within the game industry. The central focus of the course is the development of a game by teams of 3 to 5 students. The course strongly emphasizes code development using a modern game engine. Students will gain skills necessary to develop games and to develop game engines.",
+      []
+    ],
+    "CS 417": [
+      "Introduction to Extended Reality",
+      {
+        "G": [
+          "71533",
+          [
+            [
+              26,
+              "TR",
+              "3031 Campus Instructional Facility",
+              24,
+              [
+                "Mimnaugh, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "U": [
+          "71532",
+          [
+            [
+              26,
+              "TR",
+              "3031 Campus Instructional Facility",
+              24,
+              [
+                "Mimnaugh, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides a deep understanding of the fundamentals of virtual reality (VR) and augmented reality (AR) systems through practical experience implementing these extended reality (XR) systems. Topics covered include visual and audio display technology, tracking, human perception and psychophysics, building user interfaces for XR applications, and analyzing XR experiences.",
+      []
+    ],
+    "CS 421": [
+      "Programming Languages & Compilers",
+      {
+        "B3": [
+          "31375",
+          [
+            [
+              30,
+              "TR",
+              "0027/1025 Campus Instructional Facility",
+              24,
+              [
+                "Beckman, M",
+                "Evans, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "B4": [
+          "31376",
+          [
+            [
+              30,
+              "TR",
+              "0027/1025 Campus Instructional Facility",
+              24,
+              [
+                "Beckman, M",
+                "Evans, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "CSP": [
+          "68231",
+          [
+            [
+              26,
+              "R",
+              "406 200 S Wacker",
+              1,
+              [
+                "Beckman, M Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Beckman, M Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC3": [
+          "63756",
+          [
+            [
+              26,
+              "R",
+              "406 200 S Wacker",
+              1,
+              [
+                "Beckman, M Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Beckman, M Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "63757",
+          [
+            [
+              26,
+              "R",
+              "406 200 S Wacker",
+              1,
+              [
+                "Beckman, M Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Beckman, M Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Structure of programming languages and their implementation. Basic language design principles; abstract data types; functional languages; type systems; object-oriented languages. Basics of lexing, parsing, syntax-directed translation, semantic analysis, and code generation.",
+      []
+    ],
+    "CS 423": [
+      "Operating Systems Design",
+      {
+        "CG": [
+          "31379",
+          [
+            [
+              25,
+              "TR",
+              "1310 Digital Computer Laboratory",
+              37,
+              [
+                "Kesavan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "CU": [
+          "31378",
+          [
+            [
+              25,
+              "TR",
+              "1310 Digital Computer Laboratory",
+              37,
+              [
+                "Kesavan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Organization and structure of modern operating systems and concurrent programming concepts. Deadlock, virtual memory, processor scheduling, and disk systems. Performance, security, and protection.",
+      []
+    ],
+    "CS 425": [
+      "Distributed Systems",
+      {
+        "DS3": [
+          "68087",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Kesavan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS4": [
+          "68088",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Kesavan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "OG3": [
+          "79206",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Kesavan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "OG4": [
+          "79207",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Kesavan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "TG": [
+          "56315",
+          [
+            [
+              27,
+              "WF",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Mittal, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "TU": [
+          "31384",
+          [
+            [
+              27,
+              "WF",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Mittal, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Protocols, specification techniques, global states and their determination, reliable broadcast, transactions and commitment, security, and real-time systems.",
+      []
+    ],
+    "CS 427": [
+      "Software Engineering I",
+      {
+        "CSP": [
+          "78175",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DS3": [
+          "78284",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS4": [
+          "74281",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "MC3": [
+          "78282",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "78177",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SE3": [
+          "78283",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SE4": [
+          "74274",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SEU": [
+          "74273",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Lou, Y",
+                "Marinov, D Lou, Y",
+                "Marinov, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Software process, analysis and design. Software development paradigms, system engineering, function-based analysis and design, and object-oriented analysis and design. Course will use team-projects for hands-on exercises.",
+      []
+    ],
+    "CS 431": [
+      "Embedded Systems",
+      {
+        "AB1": [
+          "31398",
+          [
+            [
+              48,
+              "W",
+              "ARR Siebel Center for Comp Sci",
+              5,
+              [
+                "Sha, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "31401",
+          [
+            [
+              49,
+              "W",
+              "ARR Siebel Center for Comp Sci",
+              5,
+              [
+                "Sha, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "31399",
+          [
+            [
+              40,
+              "R",
+              "ARR Siebel Center for Comp Sci",
+              5,
+              [
+                "Sha, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "ALG": [
+          "31396",
+          [
+            [
+              27,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Sha, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "ALU": [
+          "31393",
+          [
+            [
+              27,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Sha, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Students will learn embedded system architecture, Real-Time Operating Systems, and real-time software design and development techniques, including 1) real-time software designs, practical signal processing, and control techniques in embedded applications, including the safe use of machine learning, and 2) the schedulability analysis to ensure deadlines of tasks are met. In the lab, students will practice what they learn in the class so that their software can drive a two-wheeled robot car along a course and avoid obstacles autonomously.",
+      []
+    ],
+    "CS 433": [
+      "Computer System Organization",
+      {
+        "S3": [
+          "31405",
+          [
+            [
+              24,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Talati, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "S4": [
+          "31407",
+          [
+            [
+              24,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              36,
+              [
+                "Talati, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Computer hardware design and analysis and interface with software. Advanced processor design, including superscalar, out-of-order issue, branch prediction, and speculation. Memory hierarchy design, including advanced cache optimizations, main memory, and virtual memory. Principles of multiprocessor design, including shared-memory, cache coherence, synchronization, and consistency. Other advanced topics depending on time; e.g., GPUs and accelerators, warehouse computers and data centers, security.",
+      []
+    ],
+    "CS 435": [
+      "Cloud Networking",
+      {
+        "CNG": [
+          "75572",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Godfrey, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "CNU": [
+          "75571",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Godfrey, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DSO": [
+          "75662",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Godfrey, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides a foundational view of computer networks with a focus on enabling modern large-scale cloud computing. The first part of this course studies the principles upon which the Internet and other networks are built, and how those principles translate into deployed protocols. The second part covers how those principles are applied in network infrastructure for modern clouds, enabling deployment of virtual networks on shared infrastructure, efficient transfer of big data and low latency communication, and federation of applications across countries and continents.",
+      []
+    ],
+    "CS 434": [
+      "Real World Algorithms for IoT and Data Science",
+      {
+        "ONL": [
+          "75206",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Roy Choudhury, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 437": [
+      "Topics in Internet of Things",
+      {
+        "CSP": [
+          "75816",
+          [
+            [
+              25,
+              "F",
+              "707 200 S Wacker",
+              1,
+              [
+                "Caesar, M Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Caesar, M Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DSO": [
+          "73195",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "EKG": [
+          "76073",
+          [
+            [
+              25,
+              "TR",
+              "106B8 Engineering Hall",
+              11,
+              [
+                "Soltanaghai, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "EKU": [
+          "76072",
+          [
+            [
+              25,
+              "TR",
+              "106B8 Engineering Hall",
+              11,
+              [
+                "Soltanaghai, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ITG": [
+          "73194",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "ITU": [
+          "73193",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "75360",
+          [
+            [
+              25,
+              "F",
+              "707 200 S Wacker",
+              1,
+              [
+                "Caesar, M Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Caesar, M Caesar, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Topics of networked embedded computing technology, known as the Internet of Things, in application, distributed, human-centric, or social contexts. The tight coupling between people, networking protocols, computing elements, and physical things in IoT systems presents unique challenges for data collection, processing in constrained computation and communication environments. Introduces general principles of IoT systems and protocol, offers broad foundations for IoT services, and allows specialization to pursue an in-depth understanding of selected IoT aspects or subtopics.",
+      []
+    ],
+    "CS 438": [
+      "Computer Networks",
+      {
+        "CSP": [
+          "51562",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Kravets, R",
+                "Yan, F Kravets, R",
+                "Yan, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Kravets, R",
+                "Yan, F Kravets, R",
+                "Yan, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MCS": [
+          "51445",
+          [
+            [
+              13,
+              "",
+              "TBA",
+              1,
+              [
+                "Kravets, R",
+                "Yan, F Kravets, R",
+                "Yan, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Kravets, R",
+                "Yan, F Kravets, R",
+                "Yan, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RG": [
+          "56310",
+          [
+            [
+              25,
+              "TR",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Kravets, R",
+                "Yan, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "RU": [
+          "31410",
+          [
+            [
+              25,
+              "TR",
+              "1320 Digital Computer Laboratory",
+              37,
+              [
+                "Kravets, R",
+                "Yan, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Layered architectures and the OSI Reference Model; design issues and protocols in the transport, network, and data link layers; architectures and control algorithms of local-area, point-to-point, and satellite networks; standards in networks access protocols; models of network interconnection; overview of networking and communication software.",
+      []
+    ],
+    "CS 441": [
+      "Applied Machine Learning",
+      {
+        "DS3": [
+          "75362",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Morales Aguirre, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS4": [
+          "73207",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Morales Aguirre, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "ML3": [
+          "76074",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Morales Aguirre, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "ML4": [
+          "73206",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Morales Aguirre, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "MLU": [
+          "73205",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Morales Aguirre, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Techniques of machine learning to various signal problems: regression, including linear regression, multiple regression, regression forest and nearest neighbors regression; classification with various methods, including logistic regression, support vector machines, nearest neighbors, simple boosting and decision forests; clustering with various methods, including basic agglomerative clustering and k-means; resampling methods, including cross-validation and the bootstrap; model selection methods, including AIC, stepwise selection and the lasso; hidden Markov models; model estimation in the presence of missing variables; and neural networks, including deep networks. The course will focus on tool-oriented and problem-oriented exposition. Application areas include computer vision, natural language, interpreting accelerometer data, and understanding audio data. 3 undergraduate hours. 3 or 4 graduate hours. Prerequisite: One of CS 225 or CS 277, and one of CS 361, STAT 361, ECE 313, BIOE 310, MATH 362, MATH 461, MATH 463 or STAT 400.",
+      []
+    ],
+    "CS 440": [
+      "Artificial Intelligence",
+      {
+        "CSP": [
+          "78302",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Attali, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS3": [
+          "60857",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Attali, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "DS4": [
+          "78301",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Attali, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "MC3": [
+          "78305",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Attali, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "MC4": [
+          "78306",
+          [
+            [
+              13,
+              "",
+              "ONLINE",
+              1,
+              [
+                "Attali, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "QG": [
+          "31424",
+          [
+            [
+              2,
+              "MWF",
+              "1002 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Hasegawa-Johnson, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "QU": [
+          "31423",
+          [
+            [
+              2,
+              "MWF",
+              "1002 Electrical & Computer Eng Bldg",
+              35,
+              [
+                "Hasegawa-Johnson, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Major topics in and directions of research in artificial intelligence: basic problem solving techniques, knowledge representation and computer inference, machine learning, natural language understanding, computer vision, robotics, and societal impacts.",
+      []
+    ]
+  },
+  "caches": {
+    "periods": [
+      "0900 - 0950",
+      "1000 - 1050",
+      "1100 - 1150",
+      "1200 - 1250",
+      "1300 - 1350",
+      "0930 - 1020",
+      "1230 - 1320",
+      "0930 - 1050",
+      "1400 - 1520",
+      "0800 - 0920",
+      "1100 - 1220",
+      "1230 - 1350",
+      "1530 - 1650",
+      "ARRANGED",
+      "1830 - 2030",
+      "1700 - 1820",
+      "1700 - 1950",
+      "1100 - 1250",
+      "1700 - 1750",
+      "1300 - 1550",
+      "1530 - 1820",
+      "0930 - 1220",
+      "1830 - 2020",
+      "1630 - 1750",
+      "1100 - 1215",
+      "1400 - 1515",
+      "1530 - 1645",
+      "1230 - 1345",
+      "1700 - 1815",
+      "1830 - 1945",
+      "0930 - 1045",
+      "1400 - 1450",
+      "1500 - 1620",
+      "1800 - 2100",
+      "1400 - 1650",
+      "1600 - 1650",
+      "1300 - 1750",
+      "1500 - 1550",
+      "1300 - 1420",
+      "1300 - 1450",
+      "0900 - 1050",
+      "0800 - 0850",
+      "1200 - 1350",
+      "1400 - 1550",
+      "1600 - 1750",
+      "0800 - 0950",
+      "1000 - 1150",
+      "1800 - 1950",
+      "1500 - 1650",
+      "1700 - 1850",
+      "1300 - 1650",
+      "0800 - 1150",
+      "1400 - 1750",
+      "1530 - 1620",
+      "1800 - 1850",
+      "1900 - 2050",
+      "1600 - 1720",
+      "1530 - 1720",
+      "1200 - 1320",
+      "1000 - 1120",
+      "0900 - 1020",
+      "0900 - 1150",
+      "1830 - 1950",
+      "1000 - 2000",
+      "1800 - 2050",
+      "1600 - 1740",
+      "1500 - 1730",
+      "1230 - 1420",
+      "1500 - 1750",
+      "1600 - 1850",
+      "1500 - 1720",
+      "1530 - 1800",
+      "1600 - 1715",
+      "1630 - 1745",
+      "1630 - 1730",
+      "1900 - 2020",
+      "1900 - 2000",
+      "1700 - 1800",
+      "1000 - 1250",
+      "0830 - 1050",
+      "1400 - 1600"
+    ],
+    "dateRanges": [],
+    "scheduleTypes": [
+      "Discussion/Recitation",
+      "Lecture",
+      "Lecture-Discussion",
+      "Independent Study",
+      "Online",
+      "Laboratory-Discussion",
+      "Conference",
+      "Practice",
+      "Research",
+      "Laboratory",
+      "Internship",
+      "Quiz",
+      "Online Lecture",
+      "Online Discussion",
+      "Online Lab",
+      "Seminar"
+    ],
+    "campuses": [],
+    "attributes": [],
+    "restrictions": [],
+    "gradeBases": [],
+    "locations": [
+      {
+        "lat": 40.103620555545135,
+        "long": -88.22982720445013
+      },
+      {
+        "lat": null,
+        "long": null
+      },
+      {
+        "lat": 40.1035872,
+        "long": -88.2306061
+      },
+      {
+        "lat": 40.1065684,
+        "long": -88.2281746
+      },
+      {
+        "lat": 40.105732,
+        "long": -88.2281018
+      },
+      {
+        "lat": 40.102726858556835,
+        "long": -88.23259991223857
+      },
+      {
+        "lat": 40.108419421661715,
+        "long": -88.2261156301609
+      },
+      {
+        "lat": 40.107534,
+        "long": -88.2281548
+      },
+      {
+        "lat": 40.10755766472843,
+        "long": -88.22995430218522
+      },
+      {
+        "lat": 40.10628,
+        "long": -88.22621
+      },
+      {
+        "lat": 40.106778040727896,
+        "long": -88.2194617156191
+      },
+      {
+        "lat": 40.1108856,
+        "long": -88.2269806
+      },
+      {
+        "lat": 40.1110937,
+        "long": -88.2232348
+      },
+      {
+        "lat": 40.104794,
+        "long": -88.224264
+      },
+      {
+        "lat": 40.1083446,
+        "long": -88.2282555
+      },
+      {
+        "lat": 40.107811,
+        "long": -88.2260761
+      },
+      {
+        "lat": 40.11171215875622,
+        "long": -88.22530849701589
+      },
+      {
+        "lat": 40.1072225,
+        "long": -88.2262016
+      },
+      {
+        "lat": 40.110811306674734,
+        "long": -88.2248467072371
+      },
+      {
+        "lat": 40.1033599,
+        "long": -88.2292111
+      },
+      {
+        "lat": 40.1109722,
+        "long": -88.2282631
+      },
+      {
+        "lat": 40.10783362157985,
+        "long": -88.22476189569741
+      },
+      {
+        "lat": 40.11085653938169,
+        "long": -88.22609810215927
+      },
+      {
+        "lat": 40.1035833,
+        "long": -88.228405
+      },
+      {
+        "lat": 40.11246109008789,
+        "long": -88.22831726074219
+      },
+      {
+        "lat": 40.101862,
+        "long": -88.231737
+      },
+      {
+        "lat": 40.103587,
+        "long": -88.230606
+      },
+      {
+        "lat": 40.10944320239664,
+        "long": -88.22602522743233
+      },
+      {
+        "lat": 40.11397164321797,
+        "long": -88.2265192685827
+      },
+      {
+        "lat": 40.1022093629303,
+        "long": -88.22800864058527
+      },
+      {
+        "lat": 40.10593795776367,
+        "long": -88.2270736694336
+      },
+      {
+        "lat": 40.1047599,
+        "long": -88.2319514
+      },
+      {
+        "lat": 40.103627234541904,
+        "long": -88.22601765311099
+      },
+      {
+        "lat": 40.092875494224195,
+        "long": -88.22082220247309
+      },
+      {
+        "lat": 40.10127390836906,
+        "long": -88.2226073524728
+      },
+      {
+        "lat": 40.1149296,
+        "long": -88.2280589
+      },
+      {
+        "lat": 40.11380515934119,
+        "long": -88.22490788390387
+      },
+      {
+        "lat": 40.1131317,
+        "long": -88.2264552
+      },
+      {
+        "lat": 40.111691,
+        "long": -88.2242511
+      },
+      {
+        "lat": 40.105587640130146,
+        "long": -88.22025111416733
+      },
+      {
+        "lat": 40.0995003,
+        "long": -88.223104
+      }
+    ],
+    "finalDates": [],
+    "finalTimes": []
+  }
+}
