@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797253233079,
-  "lastUpdated": 1797253413474,
+  "lastUpdated": 1797253473678,
   "totalSubjects": 187,
   "totalCourses": 4539,
   "subjects": [
@@ -18737,19 +18737,25 @@
     "AFST",
     "AGCM",
     "AGED",
-    "ALEC"
+    "ALEC",
+    "ABE",
+    "ACE",
+    "ACES",
+    "AFAS",
+    "AIS",
+    "ANSC"
   ],
   "partialSubjects": {
-    "ABE": {
-      "completed": 10,
-      "total": 16,
+    "ANTH": {
+      "completed": 31,
+      "total": 53,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 224,
-    "failedCourses": 2,
+    "successfulCourses": 394,
+    "failedCourses": 3,
     "rateLimitCount": 0
   }
 }
