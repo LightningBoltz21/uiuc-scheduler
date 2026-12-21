@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797829223568,
+  "lastUpdated": 1797829293495,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18845,19 +18845,27 @@
     "NPRE",
     "NUTR",
     "LEAD",
-    "PATH"
+    "PATH",
+    "PERS",
+    "PHIL",
+    "PHYS",
+    "PLPA",
+    "POL",
+    "PS",
+    "PORT",
+    "PSM"
   ],
   "partialSubjects": {
-    "PERS": {
-      "completed": 1,
-      "total": 3,
+    "PSYC": {
+      "completed": 34,
+      "total": 80,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3632,
-    "failedCourses": 20,
+    "successfulCourses": 3827,
+    "failedCourses": 21,
     "rateLimitCount": 0
   }
 }
