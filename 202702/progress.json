@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797829293495,
+  "lastUpdated": 1797829353712,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18853,19 +18853,29 @@
     "POL",
     "PS",
     "PORT",
-    "PSM"
+    "PSM",
+    "PSYC",
+    "QUEC",
+    "RST",
+    "MBA",
+    "REL",
+    "RHET",
+    "RMLG",
+    "RUSS",
+    "REES",
+    "SCAN"
   ],
   "partialSubjects": {
-    "PSYC": {
-      "completed": 34,
-      "total": 80,
+    "SLAV": {
+      "completed": 0,
+      "total": 7,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3827,
-    "failedCourses": 21,
+    "successfulCourses": 3990,
+    "failedCourses": 22,
     "rateLimitCount": 0
   }
 }
