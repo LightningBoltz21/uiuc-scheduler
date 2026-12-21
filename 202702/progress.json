@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797829153450,
+  "lastUpdated": 1797829223568,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18836,19 +18836,28 @@
     "MCB",
     "MIP",
     "MUSE",
-    "MUS"
+    "MUS",
+    "MUSC",
+    "NRES",
+    "NS",
+    "NE",
+    "NEUR",
+    "NPRE",
+    "NUTR",
+    "LEAD",
+    "PATH"
   ],
   "partialSubjects": {
-    "MUSC": {
-      "completed": 95,
-      "total": 120,
+    "PERS": {
+      "completed": 1,
+      "total": 3,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3453,
-    "failedCourses": 19,
+    "successfulCourses": 3632,
+    "failedCourses": 20,
     "rateLimitCount": 0
   }
 }
