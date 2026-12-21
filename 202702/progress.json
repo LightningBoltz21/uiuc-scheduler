@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797829048732,
+  "lastUpdated": 1797829153450,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18835,19 +18835,20 @@
     "GRKM",
     "MCB",
     "MIP",
-    "MUSE"
+    "MUSE",
+    "MUS"
   ],
   "partialSubjects": {
-    "MUS": {
-      "completed": 25,
-      "total": 101,
+    "MUSC": {
+      "completed": 95,
+      "total": 120,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3282,
-    "failedCourses": 18,
+    "successfulCourses": 3453,
+    "failedCourses": 19,
     "rateLimitCount": 0
   }
 }
