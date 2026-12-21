@@ -1,7 +1,7 @@
 {
   "subject": "CS",
-  "scrapedAt": 1797828333405,
-  "courseCount": 55,
+  "scrapedAt": 1797828368549,
+  "courseCount": 92,
   "courses": {
     "CS 101": [
       "Intro Computing: Engrg & Sci",
@@ -8401,6 +8401,4373 @@
       [],
       "A project-focused course covering fundamental principles of user interface design, implementation, and evaluation. Small teams work on a term-long project that involves: analysis of the problem domain, user skills, and tasks; iterative prototyping of interfaces to address user needs; conducting several forms of evaluation such as cognitive walkthroughs and usability tests; implementation of the final prototype. Non-technical majors may enroll as non-programmers who participate in all aspects of the projects with the possible exception of implementation.",
       []
+    ],
+    "CS 466": [
+      "Introduction to Bioinformatics",
+      {
+        "B3": [
+          "54552",
+          [
+            [
+              68,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Warnow, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B4": [
+          "54553",
+          [
+            [
+              68,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Warnow, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Algorithmic approaches in bioinformatics: (i) biological problems that can be solved computationally (e.g., discovering genes, and interactions among different genes and proteins); (ii) algorithmic techniques with wide applicability in solving these problems (e.g., dynamic programming and probabilistic methods); (iii) practical issues in translating the basic algorithmic ideas into accurate and efficient tools that biologists may use.",
+      []
+    ],
+    "CS 468": [
+      "Tech and Advertising Campaigns",
+      {
+        "A": [
+          "64124",
+          [
+            [
+              46,
+              "MW",
+              "31 Gregory Hall",
+              7,
+              [
+                "Taneja, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "70696",
+          [
+            [
+              62,
+              "TR",
+              "31 Gregory Hall",
+              7,
+              [
+                "Maslowska, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 473": [
+      "Algorithms",
+      {
+        "AL2": [
+          "31552",
+          [
+            [
+              19,
+              "TR",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Har-Peled, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ALU": [
+          "31457",
+          [
+            [
+              19,
+              "TR",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Har-Peled, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Design and analysis techniques, approximation algorithms, randomized algorithms and amortized analysis, and advanced topics such as network flow, linear programming, and dynamic data structures, among others.",
+      []
+    ],
+    "CS 474": [
+      "Logic in Computer Science",
+      {
+        "LG": [
+          "74417",
+          [
+            [
+              70,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Parthasarathy, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LU": [
+          "74416",
+          [
+            [
+              70,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Parthasarathy, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "An introduction to mathematical logic from the perspective of computer science, emphasizing both computable aspects of logic, especially automated reasoning, as well as applications of logic to computer science in artificial intelligence, databases, formal methods, and theoretical computer science. Prepares students to use logic as a formal tool to solve problems in computer science and AI. Topics include: syntax, semantics and proofs for propositional and first order logic, the decidable logics and efficient realizations in terms of SAT/SMT solvers, decision and semi-decision procedures for first order logic and several first order logic theories, finite model theory and descriptive complexity. Additional topics include: connections between logic and machine learning, higher order logics, applications of logic to program verification, applications of logic in knowledge representation, proof complexity, modal and temporal logic, Courcelle’s theorem and its applications in parameterized complexity, logic and its role in automatic program synthesis, connections between logic and database query languages.",
+      []
+    ],
+    "CS 477": [
+      "Formal Software Development Methods",
+      {
+        "B3": [
+          "39588",
+          [
+            [
+              19,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Singh, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B4": [
+          "39589",
+          [
+            [
+              19,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Singh, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CSP": [
+          "55917",
+          [
+            [
+              19,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Singh, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "MCS": [
+          "78161",
+          [
+            [
+              19,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Singh, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Mathematical models, languages, and methods for software specification, development, and verification.",
+      []
+    ],
+    "CS 476": [
+      "Program Verification",
+      {
+        "D3": [
+          "39586",
+          [
+            [
+              73,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Meseguer, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "D4": [
+          "39587",
+          [
+            [
+              73,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Meseguer, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Formal methods for demonstrating correctness and other properties of programs. Invariant assertions; Hoare axiomatics; well-founded orderings for proving termination; structural induction; computational induction; data structures; parallel programs; overview of predicate calculus.",
+      []
+    ],
+    "CS 478": [
+      "Quantum Algorithms and Complexity",
+      {
+        "CSP": [
+          "79183",
+          [
+            [
+              68,
+              "F",
+              "406 200 S Wacker",
+              0,
+              [
+                "Sinha, M Sinha, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "W",
+              "ONLINE",
+              0,
+              [
+                "Sinha, M Sinha, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "G": [
+          "78735",
+          [
+            [
+              68,
+              "WF",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Sinha, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MCS": [
+          "79184",
+          [
+            [
+              68,
+              "F",
+              "406 200 S Wacker",
+              0,
+              [
+                "Sinha, M Sinha, M"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "W",
+              "ONLINE",
+              0,
+              [
+                "Sinha, M Sinha, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "U": [
+          "78734",
+          [
+            [
+              68,
+              "WF",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Sinha, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "A comprehensive introduction to the theoretical foundations of quantum computing, preparing students for advanced study in quantum information sciences: Building blocks of quantum information such as qubits and entanglement; basic quantum operations such as quantum gates and measurements, and key quantum protocols and algorithms like teleportation and Shor's factoring algorithm. Advanced topics include modern quantum algorithms, quantum learning, quantum complexity theory, cryptography, and error correction. Emphasis on theoretical aspects of design and analysis of quantum algorithms and their computational limits. Prior quantum physics knowledge is helpful but not required.",
+      []
+    ],
+    "CS 481": [
+      "Advanced Topics in Stochastic Processes & Applications",
+      {
+        "G": [
+          "79188",
+          [
+            [
+              22,
+              "TR",
+              "305 Materials Science & Eng Bld",
+              35,
+              [
+                "Touri, B Touri, B"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              21,
+              "TR",
+              "305 Materials Science & Eng Bld",
+              35,
+              [
+                "Touri, B Touri, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "U": [
+          "79187",
+          [
+            [
+              22,
+              "TR",
+              "305 Materials Science & Eng Bld",
+              35,
+              [
+                "Touri, B Touri, B"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              21,
+              "TR",
+              "305 Materials Science & Eng Bld",
+              35,
+              [
+                "Touri, B Touri, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 482": [
+      "Simulation",
+      {
+        "AB1": [
+          "53265",
+          [
+            [
+              22,
+              "W",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Jacobson, S Jacobson, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              22,
+              "M",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Jacobson, S Jacobson, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AE3": [
+          "51398",
+          [
+            [
+              21,
+              "W",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Jacobson, S Jacobson, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              21,
+              "M",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Jacobson, S Jacobson, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AE4": [
+          "51399",
+          [
+            [
+              21,
+              "W",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Jacobson, S Jacobson, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              21,
+              "M",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Jacobson, S Jacobson, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 483": [
+      "Applied Parallel Programming",
+      {
+        "CSP": [
+          "77523",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Kindratenko, V",
+                "Lumetta, S Kindratenko, V",
+                "Lumetta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              8,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Kindratenko, V",
+                "Lumetta, S Kindratenko, V",
+                "Lumetta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          12,
+          0,
+          [],
+          -1
+        ],
+        "GR": [
+          "56564",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Kindratenko, V",
+                "Lumetta, S Kindratenko, V",
+                "Lumetta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              8,
+              "TR",
+              "1002 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Kindratenko, V",
+                "Lumetta, S Kindratenko, V",
+                "Lumetta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "68236",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Kindratenko, V Kindratenko, V"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              8,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Kindratenko, V Kindratenko, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          12,
+          0,
+          [],
+          -1
+        ],
+        "UG": [
+          "56562",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Kindratenko, V",
+                "Lumetta, S Kindratenko, V",
+                "Lumetta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              8,
+              "TR",
+              "1002 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Kindratenko, V",
+                "Lumetta, S Kindratenko, V",
+                "Lumetta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as CSE 408 and ECE 408. See ECE 408.",
+      []
+    ],
+    "CS 491": [
+      "Seminar",
+      {
+        "CAP": [
+          "31584",
+          [
+            [
+              31,
+              "MWF",
+              "2310 Everitt Laboratory",
+              19,
+              [
+                "Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "EIC": [
+          "47724",
+          [
+            [
+              105,
+              "F",
+              "ONLINE",
+              0,
+              [
+                "Gertner, Y",
+                "Williams, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "IAT": [
+          "54144",
+          [
+            [
+              31,
+              "M",
+              "ARR Coordinated Science Lab",
+              43,
+              [
+                "Bashir, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Seminar on topics of current interest as announced in the Class Schedule.",
+      []
+    ],
+    "CS 493": [
+      "Senior Project II, ACP",
+      {
+        "CS": [
+          "31260",
+          [
+            [
+              2,
+              "F",
+              "ARR Siebel Center for Comp Sci",
+              32,
+              [
+                "Woodley, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of CS 492. Identical to CS 494 except for an additional writing component. See CS 494.",
+      []
+    ],
+    "CS 494": [
+      "Senior Project II",
+      {
+        "CS": [
+          "40242",
+          [
+            [
+              2,
+              "F",
+              "ARR Siebel Center for Comp Sci",
+              32,
+              [
+                "Woodley, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "3 undergraduate hours. No graduate credit. Credit is not given for both CS 494 and a project course in another engineering department for the same project. Prerequisite: CS 492.",
+      []
+    ],
+    "CS 497": [
+      "CS Team Project",
+      {
+        "70878": [
+          "70878",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Student teams work with CS faculty to complete a significant project requiring advanced knowledge of CS principles. Project topics vary.",
+      []
+    ],
+    "CS 498": [
+      "Special Topics",
+      {
+        "AB3": [
+          "43751",
+          [
+            [
+              69,
+              "TR",
+              "2200 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Chekuri, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ABG": [
+          "46303",
+          [
+            [
+              69,
+              "TR",
+              "2200 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Chekuri, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ABU": [
+          "50445",
+          [
+            [
+              69,
+              "TR",
+              "2200 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Chekuri, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ACG": [
+          "47220",
+          [
+            [
+              69,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Sultana, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ACU": [
+          "47219",
+          [
+            [
+              69,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Sultana, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ALL": [
+          "68120",
+          [
+            [
+              0,
+              "TR",
+              "3101 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Kozlowski, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ALM": [
+          "68121",
+          [
+            [
+              0,
+              "TR",
+              "3101 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Kozlowski, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BC3": [
+          "61919",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BC4": [
+          "61920",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BU3": [
+          "69525",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BU4": [
+          "69526",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BUU": [
+          "46398",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BZ3": [
+          "67978",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "BZ4": [
+          "67979",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhu, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "CC3": [
+          "61928",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Farivar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "CCG": [
+          "59276",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Farivar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "CCU": [
+          "69511",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Farivar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "CDS": [
+          "65868",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Farivar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "CW3": [
+          "56968",
+          [
+            [
+              70,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "Saha, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CW4": [
+          "56969",
+          [
+            [
+              70,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "Saha, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CWU": [
+          "68474",
+          [
+            [
+              70,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "Saha, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DC3": [
+          "61925",
+          [
+            [
+              2,
+              "MWF",
+              "ONLINE",
+              0,
+              [
+                "Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "DCG": [
+          "61720",
+          [
+            [
+              2,
+              "MWF",
+              "ONLINE",
+              0,
+              [
+                "Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "DCU": [
+          "61721",
+          [
+            [
+              2,
+              "MWF",
+              "ONLINE",
+              0,
+              [
+                "Alawini, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "GA3": [
+          "47232",
+          [
+            [
+              19,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Donahue, K",
+                "Mehta, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GA4": [
+          "60221",
+          [
+            [
+              19,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Donahue, K",
+                "Mehta, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GAU": [
+          "31601",
+          [
+            [
+              19,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Donahue, K",
+                "Mehta, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "HC3": [
+          "43755",
+          [
+            [
+              69,
+              "TR",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Kao, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "HC4": [
+          "48196",
+          [
+            [
+              69,
+              "TR",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Kao, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "HCU": [
+          "31599",
+          [
+            [
+              69,
+              "TR",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Kao, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LS3": [
+          "65904",
+          [
+            [
+              19,
+              "WF",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Zhang, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LSG": [
+          "60162",
+          [
+            [
+              19,
+              "WF",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Zhang, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LSU": [
+          "61698",
+          [
+            [
+              19,
+              "WF",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Zhang, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "PA3": [
+          "61930",
+          [
+            [
+              70,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Mendis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "PA4": [
+          "61931",
+          [
+            [
+              70,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Mendis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "PAU": [
+          "31598",
+          [
+            [
+              70,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Mendis, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RA3": [
+          "61715",
+          [
+            [
+              73,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "August, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RA4": [
+          "46400",
+          [
+            [
+              73,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "August, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RAU": [
+          "69725",
+          [
+            [
+              73,
+              "TR",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "August, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RM3": [
+          "55128",
+          [
+            [
+              73,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Yuan, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RM4": [
+          "55129",
+          [
+            [
+              73,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Yuan, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RMU": [
+          "61921",
+          [
+            [
+              73,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Yuan, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RT3": [
+          "78467",
+          [
+            [
+              71,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Amato, N",
+                "Solis Vidana, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RT4": [
+          "78556",
+          [
+            [
+              71,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Amato, N",
+                "Solis Vidana, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RTU": [
+          "78466",
+          [
+            [
+              71,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Amato, N",
+                "Solis Vidana, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SCG": [
+          "61926",
+          [
+            [
+              69,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Vasmatzis, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SCU": [
+          "66289",
+          [
+            [
+              69,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Vasmatzis, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SE3": [
+          "61718",
+          [
+            [
+              69,
+              "MW",
+              "1035 Campus Instructional Facility",
+              26,
+              [
+                "Herman, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SE4": [
+          "61719",
+          [
+            [
+              69,
+              "MW",
+              "1035 Campus Instructional Facility",
+              26,
+              [
+                "Herman, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SEU": [
+          "61717",
+          [
+            [
+              69,
+              "MW",
+              "1035 Campus Instructional Facility",
+              26,
+              [
+                "Herman, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "TZ3": [
+          "63485",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "TZ4": [
+          "63486",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "TZU": [
+          "69364",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "ZC3": [
+          "39547",
+          [
+            [
+              9,
+              "",
+              "ARR Illini Center",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              73,
+              "MW",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "ZC4": [
+          "46307",
+          [
+            [
+              9,
+              "",
+              "ARR Illini Center",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              73,
+              "MW",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "ZD3": [
+          "65864",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "ZD4": [
+          "69828",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in computer science intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
+    ],
+    "CS 499": [
+      "Senior Thesis",
+      {
+        "10465": [
+          "10465",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Research and thesis development experience in computer science under guidance of a faculty member. Literature search, oral presentation, analysis and implementation, paper preparation, and completion of a written thesis.",
+      []
+    ],
+    "CS 510": [
+      "Advanced Information Retrieval",
+      {
+        "A1": [
+          "72449",
+          [
+            [
+              70,
+              "TR",
+              "1310 Digital Computer Laboratory",
+              27,
+              [
+                "Zhai, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced concepts, models, and algorithms in information retrieval and major recent developments in the field, including historical milestones in information retrieval research, evaluation methodology, vector space retrieval model, probabilistic retrieval models, learning to rank algorithms, probabilistic topic models, information retrieval systems, text analytics, and topics of research frontiers in information retrieval.",
+      []
+    ],
+    "CS 514": [
+      "Advanced Topics in Network Science",
+      {
+        "HSU": [
+          "75668",
+          [
+            [
+              69,
+              "WF",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Tong, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "We shall discuss classic and recent research in network analysis. Advanced topics include individual decision-making models, game theory, mechanism design, social choice, social signal design, diffusion of behavior on a network, choice architecture, network models, network mining algorithms and applications.",
+      []
+    ],
+    "CS 521": [
+      "Advanced Topics in Programming Systems",
+      {
+        "LCC": [
+          "77350",
+          [
+            [
+              68,
+              "R",
+              "707 200 S Wacker",
+              0,
+              [
+                "Misailovic, S Misailovic, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              68,
+              "T",
+              "ONLINE",
+              0,
+              [
+                "Misailovic, S Misailovic, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LCU": [
+          "76029",
+          [
+            [
+              68,
+              "TR",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Misailovic, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced topics in building and verifying software systems, selected from areas of current research such as: model checking and automated verification, testing and automated test generation, program synthesis, runtime verification, machine learning and its applications in the design of verified systems, formal analysis of machine learning algorithms, principles of programming languages and type systems.",
+      []
+    ],
+    "CS 525": [
+      "Advanced Distributed Systems",
+      {
+        "S": [
+          "46186",
+          [
+            [
+              68,
+              "WF",
+              "3025 Campus Instructional Facility",
+              26,
+              [
+                "Gupta, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Peer-to-peer systems, sensor networks, and fundamental theoretical distributed computing. Review of classical work in each area, and application of design methodologies to explore overlaps across them. Emphasis on protocol design, systems issues, and theory. Reading selections are roughly two-third classical to one-third contemporary. Students write critiques, make presentations, and create a conference paper in a systematic manner.",
+      []
+    ],
+    "CS 527": [
+      "Topics in Software Engineering",
+      {
+        "MCS": [
+          "76062",
+          [
+            [
+              19,
+              "W",
+              "407 200 S Wacker",
+              0,
+              [
+                "Jabbarvand Behrouz, R Jabbarvand Behrouz, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              19,
+              "F",
+              "ONLINE",
+              0,
+              [
+                "Jabbarvand Behrouz, R Jabbarvand Behrouz, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "S": [
+          "68988",
+          [
+            [
+              19,
+              "F",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Jabbarvand Behrouz, R Jabbarvand Behrouz, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              19,
+              "W",
+              "ONLINE",
+              0,
+              [
+                "Jabbarvand Behrouz, R Jabbarvand Behrouz, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Fault-tolerant software, software architecture, software patterns, multi-media software, and knowledge-based approaches to software engineering. Case studies.",
+      []
+    ],
+    "CS 526": [
+      "Advanced Compiler Construction",
+      {
+        "D": [
+          "43634",
+          [
+            [
+              73,
+              "MW",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "Moses, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Incremental and interactive compiling, error correction, code optimization, models of code generators.",
+      []
+    ],
+    "CS 534": [
+      "Advanced Topics in Computer Architecture",
+      {
+        "IC": [
+          "74420",
+          [
+            [
+              70,
+              "TR",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Adve, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "MCS": [
+          "76091",
+          [
+            [
+              19,
+              "R",
+              "407 200 S Wacker",
+              0,
+              [
+                "Ghose, S Ghose, S"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              19,
+              "T",
+              "ONLINE",
+              0,
+              [
+                "Ghose, S Ghose, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ME": [
+          "73373",
+          [
+            [
+              19,
+              "TR",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Ghose, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          13,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Current topics in computer architecture, selected from areas of current research such as: energy efficiency, processing in memory, cloud computing, 3-D architectures, security and privacy, hardware and software resiliency, cross-stack design, heterogeneous platforms, approximate computing, mobile computing, machine learning accelerators, and novel computing technologies.",
+      []
+    ],
+    "CS 533": [
+      "Parallel Computer Architecture",
+      {
+        "S": [
+          "31610",
+          [
+            [
+              73,
+              "TR",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Torrellas, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Theoretical aspects of parallel and pipeline computation; time and processor bounds on classes of computations; data alignment network speed and cost bounds; conflict-free access memories; overall computer system ideas.",
+      []
+    ],
+    "CS 537": [
+      "Advanced Topics in Internet of Things (IoT)",
+      {
+        "B": [
+          "78199",
+          [
+            [
+              69,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Abdelzaher, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced topics in Internet of Things (IoT) algorithms, protocols, architectures, systems, and infrastructures, selected from areas of current research such as: IoT sensors representations and compression, streaming and caching of IoT data, IoT analytics and feature learning, IoT-edge-cloud computing infrastructures, resource optimization for multi-modal IoT systems, applications and human perception of IoT. Students will read and discuss recent research papers and conduct a semester-long research project.",
+      []
+    ],
+    "CS 543": [
+      "Computer Vision",
+      {
+        "ONL": [
+          "57686",
+          [
+            [
+              68,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Xie, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "R": [
+          "33995",
+          [
+            [
+              68,
+              "TR",
+              "1404 Siebel Center for Comp Sci",
+              40,
+              [
+                "Xie, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 539": [
+      "Distributed Algorithms",
+      {
+        "A": [
+          "75044",
+          [
+            [
+              19,
+              "TR",
+              "3020 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Ren, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 555": [
+      "Numerical Methods for PDEs",
+      {
+        "N": [
+          "50117",
+          [
+            [
+              68,
+              "MW",
+              "1035 Campus Instructional Facility",
+              26,
+              [
+                "Kloeckner, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Numerical techniques for initial and boundary value problems in partial differential equations. Finite difference and finite element discretization techniques, direct and iterative solution methods for discrete problems, and programming techniques and usage of software packages.",
+      []
+    ],
+    "CS 562": [
+      "Advanced Topics in Security, Privacy, and Machine Learning",
+      {
+        "SP": [
+          "76051",
+          [
+            [
+              73,
+              "TR",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Chandrasekaran, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced topics in security and privacy problems in machine learning systems, selected from areas of current research such as: adversarial machine learning, differential privacy, game theory enabled defenses, robust learning methods, machine learning based cybercrime analysis, network intrusion detection, and malware analysis, and machine learning interpretation techniques.",
+      []
+    ],
+    "CS 568": [
+      "User-Centered Machine Learning",
+      {
+        "C": [
+          "74383",
+          [
+            [
+              69,
+              "TR",
+              "0035 Campus Instructional Facility",
+              26,
+              [
+                "Kumar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CO": [
+          "77591",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Kumar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "MCS": [
+          "76028",
+          [
+            [
+              69,
+              "R",
+              "407 200 S Wacker",
+              0,
+              [
+                "Kumar, R Kumar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              69,
+              "T",
+              "ONLINE",
+              0,
+              [
+                "Kumar, R Kumar, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces guidelines, processes, and systems for designing effective user experiences powered by machine learning models. Topics include design tradeoffs unique to data-driven products and services such as automation versus control, precision versus recall, and personalization versus privacy. Readings from human computer-interaction, product design, cognitive science, machine learning, computer vision, and natural language processing frame in-class design exercises. Students work in teams on a multi-week research project creating or auditing data-driven experiences.",
+      []
+    ],
+    "CS 572": [
+      "Extremal Graph Theory",
+      {
+        "X1": [
+          "38160",
+          [
+            [
+              1,
+              "MWF",
+              "131 English Building",
+              12,
+              [
+                "Balogh, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as MATH 581. See MATH 581.",
+      []
+    ],
+    "CS 586": [
+      "Combinatorial Optimization",
+      {
+        "A": [
+          "70396",
+          [
+            [
+              7,
+              "TR",
+              "3101 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Chandrasekaran, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "CS 588": [
+      "Autonomous Vehicle System Engineering",
+      {
+        "AV": [
+          "74386",
+          [
+            [
+              73,
+              "MW",
+              "106B8 Engineering Hall",
+              33,
+              [
+                "Forsyth, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MAV": [
+          "77375",
+          [
+            [
+              73,
+              "MW",
+              "106B8 Engineering Hall",
+              33,
+              [
+                "Forsyth, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Will introduce students to the computational principles involved in autonomous vehicles, with practical labwork on an actual vehicle. Sensing topics will include vision, lidar and sonar sensing, including state-of-the-art methods for detection, classification, and segmentation. Bayesian filtering methods will be covered in the context of both SLAM and visual tracking. Planning and control topics will cover vehicle dynamics models, state-lattice planning, sampling-based kinodynamic planning, optimal control and trajectory optimization, and some reinforcement learning. Evaluation will involve ambitious challenge projects implemented on a physical vehicle.",
+      []
+    ],
+    "CS 576": [
+      "Topics in Automated Deduction",
+      {
+        "DSO": [
+          "57687",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Gunter, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "MCS": [
+          "78312",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Gunter, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "N": [
+          "31622",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Gunter, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced topics in computer-aided methods for formal deduction, selected from areas of current research, such as: resolution theorem proving strategies, special relations, equational reasoning, unification theory, rewrite systems, mathematical induction, program derivation, hybrid inference systems, and programming with logic.",
+      []
+    ],
+    "CS 597": [
+      "Individual Study",
+      {
+        "73690": [
+          "73690",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual study or reading in a subject not covered in normal course offerings.",
+      []
+    ],
+    "CS 591": [
+      "Advanced Seminar",
+      {
+        "ACT": [
+          "31625",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Adve, V",
+                "Mendis, C",
+                "Rauchwerger, L",
+                "Singh, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "BA1": [
+          "31655",
+          [
+            [
+              97,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Gillette, R",
+                "Gribkova, E",
+                "Zhai, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BA2": [
+          "78443",
+          [
+            [
+              97,
+              "M",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Gillette, R",
+                "Gribkova, E",
+                "Zhai, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CAP": [
+          "48788",
+          [
+            [
+              106,
+              "T",
+              "ARR Siebel Center for Comp Sci",
+              32,
+              [
+                "Ghose, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CS": [
+          "31631",
+          [
+            [
+              70,
+              "MW",
+              "ARR Siebel Center for Comp Sci",
+              32,
+              [
+                "Amato, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CSC": [
+          "40245",
+          [
+            [
+              70,
+              "MW",
+              "702 200 S Wacker",
+              0,
+              [
+                "Amato, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CSO": [
+          "31628",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Amato, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "DAI": [
+          "31659",
+          [
+            [
+              31,
+              "W",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Park, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "FM": [
+          "53701",
+          [
+            [
+              0,
+              "F",
+              "TBA",
+              0,
+              [
+                "Parthasarathy, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GSS": [
+          "31637",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Lewis, C",
+                "Wright, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "IC": [
+          "31646",
+          [
+            [
+              27,
+              "W",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Cobb, C",
+                "Sterman, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "IG": [
+          "40248",
+          [
+            [
+              22,
+              "W",
+              "214 Ceramics Building",
+              16,
+              [
+                "Gupta, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MLR": [
+          "54211",
+          [
+            [
+              69,
+              "F",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Banerjee, A",
+                "Zhao, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "QS": [
+          "41757",
+          [
+            [
+              6,
+              "T",
+              "TBA",
+              0,
+              [
+                "Bansal, A",
+                "Cochell, O",
+                "Gupta, I",
+                "Nahrstedt, K",
+                "Xu, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SN": [
+          "44443",
+          [
+            [
+              22,
+              "F",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Alagappan, R",
+                "Ganesan, A",
+                "Gupta, I",
+                "Kesavan, R",
+                "Xu, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SP": [
+          "69942",
+          [
+            [
+              4,
+              "F",
+              "2013 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Borisov, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "TA": [
+          "54573",
+          [
+            [
+              2,
+              "F",
+              "3031 Campus Instructional Facility",
+              26,
+              [
+                "Beckman, M",
+                "Chen, Y",
+                "Johnson, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "TAO": [
+          "47351",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Beckman, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Seminar on topics of current interest as announced in the Class Schedule.",
+      []
+    ],
+    "CS 598": [
+      "Special Topics",
+      {
+        "AFP": [
+          "56940",
+          [
+            [
+              68,
+              "TR",
+              "0218 Siebel Center for Comp Sci",
+              40,
+              [
+                "Chan, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AMC": [
+          "77279",
+          [
+            [
+              69,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Chacko, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "BAS": [
+          "61163",
+          [
+            [
+              19,
+              "TR",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Chandrasekharan, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CCE": [
+          "65118",
+          [
+            [
+              69,
+              "R",
+              "407 200 S Wacker",
+              0,
+              [
+                "Bailey, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "CCG": [
+          "43812",
+          [
+            [
+              69,
+              "TR",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "El-Kebir, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DLH": [
+          "43732",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Sun, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "DLO": [
+          "62819",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Sun, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "DSO": [
+          "65866",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Park, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "DSS": [
+          "31663",
+          [
+            [
+              69,
+              "MW",
+              "2200 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Alagappan, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "EVS": [
+          "41496",
+          [
+            [
+              19,
+              "WF",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Solomonik, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "FTS": [
+          "46428",
+          [
+            [
+              69,
+              "TR",
+              "2039 Campus Instructional Facility",
+              26,
+              [
+                "Ganesan, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GAK": [
+          "43782",
+          [
+            [
+              69,
+              "MW",
+              "2406 Siebel Center for Comp Sci",
+              40,
+              [
+                "Chang, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GBL": [
+          "65119",
+          [
+            [
+              19,
+              "MW",
+              "ONLINE",
+              0,
+              [
+                "Liu, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "HCA": [
+          "39663",
+          [
+            [
+              73,
+              "MW",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Wang, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "HS": [
+          "65175",
+          [
+            [
+              19,
+              "WF",
+              "0220 Siebel Center for Comp Sci",
+              40,
+              [
+                "Sundaram, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "HSC": [
+          "78195",
+          [
+            [
+              19,
+              "WF",
+              "404 200 S Wacker",
+              0,
+              [
+                "Sundaram, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "HTM": [
+          "60197",
+          [
+            [
+              19,
+              "TR",
+              "1320 Digital Computer Laboratory",
+              27,
+              [
+                "Park, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LLM": [
+          "43771",
+          [
+            [
+              73,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Peng, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MCI": [
+          "61852",
+          [
+            [
+              23,
+              "TR",
+              "TBA",
+              0,
+              [
+                "Agarwal, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "MLH": [
+          "48247",
+          [
+            [
+              70,
+              "MW",
+              "2406 Siebel Center for Comp Sci",
+              40,
+              [
+                "Ma, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "MR": [
+          "44818",
+          [
+            [
+              73,
+              "TR",
+              "0218 Siebel Center for Comp Sci",
+              40,
+              [
+                "Mashfiqui Rabbi Shuvo, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "PBR": [
+          "50225",
+          [
+            [
+              68,
+              "TR",
+              "1304 Siebel Center for Comp Sci",
+              40,
+              [
+                "Zhao, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "PSR": [
+          "31665",
+          [
+            [
+              69,
+              "MW",
+              "1302 Siebel Center for Comp Sci",
+              40,
+              [
+                "Forbes, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "QC1": [
+          "48269",
+          [
+            [
+              69,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Khurana, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "QC2": [
+          "48260",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Khurana, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "QCC": [
+          "48248",
+          [
+            [
+              68,
+              "TR",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Granha Jeronimo, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "RL": [
+          "68141",
+          [
+            [
+              8,
+              "TR",
+              "3020 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Gupta, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "SGA": [
+          "31666",
+          [
+            [
+              70,
+              "TR",
+              "0216 Siebel Center for Comp Sci",
+              40,
+              [
+                "Lai, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SML": [
+          "39669",
+          [
+            [
+              73,
+              "TR",
+              "1035 Campus Instructional Facility",
+              26,
+              [
+                "Olson, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "TCL": [
+          "50226",
+          [
+            [
+              68,
+              "MW",
+              "1214 Siebel Center for Comp Sci",
+              40,
+              [
+                "Amos, J",
+                "Goldstein, M",
+                "Herman, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "TLR": [
+          "40235",
+          [
+            [
+              68,
+              "MW",
+              "0218 Siebel Center for Comp Sci",
+              40,
+              [
+                "Ringer, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in computer science intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
     ]
   },
   "caches": {
@@ -8509,7 +12876,9 @@
       "1700 - 1800",
       "0830 - 1050",
       "1400 - 1600",
-      "1245 - 1355"
+      "1245 - 1355",
+      "1300 - 1415",
+      "1600 - 1700"
     ],
     "dateRanges": [],
     "scheduleTypes": [
@@ -8710,6 +13079,10 @@
       {
         "lat": 40.105587640130146,
         "long": -88.22025111416733
+      },
+      {
+        "lat": 40.1149521,
+        "long": -88.2267561
       }
     ],
     "finalDates": [],

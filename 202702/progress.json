@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797828333409,
+  "lastUpdated": 1797828393496,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18755,19 +18755,23 @@
     "CMN",
     "CB",
     "CWL",
-    "CSE"
+    "CSE",
+    "CS",
+    "CW",
+    "CPSC",
+    "CI"
   ],
   "partialSubjects": {
-    "CS": {
-      "completed": 55,
-      "total": 92,
+    "DANC": {
+      "completed": 39,
+      "total": 41,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1270,
-    "failedCourses": 7,
+    "successfulCourses": 1445,
+    "failedCourses": 8,
     "rateLimitCount": 0
   }
 }
