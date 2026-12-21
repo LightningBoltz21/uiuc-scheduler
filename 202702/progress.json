@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797828648520,
+  "lastUpdated": 1797828713737,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18787,19 +18787,26 @@
     "FR",
     "GSD",
     "GWS",
-    "GGIS"
+    "GGIS",
+    "GEOL",
+    "GER",
+    "GMC",
+    "GLBL",
+    "GC",
+    "GRK",
+    "HT"
   ],
   "partialSubjects": {
-    "GEOL": {
-      "completed": 26,
-      "total": 28,
+    "HK": {
+      "completed": 106,
+      "total": 121,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2195,
-    "failedCourses": 12,
+    "successfulCourses": 2370,
+    "failedCourses": 13,
     "rateLimitCount": 0
   }
 }
