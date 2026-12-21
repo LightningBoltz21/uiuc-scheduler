@@ -1,7 +1,7 @@
 {
   "subject": "BIOE",
-  "scrapedAt": 1797828128527,
-  "courseCount": 28,
+  "scrapedAt": 1797828161976,
+  "courseCount": 33,
   "courses": {
     "BIOE 202": [
       "Cell & Tissue Engineering Lab",
@@ -1672,6 +1672,288 @@
       [],
       "Tools, concepts, and analytical frameworks that enhance the ability to define and analyze strategic problems stemming from innovation and technological change, and to identify sources of competitive advantage from both an industry and firm-level perspective. Introduction to financial decision making, including topics in valuation, project analysis and risk-return relationships.",
       []
+    ],
+    "BIOE 575": [
+      "Capstone Project",
+      {
+        "CPC": [
+          "66788",
+          [
+            [
+              42,
+              "F",
+              "2101 Everitt Laboratory",
+              19,
+              [
+                "Amos, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "CPO": [
+          "72001",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Amos, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Students in the Master of Engineering (M.Eng.) in Bioengineering program will demonstrate their proficiency through a capstone project, where students will work on a translational project to develop solutions for real world problems utilizing principles of design, engineering analysis, and functional operation of engineering systems. Depending on the student's flexibility and availability, capstone projects may include collaboration with other online M.Eng. students on a team-based project, analysis of case studies, or even a self-directed project that directly relates to a specific area of interest or on behalf of their employer. Project presentations and demonstrations may be required at the end of the program.",
+      []
+    ],
+    "BIOE 580": [
+      "Foundations of Imaging Science",
+      {
+        "FIO": [
+          "77093",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Newman, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "FIS": [
+          "74158",
+          [
+            [
+              47,
+              "MW",
+              "3117 Everitt Laboratory",
+              19,
+              [
+                "Newman, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Exposes students to a broad treatment of the mathematical and statistical principles of biomedical imaging. In addition to providing a foundation for understanding general principles of image formation and objective image quality assessment that are widely applicable, this material will be essential for the principled and successful application of artificial intelligence methods in biomedical imaging. This course will cover the mathematical concepts needed for the deterministic analysis of imaging systems. Linear operator theory will be employed to describe continuous-to-continuous, continuous-to-discrete, and discrete-to-discrete mappings from objects to images. In addition, imaging systems will be analyzed in a statistical framework where stochastic models for objects and images will be introduced. Methodologies for objective assessment of image quality (OAIQ) will be introduced, which will address classification tasks, receiver operator characteristic (ROC) analysis, and salient aspects estimation theory. An introduction to numerical observers for quantification of OAIQ will be provided.",
+      []
+    ],
+    "BIOE 588": [
+      "Biomedical Image Computing Capstone Project Literature Review",
+      {
+        "CLO": [
+          "77261",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Newman, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "CLR": [
+          "74085",
+          [
+            [
+              1,
+              "F",
+              "3217 Everitt Laboratory",
+              19,
+              [
+                "Newman, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "This journal-club style course will expose students to the modern literature on biomedical imaging and machine learning. Students will be exposed to cutting edge topics in the rapidly evolving field of biomedical image computing. Additionally, the course will prepare students for the capstone project in the Biomedical Image Computing MS degree program that will take place in the third semester of the program. During this course, students will interact with potential project mentors and engage in detailed literature reviews related to potential projects.",
+      []
+    ],
+    "BIOE 597": [
+      "Individual Study",
+      {
+        "10413": [
+          "10413",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Special project or reading activity.",
+      []
+    ],
+    "BIOE 598": [
+      "Special Topics",
+      {
+        "B1": [
+          "46922",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Irudayaraj, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "MPM": [
+          "60234",
+          [
+            [
+              0,
+              "TR",
+              "2233 Everitt Laboratory",
+              19,
+              [
+                "Leggett, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "NM1": [
+          "68834",
+          [
+            [
+              10,
+              "MW",
+              "2018 Campus Instructional Facility",
+              26,
+              [
+                "Jang, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "RXB": [
+          "64989",
+          [
+            [
+              23,
+              "TR",
+              "3117 Everitt Laboratory",
+              19,
+              [
+                "Liu, Y"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in bioengineering intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
     ]
   },
   "caches": {
@@ -1722,7 +2004,8 @@
       "1500 - 1750",
       "1600 - 1850",
       "1700 - 1820",
-      "0900 - 1050"
+      "0900 - 1050",
+      "1500 - 1650"
     ],
     "dateRanges": [],
     "scheduleTypes": [

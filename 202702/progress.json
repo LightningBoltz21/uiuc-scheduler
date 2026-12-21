@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797828128531,
+  "lastUpdated": 1797828198431,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18731,19 +18731,32 @@
     "ASTR",
     "ATMS",
     "BASQ",
-    "BIOC"
+    "BIOC",
+    "BIOE",
+    "BSE",
+    "BIOP",
+    "BCS",
+    "BCOG",
+    "BULG",
+    "BUS",
+    "BADM",
+    "BDI",
+    "BTW",
+    "CHP",
+    "CDB",
+    "CGGE"
   ],
   "partialSubjects": {
-    "BIOE": {
-      "completed": 28,
-      "total": 33,
+    "CHBE": {
+      "completed": 12,
+      "total": 35,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 675,
-    "failedCourses": 4,
+    "successfulCourses": 874,
+    "failedCourses": 5,
     "rateLimitCount": 0
   }
 }
