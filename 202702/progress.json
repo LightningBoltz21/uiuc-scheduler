@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797827938545,
+  "lastUpdated": 1797828003410,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18703,19 +18703,30 @@
   "completedSubjects": [
     "ACCY",
     "ASRM",
-    "ADV"
+    "ADV",
+    "AE",
+    "AFRO",
+    "AFST",
+    "AGCM",
+    "AGED",
+    "ALEC",
+    "ABE",
+    "ACE",
+    "ACES",
+    "AFAS",
+    "AIS"
   ],
   "partialSubjects": {
-    "AE": {
-      "completed": 38,
-      "total": 41,
+    "ANSC": {
+      "completed": 31,
+      "total": 51,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 155,
-    "failedCourses": 1,
+    "successfulCourses": 341,
+    "failedCourses": 2,
     "rateLimitCount": 0
   }
 }

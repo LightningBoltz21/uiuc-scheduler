@@ -1,7 +1,7 @@
 {
   "subject": "AE",
-  "scrapedAt": 1797827938542,
-  "courseCount": 38,
+  "scrapedAt": 1797827967948,
+  "courseCount": 41,
   "courses": {
     "AE 199": [
       "Undergraduate Open Seminar",
@@ -2321,6 +2321,294 @@
       [],
       "Experimental and physical aspects of fracture mechanics including elastic crack tip stress field, thermoelasticity, thermoplasticity, optical techniques, J-integral, toughening mechanisms, dynamic fracture, and fatigue. Laboratory experiments illustrate concepts.",
       []
+    ],
+    "AE 597": [
+      "Independent Study",
+      {
+        "10021": [
+          "10021",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent theoretical and experimental projects in aerospace engineering.",
+      []
+    ],
+    "AE 590": [
+      "Seminar",
+      {
+        "A": [
+          "30062",
+          [
+            [
+              33,
+              "M",
+              "2035 Campus Instructional Facility",
+              15,
+              [
+                "Schroth, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AO": [
+          "69196",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Schroth, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "62385",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Schroth, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Presentation by graduate students, staff, and guest lecturers of current topics in aerospace engineering.",
+      []
+    ],
+    "AE 598": [
+      "Special Topics",
+      {
+        "AAO": [
+          "56934",
+          [
+            [
+              11,
+              "TR",
+              "410B1 Engineering Hall",
+              27,
+              [
+                "Ornik, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "AOL": [
+          "69582",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Ornik, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "EDO": [
+          "57625",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Tsukamoto, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "EDS": [
+          "46225",
+          [
+            [
+              10,
+              "TR",
+              "403B2 Engineering Hall",
+              27,
+              [
+                "Tsukamoto, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "HTM": [
+          "60837",
+          [
+            [
+              13,
+              "TR",
+              "403B2 Engineering Hall",
+              27,
+              [
+                "Panerai, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          4,
+          0,
+          [],
+          -1
+        ],
+        "HTO": [
+          "66279",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Panerai, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "LOD": [
+          "66378",
+          [
+            [
+              54,
+              "TR",
+              "403A Engineering Hall",
+              27,
+              [
+                "Kearney, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "LOO": [
+          "52688",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Kearney, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in aerospace engineering intended to augment existing formal courses. Topics and prerequisites vary for each section. See Class Schedule or departmental course information for both.",
+      []
     ]
   },
   "caches": {
@@ -2378,7 +2666,8 @@
       "1600 - 1750",
       "1530 - 1700",
       "0830 - 0950",
-      "1500 - 1650"
+      "1500 - 1650",
+      "1230 - 1420"
     ],
     "dateRanges": [],
     "scheduleTypes": [
