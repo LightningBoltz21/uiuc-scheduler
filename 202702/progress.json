@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797828918522,
+  "lastUpdated": 1797828983428,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18818,19 +18818,26 @@
     "LA",
     "LAT",
     "LAST",
-    "LLS"
+    "LLS",
+    "LAW",
+    "LCTL",
+    "LAS",
+    "LING",
+    "SLCL",
+    "MSE",
+    "MATH"
   ],
   "partialSubjects": {
-    "LAW": {
-      "completed": 27,
-      "total": 48,
+    "ME": {
+      "completed": 10,
+      "total": 40,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2918,
-    "failedCourses": 16,
+    "successfulCourses": 3104,
+    "failedCourses": 17,
     "rateLimitCount": 0
   }
 }
