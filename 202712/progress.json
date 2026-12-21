@@ -1,0 +1,65 @@
+{
+  "termCode": "202712",
+  "termName": "Winter 2026-2027",
+  "year": "2027",
+  "term": "winter",
+  "startedAt": 1797829567352,
+  "lastUpdated": 1797829567971,
+  "totalSubjects": 0,
+  "totalCourses": 0,
+  "subjects": [
+    "ADV",
+    "AFAS",
+    "ANTH",
+    "ASTR",
+    "ATMS",
+    "BADM",
+    "CLCV",
+    "CMN",
+    "DANC",
+    "ESE",
+    "ECON",
+    "ENGL",
+    "GWS",
+    "GEOL",
+    "GLBL",
+    "HK",
+    "HIST",
+    "IS",
+    "JS",
+    "JOUR",
+    "LA",
+    "LAS",
+    "MACS",
+    "MUS",
+    "NS",
+    "PHIL",
+    "PS",
+    "PSYC",
+    "REL",
+    "SOC",
+    "SPAN"
+  ],
+  "subjectCourseLists": {
+    "ADV": [
+      {
+        "subject": "ADV",
+        "number": "150"
+      }
+    ],
+    "AFAS": [
+      {
+        "subject": "AFAS",
+        "number": "120"
+      }
+    ]
+  },
+  "completedSubjects": [],
+  "partialSubjects": {},
+  "failedSubjects": [],
+  "stats": {
+    "successfulCourses": 0,
+    "failedCourses": 0,
+    "rateLimitCount": 0
+  }
+}
