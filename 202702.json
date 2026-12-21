@@ -294904,6 +294904,66 @@
       "Continuation of SWAH 407 with increased emphasis on the reading and comprehension of literary texts exemplified in advanced level novels, plays, and poetry, as well as on advanced mastery of expository writing skills.",
       []
     ],
+    "TAM 201": [
+      "Mechanics for Technol & Mgmt",
+      {
+        "G": [
+          "36221",
+          [
+            [
+              27,
+              "MW",
+              "130 Wohlers Hall",
+              18,
+              [
+                "Ott-Monsivais, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Engineering mechanics (statics, dynamics, solid mechanics, and fluid mechanics) and the role that mechanics plays in engineering analysis and design. For Technology and Management majors only.",
+      []
+    ],
+    "TAM 199": [
+      "Undergraduate Open Seminar",
+      {
+        "10204": [
+          "10204",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
     "TAM 210": [
       "Introduction to Statics",
       {
@@ -295306,66 +295366,6 @@
       },
       [],
       "Forces, moments, couples; resultants of force systems; equilibrium analysis and free-body diagrams; analysis of forces acting on members of trusses, frames, etc.; shear-force and bending-moment distributions; Coulomb friction; centroids and center of mass; applications of statics in design.",
-      []
-    ],
-    "TAM 201": [
-      "Mechanics for Technol & Mgmt",
-      {
-        "G": [
-          "36221",
-          [
-            [
-              27,
-              "MW",
-              "130 Wohlers Hall",
-              18,
-              [
-                "Ott-Monsivais, S"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Engineering mechanics (statics, dynamics, solid mechanics, and fluid mechanics) and the role that mechanics plays in engineering analysis and design. For Technology and Management majors only.",
-      []
-    ],
-    "TAM 199": [
-      "Undergraduate Open Seminar",
-      {
-        "10204": [
-          "10204",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          3,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      null,
       []
     ],
     "TAM 211": [
@@ -296750,190 +296750,6 @@
       "Independent study and/or individual projects related to engineering mechanics.",
       []
     ],
-    "TAM 324": [
-      "Behavior of Materials",
-      {
-        "AB1": [
-          "36252",
-          [
-            [
-              56,
-              "M",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AB2": [
-          "36253",
-          [
-            [
-              29,
-              "M",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AB3": [
-          "36254",
-          [
-            [
-              100,
-              "T",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AB4": [
-          "36255",
-          [
-            [
-              56,
-              "W",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AB5": [
-          "39838",
-          [
-            [
-              97,
-              "W",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AB6": [
-          "53045",
-          [
-            [
-              100,
-              "R",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AB7": [
-          "54750",
-          [
-            [
-              73,
-              "F",
-              "201 Talbot Laboratory",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          6,
-          0,
-          [],
-          -1
-        ],
-        "AE1": [
-          "36256",
-          [
-            [
-              4,
-              "MWF",
-              "1310 Newmark Civil Engineering Bldg",
-              45,
-              [
-                "Popovics, J"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      null,
-      []
-    ],
     "TAM 270": [
       "Design for Manufacturability",
       {
@@ -297316,6 +297132,190 @@
       null,
       []
     ],
+    "TAM 324": [
+      "Behavior of Materials",
+      {
+        "AB1": [
+          "36252",
+          [
+            [
+              56,
+              "M",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "36253",
+          [
+            [
+              29,
+              "M",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "36254",
+          [
+            [
+              100,
+              "T",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB4": [
+          "36255",
+          [
+            [
+              56,
+              "W",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB5": [
+          "39838",
+          [
+            [
+              97,
+              "W",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB6": [
+          "53045",
+          [
+            [
+              100,
+              "R",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB7": [
+          "54750",
+          [
+            [
+              73,
+              "F",
+              "201 Talbot Laboratory",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AE1": [
+          "36256",
+          [
+            [
+              4,
+              "MWF",
+              "1310 Newmark Civil Engineering Bldg",
+              45,
+              [
+                "Popovics, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
     "TAM 335": [
       "Introductory Fluid Mechanics",
       {
@@ -297610,36 +297610,6 @@
       "Fluid statics; continuity, momentum, and energy principles via control volumes; ideal and real fluid flow; introduction to the Navier-Stokes equation; similitude; laminar and turbulent boundary layers; closed-conduit flow, open-channel flow, and turbomachinery.",
       []
     ],
-    "TAM 445": [
-      "Continuum Mechanics",
-      {
-        "C": [
-          "36374",
-          [
-            [
-              55,
-              "TR",
-              "3100 Sidney Lu Mech Engr Bldg",
-              23,
-              [
-                "Luetkemeyer, C"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Tensor algebra and analysis; kinematics of continua; mass, force, stress, and the general balance laws of continuum mechanics; introduction to constitutive equations.",
-      []
-    ],
     "TAM 412": [
       "Intermediate Dynamics",
       {
@@ -297690,6 +297660,36 @@
       },
       [],
       "Lagrangian mechanics of dynamical systems with an emphasis on vibrations; constraints and generalized coordinates; motion in accelerating frames; conservation laws and invariance of the Lagrangian; particle motion in one dimension, the two-body problem, and central-force motion; free and forced vibration of linearized single-degree-of-freedom and multi-degree-of-freedom discrete systems; weakly nonlinear vibrations; parametric resonance; introduction to Hamiltonian dynamics; rigid-body motions.",
+      []
+    ],
+    "TAM 445": [
+      "Continuum Mechanics",
+      {
+        "C": [
+          "36374",
+          [
+            [
+              55,
+              "TR",
+              "3100 Sidney Lu Mech Engr Bldg",
+              23,
+              [
+                "Luetkemeyer, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Tensor algebra and analysis; kinematics of continua; mass, force, stress, and the general balance laws of continuum mechanics; introduction to constitutive equations.",
       []
     ],
     "TAM 456": [
@@ -297744,36 +297744,6 @@
       "Basic theories for measuring stresses and deformations in load-carrying engineering components; use of optical, electrical, and mechanical instrumentation; laboratory sessions on brittle coatings, electrical resistance strain gages, photoelasticity, and moire interferometry.",
       []
     ],
-    "TAM 497": [
-      "Independent Study",
-      {
-        "10211": [
-          "10211",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          3,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Individual studies in any area of theoretical and applied mechanics.",
-      []
-    ],
     "TAM 498": [
       "Special Topics",
       {
@@ -297802,6 +297772,36 @@
       },
       [],
       "Subject offerings of new and developing areas of knowledge in theoretical and applied mechanics intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
+    ],
+    "TAM 497": [
+      "Independent Study",
+      {
+        "10211": [
+          "10211",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual studies in any area of theoretical and applied mechanics.",
       []
     ],
     "TAM 500": [
@@ -297848,6 +297848,36 @@
       },
       [],
       "Lectures and discussion on current topics in theoretical and applied mechanics.",
+      []
+    ],
+    "TAM 524": [
+      "Micromechanics of Materials",
+      {
+        "C": [
+          "45824",
+          [
+            [
+              56,
+              "MW",
+              "214 Ceramics Building",
+              16,
+              [
+                "Sehitoglu, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced analysis of modern engineering materials with emphasis on relating microstructural phenomena to the mechanics of material behavior: prediction of elastic and thermal properties of materials with heterogeneous microstructure (such as composites), micromechanics of failure and damage, toughening mechanisms, mechanics of phase transformations; current topics in materials research (such as high-temperature response and ferroelasticity).",
       []
     ],
     "TAM 514": [
@@ -297902,36 +297932,6 @@
       "Review of theory of multi-degree-of-freedom systems; problems in the free and forced vibration of continuous linear elastic structures, rods, beams, membranes, plates, and three-dimensional solid and fluid bodies; Lagrangian densities, Sturm-Liouville problems, time and frequency domains, damping, Green's functions, and elastic waves; propagation and modal analysis; modeling of damping in structures; response of complex structures.",
       []
     ],
-    "TAM 524": [
-      "Micromechanics of Materials",
-      {
-        "C": [
-          "45824",
-          [
-            [
-              56,
-              "MW",
-              "214 Ceramics Building",
-              16,
-              [
-                "Sehitoglu, H"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Advanced analysis of modern engineering materials with emphasis on relating microstructural phenomena to the mechanics of material behavior: prediction of elastic and thermal properties of materials with heterogeneous microstructure (such as composites), micromechanics of failure and damage, toughening mechanisms, mechanics of phase transformations; current topics in materials research (such as high-temperature response and ferroelasticity).",
-      []
-    ],
     "TAM 532": [
       "Viscous Flow",
       {
@@ -297962,36 +297962,6 @@
       "Dynamics of flow in which viscosity is significant or dominant, and the development and use of theoretical and numerical tools for practitioners of modern fluid mechanics; physics of viscous layers that arise in both high- and low-Reynolds-number flows; dimensional analysis, exact solutions to the Navier-Stokes equations; jets and wakes; microhydrodynamics; fluid stability; turbulence.",
       []
     ],
-    "TAM 539": [
-      "Fluid Mechanics Seminar",
-      {
-        "C": [
-          "36399",
-          [
-            [
-              6,
-              "R",
-              "119 Materials Science & Eng Bld",
-              22,
-              [
-                "Chamorro Chavez, L"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          7,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Weekly seminar on current research topics in turbulent and other complex flows: theoretical modeling, numerical analysis, computational techniques, and experimental investigations.",
-      []
-    ],
     "TAM 534": [
       "Non-Newtonian Fluid Mechanics & Rheology",
       {
@@ -298020,6 +297990,36 @@
       },
       [],
       "Mechanics of complex fluids exhibiting non-Newtonian behavior including shear-thinning, viscoelasticity, extensional thickening, and thixotropy. Key ideas include rheological property measurement, tensorial constitutive models, flow calculations, and basic structure-property relations. Concepts apply to a diverse range of materials such as polymer solutions and melts, colloidal suspensions, gels, emulsions, foams, pastes, biomaterials, and other soft materials. This interdisciplinary material requires previous intermediate level coursework in at least one of the core areas of fluid mechanics, or solid mechanics, or polymer physics, or colloid physics.",
+      []
+    ],
+    "TAM 539": [
+      "Fluid Mechanics Seminar",
+      {
+        "C": [
+          "36399",
+          [
+            [
+              6,
+              "R",
+              "119 Materials Science & Eng Bld",
+              22,
+              [
+                "Chamorro Chavez, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          7,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Weekly seminar on current research topics in turbulent and other complex flows: theoretical modeling, numerical analysis, computational techniques, and experimental investigations.",
       []
     ],
     "TAM 542": [
@@ -303553,6 +303553,36 @@
       "In this course, students will study and apply advanced materials, techniques, and skills of scenic painting. Over the semester, students will work to improve their own skills and techniques, with an emphasis on techniques, mediums, surfaces, and process.",
       []
     ],
+    "THEA 432": [
+      "Lighting for Non-Theatrical Spaces and Styles",
+      {
+        "LTG": [
+          "47196",
+          [
+            [
+              51,
+              "W",
+              "3607 Krannert Center for Perf Arts",
+              48,
+              [
+                "Perry, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "A strong focus on lighting for architecture, landscape architecture, special events, theme parks, museums, concerts and site-specific venues.",
+      []
+    ],
     "THEA 429": [
       "Scenic Technology Topics",
       {
@@ -303605,66 +303635,6 @@
       "The study of Scenic Technology includes assembling a toolkit that creates a broad and diverse skill set. This course provides the opportunity to delve into and explore a wide range of Scenic Technology topics while providing students the foundation needed to seek more advanced learning.",
       []
     ],
-    "THEA 431": [
-      "The Lighting Laboratory",
-      {
-        "LTG": [
-          "37102",
-          [
-            [
-              283,
-              "W",
-              "3607 Krannert Center for Perf Arts",
-              48,
-              [
-                "Perry, R"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "The investigation of lighting design theories through paper projects and practical experimentation in the lighting lab.",
-      []
-    ],
-    "THEA 432": [
-      "Lighting for Non-Theatrical Spaces and Styles",
-      {
-        "LTG": [
-          "47196",
-          [
-            [
-              51,
-              "W",
-              "3607 Krannert Center for Perf Arts",
-              48,
-              [
-                "Perry, R"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "A strong focus on lighting for architecture, landscape architecture, special events, theme parks, museums, concerts and site-specific venues.",
-      []
-    ],
     "THEA 434": [
       "Advanced Lighting Seminar",
       {
@@ -303694,6 +303664,36 @@
       },
       [],
       "An open discussion of current shows and trends in the lighting industry including Skype interviews with business professionals.",
+      []
+    ],
+    "THEA 431": [
+      "The Lighting Laboratory",
+      {
+        "LTG": [
+          "37102",
+          [
+            [
+              283,
+              "W",
+              "3607 Krannert Center for Perf Arts",
+              48,
+              [
+                "Perry, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The investigation of lighting design theories through paper projects and practical experimentation in the lighting lab.",
       []
     ],
     "THEA 442": [
@@ -303756,6 +303756,36 @@
       "Building on Introduction to Costume Patterning, Flat Pattern Drafting is focuses on mathematical drafting systems and paper manipulation to achieve the desired garment shape.",
       []
     ],
+    "THEA 447": [
+      "Costume Rendering",
+      {
+        "A": [
+          "47197",
+          [
+            [
+              30,
+              "M",
+              "4118 Krannert Center for Perf Arts",
+              48,
+              [
+                "Curtis, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Studio course in costume rendering techniques: analysis of costume figure, rendering of fabrics, exploration of various rendering media. Enrollment limited to Theatre majors.",
+      []
+    ],
     "THEA 449": [
       "Technology and Costume Crafts",
       {
@@ -303785,36 +303815,6 @@
       },
       [],
       "This is a mixed-level course for students who are exploring costume technology in depth. Modern technologies such as 3D printing, use of programmable LED lights, fiber optics, laser cutting, and other innovations are the new resources available to create cutting-edge costumes. During the course students will learn the theory and foundations of these technologies and their practical implementation.",
-      []
-    ],
-    "THEA 447": [
-      "Costume Rendering",
-      {
-        "A": [
-          "47197",
-          [
-            [
-              30,
-              "M",
-              "4118 Krannert Center for Perf Arts",
-              48,
-              [
-                "Curtis, K"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Studio course in costume rendering techniques: analysis of costume figure, rendering of fabrics, exploration of various rendering media. Enrollment limited to Theatre majors.",
       []
     ],
     "THEA 450": [
@@ -303937,6 +303937,36 @@
       "Rotating Topics Course: Multi-semester study of project-based advanced sound design concepts and techniques in audio recording. Projects focus on mixing and editing for music, theatre and film production, and utilization of current digital technology.",
       []
     ],
+    "THEA 458": [
+      "Digital Rendering Techniques",
+      {
+        "SN": [
+          "74645",
+          [
+            [
+              282,
+              "TR",
+              "4114 Krannert Center for Perf Arts",
+              48,
+              [
+                "Neale, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduce students to techniques for manipulating images and creating renderings using computer rendering and drafting programs.",
+      []
+    ],
     "THEA 462": [
       "Advanced Media Design",
       {
@@ -303967,34 +303997,35 @@
       "Lecture/Studio Course focused on the advanced tools and skills of creating programmed images for live performance of dance, theatre and music theatre. Students will acquire advanced technical skills as well as continue to explore to the relationship of projected images to text, performer, space and time. Lectures and projects develop advanced skills with digital technology, images and projections in live performance.",
       []
     ],
-    "THEA 458": [
-      "Digital Rendering Techniques",
+    "THEA 475": [
+      "Acting Studio IV: Dynamics",
       {
-        "SN": [
-          "74645",
+        "A": [
+          "40181",
           [
             [
-              282,
-              "TR",
-              "4114 Krannert Center for Perf Arts",
+              279,
+              "MTWR",
+              "2418 Krannert Center for Perf Arts",
               48,
               [
-                "Neale, S"
+                "Maldonado, D",
+                "Steinrock, Z"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          3,
-          10,
+          1,
+          6,
           0,
           [],
           -1
         ]
       },
       [],
-      "Introduce students to techniques for manipulating images and creating renderings using computer rendering and drafting programs.",
+      "Continuing development of movement and voice skills for actors. Enrollment limited to Theatre majors.",
       []
     ],
     "THEA 469": [
@@ -304057,37 +304088,6 @@
       "Advanced training in voice and speech for the stage with emphasis on dialects. Enrollment limited to Theatre majors.",
       []
     ],
-    "THEA 475": [
-      "Acting Studio IV: Dynamics",
-      {
-        "A": [
-          "40181",
-          [
-            [
-              279,
-              "MTWR",
-              "2418 Krannert Center for Perf Arts",
-              48,
-              [
-                "Maldonado, D",
-                "Steinrock, Z"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          6,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Continuing development of movement and voice skills for actors. Enrollment limited to Theatre majors.",
-      []
-    ],
     "THEA 477": [
       "Acting Studio IV: Movement",
       {
@@ -304119,36 +304119,6 @@
       "Advanced training in unarmed stage combat and quarterstaff. Enrollment limited to Theatre majors.",
       []
     ],
-    "THEA 479": [
-      "Showcase and The Business of Acting",
-      {
-        "A": [
-          "47211",
-          [
-            [
-              76,
-              "TR",
-              "160 Armory",
-              10,
-              [
-                "Jones, G"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          6,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Prepares students for the professional transition from studio training to the entertainment industry. Through the development and performance of a showcase and professional materials, students learn the entrepreneurial practices to use for an acting career. Emphasis is placed on professional presentation, artistic goals, networking, and branding, within theatre, film, and television industries.",
-      []
-    ],
     "THEA 478": [
       "Acting for Camera",
       {
@@ -304178,6 +304148,36 @@
       },
       [],
       "Practical training in performance for film, television, and digital media. Students learn to apply stage acting principles to the camera through exercises, scene work, and self-taped auditions. Emphasis is placed on truthful performance, technical awareness, and professional on-set practices in contemporary screen industries.",
+      []
+    ],
+    "THEA 479": [
+      "Showcase and The Business of Acting",
+      {
+        "A": [
+          "47211",
+          [
+            [
+              76,
+              "TR",
+              "160 Armory",
+              10,
+              [
+                "Jones, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Prepares students for the professional transition from studio training to the entertainment industry. Through the development and performance of a showcase and professional materials, students learn the entrepreneurial practices to use for an acting career. Emphasis is placed on professional presentation, artistic goals, networking, and branding, within theatre, film, and television industries.",
       []
     ],
     "THEA 481": [
@@ -304238,6 +304238,36 @@
       },
       [],
       "This course explores the skills and tools commonly used for furniture construction. Students will learn a variety of fine woodworking techniques while constructing samples that will ultimately lead to a realized piece of furniture. In this advanced course of study, students will focus on joinery, the properties of finer lumber choices, programing the CNC for automated cutting assistance, the use of a wood lathe, and natural fiber upholstery techniques such as rushing and caning.",
+      []
+    ],
+    "THEA 489": [
+      "Leatherworking Techniques",
+      {
+        "A": [
+          "74989",
+          [
+            [
+              284,
+              "W",
+              "2121 Krannert Center for Perf Arts",
+              48,
+              [
+                "Donley, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Leatherworking is a class designed to introduce students to the many tools and techniques involved in working with a variety of leathers, either for crafts or costumes. We will mainly focus on projects incorporating leather inlay and overlay, patterning, skiving, and using a roller-wheel presser foot. A class trip to a local leather merchant is also a required part of this course.",
       []
     ],
     "THEA 490": [
@@ -304381,34 +304411,64 @@
       "Professional work with an approved host theatre or institution in an area related to the student's academic program; exposure to and participation in professional theatre. Full documentation and approval of internship activities required.",
       []
     ],
-    "THEA 489": [
-      "Leatherworking Techniques",
+    "THEA 491": [
+      "Advanced CAD Drafting for Lighting Designers",
       {
-        "A": [
-          "74989",
+        "STL": [
+          "67757",
           [
             [
-              284,
-              "W",
-              "2121 Krannert Center for Perf Arts",
+              26,
+              "M",
+              "4114 Krannert Center for Perf Arts",
               48,
               [
-                "Donley, A"
+                "Murray, B"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          3,
-          6,
+          4,
+          10,
           0,
           [],
           -1
         ]
       },
       [],
-      "Leatherworking is a class designed to introduce students to the many tools and techniques involved in working with a variety of leathers, either for crafts or costumes. We will mainly focus on projects incorporating leather inlay and overlay, patterning, skiving, and using a roller-wheel presser foot. A class trip to a local leather merchant is also a required part of this course.",
+      "Advanced practical study of CAD drafting for lighting designers and technicians utilizing current industry software.",
+      []
+    ],
+    "THEA 493": [
+      "Lighting Opera & Musicals",
+      {
+        "STL": [
+          "67758",
+          [
+            [
+              18,
+              "R",
+              "3607 Krannert Center for Perf Arts",
+              48,
+              [
+                "Murray, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "An advanced study of techniques used for lighting musicals and operas through paper projects and various lectures.",
       []
     ],
     "THEA 495": [
@@ -304509,64 +304569,34 @@
       "This course is intended for students to demonstrate their proficiency, creativity, ability, and authority as a professional in their specific area of study. Students will implement the knowledge gained in courses taken and production to prove their understanding and skills in a culminating project.",
       []
     ],
-    "THEA 491": [
-      "Advanced CAD Drafting for Lighting Designers",
+    "THEA 496": [
+      "Professional Exploration",
       {
-        "STL": [
-          "67757",
+        "AET": [
+          "75969",
           [
             [
-              26,
-              "M",
-              "4114 Krannert Center for Perf Arts",
-              48,
+              9,
+              "",
+              "TBA",
+              0,
               [
-                "Murray, B"
+                "Alguire, E"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          4,
-          10,
+          1,
+          3,
           0,
           [],
           -1
         ]
       },
       [],
-      "Advanced practical study of CAD drafting for lighting designers and technicians utilizing current industry software.",
-      []
-    ],
-    "THEA 493": [
-      "Lighting Opera & Musicals",
-      {
-        "STL": [
-          "67758",
-          [
-            [
-              18,
-              "R",
-              "3607 Krannert Center for Perf Arts",
-              48,
-              [
-                "Murray, B"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "An advanced study of techniques used for lighting musicals and operas through paper projects and various lectures.",
+      "This course is intended to provide an opportunity for students to broaden their understanding of the entertainment field and network with working professionals. It will also serve to gain more experience in a specific area of expertise and receive certification in those areas making candidates more marketable and well positioned to enter the industry upon graduation.",
       []
     ],
     "THEA 498": [
@@ -304627,36 +304657,6 @@
       },
       [],
       "Advanced study or skills-based instruction in an emerging or special topic related to Theatre not covered in normal course offerings.",
-      []
-    ],
-    "THEA 496": [
-      "Professional Exploration",
-      {
-        "AET": [
-          "75969",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Alguire, E"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          3,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "This course is intended to provide an opportunity for students to broaden their understanding of the entertainment field and network with working professionals. It will also serve to gain more experience in a specific area of expertise and receive certification in those areas making candidates more marketable and well positioned to enter the industry upon graduation.",
       []
     ],
     "THEA 522": [
@@ -306486,102 +306486,6 @@
       "Same as BADM 461. See BADM 461.",
       []
     ],
-    "TRST 410": [
-      "Translation and Interpreting Theory & Practice",
-      {
-        "G": [
-          "54726",
-          [
-            [
-              288,
-              "W",
-              "G96 Literatures, Cultures, & Ling",
-              3,
-              [
-                "Arzik Erzurumlu, O"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          0,
-          0,
-          [],
-          -1
-        ],
-        "OG": [
-          "65518",
-          [
-            [
-              288,
-              "W",
-              "ONLINE",
-              0,
-              [
-                "Arzik Erzurumlu, O"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          9,
-          0,
-          [],
-          -1
-        ],
-        "OU": [
-          "72189",
-          [
-            [
-              288,
-              "W",
-              "ONLINE",
-              0,
-              [
-                "Arzik Erzurumlu, O"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          9,
-          0,
-          [],
-          -1
-        ],
-        "U": [
-          "54725",
-          [
-            [
-              288,
-              "W",
-              "G96 Literatures, Cultures, & Ling",
-              3,
-              [
-                "Arzik Erzurumlu, O"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Study of the theory and methods of translation and interpreting. Emphasis is on contemporary theoretical trends in the translation and interpreting fields, and practical application of theoretical models.",
-      []
-    ],
     "TRST 500": [
       "Translation and Interpreting: Reflective Practice",
       {
@@ -306688,19 +306592,19 @@
       "Same as ARAB 413. See ARAB 413.",
       []
     ],
-    "TRST 503": [
-      "Computer-Assisted Translation",
+    "TRST 410": [
+      "Translation and Interpreting Theory & Practice",
       {
-        "A": [
-          "72211",
+        "G": [
+          "54726",
           [
             [
-              0,
-              "MW",
-              "3072E Literatures, Cultures, & Ling",
+              288,
+              "W",
+              "G96 Literatures, Cultures, & Ling",
               3,
               [
-                "Yazeva, A"
+                "Arzik Erzurumlu, O"
               ],
               -1,
               -1,
@@ -306713,16 +306617,16 @@
           [],
           -1
         ],
-        "ONL": [
-          "73134",
+        "OG": [
+          "65518",
           [
             [
-              0,
-              "MW",
+              288,
+              "W",
               "ONLINE",
               0,
               [
-                "Yazeva, A"
+                "Arzik Erzurumlu, O"
               ],
               -1,
               -1,
@@ -306734,10 +306638,54 @@
           0,
           [],
           -1
+        ],
+        "OU": [
+          "72189",
+          [
+            [
+              288,
+              "W",
+              "ONLINE",
+              0,
+              [
+                "Arzik Erzurumlu, O"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "U": [
+          "54725",
+          [
+            [
+              288,
+              "W",
+              "G96 Literatures, Cultures, & Ling",
+              3,
+              [
+                "Arzik Erzurumlu, O"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
         ]
       },
       [],
-      "A foundation course in the history, technical underpinnings and functionality of computer-assisted translation (CAT). Students work with several CAT tools and learn the functions and features of CAT, including Project set-up, Translation Memory, Termbase, Alignment, File filters, Quality Assurance, Reports, Review files, Machine Translation, and Autosuggest dictionaries. Campus students should have access to a laptop that can be brought to class.",
+      "Study of the theory and methods of translation and interpreting. Emphasis is on contemporary theoretical trends in the translation and interpreting fields, and practical application of theoretical models.",
       []
     ],
     "TRST 502": [
@@ -306790,6 +306738,58 @@
       },
       [],
       "Focuses on the practice and strategies of literary translation through the study of what prominent and successful translators have written about their own experience and through comparative analysis of prize-winning translations. Students will be exposed to reader response theory and the role of the translator as cultural agent while learning how to produce paratext for their translations (prefaces, notes, etc.) and developing skills in translation, editing, grant-writing, and participation in professional associations.",
+      []
+    ],
+    "TRST 503": [
+      "Computer-Assisted Translation",
+      {
+        "A": [
+          "72211",
+          [
+            [
+              0,
+              "MW",
+              "3072E Literatures, Cultures, & Ling",
+              3,
+              [
+                "Yazeva, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "73134",
+          [
+            [
+              0,
+              "MW",
+              "ONLINE",
+              0,
+              [
+                "Yazeva, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "A foundation course in the history, technical underpinnings and functionality of computer-assisted translation (CAT). Students work with several CAT tools and learn the functions and features of CAT, including Project set-up, Translation Memory, Termbase, Alignment, File filters, Quality Assurance, Reports, Review files, Machine Translation, and Autosuggest dictionaries. Campus students should have access to a laptop that can be brought to class.",
       []
     ],
     "TRST 505": [
@@ -306926,37 +306926,6 @@
       "Original capstone project completed as the culmination of the MA in Translation and Interpreting.",
       []
     ],
-    "TURK 202": [
-      "Elementary Turkish II",
-      {
-        "AE1": [
-          "46250",
-          [
-            [
-              20,
-              "MTWRF",
-              "1118 Literatures, Cultures, & Ling",
-              3,
-              [
-                "Arikoglu, S",
-                "Saadah, E"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Continuation of TURK 201, with introduction of more advanced grammar; emphasis on more fluency in speaking, reading, and writing simple sentences in standard Turkish. Participation in the language laboratory required.",
-      []
-    ],
     "TURK 404": [
       "Intermediate Turkish II",
       {
@@ -307034,6 +307003,37 @@
       "As a country located at the crossroads of Asia, Europe and Africa, Turkey has always been under the spotlight. In this course, we will study the dynamic relationship between language and culture in Ottoman and modern Turkey through a timely analysis of its transition from a long-lasting empire to a young \"secular\" nation-state. We will examine the complexities of Turkish modernity from a holistic perspective to better comprehend how central Asian and Middle Eastern cultural influences, continuities, and transformations gave birth to modern Turkish language. The course should help you not only in developing an understanding of the Turkish language within a cultural framework, but also in gaining insight into Turkey's history, politics, literature, and media. No former knowledge of Turkey or the Turkish language is required.",
       []
     ],
+    "TURK 202": [
+      "Elementary Turkish II",
+      {
+        "AE1": [
+          "46250",
+          [
+            [
+              20,
+              "MTWRF",
+              "1118 Literatures, Cultures, & Ling",
+              3,
+              [
+                "Arikoglu, S",
+                "Saadah, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of TURK 201, with introduction of more advanced grammar; emphasis on more fluency in speaking, reading, and writing simple sentences in standard Turkish. Participation in the language laboratory required.",
+      []
+    ],
     "UKR 102": [
       "Basic Ukrainian II",
       {
@@ -307055,6 +307055,36 @@
           ],
           4,
           0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "UKR 199": [
+      "Undergraduate Open Seminar",
+      {
+        "10282": [
+          "10282",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          3,
           0,
           [],
           -1
@@ -307094,66 +307124,6 @@
       "Course situates Ukrainian culture in the broad context of Slavic nations. Acquaints students with Ukrainian culture from the origins of Kievan Rus' in the Middle Ages to the present. Includes highlights of historical-cultural events, an overview of literature and of the arts, as well as an outline of Ukrainian folklore. No knowledge of Ukrainian required.",
       []
     ],
-    "UKR 199": [
-      "Undergraduate Open Seminar",
-      {
-        "10282": [
-          "10282",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          3,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      null,
-      []
-    ],
-    "UKR 498": [
-      "Problems in Ukrainian Lit",
-      {
-        "A": [
-          "77014",
-          [
-            [
-              289,
-              "W",
-              "1046 Literatures, Cultures, & Ling",
-              3,
-              [
-                "Khometa, O"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Critical survey of major works in Ukrainian literature from the beginnings to the modern period in light of their historical and cultural background; lectures and readings in English.",
-      []
-    ],
     "UKR 202": [
       "Second-Year Ukrainian II",
       {
@@ -307185,56 +307155,26 @@
       "Selected readings in contemporary Ukrainian literature.",
       []
     ],
-    "UP 136": [
-      "Urban Sustainability",
+    "UKR 498": [
+      "Problems in Ukrainian Lit",
       {
-        "DA": [
-          "60627",
+        "A": [
+          "77014",
           [
             [
-              7,
-              "TR",
-              "331 Armory",
-              10,
+              289,
+              "W",
+              "1046 Literatures, Cultures, & Ling",
+              3,
               [
-                "Allred, D"
+                "Khometa, O"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          3,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Provides students with a basic understanding of how to make cities more sustainable by connecting how and where we live to environmental issues. Emphasis on green infrastructure and urban systems, vulnerability and resilience, green design and construction methods, energy production and consumption, and water conservation.",
-      []
-    ],
-    "UP 201": [
-      "Planning in Action",
-      {
-        "ME": [
-          "67678",
-          [
-            [
-              7,
-              "MW",
-              "227 Temple Hoyne Buell Hall",
-              2,
-              [
-                "Edwards, M"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
+          4,
           0,
           0,
           [],
@@ -307242,7 +307182,7 @@
         ]
       },
       [],
-      "Introduces students to different career paths open to urban studies and planning majors. Students interact with professionals and take part in hands-on activities related to different concentration areas: sustainability, policy & planning, social justice and global cities.",
+      "Critical survey of major works in Ukrainian literature from the beginnings to the modern period in light of their historical and cultural background; lectures and readings in English.",
       []
     ],
     "UP 116": [
@@ -307285,6 +307225,66 @@
       },
       [],
       "Introduces students to basic analytical techniques used to better understand how cities work. Topics include the foundational statistical concepts of data, variation, and inference. Students formulate a research question about an urban studies or planning issue, collect data, use statistical software to analyze data, and communicate the findings.",
+      []
+    ],
+    "UP 201": [
+      "Planning in Action",
+      {
+        "ME": [
+          "67678",
+          [
+            [
+              7,
+              "MW",
+              "227 Temple Hoyne Buell Hall",
+              2,
+              [
+                "Edwards, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces students to different career paths open to urban studies and planning majors. Students interact with professionals and take part in hands-on activities related to different concentration areas: sustainability, policy & planning, social justice and global cities.",
+      []
+    ],
+    "UP 136": [
+      "Urban Sustainability",
+      {
+        "DA": [
+          "60627",
+          [
+            [
+              7,
+              "TR",
+              "331 Armory",
+              10,
+              [
+                "Allred, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides students with a basic understanding of how to make cities more sustainable by connecting how and where we live to environmental issues. Emphasis on green infrastructure and urban systems, vulnerability and resilience, green design and construction methods, energy production and consumption, and water conservation.",
       []
     ],
     "UP 210": [
@@ -307443,6 +307443,48 @@
       "Integrates written, verbal, and graphic communication techniques into planning and analysis. Activities simulate professional situations where students develop skills and pieces of broader arguments and synthesize them into final products.",
       []
     ],
+    "UP 317": [
+      "Introduction to Urban Data Science",
+      {
+        "IF": [
+          "77958",
+          [
+            [
+              23,
+              "R",
+              "70B Wohlers Hall",
+              18,
+              [
+                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              23,
+              "T",
+              "227 Temple Hoyne Buell Hall",
+              2,
+              [
+                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Entry-level data science course which introduces basic scientific methods, processes, and algorithms to extract and further understand knowledge or insights from all kinds of data in the urban environment. Students will learn a set of fundamental concepts in data science during lectures. The weekly hands-on lab will cover methods and tools of effective data analysis and visualization. This course builds a common foundation for quantitative analysis among undergraduates for a wide application in their capstone/projects.",
+      []
+    ],
     "UP 316": [
       "Urban Informatics II",
       {
@@ -307503,31 +307545,19 @@
       "Explores how storytelling can play a central role in planning education and practice by democratizing knowledge, sharpening critical judgement, and expanding our practical tools. This course, by exploring other mediums of communication, seeks to move beyond the hegemony of textual communication and introduce means that might further democratize both production and dissemination of knowledge. In this course we offer a range of digital communication tools (eg by podcast, video, info graph and story map) that are critical to inclusive planning and education.",
       []
     ],
-    "UP 317": [
-      "Introduction to Urban Data Science",
+    "UP 397": [
+      "Undergraduate Project",
       {
-        "IF": [
-          "77958",
+        "10261": [
+          "10261",
           [
             [
-              23,
-              "R",
-              "70B Wohlers Hall",
-              18,
+              9,
+              "",
+              "TBA",
+              0,
               [
-                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              23,
-              "T",
-              "227 Temple Hoyne Buell Hall",
-              2,
-              [
-                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
+                "Unassigned Instructor"
               ],
               -1,
               -1,
@@ -307535,14 +307565,14 @@
             ]
           ],
           3,
-          6,
+          3,
           0,
           [],
           -1
         ]
       },
       [],
-      "Entry-level data science course which introduces basic scientific methods, processes, and algorithms to extract and further understand knowledge or insights from all kinds of data in the urban environment. Students will learn a set of fundamental concepts in data science during lectures. The weekly hands-on lab will cover methods and tools of effective data analysis and visualization. This course builds a common foundation for quantitative analysis among undergraduates for a wide application in their capstone/projects.",
+      "Students work with an instructor on a special project or applied research related to real world urban problems and professional practice.",
       []
     ],
     "UP 347": [
@@ -307585,36 +307615,6 @@
       },
       [],
       "Provides students with an opportunity to further develop planning skills and knowledge to prepare for an advanced level urban planning workshop. Students will work in small groups to define and solve planning problems as they improve skills in data collection and analysis, mapping and spatial analysis, design, oral and written communication and presentation, public engagement, teamwork, and consensus building.",
-      []
-    ],
-    "UP 397": [
-      "Undergraduate Project",
-      {
-        "10261": [
-          "10261",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          3,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Students work with an instructor on a special project or applied research related to real world urban problems and professional practice.",
       []
     ],
     "UP 390": [
@@ -307789,36 +307789,6 @@
       "Planners have recognized for decades that the tools, policies, and practices of land-use planning perpetuate and reinforce spatial inequity by race, ethnicity, class, ability, and family status. In this course, students will learn to identify patterns of spatial inequity within cities; distinguish features of land use plans and regulations that obstruct or advance equity; and offer recommendations to make city plans and zoning ordinances more equitable.",
       []
     ],
-    "UP 426": [
-      "Urban Design and Planning",
-      {
-        "CCS": [
-          "57267",
-          [
-            [
-              30,
-              "F",
-              "227 Temple Hoyne Buell Hall",
-              2,
-              [
-                "Chiu-Shee, C"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Concepts and techniques of urban analysis, plan making, and implementation essential for effective interdisciplinary work in urban design.",
-      []
-    ],
     "UP 430": [
       "Urban Transportation Planning",
       {
@@ -307847,6 +307817,36 @@
       },
       [],
       "Role of transportation in urban development and planning; characteristics of urban-person transportation systems and methods of analysis and forecasting of urban-person transportation demand; transportation systems management and capital improvement programming; and emphasis on the needs and activities of metropolitan planning organizations.",
+      []
+    ],
+    "UP 426": [
+      "Urban Design and Planning",
+      {
+        "CCS": [
+          "57267",
+          [
+            [
+              30,
+              "F",
+              "227 Temple Hoyne Buell Hall",
+              2,
+              [
+                "Chiu-Shee, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Concepts and techniques of urban analysis, plan making, and implementation essential for effective interdisciplinary work in urban design.",
       []
     ],
     "UP 431": [
@@ -307909,36 +307909,6 @@
       "Introduces the fundamentals of planning for pedestrian and bicycle transportation. Students will learn about the benefits and challenges of planning for walking and cycling; the roles of plans, policies, and infrastructure in supporting active travel; key elements of infrastructure design; methods to assess safety and access; and processes to create, implement, and evaluate plans and programs. Activities will include interactive discussions, hands-on exercises such as safety audits and site analyses, and a client-based project addressing real-world community needs.",
       []
     ],
-    "UP 443": [
-      "Scenarios, Plans & Future Cities",
-      {
-        "ZG": [
-          "74562",
-          [
-            [
-              23,
-              "TR",
-              "225 Temple Hoyne Buell Hall",
-              2,
-              [
-                "Guo, Z"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introduces theories and tools of scenario analysis for planning more sustainable urban futures. Students learn how scenario approaches can help planners and policymakers consider multiple dimensions of complex problems, navigate uncertainty, and overcome limits in individual and organizational decision-making. The course examines applications ranging from evaluating alternative highway investments to developing robust strategies where formal regulatory mechanisms are limited.",
-      []
-    ],
     "UP 438": [
       "Disasters and Urban Planning",
       {
@@ -307967,6 +307937,36 @@
       },
       [],
       "Introduction to the role of urban planners in preparing for and rebuilding after disasters. Emphasizes U.S. planning practice, with particular attention to the role of local government. Includes basic U.S. emergency management laws and framework, local mitigation planning, and post-disaster recovery planning.",
+      []
+    ],
+    "UP 443": [
+      "Scenarios, Plans & Future Cities",
+      {
+        "ZG": [
+          "74562",
+          [
+            [
+              23,
+              "TR",
+              "225 Temple Hoyne Buell Hall",
+              2,
+              [
+                "Guo, Z"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces theories and tools of scenario analysis for planning more sustainable urban futures. Students learn how scenario approaches can help planners and policymakers consider multiple dimensions of complex problems, navigate uncertainty, and overcome limits in individual and organizational decision-making. The course examines applications ranging from evaluating alternative highway investments to developing robust strategies where formal regulatory mechanisms are limited.",
       []
     ],
     "UP 475": [
@@ -307999,36 +307999,6 @@
       "Introduce fundamental concepts and techniques applied in the real estate development process while examining the broader economic and social context in which real estate development is situated and how various professions interact within this context. Provide students with a useful framework for understanding the real estate development process, identifying viable development opportunities, and analyzing real estate development projects while weighing the economic, social, and environmental costs and benefits for a community.",
       []
     ],
-    "UP 480": [
-      "Sustainable Design Principles",
-      {
-        "BD": [
-          "55762",
-          [
-            [
-              9,
-              "",
-              "ONLINE",
-              0,
-              [
-                "Deal, B"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          2,
-          9,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      null,
-      []
-    ],
     "UP 478": [
       "Community Development Workshop",
       {
@@ -308057,6 +308027,36 @@
       },
       [],
       "Application of community development principles and techniques to the solution of environmental, economic and social problems facing low income urban communities. Involves small group projects and off-campus field work in collaboration with community leaders.",
+      []
+    ],
+    "UP 480": [
+      "Sustainable Design Principles",
+      {
+        "BD": [
+          "55762",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Deal, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
       []
     ],
     "UP 494": [
@@ -308213,36 +308213,6 @@
       "Advanced course in geographic information systems emphasizing application of GIS to problems involving spatial analysis. Building upon fundamental concepts, students learn to use GIS software frequently found in planning practice. Also prepares students to use GIS in research requiring management and analysis of geographic data. Extensive use of computing workstations.",
       []
     ],
-    "UP 591": [
-      "Capstone Seminar",
-      {
-        "E": [
-          "53145",
-          [
-            [
-              3,
-              "F",
-              "225 Temple Hoyne Buell Hall",
-              2,
-              [
-                "Greenlee, A"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Provides capstone guidance and advising to MUP students (non-thesis and thesis track).",
-      []
-    ],
     "UP 590": [
       "Professional Internship",
       {
@@ -308271,6 +308241,36 @@
       },
       [],
       "Summer, part-time, or other professional-level employment in the field of planning, usually in an area of concentration; exposure to the social, political, and institutional setting in which planning operates; and full documentation of internship activities required.",
+      []
+    ],
+    "UP 591": [
+      "Capstone Seminar",
+      {
+        "E": [
+          "53145",
+          [
+            [
+              3,
+              "F",
+              "225 Temple Hoyne Buell Hall",
+              2,
+              [
+                "Greenlee, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides capstone guidance and advising to MUP students (non-thesis and thesis track).",
       []
     ],
     "UP 592": [
@@ -308393,6 +308393,37 @@
       "Major independent or small group project applying planning principles and methods to a current problem in urban and regional planning resulting in a final professional product.",
       []
     ],
+    "VCM 503": [
+      "Current Lit in Equine Med Surg",
+      {
+        "A": [
+          "48513",
+          [
+            [
+              32,
+              "M",
+              "243 Veterinary Teaching Hospital",
+              54,
+              [
+                "Austin, S",
+                "Gutierrez Nibeyro, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "This course will use current primary literature in the fields of equine medicine and surgery as a gateway to discussion. Current literature will be reviewed, critiqued, and discussed in the context of current equine clinical practice. Students are expected to be graduate veterinarians with a thorough understanding of equine medical and surgical concepts before enrolling in the course.",
+      []
+    ],
     "VCM 506": [
       "Topics in Pathophysiology",
       {
@@ -308428,37 +308459,6 @@
       "Advanced review and discussion of topics pertaining to the physiology/pathophysiology, diagnosis, and current therapies for diseases in the field of small animal emergency and critical care medicine. May be repeated to a maximum of 6 hours.",
       []
     ],
-    "VCM 503": [
-      "Current Lit in Equine Med Surg",
-      {
-        "A": [
-          "48513",
-          [
-            [
-              32,
-              "M",
-              "243 Veterinary Teaching Hospital",
-              54,
-              [
-                "Austin, S",
-                "Gutierrez Nibeyro, S"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "This course will use current primary literature in the fields of equine medicine and surgery as a gateway to discussion. Current literature will be reviewed, critiqued, and discussed in the context of current equine clinical practice. Students are expected to be graduate veterinarians with a thorough understanding of equine medical and surgical concepts before enrolling in the course.",
-      []
-    ],
     "VCM 501": [
       "Zoological Medicine Seminar",
       {
@@ -308487,36 +308487,6 @@
       },
       [],
       "Discussion of selected topics and literature pertaining to zoological, wildlife and aquatic animal medicine and presentation of a formal seminar.",
-      []
-    ],
-    "VCM 515": [
-      "The Dynamics of the Immune System in the Maintenance and Defense of Health",
-      {
-        "A": [
-          "77223",
-          [
-            [
-              62,
-              "M",
-              "ONLINE",
-              0,
-              [
-                "Chase, C"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          9,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introducing the immune system functions in health maintenance. The content will train students to consider the role of the immune system in animal responses to various health challenges and prompt them to develop an integrated, science-based approach in solving health problems by applying their knowledge of immune system structure and function in comprehending how the body detects, communicates, regulates, and corrects pathophysiologic perturbations.",
       []
     ],
     "VCM 513": [
@@ -308719,36 +308689,34 @@
       "Students will apply their pre-existing, foundational knowledge of anatomy, physiology, immunology, microbiology, and pathology in evaluating and solving health failure problems in the major body systems. Participants will learn to ask thoughtful, focused, and purposeful questions when collecting clinical data, and how to use a problem-oriented approach in evaluating health problems, constructing inquiry pathways, and in designing therapeutic and disease management strategies. Prerequisite: Students must complete VCM 507, VCM 509, VCM 513 maintaining a B or better to advance to VCM 514. All students must have a bachelor’s degree with a 3.0 GPA or better.",
       []
     ],
-    "VCM 522": [
-      "Adv Comp Theriogenology",
+    "VCM 515": [
+      "The Dynamics of the Immune System in the Maintenance and Defense of Health",
       {
         "A": [
-          "37718",
+          "77223",
           [
             [
-              73,
-              "R",
-              "217 Veterinary Teaching Hospital",
-              54,
+              62,
+              "M",
+              "ONLINE",
+              0,
               [
-                "Frederico Canisso, I",
-                "Garrett, E",
-                "Podico, G"
+                "Chase, C"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          1,
-          2,
+          3,
+          9,
           0,
           [],
           -1
         ]
       },
       [],
-      "Advanced study on the principles and practice of theriogenology in domestic and non-domestic animals.",
+      "Introducing the immune system functions in health maintenance. The content will train students to consider the role of the immune system in animal responses to various health challenges and prompt them to develop an integrated, science-based approach in solving health problems by applying their knowledge of immune system structure and function in comprehending how the body detects, communicates, regulates, and corrects pathophysiologic perturbations.",
       []
     ],
     "VCM 517": [
@@ -308782,6 +308750,38 @@
       "Guiding students through clinically relevant anatomy using diagnostic imaging. All body systems are covered in this comprehensive course. The basic principles behind imaging modalities, image acquisition, and radiation safety are covered to encourage learners to consider how tissue structure and function apply to anatomy and the interpretation of diagnostic images.",
       []
     ],
+    "VCM 522": [
+      "Adv Comp Theriogenology",
+      {
+        "A": [
+          "37718",
+          [
+            [
+              73,
+              "R",
+              "217 Veterinary Teaching Hospital",
+              54,
+              [
+                "Frederico Canisso, I",
+                "Garrett, E",
+                "Podico, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced study on the principles and practice of theriogenology in domestic and non-domestic animals.",
+      []
+    ],
     "VCM 524": [
       "Effective Biomedical Teacher",
       {
@@ -308811,6 +308811,39 @@
       },
       [],
       "Provides current or future university-level biomedical educators with the knowledge, motivation and proficiencies needed to apply the most recent developments in higher education to their teaching. The overall aim of the course is to cultivate an informed, passionate and adventurous approach to teaching and learning in participants. This will be achieved by fostering new thinking about teaching and learning, and by encouraging collaborative and cooperative learning between the class members.",
+      []
+    ],
+    "VCM 535": [
+      "Small Animal Internal Medicine Board Preparation",
+      {
+        "A": [
+          "69660",
+          [
+            [
+              32,
+              "W",
+              "250 Veterinary Teaching Hospital",
+              54,
+              [
+                "Barko, P",
+                "Bruner, J",
+                "Gal, A",
+                "Reinhart Dungar, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Review pertinent primary and secondary literature on select topics relevant to the Small Animal Internal Medicine General and Specialty Board Exams. Topics will be presented by students, with discussion to follow.",
       []
     ],
     "VCM 536": [
@@ -308846,39 +308879,6 @@
       },
       [],
       "Review and discuss current veterinary literature pertaining to small animal emergency and critical care medicine.",
-      []
-    ],
-    "VCM 535": [
-      "Small Animal Internal Medicine Board Preparation",
-      {
-        "A": [
-          "69660",
-          [
-            [
-              32,
-              "W",
-              "250 Veterinary Teaching Hospital",
-              54,
-              [
-                "Barko, P",
-                "Bruner, J",
-                "Gal, A",
-                "Reinhart Dungar, J"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Review pertinent primary and secondary literature on select topics relevant to the Small Animal Internal Medicine General and Specialty Board Exams. Topics will be presented by students, with discussion to follow.",
       []
     ],
     "VCM 540": [
@@ -308935,56 +308935,34 @@
       "Provides professional students and graduate students with an introduction to the use of medical reasoning and technology in the investigation of problems related to conservation biology and ecosystem health. Students will have a variety of lecturers from across the university and some outside speakers in a seminar format use case examples and discussions of current problems. The survey of topics will provide a better understanding of the challenges in ecosystem health and a basis for further in-depth study for their careers.",
       []
     ],
-    "VCM 547": [
-      "Global One Health",
+    "VCM 542": [
+      "Ocular Pathology",
       {
         "A": [
-          "75779",
+          "63538",
           [
             [
-              107,
-              "R",
-              "ONLINE",
+              32,
+              "W",
+              "TBA",
               0,
               [
-                "Sander, W"
+                "Samuelson, J"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          3,
-          9,
+          1,
           0,
-          [],
-          -1
-        ],
-        "B": [
-          "75781",
-          [
-            [
-              107,
-              "R",
-              "ONLINE",
-              0,
-              [
-                "Sander, W"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          9,
           0,
           [],
           -1
         ]
       },
       [],
-      "Students will be exposed through lectures from visiting and invited guests, small group discussions, readings, and projects to various facets and health problems in both public and veterinary health globally with emphasis on low-income countries. Emphasis will be on how to understand and work within the frameworks at the national and international level to address the biggest challenges and coming threats of the health of people and animals. The survey of topics will provide a foundational understanding for further in-depth study and work in international health.",
+      "Same as PATH 542. See PATH 542.",
       []
     ],
     "VCM 568": [
@@ -309039,67 +309017,56 @@
       "Students will explore how structured, systems-based thinking – Thinking Process techniques - can be applied to the operations of livestock production systems. Eli Goldratt's approach to problem solving through his \"Theory of Constraints\" has been applied in businesses in many industries around the world. In this class you will explore both the theories that Goldratt has developed and how they might be applied to livestock production systems. You will, by the end of the course, be able to apply the TOC to livestock systems to improve both biological and economic performance.",
       []
     ],
-    "VCM 542": [
-      "Ocular Pathology",
+    "VCM 547": [
+      "Global One Health",
       {
         "A": [
-          "63538",
+          "75779",
           [
             [
-              32,
-              "W",
-              "TBA",
-              0,
-              [
-                "Samuelson, J"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Same as PATH 542. See PATH 542.",
-      []
-    ],
-    "VCM 585": [
-      "Current Lit Sm Anim Medicine",
-      {
-        "A": [
-          "37722",
-          [
-            [
-              32,
+              107,
               "R",
-              "TBA",
+              "ONLINE",
               0,
               [
-                "Barko, P",
-                "Bruner, J",
-                "Gal, A",
-                "Reinhart Dungar, J"
+                "Sander, W"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          1,
-          1,
+          3,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "75781",
+          [
+            [
+              107,
+              "R",
+              "ONLINE",
+              0,
+              [
+                "Sander, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          9,
           0,
           [],
           -1
         ]
       },
       [],
-      "Participants will discuss and analyze current veterinary journal articles which pertain to small animal internal medicine.",
+      "Students will be exposed through lectures from visiting and invited guests, small group discussions, readings, and projects to various facets and health problems in both public and veterinary health globally with emphasis on low-income countries. Emphasis will be on how to understand and work within the frameworks at the national and international level to address the biggest challenges and coming threats of the health of people and animals. The survey of topics will provide a foundational understanding for further in-depth study and work in international health.",
       []
     ],
     "VCM 577": [
@@ -309184,6 +309151,39 @@
       },
       [],
       "Advanced study of topics concerning the pathophysiology, diagnosis, and current therapy of diseases which are treated with surgical procedures.",
+      []
+    ],
+    "VCM 585": [
+      "Current Lit Sm Anim Medicine",
+      {
+        "A": [
+          "37722",
+          [
+            [
+              32,
+              "R",
+              "TBA",
+              0,
+              [
+                "Barko, P",
+                "Bruner, J",
+                "Gal, A",
+                "Reinhart Dungar, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Participants will discuss and analyze current veterinary journal articles which pertain to small animal internal medicine.",
       []
     ],
     "VCM 592": [
@@ -309394,6 +309394,36 @@
       "The Master of Veterinary Science (MVS) Integrative Learning Experience provides students with an opportunity to synthesize, integrate, and apply knowledge and skills acquired in MVS approved coursework. Students will work on a comprehensive project simulating an experience in a professional setting. The capstone project must integrate theory and practical experience, draw upon students’ originality and creativity within appropriate scope, and stretch their research, analytical, writing, critical thinking, and other intellectual abilities. Course registration is restricted to MVS degree seeking students and requires approval from the instructor. The comprehensive capstone project will take a year to complete requiring students to register for this course the last two semesters of the degree program.",
       []
     ],
+    "VCM 598": [
+      "Manuscript Research",
+      {
+        "51913": [
+          "51913",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          12,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent research to fulfill requirement for non-thesis alternative in Master of Science Program.",
+      []
+    ],
     "VCM 608": [
       "Equine Veterinary Husbandry",
       {
@@ -309424,34 +309454,38 @@
       "Designed to familiarize veterinary students with the basic principles of equine husbandry, including biosecurity, infectious disease prevention, anti-parasite programs, dental care, transport, and nutrition.",
       []
     ],
-    "VCM 598": [
-      "Manuscript Research",
+    "VCM 625": [
+      "Zoological Companion Mammal Medicine",
       {
-        "51913": [
-          "51913",
+        "A": [
+          "45068",
           [
             [
-              9,
-              "",
-              "TBA",
-              0,
+              66,
+              "W",
+              "E-080 Veterinary Teaching Hospital",
+              54,
               [
-                "Unassigned Instructor"
+                "Borsdorf, M",
+                "Lewis, S",
+                "Marrow, J",
+                "Sander, W",
+                "Sosa Higareda, M"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          12,
-          3,
+          1,
+          2,
           0,
           [],
           -1
         ]
       },
       [],
-      "Independent research to fulfill requirement for non-thesis alternative in Master of Science Program.",
+      "Zoological Companion Mammal Medicine is an elective course for veterinary students in their third year of the veterinary curriculum or graduate students. Students will learn clinical aspects of comparative anatomy, physiology, husbandry and handling of zoological companion mammal species encountered in companion zoological practice including rodents (Guinea Pigs, rats, hamsters, chinchillas), lagomorph (domestic rabbit), marsupials (sugar glider), carnivores (ferret), and more (African pygmy hedgehogs). The most commonly encountered diseases of these species will also be discussed.",
       []
     ],
     "VCM 614": [
@@ -309515,40 +309549,6 @@
       "Provides an in-depth review of common equine infectious diseases (viral, bacterial, parasitic) according to body systems. Primarily uses a lecture-based format to review the key aspects of disease pathogenesis, common clinical signs and most appropriate diagnostic test(s) for pathogen identification. Lectures are followed by several (3-4) cases that the lecturer will review in class with the students. These cases will be designed to emphasize the essential aspects of the different infectious diseases and generate critical thinking by the students with regards to developing an appropriate diagnostic plan.",
       []
     ],
-    "VCM 625": [
-      "Zoological Companion Mammal Medicine",
-      {
-        "A": [
-          "45068",
-          [
-            [
-              66,
-              "W",
-              "E-080 Veterinary Teaching Hospital",
-              54,
-              [
-                "Borsdorf, M",
-                "Lewis, S",
-                "Marrow, J",
-                "Sander, W",
-                "Sosa Higareda, M"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Zoological Companion Mammal Medicine is an elective course for veterinary students in their third year of the veterinary curriculum or graduate students. Students will learn clinical aspects of comparative anatomy, physiology, husbandry and handling of zoological companion mammal species encountered in companion zoological practice including rodents (Guinea Pigs, rats, hamsters, chinchillas), lagomorph (domestic rabbit), marsupials (sugar glider), carnivores (ferret), and more (African pygmy hedgehogs). The most commonly encountered diseases of these species will also be discussed.",
-      []
-    ],
     "VCM 628": [
       "The Healer's Art",
       {
@@ -309579,38 +309579,6 @@
       },
       [],
       "Creates time and space for veterinary medicine professional students to reflect and remember what it was that brought them to this field and why they want to do this work. The course provides a safe place for students to explore their feelings, passions, struggles, and aspirations with other classmates and faculty members. This is a class focused on giving students tools to build resiliency and foster self-awareness and growth. By addressing topics such as self-confidence and interpersonal relationships during veterinary school, this course gives students the opportunity to learn how to cope with some of the challenges as they occur to combat compassion fatigue, burnout, and overall job dissatisfaction.",
-      []
-    ],
-    "VCM 645": [
-      "Equine Surgery Laboratory",
-      {
-        "B": [
-          "58170",
-          [
-            [
-              44,
-              "R",
-              "TBA",
-              0,
-              [
-                "Gray, S",
-                "Gutierrez Nibeyro, S",
-                "McCoy, A"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Provides introductory laboratory experiences in common and basic equine surgical techniques. Topics include normal and cryptorchid equine castration, distal limb surgeries, casting techniques, and joint injections.",
       []
     ],
     "VCM 641": [
@@ -309667,36 +309635,36 @@
       "Designed to familiarize the veterinary student with the basic and advanced principles of equine neonatology. Topics include normal and abnormal physiology, problems of the mare that impact the foal, prematurity, sepsis, uremia, musculoskeletal problems, and therapy.",
       []
     ],
-    "VCM 661": [
-      "Advanced Equine Lameness",
+    "VCM 645": [
+      "Equine Surgery Laboratory",
       {
-        "E": [
-          "47421",
+        "B": [
+          "58170",
           [
             [
-              66,
-              "MW",
-              "100 Veterinary Teaching Hospital",
-              54,
+              44,
+              "R",
+              "TBA",
+              0,
               [
                 "Gray, S",
                 "Gutierrez Nibeyro, S",
-                "Madsen, L"
+                "McCoy, A"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          2,
-          0,
+          1,
+          10,
           0,
           [],
           -1
         ]
       },
       [],
-      "Covers equine lameness from a clinician's perspective. Offers an in-depth integrative approach to the diagnosis of equine lameness using the presenting complaint as a starting point. Rather than approaching equine musculoskeletal disease from the perspective of specific injuries, students will be guided through the lameness examination process. Active student participation in class discussion is expected.",
+      "Provides introductory laboratory experiences in common and basic equine surgical techniques. Topics include normal and cryptorchid equine castration, distal limb surgeries, casting techniques, and joint injections.",
       []
     ],
     "VCM 663": [
@@ -309730,6 +309698,38 @@
       "First half of the course presents a systematic approach to small animal dermatologic diagnoses and therapeutics; the second half deals with immunological disorders, seborrheic syndromes, hereditary disorders, cutaneous neoplasms, and feline dermatology.",
       []
     ],
+    "VCM 661": [
+      "Advanced Equine Lameness",
+      {
+        "E": [
+          "47421",
+          [
+            [
+              66,
+              "MW",
+              "100 Veterinary Teaching Hospital",
+              54,
+              [
+                "Gray, S",
+                "Gutierrez Nibeyro, S",
+                "Madsen, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Covers equine lameness from a clinician's perspective. Offers an in-depth integrative approach to the diagnosis of equine lameness using the presenting complaint as a starting point. Rather than approaching equine musculoskeletal disease from the perspective of specific injuries, students will be guided through the lameness examination process. Active student participation in class discussion is expected.",
+      []
+    ],
     "VCM 673": [
       "Companion Animal Rehab",
       {
@@ -309758,6 +309758,39 @@
       },
       [],
       "Series of lectures/discussions focusing on the proper application of companion animal rehabilitation modalities. Designed to give an understanding of the basics of rehabilitation and begin the thought process of implementing rehabilitation in to veterinary medicine.",
+      []
+    ],
+    "VCM 682": [
+      "Wildlife Medicine",
+      {
+        "E1": [
+          "49141",
+          [
+            [
+              3,
+              "R",
+              "ONLINE",
+              0,
+              [
+                "Adamovicz, L",
+                "Lewis, S",
+                "Marrow, J",
+                "Sosa Higareda, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "An 8-week elective course for veterinary students offered in their second or third year of the veterinary curriculum. Participation in weekly rounds and team meetings, for the purpose of independent study and training, is required. Students will be required to create a blog style report of an interesting case managed by the student's WMC team or a topic that relates to wildlife medicine, rehabilitation, or conservation. Available to VM2 students during the first 8-week terms of the fall term. Available to VM3 students during the first 8-week terms of the spring term.",
       []
     ],
     "VCM 674": [
@@ -309812,39 +309845,6 @@
       "Designed to familiarize veterinary students with the basic principles of equine exercise, physiology and sports medicine. Topics include physiology, energetics, thermoregulation, fatigue, conventional and alternate training techniques, and drugs and medications used in equine athletes.",
       []
     ],
-    "VCM 682": [
-      "Wildlife Medicine",
-      {
-        "E1": [
-          "49141",
-          [
-            [
-              3,
-              "R",
-              "ONLINE",
-              0,
-              [
-                "Adamovicz, L",
-                "Lewis, S",
-                "Marrow, J",
-                "Sosa Higareda, M"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          9,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "An 8-week elective course for veterinary students offered in their second or third year of the veterinary curriculum. Participation in weekly rounds and team meetings, for the purpose of independent study and training, is required. Students will be required to create a blog style report of an interesting case managed by the student's WMC team or a topic that relates to wildlife medicine, rehabilitation, or conservation. Available to VM2 students during the first 8-week terms of the fall term. Available to VM3 students during the first 8-week terms of the spring term.",
-      []
-    ],
     "VCM 688": [
       "Food Supply Disease Management",
       {
@@ -309875,36 +309875,6 @@
       "This course is designed to familiarize the veterinary student with the principles of disease management of the major body systems in herd situations. The student will be given case examples and opportunities to evaluate and treat diseases of the respiratory and enteric systems as well as multiple periparturient diseases.",
       []
     ],
-    "VCM 692": [
-      "Special Problems",
-      {
-        "10315": [
-          "10315",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          3,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Individual research on a special problem chosen in consultation with the instructor and department head.",
-      []
-    ],
     "VCM 690": [
       "Intro to Food Supply Medicine",
       {
@@ -309933,6 +309903,36 @@
       },
       [],
       "This course is designed to familiarize the student with the basic principles of food supply veterinary medicine. Topics include epidemiologic investigation, veterinary inputs into food supply systems, reproductive aspects associated with production systems and therapeutic standards in food production.",
+      []
+    ],
+    "VCM 692": [
+      "Special Problems",
+      {
+        "10315": [
+          "10315",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual research on a special problem chosen in consultation with the instructor and department head.",
       []
     ],
     "VCM 694": [
@@ -310053,1039 +310053,6 @@
       },
       [],
       "Introduces veterinary residents to the principles of biostatistics and clinical study design used in veterinary clinical research. Emphasis is placed on understanding study design, selecting appropriate statistical analyses, interpreting statistical results, and applying these tools to veterinary clinical datasets. Combines didactic lectures with hands-on laboratory sessions. Emphasizes interpretation, critical appraisal of literature, and reproducible research practices.",
-      []
-    ],
-    "VM 603": [
-      "Structure and Function II",
-      {
-        "AL1": [
-          "53066",
-          [
-            [
-              56,
-              "TR",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              29,
-              "MWF",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              73,
-              "TR",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              143,
-              "MF",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              18,
-              "W",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              4,
-              "MWF",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              51,
-              "T",
-              "TBA",
-              0,
-              [
-                "Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Aktuna, S",
-                "Armstrong, M",
-                "Bunnell, M",
-                "Capistrano Da Silva, E",
-                "Colburn, M",
-                "Davila, J",
-                "Fagan, C",
-                "Ko, C",
-                "Lynch, A",
-                "Osei-Bonsu, J",
-                "Reddi, P",
-                "Shukla, R",
-                "Sprandel, I",
-                "Wang, B",
-                "Zhou, J Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A Adarsh Ram, A",
-                "Aldridge, B",
-                "Barko, P",
-                "Billhymer, A",
-                "Constable, P",
-                "Davila, J",
-                "Epperly, E",
-                "Foreman, J",
-                "Fries, R",
-                "Inoue, M",
-                "Kadotani, S",
-                "Ko, C",
-                "Madsen, L",
-                "Mei, W",
-                "Morris, M",
-                "Pavlovsky, G",
-                "Reddi, P",
-                "Rudolph, U",
-                "Sprandel, I",
-                "Wang, B",
-                "Wilkins, P",
-                "Ziv-Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          9,
-          6,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Teaches gross anatomy of the thoracic and abdominal cavity of the dog, cat, horse, ox, sheep, goat and pig; histology and physiology of the cardiovascular, respiratory and gastrointestinal systems; neurobiology of the autonomic system and pain; and clinical correlations between these subjects and the clinical experiences of VM 601.",
       []
     ],
     "VM 604": [
@@ -312731,6 +311698,1101 @@
       "Teaches in greater depth the clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on exposure to the methodologies used to diagnose, treat, and prevent disease in animals.",
       []
     ],
+    "VM 603": [
+      "Structure and Function II",
+      {
+        "AL1": [
+          "53066",
+          [
+            [
+              56,
+              "TR",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              29,
+              "MWF",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              73,
+              "TR",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              143,
+              "MF",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              18,
+              "W",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              4,
+              "MWF",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              51,
+              "T",
+              "TBA",
+              0,
+              [
+                "Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Aktuna, S",
+                "Armstrong, M",
+                "Bunnell, M",
+                "Capistrano Da Silva, E",
+                "Colburn, M",
+                "Davila, J",
+                "Fagan, C",
+                "Ko, C",
+                "Lynch, A",
+                "Osei-Bonsu, J",
+                "Reddi, P",
+                "Shukla, R",
+                "Sprandel, I",
+                "Wang, B",
+                "Zhou, J Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A Adarsh Ram, A",
+                "Aldridge, B",
+                "Barko, P",
+                "Billhymer, A",
+                "Constable, P",
+                "Davila, J",
+                "Epperly, E",
+                "Foreman, J",
+                "Fries, R",
+                "Inoue, M",
+                "Kadotani, S",
+                "Ko, C",
+                "Madsen, L",
+                "Mei, W",
+                "Morris, M",
+                "Pavlovsky, G",
+                "Reddi, P",
+                "Rudolph, U",
+                "Sprandel, I",
+                "Wang, B",
+                "Wilkins, P",
+                "Ziv-Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          9,
+          6,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Teaches gross anatomy of the thoracic and abdominal cavity of the dog, cat, horse, ox, sheep, goat and pig; histology and physiology of the cardiovascular, respiratory and gastrointestinal systems; neurobiology of the autonomic system and pain; and clinical correlations between these subjects and the clinical experiences of VM 601.",
+      []
+    ],
+    "VM 612": [
+      "Clinical Practice III",
+      {
+        "A": [
+          "57992",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Aldridge, B",
+                "Allison, S",
+                "Austin, S",
+                "Barger, A",
+                "Belding, S",
+                "Connolly, S",
+                "Criley, J",
+                "Fan, T",
+                "Firkins, L",
+                "Fleming, K",
+                "Foreman, J",
+                "Frederico Canisso, I",
+                "Fredrickson, R",
+                "French, D",
+                "Garrett, E",
+                "Garrett, L",
+                "Gutierrez Nibeyro, S",
+                "Harper, T",
+                "Hsiao, S",
+                "Johnson-Walker, Y",
+                "Kling, K",
+                "Lowe, J",
+                "Maddox, C",
+                "McCoy, A",
+                "Phillips, H",
+                "Ridgway, M",
+                "Roady, P",
+                "Sharping, S",
+                "Somrak, A",
+                "Sullivan, D",
+                "Welle, K",
+                "Whittington, J",
+                "Wilkins, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Teaches clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on experience in the methodologies used to diagnose, treat, and prevent disease in animals.",
+      []
+    ],
     "VM 608": [
       "Pathobiology III",
       {
@@ -313757,68 +313819,6 @@
       "Pathology, clinical pathology, and imaging of organ systems; epidemiology and food safety; and includes an integrative laboratory covering commonly encountered problems in infectious diseases.",
       []
     ],
-    "VM 612": [
-      "Clinical Practice III",
-      {
-        "A": [
-          "57992",
-          [
-            [
-              9,
-              "",
-              "TBA",
-              0,
-              [
-                "Aldridge, B",
-                "Allison, S",
-                "Austin, S",
-                "Barger, A",
-                "Belding, S",
-                "Connolly, S",
-                "Criley, J",
-                "Fan, T",
-                "Firkins, L",
-                "Fleming, K",
-                "Foreman, J",
-                "Frederico Canisso, I",
-                "Fredrickson, R",
-                "French, D",
-                "Garrett, E",
-                "Garrett, L",
-                "Gutierrez Nibeyro, S",
-                "Harper, T",
-                "Hsiao, S",
-                "Johnson-Walker, Y",
-                "Kling, K",
-                "Lowe, J",
-                "Maddox, C",
-                "McCoy, A",
-                "Phillips, H",
-                "Ridgway, M",
-                "Roady, P",
-                "Sharping, S",
-                "Somrak, A",
-                "Sullivan, D",
-                "Welle, K",
-                "Whittington, J",
-                "Wilkins, P"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          8,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Teaches clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on experience in the methodologies used to diagnose, treat, and prevent disease in animals.",
-      []
-    ],
     "VM 616": [
       "Clinical Practice VII",
       {
@@ -313879,6 +313879,53 @@
       "Teaches clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on experience in the methodologies used to diagnose, treat, and prevent disease in animals.",
       []
     ],
+    "VM 617": [
+      "Professional Development",
+      {
+        "A": [
+          "59215",
+          [
+            [
+              290,
+              "MTWRF",
+              "TBA",
+              0,
+              [
+                "Allender, M",
+                "Austin, S",
+                "Barger, A",
+                "Connolly, S",
+                "Firkins, L",
+                "Foreman, J",
+                "Frederico Canisso, I",
+                "French, D",
+                "Hague, D",
+                "Harper, T",
+                "Lowe, J",
+                "McCoy, A",
+                "Phillips, H",
+                "Ridgway, M",
+                "Stewart, M",
+                "Welle, K",
+                "Whittington, J",
+                "Wilkins, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides students with a capstone experience near graduation to enhance their educations with advanced professional experiences tailored to their career needs and/or to strengthen perceived areas of weakness in their professional education and development.",
+      []
+    ],
     "VM 642": [
       "Contemporary Issues in Vet Med",
       {
@@ -313937,53 +313984,6 @@
       },
       [],
       "An introductory course for third year veterinary students that will explore the service and communication side of veterinary medicine as well as facilitate in educating students on personal finance, resume development, interviewing contracts and negotiation, and intra and interpersonal communication.",
-      []
-    ],
-    "VM 617": [
-      "Professional Development",
-      {
-        "A": [
-          "59215",
-          [
-            [
-              290,
-              "MTWRF",
-              "TBA",
-              0,
-              [
-                "Allender, M",
-                "Austin, S",
-                "Barger, A",
-                "Connolly, S",
-                "Firkins, L",
-                "Foreman, J",
-                "Frederico Canisso, I",
-                "French, D",
-                "Hague, D",
-                "Harper, T",
-                "Lowe, J",
-                "McCoy, A",
-                "Phillips, H",
-                "Ridgway, M",
-                "Stewart, M",
-                "Welle, K",
-                "Whittington, J",
-                "Wilkins, P"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          8,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Provides students with a capstone experience near graduation to enhance their educations with advanced professional experiences tailored to their career needs and/or to strengthen perceived areas of weakness in their professional education and development.",
       []
     ],
     "VM 655": [
@@ -314378,58 +314378,6 @@
       "Teaches the practice of Large Animal Medicine and Surgery in neurology, clinical toxicology, imaging, musculoskeletal disease, oncology, hematology, immune-related diseases, ophthalmology, and animal behavior. Surgery laboratories occur throughout this course and the companion course VM 655.",
       []
     ],
-    "WLOF 201": [
-      "Elementary Wolof I",
-      {
-        "A": [
-          "55657",
-          [
-            [
-              3,
-              "MTWRF",
-              "1140 Literatures, Cultures, & Ling",
-              3,
-              [
-                "Toure, V"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          0,
-          0,
-          [],
-          -1
-        ],
-        "BTH": [
-          "78344",
-          [
-            [
-              3,
-              "MTWRF",
-              "ONLINE",
-              0,
-              [
-                "Toure, V"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          9,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introduction to Wolof; emphasizes grammar, pronunciation, reading, and conversation in standard Wolof.",
-      []
-    ],
     "WLOF 404": [
       "Intermediate Wolof II",
       {
@@ -314513,6 +314461,58 @@
       },
       [],
       "Continuation of elementary Wolof, with introduction of more advanced grammar; emphasizes more fluency in speaking, reading, and writing simple sentences in standard Wolof.",
+      []
+    ],
+    "WLOF 201": [
+      "Elementary Wolof I",
+      {
+        "A": [
+          "55657",
+          [
+            [
+              3,
+              "MTWRF",
+              "1140 Literatures, Cultures, & Ling",
+              3,
+              [
+                "Toure, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BTH": [
+          "78344",
+          [
+            [
+              3,
+              "MTWRF",
+              "ONLINE",
+              0,
+              [
+                "Toure, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to Wolof; emphasizes grammar, pronunciation, reading, and conversation in standard Wolof.",
       []
     ],
     "WLTE 471": [
@@ -315396,6 +315396,6 @@
     "finalDates": [],
     "finalTimes": []
   },
-  "updatedAt": "2026-12-21T05:07:26.056Z",
+  "updatedAt": "2026-12-21T05:09:08.322Z",
   "version": 3
 }
