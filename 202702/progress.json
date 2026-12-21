@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1797827772962,
-  "lastUpdated": 1797828983428,
+  "lastUpdated": 1797829048732,
   "totalSubjects": 187,
   "totalCourses": 4532,
   "subjects": [
@@ -18825,19 +18825,29 @@
     "LING",
     "SLCL",
     "MSE",
-    "MATH"
+    "MATH",
+    "ME",
+    "MDIA",
+    "MACS",
+    "MDVL",
+    "MICR",
+    "MILS",
+    "GRKM",
+    "MCB",
+    "MIP",
+    "MUSE"
   ],
   "partialSubjects": {
-    "ME": {
-      "completed": 10,
-      "total": 40,
+    "MUS": {
+      "completed": 25,
+      "total": 101,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3104,
-    "failedCourses": 17,
+    "successfulCourses": 3282,
+    "failedCourses": 18,
     "rateLimitCount": 0
   }
 }

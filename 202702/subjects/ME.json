@@ -1,7 +1,7 @@
 {
   "subject": "ME",
-  "scrapedAt": 1797828983425,
-  "courseCount": 10,
+  "scrapedAt": 1797829019602,
+  "courseCount": 40,
   "courses": {
     "ME 200": [
       "Thermodynamics",
@@ -2678,6 +2678,2506 @@
       [],
       "Basic electromechanical techniques used in modern instrumentation and control systems. Use of transducers and actuators. Signal conditioning, grounding, and shielding. Analog and digital signal processing and feedback control methods with emphasis on frequency domain techniques. Frequency response of continuous and discrete systems.",
       []
+    ],
+    "ME 371": [
+      "Mechanical Design II",
+      {
+        "AL1": [
+          "37390",
+          [
+            [
+              50,
+              "TR",
+              "4100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Correa Panesso, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AL2": [
+          "37392",
+          [
+            [
+              47,
+              "TR",
+              "4100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Wandke, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Design and analysis of machinery for load-bearing and power transmission. Consideration of material failure modes, including yielding, fracture, and fatigue. Design and selection of machine elements: threaded fasteners, springs, rolling-element bearings, fluid film lubrication, gears and friction drives.",
+      []
+    ],
+    "ME 404": [
+      "Intermediate Thermodynamics",
+      {
+        "ONL": [
+          "64150",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Brewster, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "R": [
+          "63283",
+          [
+            [
+              78,
+              "TR",
+              "410C1 Engineering Hall",
+              33,
+              [
+                "Brewster, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Classical thermodynamics, including the TdS equations and the Maxwell relations; development of thermodynamic property relations, behavior of real gases, thermodynamics of mixtures, phase equilibrium and chemical reactions and equilibrium with an emphasis on combustion reactions; statistical thermodynamics including the effect of molecular and atomic structure, statistical concepts and distributions, calculation of thermodynamic properties of gas-phase atoms and molecules, kinetic theory of gases, and vibrations in crystals and the electron gas in metals; selected applications.",
+      []
+    ],
+    "ME 370": [
+      "Mechanical Design I",
+      {
+        "AB1": [
+          "65825",
+          [
+            [
+              0,
+              "R",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "65826",
+          [
+            [
+              27,
+              "R",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "67945",
+          [
+            [
+              7,
+              "F",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB4": [
+          "67946",
+          [
+            [
+              23,
+              "F",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AL1": [
+          "37388",
+          [
+            [
+              20,
+              "MW",
+              "4100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Tawfick, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "BB1": [
+          "65827",
+          [
+            [
+              53,
+              "F",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "BB2": [
+          "65828",
+          [
+            [
+              8,
+              "F",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "BB3": [
+          "65829",
+          [
+            [
+              23,
+              "R",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "BB4": [
+          "65830",
+          [
+            [
+              45,
+              "R",
+              "0100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "BL1": [
+          "60994",
+          [
+            [
+              1,
+              "MW",
+              "4100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Correa Panesso, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Kinematics and dynamics of machinery, including introduction to user-centered design and design thinking, analytical and computer-aided design of kinematics, dynamic force analysis, principle of virtual work, cam and gear design, and balancing. Project-based learning of multi-mechanism system design, analysis, fabrication, and evaluation.",
+      []
+    ],
+    "ME 410": [
+      "Intermediate Gas Dynamics",
+      {
+        "GR": [
+          "68598",
+          [
+            [
+              4,
+              "MWF",
+              "0035 Campus Instructional Facility",
+              26,
+              [
+                "Goza, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "UG": [
+          "37438",
+          [
+            [
+              4,
+              "MWF",
+              "0035 Campus Instructional Facility",
+              26,
+              [
+                "Goza, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Solution of internal compressible-flow problems by one-dimensional techniques, both steady and unsteady; flows with smooth and abrupt area change, with friction, with heat addition, and with mass addition; flows with weak and strong waves, multiple confined streams, and shock waves.",
+      []
+    ],
+    "ME 445": [
+      "Introduction to Robotics",
+      {
+        "AB1": [
+          "65301",
+          [
+            [
+              46,
+              "T",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "65302",
+          [
+            [
+              46,
+              "R",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "65303",
+          [
+            [
+              29,
+              "T",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB4": [
+          "65304",
+          [
+            [
+              29,
+              "R",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB5": [
+          "65305",
+          [
+            [
+              46,
+              "M",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB6": [
+          "68177",
+          [
+            [
+              39,
+              "T",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB7": [
+          "68180",
+          [
+            [
+              39,
+              "R",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AL": [
+          "65300",
+          [
+            [
+              23,
+              "TR",
+              "1013 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "59766",
+          [
+            [
+              23,
+              "TR",
+              "TBA",
+              0,
+              [
+                "Belabbas, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as AE 482 and ECE 470. See ECE 470.",
+      []
+    ],
+    "ME 446": [
+      "Robot Dynamics and Control",
+      {
+        "AB1": [
+          "64909",
+          [
+            [
+              42,
+              "F",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Na, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "65771",
+          [
+            [
+              66,
+              "W",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Na, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "65772",
+          [
+            [
+              18,
+              "F",
+              "3071 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Na, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AL": [
+          "64908",
+          [
+            [
+              8,
+              "TR",
+              "144 Loomis Laboratory",
+              20,
+              [
+                "Yim, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as ECE 489 and SE 422. See SE 422.",
+      []
+    ],
+    "ME 412": [
+      "Numerical Thermo-Fluid Mechs",
+      {
+        "F2": [
+          "61260",
+          [
+            [
+              31,
+              "MWF",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "F3": [
+          "37444",
+          [
+            [
+              31,
+              "MWF",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Raj, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "F4": [
+          "37447",
+          [
+            [
+              31,
+              "MWF",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Raj, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "57836",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Raj, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Numerical techniques for solving the equations governing conduction and convective heat transfer in steady and unsteady fluid flows: finite-difference and finite-volume techniques, basic algorithms, and applications to real-world fluid-flow and heat-transfer problems.",
+      []
+    ],
+    "ME 452": [
+      "Num Control of Mfg Processes",
+      {
+        "AB1": [
+          "52277",
+          [
+            [
+              34,
+              "F",
+              "0023A Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "52278",
+          [
+            [
+              29,
+              "F",
+              "0023A Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AL3": [
+          "52259",
+          [
+            [
+              31,
+              "MW",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Toro Santamaria, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "AL4": [
+          "52276",
+          [
+            [
+              31,
+              "MW",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Toro Santamaria, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Numerical control systems, manufacturing processes, principles and practices basic to numerical control, and programming methodology for numerical control.",
+      []
+    ],
+    "ME 455": [
+      "Micromanufacturing Process & Automation",
+      {
+        "G4": [
+          "64003",
+          [
+            [
+              32,
+              "TR",
+              "4101 Materials Science & Eng Bld",
+              35,
+              [
+                "Correa Panesso, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "UG3": [
+          "64002",
+          [
+            [
+              32,
+              "TR",
+              "4101 Materials Science & Eng Bld",
+              35,
+              [
+                "Correa Panesso, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Scaling laws in miniaturization, Micro-machine tools design and characterization, Micromanufacturing process modeling, simulation and automation, Micro-metrology and Micro-assembly systems.",
+      []
+    ],
+    "ME 460": [
+      "Industrial Control Systems",
+      {
+        "AB1": [
+          "63288",
+          [
+            [
+              50,
+              "T",
+              "0036 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "63289",
+          [
+            [
+              47,
+              "T",
+              "0036 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB3": [
+          "63290",
+          [
+            [
+              50,
+              "F",
+              "0036 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB4": [
+          "63291",
+          [
+            [
+              78,
+              "F",
+              "0036 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "GR4": [
+          "76111",
+          [
+            [
+              7,
+              "MW",
+              "2045 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Hovakimyan, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "UG4": [
+          "63287",
+          [
+            [
+              7,
+              "MW",
+              "2045 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Hovakimyan, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Industrial control techniques; case studies of industrial systems; design, selection, and maintenance of industrial control systems, including electromechanical, pneumatic, thermal, and hydraulic systems.",
+      []
+    ],
+    "ME 470": [
+      "Senior Design Project",
+      {
+        "AL1": [
+          "37401",
+          [
+            [
+              76,
+              "T",
+              "2035 Campus Instructional Facility",
+              26,
+              [
+                "Johnson, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "AY1": [
+          "37393",
+          [
+            [
+              76,
+              "TR",
+              "1043 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Liu, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          13,
+          0,
+          [],
+          -1
+        ],
+        "AY2": [
+          "37395",
+          [
+            [
+              76,
+              "TR",
+              "3101 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Caraway, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          13,
+          0,
+          [],
+          -1
+        ],
+        "AY3": [
+          "37397",
+          [
+            [
+              76,
+              "TR",
+              "4100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Bastias Diaz, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          13,
+          0,
+          [],
+          -1
+        ],
+        "AY4": [
+          "37398",
+          [
+            [
+              76,
+              "TR",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Quin, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          13,
+          0,
+          [],
+          -1
+        ],
+        "SAE": [
+          "57444",
+          [
+            [
+              39,
+              "MW",
+              "1404 Siebel Center for Comp Sci",
+              40,
+              [
+                "Singh, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Solution of a real-world design problem: development, evaluation, and recommendation of alternative solutions subject to realistic constraints that include most of the following considerations: economics, environment, sustainability, manufacturability, ethics, health and safety, society, and politics.",
+      []
+    ],
+    "ME 471": [
+      "Finite Element Analysis",
+      {
+        "B3": [
+          "37472",
+          [
+            [
+              84,
+              "MW",
+              "114 Transportation Building",
+              24,
+              [
+                "Raj, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B4": [
+          "59654",
+          [
+            [
+              84,
+              "MW",
+              "114 Transportation Building",
+              24,
+              [
+                "Raj, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "59644",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Raj, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The finite element method and its application to engineering problems: truss and frame structures, heat conduction, and linear elasticity; use of application software; overview of advanced topics such as structural dynamics, fluid flow, and nonlinear structural analysis.",
+      []
+    ],
+    "ME 481": [
+      "Whole-Body Musculoskel Biomech",
+      {
+        "WMG": [
+          "66057",
+          [
+            [
+              4,
+              "MWF",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Kersh, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "WMU": [
+          "63298",
+          [
+            [
+              4,
+              "MWF",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Kersh, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Exploration of the human musculoskeletal system with an emphasis on the whole-body or organism level; modeling and analysis techniques for examining human movement, such as rigid-body modeling techniques, forward and inverse dynamics, and Lagrangian mechanics; examination of current topics, such as orthopedic biomechanics, prosthetics and orthotics, postural control, and locomotion; use of computerized motion-capture equipment and software to examine, simulate, and analyze human movement.",
+      []
+    ],
+    "ME 485": [
+      "MEMS Devices & Systems",
+      {
+        "A": [
+          "79205",
+          [
+            [
+              0,
+              "TR",
+              "3015 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Yu, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
+    "ME 487": [
+      "MEMS-NEMS Theory & Fabrication",
+      {
+        "ABA": [
+          "52253",
+          [
+            [
+              116,
+              "F",
+              "2208 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Bahl, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "ABB": [
+          "52254",
+          [
+            [
+              26,
+              "F",
+              "2208 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Bahl, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "ABC": [
+          "52255",
+          [
+            [
+              43,
+              "R",
+              "2208 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Bahl, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "ALG": [
+          "62687",
+          [
+            [
+              8,
+              "TR",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Bahl, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ALU": [
+          "52252",
+          [
+            [
+              8,
+              "TR",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Bahl, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Physical and chemical theory, design, and hands-on fabrication of micro- and nano-electromechanical systems (MEMS and NEMS); cleanroom fabrication theory, including general cleanroom safety, lithography, additive and subtractive processes, bulk and surface micromachining, deep reactive ion etching (DRIE), lithographic Galvanoformung Abformung (LIGA), packaging, scaling, actuators, and micro-nanofluids; fabrication of two take-home devices, such as piezoresistive sensors and microfluidic logic chips, that demonstrate advanced fabrication processing.",
+      []
+    ],
+    "ME 497": [
+      "Independent Study",
+      {
+        "10543": [
+          "10543",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent study of advanced problems related to mechanical engineering.",
+      []
+    ],
+    "ME 501": [
+      "Combustion Fundamentals",
+      {
+        "A": [
+          "30053",
+          [
+            [
+              47,
+              "TR",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Glumac, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "68133",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Glumac, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Fundamentals of kinetic theory, transport phenomena, chemical equilibria, and reaction kinetics; flames, their gross properties, structure, and gas dynamics including oscillatory and turbulent burning; solid and liquid propellant combustion; one-dimensional detonation theory including structure and initiation; three-dimensional and other complex detonation waves; supersonic burning.",
+      []
+    ],
+    "ME 498": [
+      "Special Topics",
+      {
+        "JHU": [
+          "47098",
+          [
+            [
+              1,
+              "MWF",
+              "403A Engineering Hall",
+              33,
+              [
+                "He, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LRU": [
+          "69489",
+          [
+            [
+              25,
+              "MW",
+              "403A Engineering Hall",
+              33,
+              [
+                "Regenwetter, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "NHU": [
+          "43430",
+          [
+            [
+              27,
+              "TR",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Gahlawat, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SXU": [
+          "45066",
+          [
+            [
+              23,
+              "MW",
+              "403A Engineering Hall",
+              33,
+              [
+                "Xu, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in mechanical engineering intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
+    ],
+    "ME 502": [
+      "Thermal Systems",
+      {
+        "C": [
+          "37486",
+          [
+            [
+              78,
+              "TR",
+              "2045 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Jacobi, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "74487",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Jacobi, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Steady-state simulation and optimization of thermal systems, dynamic performance, and probabilities in system design.",
+      []
+    ],
+    "ME 510": [
+      "Advanced Gas Dynamics",
+      {
+        "AGD": [
+          "65265",
+          [
+            [
+              50,
+              "TR",
+              "2200 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Andrienko, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "67990",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Andrienko, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Theoretical gas dynamics; fundamental laws and basic equations for subsonic, transonic, and supersonic steady and unsteady flow processes.",
+      []
+    ],
+    "ME 505": [
+      "Carbon Capture and Storage",
+      {
+        "GR4": [
+          "77378",
+          [
+            [
+              1,
+              "MWF",
+              "403A Engineering Hall",
+              33,
+              [
+                "He, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "GRO": [
+          "77379",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "He, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Carbon capture and storage is an important technology for reducing greenhouse gas emissions and mitigating global warming. This course will cover fundamentals for CO2 separation from syngas and post-combustion flue gas, the most advanced CO2 capture technologies including absorption, adsorption and membranes, CO2 compression and transportation, and CO2 sequestration in deep underground geological formations.",
+      []
+    ],
+    "ME 520": [
+      "Heat Conduction",
+      {
+        "E": [
+          "38952",
+          [
+            [
+              78,
+              "TR",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Smith, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "69422",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Smith, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Fundamentals of heat conduction in isotropic and anisotropic materials; methods of solution to steady and transient heat conduction problems in one, two, and three dimensions; internal heat sources; periodic flow of heat; problems involving phase change; approximate analytical techniques; numerical methods; study of current articles on the subject.",
+      []
+    ],
+    "ME 525": [
+      "Applied Heat Transfer",
+      {
+        "AH4": [
+          "78676",
+          [
+            [
+              47,
+              "MW",
+              "410C1 Engineering Hall",
+              33,
+              [
+                "Zhang, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "AHC": [
+          "78679",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "AHO": [
+          "78677",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Zhang, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Review of fundamentals of convective heat transfer, numerical methods in convective heat transfer, boiling and condensation with industrial applications, heat transfer principles for heat exchanger design and convective heat transfer in porous media with industrial applications.",
+      []
+    ],
+    "ME 540": [
+      "Control System Theory & Design",
+      {
+        "N": [
+          "52780",
+          [
+            [
+              7,
+              "TR",
+              "3015 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Salapaka, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as ECE 515 and SE 522. See ECE 515.",
+      []
+    ],
+    "ME 546": [
+      "Analysis of Nonlinear Systems",
+      {
+        "R": [
+          "33988",
+          [
+            [
+              0,
+              "TR",
+              "4070 Electrical & Computer Eng Bldg",
+              28,
+              [
+                "Liberzon, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Same as ECE 528 and SE 520. See ECE 528.",
+      []
+    ],
+    "ME 547": [
+      "Robust and Adaptive Control with Aerospace Applications",
+      {
+        "KNC": [
+          "75598",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Wise, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "WNL": [
+          "75597",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Wise, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Teaches linear optimal based methods in robust control and observer-based nonlinear model reference adaptive control. Matlab is used in control system design assignments based on aerospace applications using design methods currently used in industry.",
+      []
+    ],
+    "ME 588": [
+      "Nanoscale Fabrication and Characterization",
+      {
+        "AB1": [
+          "78755",
+          [
+            [
+              231,
+              "W",
+              "2208 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AB2": [
+          "78756",
+          [
+            [
+              152,
+              "R",
+              "2208 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "ABE": [
+          "78757",
+          [
+            [
+              232,
+              "F",
+              "2208 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          6,
+          0,
+          [],
+          -1
+        ],
+        "AL3": [
+          "78753",
+          [
+            [
+              7,
+              "MW",
+              "3217 Everitt Laboratory",
+              19,
+              [
+                "van der Zande, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "AL4": [
+          "78754",
+          [
+            [
+              7,
+              "MW",
+              "3217 Everitt Laboratory",
+              19,
+              [
+                "van der Zande, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ONL": [
+          "78758",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "van der Zande, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "This course will provide a practical understanding of state-of-the-art, nanoscale fabrication and characterization approaches, and the fundamental principles behind these advanced techniques. Topics include top-down and bottom-up nanofabrication, characterization of structures smaller than the wavelength of light, quantum properties of nanomaterials that these techniques probe, and applications at the forefront of nano-research. Two-dimensional materials will be the case study of the broader challenges and opportunities of making and using nanoscale systems.",
+      []
+    ],
+    "ME 590": [
+      "Seminar",
+      {
+        "T": [
+          "37499",
+          [
+            [
+              47,
+              "R",
+              "119 Materials Science & Eng Bld",
+              35,
+              [
+                "Calcagno, M",
+                "Ertekin, E Calcagno, M",
+                "Ertekin, E"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              47,
+              "T",
+              "100 Materials Science & Eng Bld",
+              35,
+              [
+                "Calcagno, M",
+                "Ertekin, E Calcagno, M",
+                "Ertekin, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Presentation and discussion of significant developments in mechanical engineering.",
+      []
+    ],
+    "ME 597": [
+      "Independent Study",
+      {
+        "10547": [
+          "10547",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Independent study of advanced problems related to mechanical engineering.",
+      []
+    ],
+    "ME 598": [
+      "Special Topics",
+      {
+        "BSH": [
+          "53466",
+          [
+            [
+              47,
+              "TR",
+              "1043 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Han, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "DM": [
+          "48380",
+          [
+            [
+              7,
+              "TR",
+              "2051 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Stinville, j"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "JWM": [
+          "45548",
+          [
+            [
+              9,
+              "",
+              "TBA",
+              0,
+              [
+                "Maduzia, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LRG": [
+          "40741",
+          [
+            [
+              25,
+              "MW",
+              "403A Engineering Hall",
+              33,
+              [
+                "Regenwetter, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "LRO": [
+          "74794",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Regenwetter, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "NHG": [
+          "55825",
+          [
+            [
+              27,
+              "TR",
+              "3100 Sidney Lu Mech Engr Bldg",
+              22,
+              [
+                "Gahlawat, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "NHO": [
+          "74804",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Gahlawat, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ],
+        "SML": [
+          "68059",
+          [
+            [
+              73,
+              "TR",
+              "1035 Campus Instructional Facility",
+              26,
+              [
+                "Olson, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "SXG": [
+          "69408",
+          [
+            [
+              23,
+              "MW",
+              "403A Engineering Hall",
+              33,
+              [
+                "Xu, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "SXO": [
+          "53474",
+          [
+            [
+              9,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Xu, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          9,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in mechanical engineering intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
     ]
   },
   "caches": {
@@ -2912,7 +5412,9 @@
       "1500 - 1729",
       "1500 - 1745",
       "1745 - 1925",
-      "1030 - 1200"
+      "1030 - 1200",
+      "1430 - 1700",
+      "1100 - 1330"
     ],
     "dateRanges": [],
     "scheduleTypes": [
