@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1798434969007,
-  "lastUpdated": 1798436400309,
+  "lastUpdated": 1798436480571,
   "totalSubjects": 187,
   "totalCourses": 4528,
   "subjects": [
@@ -18831,19 +18831,25 @@
     "LEAD",
     "PATH",
     "PERS",
-    "PHIL"
+    "PHIL",
+    "PHYS",
+    "PLPA",
+    "POL",
+    "PS",
+    "PORT",
+    "PSM"
   ],
   "partialSubjects": {
-    "PHYS": {
-      "completed": 5,
-      "total": 49,
+    "PSYC": {
+      "completed": 67,
+      "total": 80,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 3670,
-    "failedCourses": 20,
+    "successfulCourses": 3855,
+    "failedCourses": 21,
     "rateLimitCount": 0
   }
 }

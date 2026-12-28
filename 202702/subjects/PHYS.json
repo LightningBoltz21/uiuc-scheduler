@@ -1,7 +1,7 @@
 {
   "subject": "PHYS",
-  "scrapedAt": 1798436400305,
-  "courseCount": 5,
+  "scrapedAt": 1798436452176,
+  "courseCount": 49,
   "courses": {
     "PHYS 102": [
       "College Physics: E&M & Modern",
@@ -4881,6 +4881,5558 @@
       },
       [],
       "[IAI Code: P2900L and PHY911] Newton's Laws, work and energy, static properties and fluids, oscillations, transverse waves, systems of particles, and rotations. A calculus-based approach for majors in engineering, mathematics, physics and chemistry.",
+      []
+    ],
+    "PHYS 214": [
+      "Univ Physics: Quantum Physics",
+      {
+        "A1": [
+          "38329",
+          [
+            [
+              4,
+              "MW",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "A2": [
+          "38330",
+          [
+            [
+              8,
+              "MW",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "A3": [
+          "38331",
+          [
+            [
+              9,
+              "MW",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D2A": [
+          "59008",
+          [
+            [
+              62,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2B": [
+          "38332",
+          [
+            [
+              62,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2E": [
+          "38340",
+          [
+            [
+              43,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2F": [
+          "38334",
+          [
+            [
+              43,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2J": [
+          "38333",
+          [
+            [
+              100,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2K": [
+          "53064",
+          [
+            [
+              100,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2M": [
+          "38335",
+          [
+            [
+              37,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2N": [
+          "38336",
+          [
+            [
+              37,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2R": [
+          "59018",
+          [
+            [
+              50,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2S": [
+          "38337",
+          [
+            [
+              50,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3A": [
+          "47382",
+          [
+            [
+              62,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3B": [
+          "51345",
+          [
+            [
+              62,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3E": [
+          "38428",
+          [
+            [
+              43,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3F": [
+          "38383",
+          [
+            [
+              43,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3J": [
+          "38425",
+          [
+            [
+              100,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3K": [
+          "38362",
+          [
+            [
+              100,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3M": [
+          "38345",
+          [
+            [
+              37,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3N": [
+          "38347",
+          [
+            [
+              37,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3R": [
+          "38350",
+          [
+            [
+              50,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3S": [
+          "38354",
+          [
+            [
+              50,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4A": [
+          "59010",
+          [
+            [
+              62,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4B": [
+          "38342",
+          [
+            [
+              62,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4E": [
+          "38343",
+          [
+            [
+              43,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4F": [
+          "51339",
+          [
+            [
+              43,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4J": [
+          "38360",
+          [
+            [
+              100,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4K": [
+          "53065",
+          [
+            [
+              100,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4M": [
+          "38364",
+          [
+            [
+              37,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4N": [
+          "38369",
+          [
+            [
+              37,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4R": [
+          "38372",
+          [
+            [
+              50,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4S": [
+          "38374",
+          [
+            [
+              50,
+              "R",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5A": [
+          "38338",
+          [
+            [
+              62,
+              "F",
+              "106B6 Engineering Hall",
+              27,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5E": [
+          "38339",
+          [
+            [
+              43,
+              "F",
+              "0036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5J": [
+          "59012",
+          [
+            [
+              100,
+              "F",
+              "2025 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5M": [
+          "38357",
+          [
+            [
+              37,
+              "F",
+              "203 Transportation Building",
+              5,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5R": [
+          "51337",
+          [
+            [
+              50,
+              "F",
+              "203 Transportation Building",
+              5,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "L1A": [
+          "38509",
+          [
+            [
+              62,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1E": [
+          "38499",
+          [
+            [
+              43,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1J": [
+          "39192",
+          [
+            [
+              100,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1M": [
+          "51320",
+          [
+            [
+              37,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1R": [
+          "51321",
+          [
+            [
+              50,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2A": [
+          "38431",
+          [
+            [
+              62,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2E": [
+          "58992",
+          [
+            [
+              43,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2J": [
+          "38466",
+          [
+            [
+              100,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2M": [
+          "38474",
+          [
+            [
+              37,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2R": [
+          "38494",
+          [
+            [
+              50,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3A": [
+          "38434",
+          [
+            [
+              62,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3E": [
+          "38471",
+          [
+            [
+              43,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3J": [
+          "38501",
+          [
+            [
+              100,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3M": [
+          "38504",
+          [
+            [
+              37,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3R": [
+          "51324",
+          [
+            [
+              50,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4A": [
+          "38513",
+          [
+            [
+              62,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4E": [
+          "38505",
+          [
+            [
+              43,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4J": [
+          "38511",
+          [
+            [
+              100,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4M": [
+          "38495",
+          [
+            [
+              37,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4R": [
+          "58990",
+          [
+            [
+              50,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5A": [
+          "38497",
+          [
+            [
+              62,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5E": [
+          "51323",
+          [
+            [
+              43,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5J": [
+          "58995",
+          [
+            [
+              100,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5M": [
+          "38496",
+          [
+            [
+              37,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5R": [
+          "58997",
+          [
+            [
+              50,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Interference and diffraction, photons and matter waves, the Bohr atom, uncertainty principle, and wave mechanics. A calculus-based course for majors in engineering, mathematics, physics, and chemistry.",
+      []
+    ],
+    "PHYS 221": [
+      "Enrichment Mechanics",
+      {
+        "M1": [
+          "53717",
+          [
+            [
+              100,
+              "F",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Di Lorenzo, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "M2": [
+          "53718",
+          [
+            [
+              37,
+              "F",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Di Lorenzo, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Supplement to PHYS 211 with a collaborative group learning approach to improving conceptual understanding and problem solving in introductory calculus-based mechanics.",
+      []
+    ],
+    "PHYS 213": [
+      "Univ Physics: Thermal Physics",
+      {
+        "A1": [
+          "38132",
+          [
+            [
+              4,
+              "MW",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "A2": [
+          "38135",
+          [
+            [
+              8,
+              "MW",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "A3": [
+          "38138",
+          [
+            [
+              9,
+              "MW",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D2A": [
+          "59007",
+          [
+            [
+              62,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2B": [
+          "38141",
+          [
+            [
+              62,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2E": [
+          "38205",
+          [
+            [
+              43,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2F": [
+          "38164",
+          [
+            [
+              43,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2J": [
+          "38161",
+          [
+            [
+              100,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2K": [
+          "53082",
+          [
+            [
+              100,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2M": [
+          "38168",
+          [
+            [
+              37,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2N": [
+          "38174",
+          [
+            [
+              37,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2R": [
+          "59011",
+          [
+            [
+              50,
+              "T",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2S": [
+          "38180",
+          [
+            [
+              50,
+              "T",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3A": [
+          "47383",
+          [
+            [
+              62,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3B": [
+          "51351",
+          [
+            [
+              62,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3E": [
+          "38281",
+          [
+            [
+              43,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3F": [
+          "38282",
+          [
+            [
+              43,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3J": [
+          "59015",
+          [
+            [
+              100,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3K": [
+          "38241",
+          [
+            [
+              100,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3M": [
+          "38236",
+          [
+            [
+              37,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3N": [
+          "62324",
+          [
+            [
+              37,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3R": [
+          "38245",
+          [
+            [
+              50,
+              "W",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3S": [
+          "38250",
+          [
+            [
+              50,
+              "W",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4A": [
+          "59009",
+          [
+            [
+              62,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4B": [
+          "38212",
+          [
+            [
+              62,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4E": [
+          "38217",
+          [
+            [
+              43,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4F": [
+          "51348",
+          [
+            [
+              43,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4J": [
+          "38273",
+          [
+            [
+              100,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4K": [
+          "53083",
+          [
+            [
+              100,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4M": [
+          "38275",
+          [
+            [
+              37,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4N": [
+          "38276",
+          [
+            [
+              37,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4R": [
+          "38277",
+          [
+            [
+              50,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4S": [
+          "38278",
+          [
+            [
+              50,
+              "R",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5A": [
+          "38185",
+          [
+            [
+              62,
+              "F",
+              "106B6 Engineering Hall",
+              27,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5E": [
+          "38191",
+          [
+            [
+              43,
+              "F",
+              "203 Transportation Building",
+              5,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5J": [
+          "51346",
+          [
+            [
+              100,
+              "F",
+              "2025 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5M": [
+          "38272",
+          [
+            [
+              37,
+              "F",
+              "203 Transportation Building",
+              5,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5R": [
+          "51350",
+          [
+            [
+              50,
+              "F",
+              "203 Transportation Building",
+              5,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "L1A": [
+          "38319",
+          [
+            [
+              62,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1E": [
+          "38310",
+          [
+            [
+              43,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1J": [
+          "38315",
+          [
+            [
+              100,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1M": [
+          "51326",
+          [
+            [
+              37,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L1R": [
+          "51327",
+          [
+            [
+              50,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2A": [
+          "38284",
+          [
+            [
+              62,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2E": [
+          "58991",
+          [
+            [
+              43,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2J": [
+          "38289",
+          [
+            [
+              100,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2M": [
+          "38294",
+          [
+            [
+              37,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L2R": [
+          "38300",
+          [
+            [
+              50,
+              "T",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3A": [
+          "38285",
+          [
+            [
+              62,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3E": [
+          "38291",
+          [
+            [
+              43,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3J": [
+          "38313",
+          [
+            [
+              100,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3M": [
+          "38316",
+          [
+            [
+              37,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3R": [
+          "51330",
+          [
+            [
+              50,
+              "W",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4A": [
+          "38321",
+          [
+            [
+              62,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4E": [
+          "38317",
+          [
+            [
+              43,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4J": [
+          "38320",
+          [
+            [
+              100,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4M": [
+          "38302",
+          [
+            [
+              37,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4R": [
+          "58989",
+          [
+            [
+              50,
+              "R",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5A": [
+          "38297",
+          [
+            [
+              88,
+              "M",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5E": [
+          "58993",
+          [
+            [
+              43,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5J": [
+          "38304",
+          [
+            [
+              100,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5M": [
+          "38306",
+          [
+            [
+              37,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L5R": [
+          "51329",
+          [
+            [
+              50,
+              "F",
+              "64 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "First and second laws of thermodynamics including kinetic theory of gases, heat capacity, heat engines, introduction to entropy and statistical mechanics, and introduction to application of free energy and Boltzmann factor. A calculus-based approach for majors in engineering, mathematics, physics and chemistry.",
+      []
+    ],
+    "PHYS 246": [
+      "An Introduction to Modern Computational Physics",
+      {
+        "A": [
+          "70393",
+          [
+            [
+              50,
+              "R",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Noronha-Hostler, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          7,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Project-based course that explores computational algorithms to solve a selection of physics problems. Algorithmic methods include Monte Carlo, numerical integration, machine learning, and simulation of dynamical systems. Topics will be selected from application areas that include chaos, orbital motion, particle physics, quantum computation, climate and fluid dynamics.",
+      []
+    ],
+    "PHYS 225": [
+      "Relativity & Math Applications",
+      {
+        "A": [
+          "53724",
+          [
+            [
+              33,
+              "T",
+              "141 Loomis Laboratory",
+              12,
+              [
+                "Koptieva, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D5A": [
+          "57367",
+          [
+            [
+              62,
+              "F",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5B": [
+          "78224",
+          [
+            [
+              62,
+              "F",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5E": [
+          "53726",
+          [
+            [
+              43,
+              "F",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5F": [
+          "77384",
+          [
+            [
+              43,
+              "F",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5J": [
+          "53727",
+          [
+            [
+              100,
+              "F",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5K": [
+          "58892",
+          [
+            [
+              100,
+              "F",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5M": [
+          "53728",
+          [
+            [
+              37,
+              "F",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5N": [
+          "58891",
+          [
+            [
+              37,
+              "F",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5R": [
+          "63302",
+          [
+            [
+              50,
+              "F",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5S": [
+          "53725",
+          [
+            [
+              50,
+              "F",
+              "35 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Theory of Special Relativity, with applications to kinematics and dynamics. Key mathematical methods as they apply to aspects of electromagnetic theory and classical mechanics, including vector analysis, series expansions, matrices, Fourier analysis, partial differentiation, three-dimensional calculus, and simple differential equations.",
+      []
+    ],
+    "PHYS 280": [
+      "Nuclear Weapons & Arms Control",
+      {
+        "A": [
+          "38668",
+          [
+            [
+              13,
+              "TR",
+              "218 Ceramics Building",
+              41,
+              [
+                "Grosse Perdekamp, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "L11": [
+          "40888",
+          [
+            [
+              8,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L12": [
+          "40889",
+          [
+            [
+              9,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L13": [
+          "40891",
+          [
+            [
+              5,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L14": [
+          "40892",
+          [
+            [
+              6,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L15": [
+          "40893",
+          [
+            [
+              7,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L16": [
+          "40896",
+          [
+            [
+              29,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Nontechnical analysis of the physics of nuclear weapons, nuclear weapon effects, delivery systems, and defenses against nuclear attack; presentation of current issues; basis for making informed judgments about nuclear armaments and arms control.",
+      []
+    ],
+    "PHYS 326": [
+      "Classical Mechanics II",
+      {
+        "A": [
+          "38582",
+          [
+            [
+              10,
+              "TR",
+              "144 Loomis Laboratory",
+              12,
+              [
+                "Golding, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D0": [
+          "58900",
+          [
+            [
+              15,
+              "W",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "38584",
+          [
+            [
+              119,
+              "W",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2": [
+          "38585",
+          [
+            [
+              170,
+              "W",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3": [
+          "38586",
+          [
+            [
+              19,
+              "W",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of PHYS 325. Central force motion, collisions and scattering, rotational motion, coupled oscillations, continuous media, and fluid dynamics.",
+      []
+    ],
+    "PHYS 325": [
+      "Classical Mechanics I",
+      {
+        "A": [
+          "38566",
+          [
+            [
+              34,
+              "TR",
+              "151 Loomis Laboratory",
+              12,
+              [
+                "Witek, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "57354",
+          [
+            [
+              33,
+              "M",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2": [
+          "38568",
+          [
+            [
+              15,
+              "M",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3": [
+          "38569",
+          [
+            [
+              119,
+              "M",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D4": [
+          "58898",
+          [
+            [
+              170,
+              "M",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D5": [
+          "58899",
+          [
+            [
+              19,
+              "M",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Kinematics and dynamics of classical systems, including a review of Newtonian kinematics and dynamics. Three dimensional motion, variable mass, and conservation laws; damped and periodically driven oscillations; gravitational potential of extended objects and motion in rotating frames of reference; Lagrangian and Hamiltonian mechanics.",
+      []
+    ],
+    "PHYS 370": [
+      "Introduction to Quantum Information and Computing",
+      {
+        "A": [
+          "74441",
+          [
+            [
+              32,
+              "MW",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Beck, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to quantum information and computing for sophomores, juniors and seniors from any major. Self-contained description of quantum states and qubits, operators, measurements, tensor products, density matrices, quantum gates and circuits, and quantum computing/simulation algorithms. One of the key points of departure from classical physics, quantum entanglement, is threaded throughout all these topics including a dedicated discussion of Bell's theorem. Students will apply these basic aspects of quantum mechanics to program online quantum computers (e.g., IBM cloud) to gain insight into canonical algorithms such as Deutsch-Jozsa, Shor, and/or Grover as well as standard protocols such as teleportation and entanglement swapping.",
+      []
+    ],
+    "PHYS 394": [
+      "Pedagogy and Teaching Physics for Learning Assistants",
+      {
+        "LA1": [
+          "72352",
+          [
+            [
+              14,
+              "T",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "LA2": [
+          "73793",
+          [
+            [
+              64,
+              "T",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Lundsgaard, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Designed to support Learning Assistants (LAs) who are working as instructional aids in lab or discussion sections of the introductory physics courses. Students will study pedagogical strategies for instructor-student interaction and philosophies guiding lab design and/or discussion problem creation.",
+      []
+    ],
+    "PHYS 395": [
+      "Studies on the Pedagogy and Structure of the Physics Learning Assistant Program",
+      {
+        "A": [
+          "74993",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Lundsgaard, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Designed for students who have been Learning Assistants (LAs) in the lab sections of the introductory physics courses or in discussion sections of PHYS 100 and who have successfully completed PHYS 394. The goal of the course is to provide students the opportunity to pursue their interest in the Learning Assistant program by continuing working as assistants in the lab or discussions sections of the introductory physics courses and at the same time conduct a study on the program. At the end of the semester students present their work at the Expert LA symposium.",
+      []
+    ],
+    "PHYS 401": [
+      "Classical Physics Lab",
+      {
+        "A": [
+          "38571",
+          [
+            [
+              74,
+              "M",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Burkova, I"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              17,
+              "M",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Burkova, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "L3": [
+          "38573",
+          [
+            [
+              24,
+              "W",
+              "6103 Engineering Sciences Building",
+              44,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L4": [
+          "57893",
+          [
+            [
+              25,
+              "R",
+              "6103 Engineering Sciences Building",
+              44,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Experiments and techniques in classical mechanics and electromagnetism, emphasizing hands-on, skills-based learning. Dynamics of electrical and mechanical oscillators in both time and frequency domains. Measurements of electrostatic fields, transmission lines, EM waves, and radiation. Electromagnetic phenomena in dielectrics, conductors, and magnetic materials. Development of practical skills in experimental design, data acquisition, uncertainty quantification, numerical modeling, and scientific communication.",
+      []
+    ],
+    "PHYS 402": [
+      "Light",
+      {
+        "BB": [
+          "44817",
+          [
+            [
+              24,
+              "M",
+              "6105 Engineering Sciences Building",
+              44,
+              [
+                "Pearlman, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "BL1": [
+          "36707",
+          [
+            [
+              24,
+              "W",
+              "6105 Engineering Sciences Building",
+              44,
+              [
+                "Pearlman, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Wave kinematics; geometrical optics: basic concepts, ray-tracing and matrix formalism, Gaussian imaging by thick lenses, stops, apertures, and intensity relations; interference; interference spectroscopy and coherence; diffraction: Fresnel-Kirchhoff formulation, Fraunhofer case, Fresnel case, and holography; polarized light.",
+      []
+    ],
+    "PHYS 403": [
+      "Modern Experimental Physics",
+      {
+        "A": [
+          "46820",
+          [
+            [
+              24,
+              "TR",
+              "5105 Engineering Sciences Building",
+              44,
+              [
+                "Burkova, I",
+                "Colla, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Techniques and experiments in the physics of atoms, atomic nuclei, molecules, the solid state, and other areas of modern physical research.",
+      []
+    ],
+    "PHYS 404": [
+      "Electronic Circuits",
+      {
+        "AC": [
+          "38598",
+          [
+            [
+              39,
+              "MW",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Liu, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "AG": [
+          "38600",
+          [
+            [
+              39,
+              "MW",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Liu, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "L2": [
+          "38605",
+          [
+            [
+              72,
+              "TR",
+              "6106 Engineering Sciences Building",
+              44,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          10,
+          0,
+          [],
+          -1
+        ],
+        "L3": [
+          "38601",
+          [
+            [
+              56,
+              "WF",
+              "6106 Engineering Sciences Building",
+              44,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Physics of semiconductor devices; theory and application of discrete and integrated devices in linear circuits; use of operational amplifiers and feedback; regulation, oscillators, and modulation; emphasizes practical experience.",
+      []
+    ],
+    "PHYS 407": [
+      "Experimental Biological Physics",
+      {
+        "A": [
+          "77015",
+          [
+            [
+              24,
+              "TR",
+              "4122 Engineering Sciences Building",
+              44,
+              [
+                "Denos, S",
+                "Selvin, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          7,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "For advanced undergraduate and graduate students in Physics interested in the connection between biology and physics (no prior biology experience needed). This course explores Nobel Prize-winning experiments in biological physics and quantitative biology. Students will learn important techniques, including: optical imaging beyond the diffraction limit; optical trapping of microorganisms and subcellular structures; optical detection using nitrogen vacancy centers; molecular biology and statistical analyses for testing evolutionary models; and computational prediction of protein folding.",
+      []
+    ],
+    "PHYS 427": [
+      "Thermal & Statistical Physics",
+      {
+        "A": [
+          "36679",
+          [
+            [
+              14,
+              "TR",
+              "144 Loomis Laboratory",
+              12,
+              [
+                "Dahmen, K"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D0": [
+          "61783",
+          [
+            [
+              15,
+              "T",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "61784",
+          [
+            [
+              119,
+              "T",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2": [
+          "61785",
+          [
+            [
+              170,
+              "T",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Equilibrium thermodynamics, statistical mechanics, and kinetic theory of gases. A unified treatment is used in that the principles of heat and thermodynamics are discussed along with statistical postulates and the microscopic approach of introductory quantum mechanics.",
+      []
+    ],
+    "PHYS 435": [
+      "Electromagnetic Fields I",
+      {
+        "A": [
+          "38588",
+          [
+            [
+              8,
+              "MWF",
+              "124 Burrill Hall",
+              6,
+              [
+                "Tsokaros, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D0": [
+          "56107",
+          [
+            [
+              15,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "38589",
+          [
+            [
+              119,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2": [
+          "38591",
+          [
+            [
+              170,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3": [
+          "58901",
+          [
+            [
+              19,
+              "M",
+              "4036 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Static electric and magnetic fields, their interactions with electric charge and current, and their transformation properties; the effect of special relativity is incorporated. Macroscopic fields in material media are described. Register for the lecture and one of the discussion sections.",
+      []
+    ],
+    "PHYS 436": [
+      "Electromagnetic Fields II",
+      {
+        "A": [
+          "38593",
+          [
+            [
+              4,
+              "MWF",
+              "144 Loomis Laboratory",
+              12,
+              [
+                "Kou, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "38596",
+          [
+            [
+              119,
+              "T",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2": [
+          "38594",
+          [
+            [
+              170,
+              "T",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D3": [
+          "58902",
+          [
+            [
+              19,
+              "T",
+              "4018 Campus Instructional Facility",
+              15,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Time-dependent fields. Electromagnetic induction, Maxwell's equations, electromagnetic wave propagation in various media and structures, and electromagnetic radiation from charge and current distributions. Relativistic covariance of Maxwell's equations.",
+      []
+    ],
+    "PHYS 446": [
+      "Modern Computational Physics",
+      {
+        "A": [
+          "74443",
+          [
+            [
+              32,
+              "MW",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Clark, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "This is an immersive advanced computational physics course. The goals in this class are to program from scratch, simulate, and understand the physics within a series of multi-week projects spanning areas such as quantum computing, statistical mechanics, the renormalization group, machine learning, and topological insulators. The course approach (lectures, one-on-one interaction in class, etc.) is centered around giving you the information and skills you need to succeed in carrying out these projects.",
+      []
+    ],
+    "PHYS 450": [
+      "Machine Learning for Physics",
+      {
+        "A": [
+          "77823",
+          [
+            [
+              36,
+              "TR",
+              "305 Materials Science & Eng Bld",
+              9,
+              [
+                "Neubauer, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "An introduction to modern data science, artificial intelligence (AI) and machine learning (ML) from a physics perspective. Students will learn the basic concepts, tools, and methods of AI/ML applied to scientific challenges through hands-on projects utilizing open data. Students will study methods to incorporate physics knowledge into AI/ML models to improve their learning efficiency, performance, and interpretability.",
+      []
+    ],
+    "PHYS 460": [
+      "Condensed Matter Physics",
+      {
+        "A": [
+          "73035",
+          [
+            [
+              170,
+              "R",
+              "222 Loomis Laboratory",
+              12,
+              [
+                "Mahmood, F"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              14,
+              "TR",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Mahmood, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Bonding and structure of crystals; energy bands in insulators, semiconductors, and metals; electrical conductivity; optical properties; lattice vibrations; elasticity; point defects; dislocations.",
+      []
+    ],
+    "PHYS 470": [
+      "Subatomic Physics",
+      {
+        "A": [
+          "36729",
+          [
+            [
+              12,
+              "MW",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Sickles, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The nature and properties of nuclei and elementary particles, symmetries, interactions, nuclear models, tools and techniques of experimental subatomic physics, and applications to power generation, astrophysics, chemistry, medicine, and biology.",
+      []
+    ],
+    "PHYS 486": [
+      "Quantum Physics I",
+      {
+        "A": [
+          "36737",
+          [
+            [
+              12,
+              "TR",
+              "119 Materials Science & Eng Bld",
+              9,
+              [
+                "Shelton, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D0": [
+          "58896",
+          [
+            [
+              30,
+              "R",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "36743",
+          [
+            [
+              146,
+              "R",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Atomic phenomena integrated with an introduction to quantum theory; evidence for the atomic nature of matter and the properties of the Schrodinger equation, single particle solutions in one dimension, the hydrogen atom, perturbation theory, external fields, and atomic spectroscopy of outer electrons.",
+      []
+    ],
+    "PHYS 495": [
+      "Where the Arts Meets Physics",
+      {
+        "A1": [
+          "75815",
+          [
+            [
+              13,
+              "MW",
+              "1046 Siebel Center for Design",
+              21,
+              [
+                "Vishveshwara, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "A project-based, cross-disciplinary course for students interested in exposure to the frontiers of physics and experiences in the arts. Students will explore physics topics through active participation in a broad range of artistic practices and expressions. Students will practice project design; independent study; team work; and dedicated assignments. Projects will be presented through an end-of-semester event. Event and topics are specific to each offering and may include physics-based museum exhibits, artistic work, and/or performance pieces.",
+      []
+    ],
+    "PHYS 487": [
+      "Quantum Physics II",
+      {
+        "A": [
+          "36752",
+          [
+            [
+              11,
+              "TR",
+              "119 Materials Science & Eng Bld",
+              9,
+              [
+                "Pfaff, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "D0": [
+          "58903",
+          [
+            [
+              30,
+              "W",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D1": [
+          "36762",
+          [
+            [
+              146,
+              "W",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ],
+        "D2": [
+          "36758",
+          [
+            [
+              101,
+              "W",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          3,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of PHYS 486. Identical particles, spectral hyperfine structure, magnetic properties of matter, atomic spectroscopy of inner electrons, high-energy photon effects, molecular binding and spectra, emission and absorption of light, and symmetry principles.",
+      []
+    ],
+    "PHYS 496": [
+      "Communicating in Physics—Writing Papers and Giving Talks",
+      {
+        "A": [
+          "43749",
+          [
+            [
+              78,
+              "F",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Hughes, T",
+                "Raley, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Examination of current research topics through extensive reading, writing, and oral-presentation activities.",
+      []
+    ],
+    "PHYS 497": [
+      "Individual Study",
+      {
+        "10147": [
+          "10147",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual study at an advanced level in a subject not covered by course offerings.",
+      []
+    ],
+    "PHYS 498": [
+      "Special Topics in Physics",
+      {
+        "LTQ": [
+          "36765",
+          [
+            [
+              56,
+              "F",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Wang, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in physics intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
+    ],
+    "PHYS 504": [
+      "Statistical Physics",
+      {
+        "A": [
+          "36782",
+          [
+            [
+              13,
+              "MW",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Noronha, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Single-particle distribution functions; classical and quantum mechanical systems, Boltzmann equation, virial theorem, and equations of state for gases; formal theory: ensembles, identical particles, thermodynamics of simple systems, and distribution functions; nonequilibrium problems; conservation laws and hydrodynamic equations, sound waves, and transport coefficients; plasmas, normal Fermi fluid, superfluids, and systems with internal degrees of freedom.",
+      []
+    ],
+    "PHYS 514": [
+      "Modern Atomic Physics",
+      {
+        "A": [
+          "55448",
+          [
+            [
+              10,
+              "TR",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Goldschmidt, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Rigorous survey of modern atomic, molecular, and optical physics, including a functional approach to theory and an overview of experimental techniques. Atomic structure, including fine and hyperfine structure, multi-electron atoms, and relativistic effects; interaction of single atoms with dynamic and static electromagnetic fields, ultra-cold collisions between atoms; laser cooling, evaporative cooling, and magnetic trapping; Paul and Penning traps; quantum degenerate gases; atom interferometry.",
+      []
+    ],
+    "PHYS 509": [
+      "Mathematical Physics II",
+      {
+        "A": [
+          "49905",
+          [
+            [
+              12,
+              "TR",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Draper, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of PHYS 508. Further core techniques of mathematical physics widely used in the physical sciences. Complex variables; group theory in classical and quantum systems; tensors in physics; differential forms and their applications in mechanics; electromagnetism.",
+      []
+    ],
+    "PHYS 516": [
+      "General Relativity II",
+      {
+        "A": [
+          "36773",
+          [
+            [
+              10,
+              "TR",
+              "259 English Building",
+              26,
+              [
+                "Okada Da Silva, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of PHYS 515 with emphasis on applications to astrophysics and cosmology. Relativistic stars, gravitational collapse, black holes, gravitational waves, numerical relativity, and cosmology.",
+      []
+    ],
+    "PHYS 525": [
+      "Survey of Fundamental Device Physics",
+      {
+        "A": [
+          "75671",
+          [
+            [
+              9,
+              "TR",
+              "262 Loomis Laboratory",
+              12,
+              [
+                "Pearlman, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          2,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces students to the underlying physical principles employed by various devices. As in Physics 524, we will introduce students to a broader spectrum of device principles than they will encounter in their Physics 523 projects. There will be two 50 minute classes each week, split into discussion and laboratory exercises. The list of topics—which is not intended to be exhaustive—will evolve, according to the interests of the class and instructors. Material will be clustered into units of varying duration, as indicated below. The lists of suggested readings and references are advisory; a large amount of material of excellent quality is now available on the worldwide web, particularly on the sites of university courses addressing the topics of each unit. There are no formal prerequisites other than prior completion of a rigorous undergraduate major (or minor) in physics, astronomy, or a related field.",
+      []
+    ],
+    "PHYS 523": [
+      "Instrumentation and Applied Physics Project",
+      {
+        "A": [
+          "75670",
+          [
+            [
+              79,
+              "MW",
+              "TBA",
+              0,
+              [
+                "Grosse Perdekamp, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Students will engage in the collaborative design and execution of a year-long Instrumentation and measurement-intensive technical project. Required activities will include a written project proposal of work to be undertaken, informal group-generated oral presentations on technical issues, periodic formal written progress reports, a final project oral presentation, and a final project paper. The set of projects might include investigations suggested by industry partners.",
+      []
+    ],
+    "PHYS 560": [
+      "Condensed Matter Physics I",
+      {
+        "A": [
+          "36787",
+          [
+            [
+              10,
+              "TR",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Phillips, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Crystalline perfection, free-electron gas, screening, plasma oscillations, and dielectric response; Bloch electrons, Brillouin zones, and band structure; semiconductors, intrinsic and extrinsic, with applications; phonons, elasticity, and anharmonicity; ferromagnetism and second-order phase transitions; superconductivity.",
+      []
+    ],
+    "PHYS 581": [
+      "Quantum Mechanics II",
+      {
+        "A": [
+          "36784",
+          [
+            [
+              13,
+              "TR",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Faulkner, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Spin and identical particles, simple many-particle systems and elements of second-quantization theory; time-dependent processes, radiative transitions, and quantization of the electromagnetic field; scattering of particles with spin; polarization; introduction to the Klein-Gordon and Dirac equations and properties of simple relativistic systems.",
+      []
+    ],
+    "PHYS 583": [
+      "Advanced Field Theory",
+      {
+        "A": [
+          "36786",
+          [
+            [
+              13,
+              "TR",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Fradkin, E"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Quantization and Feynman path integral; gauge theories and renormalization; renormalization group with applications to particle physics and critical phenomena; approximation methods and recent developments.",
+      []
+    ],
+    "PHYS 591": [
+      "Secondary Physics Curriculum Design for In-Service Teachers II",
+      {
+        "A": [
+          "78212",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Lundsgaard, M",
+                "Mahmood, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Continuation of PHYS 590 with instructional focus on spring semester content. Continued curricular material development through selectively adapting and integrating pedagogies and instructional materials used in the introductory Physics courses at U of I into their unique high school classroom contexts.",
+      []
+    ],
+    "PHYS 594": [
+      "Quantum Information Science Curricular Development and Delivery",
+      {
+        "A": [
+          "78970",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Lorenz, V",
+                "Mahmood, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The second in a series of two physics curriculum design courses on quantum information science for in-service high school physics educators. Teachers will co-design and develop a reformed curriculum that incorporates quantum standards. As a final project they will implement one lesson in the last few weeks of the course, which will be recorded and presented for reflection, feedback, and discussion. Evaluation will be based on handouts, worksheets, self-reflections, and lesson plan documentation.",
+      []
+    ],
+    "PHYS 595": [
+      "Communicating Scientific Research",
+      {
+        "A": [
+          "74444",
+          [
+            [
+              43,
+              "F",
+              "158 Loomis Laboratory",
+              12,
+              [
+                "Cooper, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Helps graduate students in science and engineering improve their scientific writing and presentation skills through instruction and detailed feedback on a variety of technical writing and presentation styles common in science and engineering practice. These assignments include a journal-style research paper, an NSF-style proposal, an editor cover letter, a referee report, and journal club and research presentations. In class weekly \"Writing Workshop\" assignments also offer students experience reading and revising technical material and correcting common rhetorical errors.",
+      []
+    ],
+    "PHYS 597": [
+      "Individual Study",
+      {
+        "10150": [
+          "10150",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "AFH": [
+          "78611",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Hoffmann, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "CPA": [
+          "76295",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Anderson, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "LCH": [
+          "78353",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Chen, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "PDD": [
+          "75185",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Dragic, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "ROH": [
+          "76263",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Haas, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "SL": [
+          "76164",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Link, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "XLI": [
+          "78373",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Liu, X"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual study in a subject not covered in course offerings may be arranged for credit by registration under this number.",
+      []
+    ],
+    "PHYS 598": [
+      "Special Topics in Physics",
+      {
+        "COS": [
+          "67779",
+          [
+            [
+              39,
+              "W",
+              "TBA",
+              0,
+              [
+                "Holder, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "NST": [
+          "52573",
+          [
+            [
+              11,
+              "TR",
+              "276 Loomis Laboratory",
+              12,
+              [
+                "Noronha-Hostler, J",
+                "Yunes, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Subject offerings of new and developing areas of knowledge in physics intended to augment the existing curriculum. See Class Schedule or departmental course information for topics and prerequisites.",
+      []
+    ],
+    "PHYS 599": [
+      "Thesis Research",
+      {
+        "CYL": [
+          "78377",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Liu, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "GB": [
+          "77527",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Bahl, G"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "JYL": [
+          "78535",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Lee, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "KOU": [
+          "77027",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Kou, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "LAM": [
+          "77978",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Lam, F"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "NEJ": [
+          "76330",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Jackson, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "PDD": [
+          "76267",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Dragic, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "PJW": [
+          "77558",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Wang, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "RMF": [
+          "77461",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Fernandes, R"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "SH": [
+          "78484",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Hilgenfeldt, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "SL": [
+          "77449",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Link, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ],
+        "XL": [
+          "79324",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Liu, X"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Approved for S/U grading only. May be repeated in the same term or in separate terms.",
       []
     ]
   },
