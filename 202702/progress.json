@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1798434969007,
-  "lastUpdated": 1798436635394,
+  "lastUpdated": 1798436700155,
   "totalSubjects": 187,
   "totalCourses": 4528,
   "subjects": [
@@ -18854,19 +18854,29 @@
     "SAME",
     "SPAN",
     "SPED",
-    "SHS"
+    "SHS",
+    "STAT",
+    "SBC",
+    "SWAH",
+    "SE",
+    "TE",
+    "TMGT",
+    "THEA",
+    "TAM",
+    "TRST",
+    "TURK"
   ],
   "partialSubjects": {
-    "STAT": {
-      "completed": 20,
-      "total": 43,
+    "UKR": {
+      "completed": 1,
+      "total": 5,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 4228,
-    "failedCourses": 23,
+    "successfulCourses": 4431,
+    "failedCourses": 24,
     "rateLimitCount": 0
   }
 }
