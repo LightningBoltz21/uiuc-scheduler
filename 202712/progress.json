@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "winter",
   "startedAt": 1798436749296,
-  "lastUpdated": 1798436770263,
+  "lastUpdated": 1798436840372,
   "totalSubjects": 31,
   "totalCourses": 57,
   "subjects": [
@@ -338,19 +338,42 @@
     "ANTH",
     "ASTR",
     "ATMS",
-    "BADM"
+    "BADM",
+    "CLCV",
+    "CMN",
+    "DANC",
+    "ESE",
+    "ECON",
+    "ENGL",
+    "GWS",
+    "GEOL",
+    "GLBL",
+    "HK",
+    "HIST",
+    "IS",
+    "JS",
+    "JOUR",
+    "LA",
+    "LAS",
+    "MACS",
+    "MUS",
+    "NS",
+    "PHIL",
+    "PS",
+    "PSYC",
+    "REL"
   ],
   "partialSubjects": {
-    "CLCV": {
+    "SOC": {
       "completed": 0,
-      "total": 4,
+      "total": 1,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 12,
-    "failedCourses": 1,
+    "successfulCourses": 54,
+    "failedCourses": 2,
     "rateLimitCount": 0
   }
 }
