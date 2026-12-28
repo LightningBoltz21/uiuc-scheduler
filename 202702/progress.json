@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1798434969007,
-  "lastUpdated": 1798435995656,
+  "lastUpdated": 1798436065353,
   "totalSubjects": 187,
   "totalCourses": 4528,
   "subjects": [
@@ -18787,19 +18787,23 @@
     "HORT",
     "HDFS",
     "DTX",
-    "HUM"
+    "HUM",
+    "IE",
+    "INFO",
+    "IS",
+    "IB"
   ],
   "partialSubjects": {
-    "IE": {
-      "completed": 12,
-      "total": 28,
+    "ITAL": {
+      "completed": 1,
+      "total": 18,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2521,
-    "failedCourses": 14,
+    "successfulCourses": 2710,
+    "failedCourses": 15,
     "rateLimitCount": 0
   }
 }
