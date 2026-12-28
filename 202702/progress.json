@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1798434969007,
-  "lastUpdated": 1798436065353,
+  "lastUpdated": 1798436130346,
   "totalSubjects": 187,
   "totalCourses": 4528,
   "subjects": [
@@ -18791,19 +18791,30 @@
     "IE",
     "INFO",
     "IS",
-    "IB"
+    "IB",
+    "ITAL",
+    "JAPN",
+    "ARTJ",
+    "JS",
+    "JOUR",
+    "KOR",
+    "LER",
+    "LA",
+    "LAT",
+    "LAST",
+    "LLS"
   ],
   "partialSubjects": {
-    "ITAL": {
-      "completed": 1,
-      "total": 18,
+    "LAW": {
+      "completed": 9,
+      "total": 48,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 2710,
-    "failedCourses": 15,
+    "successfulCourses": 2894,
+    "failedCourses": 16,
     "rateLimitCount": 0
   }
 }
