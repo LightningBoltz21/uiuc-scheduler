@@ -4,7 +4,7 @@
   "year": "2027",
   "term": "spring",
   "startedAt": 1798434969007,
-  "lastUpdated": 1798435590411,
+  "lastUpdated": 1798435660249,
   "totalSubjects": 187,
   "totalCourses": 4528,
   "subjects": [
@@ -18743,19 +18743,26 @@
     "CS",
     "CW",
     "CPSC",
-    "CI"
+    "CI",
+    "DANC",
+    "ESE",
+    "EALC",
+    "ECON",
+    "EDUC",
+    "EPOL",
+    "ERAM"
   ],
   "partialSubjects": {
-    "DANC": {
-      "completed": 27,
-      "total": 41,
+    "EDPR": {
+      "completed": 7,
+      "total": 9,
       "lastCourse": "ABORTED"
     }
   },
   "failedSubjects": [],
   "stats": {
-    "successfulCourses": 1431,
-    "failedCourses": 8,
+    "successfulCourses": 1609,
+    "failedCourses": 9,
     "rateLimitCount": 0
   }
 }
