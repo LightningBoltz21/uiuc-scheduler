@@ -1,7 +1,7 @@
 {
   "subject": "CHBE",
-  "scrapedAt": 1798435385397,
-  "courseCount": 19,
+  "scrapedAt": 1798435423504,
+  "courseCount": 35,
   "courses": {
     "CHBE 101": [
       "Hidden World of Engineering",
@@ -951,6 +951,618 @@
       },
       [],
       "Fundamentals of analysis, design, and optimization of electrochemical systems.",
+      []
+    ],
+    "CHBE 458": [
+      "Synthetic Nanomaterials",
+      {
+        "HY2": [
+          "71942",
+          [
+            [
+              12,
+              "TR",
+              "393 Bevier Hall",
+              31,
+              [
+                "Yang, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Study of the concepts related to the fundamentals and practical methods for the preparation of nanostructured materials. Classical nucleation and growth, interfacial science, crystal structures, and characterization techniques are among some of the topics covered. The emphasis will be placed on the processing controls of size, shape (dot, wire, and two-dimensional materials), facet, composition, and hierarchical structure. Students will also be exposed to related current topics, including the applications of nanoparticles in energy, sustainability, and biotechnology.",
+      []
+    ],
+    "CHBE 455": [
+      "Polymers Synthesis and Industrial Applications",
+      {
+        "ASK": [
+          "68621",
+          [
+            [
+              10,
+              "TR",
+              "W109 Turner Hall",
+              0,
+              [
+                "Kuenstler, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Explores the fundamentals of polymer production by providing a broad overview of several topics within the field. Students will gain an appreciation of the relationships between polymer composition, synthesis, and processing, all of which ultimately determine bulk polymer properties.",
+      []
+    ],
+    "CHBE 478": [
+      "Bioenergy Technology",
+      {
+        "A": [
+          "61796",
+          [
+            [
+              11,
+              "TR",
+              "108 English Building",
+              26,
+              [
+                "Shukla, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to emerging bioenergy technologies including: world energy consumption and greenhouse gas concerns; fundamental biochemistry of biomass conversion; structural chemistry of lignocelluloses; pretreatment of biomass; enzymatic deconstruction; bioethanol production and fermentation; metabolic engineering for improved biofuels production; feedstock development; industrial fermentation and fermentor design; economics of bioethanol; alternative biofuels, including biodiesel, syngas, Fischer-Tropsch diesel, butanol, ABE fermentation and biohydrogen; anaerobic microbiology; and the biorefinery concept.",
+      []
+    ],
+    "CHBE 494": [
+      "Special Topics",
+      {
+        "PHA": [
+          "69169",
+          [
+            [
+              4,
+              "MWF",
+              "163 Noyes Laboratory",
+              17,
+              [
+                "Burcham, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Study of topics in chemical engineering; content varies from term to term. Typical topics include optimization, chemical kinetics, phase equilibrium, biochemical engineering, kinetic theory, and transport properties.",
+      []
+    ],
+    "CHBE 497": [
+      "Individual Study for Seniors",
+      {
+        "45094": [
+          "45094",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual study of problems related to Chemical and Biomolecular Engineering.",
+      []
+    ],
+    "CHBE 499": [
+      "Senior Thesis",
+      {
+        "10482": [
+          "10482",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          6,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Limited in general to seniors in the curriculum in chemical and biomolecular engineering. Any others must have the consent of the head of the department. Each student taking the course must register in a minimum of 5 hours either in one term or divided over two terms. A maximum registration of 10 hours in two terms is permitted.",
+      []
+    ],
+    "CHBE 510": [
+      "Graduate CHBE Internship",
+      {
+        "A": [
+          "68619",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Simpson, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          8,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Full-time practice of chemical engineering in an off-campus industrial setting or research laboratory environment. Summary report required. Students must have received internship offer prior to enrolling in this course.",
+      []
+    ],
+    "CHBE 513": [
+      "Advanced Transport Phenomena",
+      {
+        "C": [
+          "74134",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Higdon, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The advanced analysis of transport phenomena is a prerequisite to analyzing physical phenomena in a broad range of chemical engineering processes and applications. Topics include governing equations, mathematical analyses, essential mechanisms of conduction, diffusion and convective transport, hydrodynamic stability, and the interaction of mass transfer with reactions. This course is an alternative to CHBE 523, with the added coverage of momentum transport.",
+      []
+    ],
+    "CHBE 523": [
+      "Heat and Mass Transfer",
+      {
+        "A": [
+          "32132",
+          [
+            [
+              12,
+              "TR",
+              "163 Noyes Laboratory",
+              17,
+              [
+                "Kong, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Principles of transfer operations developed in terms of physical rate processes; boundary layer heat and mass transfer, phase changes, and separation processes.",
+      []
+    ],
+    "CHBE 565": [
+      "CHBE Seminar",
+      {
+        "A": [
+          "32047",
+          [
+            [
+              13,
+              "TR",
+              "116 Roger Adams Laboratory",
+              43,
+              [
+                "Kuenstler, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Required of all graduate students whose major is Chemical and Biomolecular Engineering.",
+      []
+    ],
+    "CHBE 571": [
+      "Bioinformatics",
+      {
+        "A1": [
+          "61909",
+          [
+            [
+              13,
+              "TR",
+              "136 Loomis Laboratory",
+              12,
+              [
+                "Zhao, S"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to statistical methods used in the analysis of genomic data. Methods are organized around data types commonly found in biological experiments, such as genotype data, gene expression levels, histone modifications, and microbiome data. Emphasis on statistical understanding. Practical implementation will be illustrated in R.",
+      []
+    ],
+    "CHBE 582": [
+      "Business Value and Skills Application",
+      {
+        "B": [
+          "78138",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Morris, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "C": [
+          "78139",
+          [
+            [
+              0,
+              "",
+              "ONLINE",
+              0,
+              [
+                "Morris, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Application of foundational financial principles to real-world challenges faced by chemical engineers across a range of industries. Students will consider case studies and interact with guest speakers to explore how financial decision-making integrates strategic thinking and organizational priorities. Students will also learn to navigate differing definitions of value across companies and gain the tools to assess and apply business value concepts in their professional career.",
+      []
+    ],
+    "CHBE 593": [
+      "Individual Study",
+      {
+        "10484": [
+          "10484",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Study under the supervision of a staff member in areas not covered in established course offerings.",
+      []
+    ],
+    "CHBE 594": [
+      "Special Topics",
+      {
+        "A": [
+          "41431",
+          [
+            [
+              11,
+              "TR",
+              "108 English Building",
+              26,
+              [
+                "Shukla, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "ASK": [
+          "68622",
+          [
+            [
+              10,
+              "TR",
+              "W109 Turner Hall",
+              0,
+              [
+                "Kuenstler, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "DS": [
+          "44876",
+          [
+            [
+              26,
+              "TR",
+              "106B3 Engineering Hall",
+              27,
+              [
+                "Jackson, N"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "HY2": [
+          "71943",
+          [
+            [
+              12,
+              "TR",
+              "393 Bevier Hall",
+              31,
+              [
+                "Yang, H"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "PHA": [
+          "69170",
+          [
+            [
+              4,
+              "MWF",
+              "163 Noyes Laboratory",
+              17,
+              [
+                "Burcham, C"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ],
+        "TS": [
+          "32048",
+          [
+            [
+              12,
+              "TR",
+              "166 Bevier Hall",
+              31,
+              [
+                "Schoetz, T"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Various advanced topics; generally taken during the second year of graduate study. Typical topics include turbulence, hydrodynamic instability, process dynamics, interfacial phenomena, reactor design, cellular bioengineering, properties of matter at high pressure, and phase transitions.",
+      []
+    ],
+    "CHBE 597": [
+      "Special Problems",
+      {
+        "10498": [
+          "10498",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          16,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual work on problem-oriented projects not included in theses. This could be research, engineering design, or professional work in chemical and biomolecular engineering which has educational values. The work must be done under the supervision of a staff member with the approval of the department head. Research topics will vary semester to semester and instructor to instructor.",
+      []
+    ],
+    "CHBE 598": [
+      "Research Seminar",
+      {
+        "10501": [
+          "10501",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Discussion of recent developments of importance to different areas of chemical and biomolecular engineering research. The course is divided into a number of sections, and subject matter differs from section to section and from time to time.",
       []
     ]
   },
