@@ -306999,6 +306999,36 @@
       "Selected readings in contemporary Ukrainian literature.",
       []
     ],
+    "UKR 199": [
+      "Undergraduate Open Seminar",
+      {
+        "10282": [
+          "10282",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      null,
+      []
+    ],
     "UKR 113": [
       "Ukrainian Culture",
       {
@@ -307059,78 +307089,6 @@
       "Critical survey of major works in Ukrainian literature from the beginnings to the modern period in light of their historical and cultural background; lectures and readings in English.",
       []
     ],
-    "UKR 199": [
-      "Undergraduate Open Seminar",
-      {
-        "10282": [
-          "10282",
-          [
-            [
-              0,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      null,
-      []
-    ],
-    "UP 116": [
-      "Urban Informatics I",
-      {
-        "IF": [
-          "57242",
-          [
-            [
-              12,
-              "R",
-              "70B Wohlers Hall",
-              2,
-              [
-                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              12,
-              "T",
-              "223 Temple Hoyne Buell Hall",
-              42,
-              [
-                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introduces students to basic analytical techniques used to better understand how cities work. Topics include the foundational statistical concepts of data, variation, and inference. Students formulate a research question about an urban studies or planning issue, collect data, use statistical software to analyze data, and communicate the findings.",
-      []
-    ],
     "UP 136": [
       "Urban Sustainability",
       {
@@ -307189,6 +307147,48 @@
       },
       [],
       "Introduces students to different career paths open to urban studies and planning majors. Students interact with professionals and take part in hands-on activities related to different concentration areas: sustainability, policy & planning, social justice and global cities.",
+      []
+    ],
+    "UP 116": [
+      "Urban Informatics I",
+      {
+        "IF": [
+          "57242",
+          [
+            [
+              12,
+              "R",
+              "70B Wohlers Hall",
+              2,
+              [
+                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              12,
+              "T",
+              "223 Temple Hoyne Buell Hall",
+              42,
+              [
+                "Farah Rivadeneyra, I Farah Rivadeneyra, I"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces students to basic analytical techniques used to better understand how cities work. Topics include the foundational statistical concepts of data, variation, and inference. Students formulate a research question about an urban studies or planning issue, collect data, use statistical software to analyze data, and communicate the findings.",
       []
     ],
     "UP 210": [
@@ -307753,6 +307753,36 @@
       "Role of transportation in urban development and planning; characteristics of urban-person transportation systems and methods of analysis and forecasting of urban-person transportation demand; transportation systems management and capital improvement programming; and emphasis on the needs and activities of metropolitan planning organizations.",
       []
     ],
+    "UP 434": [
+      "Pedestrian and Bicycle Planning",
+      {
+        "LB": [
+          "74561",
+          [
+            [
+              13,
+              "MW",
+              "227 Temple Hoyne Buell Hall",
+              42,
+              [
+                "Braun, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces the fundamentals of planning for pedestrian and bicycle transportation. Students will learn about the benefits and challenges of planning for walking and cycling; the roles of plans, policies, and infrastructure in supporting active travel; key elements of infrastructure design; methods to assess safety and access; and processes to create, implement, and evaluate plans and programs. Activities will include interactive discussions, hands-on exercises such as safety audits and site analyses, and a client-based project addressing real-world community needs.",
+      []
+    ],
     "UP 431": [
       "Urban Transportation Modeling",
       {
@@ -307813,19 +307843,19 @@
       "Introduction to the role of urban planners in preparing for and rebuilding after disasters. Emphasizes U.S. planning practice, with particular attention to the role of local government. Includes basic U.S. emergency management laws and framework, local mitigation planning, and post-disaster recovery planning.",
       []
     ],
-    "UP 434": [
-      "Pedestrian and Bicycle Planning",
+    "UP 475": [
+      "Real Estate Development Fundamentals",
       {
-        "LB": [
-          "74561",
+        "DA": [
+          "65170",
           [
             [
               13,
               "MW",
-              "227 Temple Hoyne Buell Hall",
+              "225 Temple Hoyne Buell Hall",
               42,
               [
-                "Braun, L"
+                "Allred, D"
               ],
               -1,
               -1,
@@ -307840,7 +307870,7 @@
         ]
       },
       [],
-      "Introduces the fundamentals of planning for pedestrian and bicycle transportation. Students will learn about the benefits and challenges of planning for walking and cycling; the roles of plans, policies, and infrastructure in supporting active travel; key elements of infrastructure design; methods to assess safety and access; and processes to create, implement, and evaluate plans and programs. Activities will include interactive discussions, hands-on exercises such as safety audits and site analyses, and a client-based project addressing real-world community needs.",
+      "Introduce fundamental concepts and techniques applied in the real estate development process while examining the broader economic and social context in which real estate development is situated and how various professions interact within this context. Provide students with a useful framework for understanding the real estate development process, identifying viable development opportunities, and analyzing real estate development projects while weighing the economic, social, and environmental costs and benefits for a community.",
       []
     ],
     "UP 443": [
@@ -307871,36 +307901,6 @@
       },
       [],
       "Introduces theories and tools of scenario analysis for planning more sustainable urban futures. Students learn how scenario approaches can help planners and policymakers consider multiple dimensions of complex problems, navigate uncertainty, and overcome limits in individual and organizational decision-making. The course examines applications ranging from evaluating alternative highway investments to developing robust strategies where formal regulatory mechanisms are limited.",
-      []
-    ],
-    "UP 475": [
-      "Real Estate Development Fundamentals",
-      {
-        "DA": [
-          "65170",
-          [
-            [
-              13,
-              "MW",
-              "225 Temple Hoyne Buell Hall",
-              42,
-              [
-                "Allred, D"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          1,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introduce fundamental concepts and techniques applied in the real estate development process while examining the broader economic and social context in which real estate development is situated and how various professions interact within this context. Provide students with a useful framework for understanding the real estate development process, identifying viable development opportunities, and analyzing real estate development projects while weighing the economic, social, and environmental costs and benefits for a community.",
       []
     ],
     "UP 478": [
@@ -308117,6 +308117,36 @@
       "Advanced course in geographic information systems emphasizing application of GIS to problems involving spatial analysis. Building upon fundamental concepts, students learn to use GIS software frequently found in planning practice. Also prepares students to use GIS in research requiring management and analysis of geographic data. Extensive use of computing workstations.",
       []
     ],
+    "UP 592": [
+      "Doctoral Urban Planning Seminar",
+      {
+        "PHD": [
+          "69080",
+          [
+            [
+              10,
+              "T",
+              "223 Temple Hoyne Buell Hall",
+              42,
+              [
+                "Greenlee, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          0,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The Doctoral Students in Urban Planning (DSUP) seminar is an invaluable platform of intellectual development for PhD students in the Department of Urban & Regional Planning (DURP) and an effective medium in building a community of scholars. The seminars facilitate exchange of ideas and perspectives among DSUP members as well as the faculty. It serves as a support system for all members of DSUP, who are at different stages in their research and doctoral studies, and provides a shared space for students to present their research and to solicit critical, yet constructive, peer reviews and advice.",
+      []
+    ],
     "UP 590": [
       "Professional Internship",
       {
@@ -308177,34 +308207,34 @@
       "Provides capstone guidance and advising to MUP students (non-thesis and thesis track).",
       []
     ],
-    "UP 592": [
-      "Doctoral Urban Planning Seminar",
+    "UP 597": [
+      "Urban Planning Research",
       {
-        "PHD": [
-          "69080",
+        "10269": [
+          "10269",
           [
             [
-              10,
-              "T",
-              "223 Temple Hoyne Buell Hall",
-              42,
+              0,
+              "",
+              "TBA",
+              0,
               [
-                "Greenlee, A"
+                "Unassigned Instructor"
               ],
               -1,
               -1,
               -1
             ]
           ],
-          0,
-          5,
+          4,
+          2,
           0,
           [],
           -1
         ]
       },
       [],
-      "The Doctoral Students in Urban Planning (DSUP) seminar is an invaluable platform of intellectual development for PhD students in the Department of Urban & Regional Planning (DURP) and an effective medium in building a community of scholars. The seminars facilitate exchange of ideas and perspectives among DSUP members as well as the faculty. It serves as a support system for all members of DSUP, who are at different stages in their research and doctoral studies, and provides a shared space for students to present their research and to solicit critical, yet constructive, peer reviews and advice.",
+      "Individual research work under the supervision of an appropriate member of the faculty.",
       []
     ],
     "UP 596": [
@@ -308235,36 +308265,6 @@
       },
       [],
       "Independent study in selected urban and regional planning topics under the supervision of an appropriate member of the faculty. Can be used by doctoral students for synthesis paper requirement.",
-      []
-    ],
-    "UP 597": [
-      "Urban Planning Research",
-      {
-        "10269": [
-          "10269",
-          [
-            [
-              0,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Individual research work under the supervision of an appropriate member of the faculty.",
       []
     ],
     "UP 598": [
@@ -308356,6 +308356,41 @@
       },
       [],
       "This course will use current primary literature in the fields of equine medicine and surgery as a gateway to discussion. Current literature will be reviewed, critiqued, and discussed in the context of current equine clinical practice. Students are expected to be graduate veterinarians with a thorough understanding of equine medical and surgical concepts before enrolling in the course.",
+      []
+    ],
+    "VCM 506": [
+      "Topics in Pathophysiology",
+      {
+        "A": [
+          "52776",
+          [
+            [
+              3,
+              "M",
+              "TBA",
+              0,
+              [
+                "Depoix, M",
+                "Gane, K",
+                "Gelendi, S",
+                "Kennedy, C",
+                "Long, E",
+                "Talbot, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Advanced review and discussion of topics pertaining to the physiology/pathophysiology, diagnosis, and current therapies for diseases in the field of small animal emergency and critical care medicine. May be repeated to a maximum of 6 hours.",
       []
     ],
     "VCM 513": [
@@ -308456,41 +308491,6 @@
       },
       [],
       "Individual animals and populations are continually exposed to internal and external hardships and to specific health challenges. To live healthy and productive lives, animals must resist and/or adapt to a wide range of health ordeals and difficulties. This ability or capacity of an individual to adapt to change and challenge is termed homeostasis and is a key concept in the design and implementation of health management strategies. Prerequisite: Students must complete VCM 507 and VCM 509 maintaining a B or better to advance to VCM 513. All students must have a bachelor’s degree with a 3.0 GPA or better.",
-      []
-    ],
-    "VCM 506": [
-      "Topics in Pathophysiology",
-      {
-        "A": [
-          "52776",
-          [
-            [
-              3,
-              "M",
-              "TBA",
-              0,
-              [
-                "Depoix, M",
-                "Gane, K",
-                "Gelendi, S",
-                "Kennedy, C",
-                "Long, E",
-                "Talbot, V"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          1,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Advanced review and discussion of topics pertaining to the physiology/pathophysiology, diagnosis, and current therapies for diseases in the field of small animal emergency and critical care medicine. May be repeated to a maximum of 6 hours.",
       []
     ],
     "VCM 514": [
@@ -308785,58 +308785,6 @@
       "Review and discuss current veterinary literature pertaining to small animal emergency and critical care medicine.",
       []
     ],
-    "VCM 547": [
-      "Global One Health",
-      {
-        "A": [
-          "75779",
-          [
-            [
-              107,
-              "R",
-              "ONLINE",
-              0,
-              [
-                "Sander, W"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          0,
-          0,
-          [],
-          -1
-        ],
-        "B": [
-          "75781",
-          [
-            [
-              107,
-              "R",
-              "ONLINE",
-              0,
-              [
-                "Sander, W"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Students will be exposed through lectures from visiting and invited guests, small group discussions, readings, and projects to various facets and health problems in both public and veterinary health globally with emphasis on low-income countries. Emphasis will be on how to understand and work within the frameworks at the national and international level to address the biggest challenges and coming threats of the health of people and animals. The survey of topics will provide a foundational understanding for further in-depth study and work in international health.",
-      []
-    ],
     "VCM 540": [
       "Conservation and Ecosystem Health",
       {
@@ -308921,6 +308869,110 @@
       "Same as PATH 542. See PATH 542.",
       []
     ],
+    "VCM 547": [
+      "Global One Health",
+      {
+        "A": [
+          "75779",
+          [
+            [
+              107,
+              "R",
+              "ONLINE",
+              0,
+              [
+                "Sander, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "75781",
+          [
+            [
+              107,
+              "R",
+              "ONLINE",
+              0,
+              [
+                "Sander, W"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Students will be exposed through lectures from visiting and invited guests, small group discussions, readings, and projects to various facets and health problems in both public and veterinary health globally with emphasis on low-income countries. Emphasis will be on how to understand and work within the frameworks at the national and international level to address the biggest challenges and coming threats of the health of people and animals. The survey of topics will provide a foundational understanding for further in-depth study and work in international health.",
+      []
+    ],
+    "VCM 568": [
+      "A Systems-Based Approach to the Operation of Livestock-Based Food Production Systems I",
+      {
+        "A": [
+          "73135",
+          [
+            [
+              65,
+              "TR",
+              "ONLINE",
+              0,
+              [
+                "Lowe, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          0,
+          0,
+          [],
+          -1
+        ],
+        "B": [
+          "79037",
+          [
+            [
+              65,
+              "TR",
+              "2271T Vet Med Basic Sciences Bldg",
+              40,
+              [
+                "Lowe, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Students will explore how structured, systems-based thinking – Thinking Process techniques - can be applied to the operations of livestock production systems. Eli Goldratt's approach to problem solving through his \"Theory of Constraints\" has been applied in businesses in many industries around the world. In this class you will explore both the theories that Goldratt has developed and how they might be applied to livestock production systems. You will, by the end of the course, be able to apply the TOC to livestock systems to improve both biological and economic performance.",
+      []
+    ],
     "VCM 577": [
       "Advanced Large Animal Medicine",
       {
@@ -309003,58 +309055,6 @@
       },
       [],
       "Advanced study of topics concerning the pathophysiology, diagnosis, and current therapy of diseases which are treated with surgical procedures.",
-      []
-    ],
-    "VCM 568": [
-      "A Systems-Based Approach to the Operation of Livestock-Based Food Production Systems I",
-      {
-        "A": [
-          "73135",
-          [
-            [
-              65,
-              "TR",
-              "ONLINE",
-              0,
-              [
-                "Lowe, J"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          0,
-          0,
-          [],
-          -1
-        ],
-        "B": [
-          "79037",
-          [
-            [
-              65,
-              "TR",
-              "2271T Vet Med Basic Sciences Bldg",
-              40,
-              [
-                "Lowe, J"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          5,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Students will explore how structured, systems-based thinking – Thinking Process techniques - can be applied to the operations of livestock production systems. Eli Goldratt's approach to problem solving through his \"Theory of Constraints\" has been applied in businesses in many industries around the world. In this class you will explore both the theories that Goldratt has developed and how they might be applied to livestock production systems. You will, by the end of the course, be able to apply the TOC to livestock systems to improve both biological and economic performance.",
       []
     ],
     "VCM 585": [
@@ -309194,36 +309194,6 @@
       "Instruction in advanced diagnosis, therapeutic modalities, and research methodologies in the areas of small animal internal medicine, small animal surgery, equine and food animal medicine and surgery, ophthalmology, theriogenology, radiology, and clinical pharmacology.",
       []
     ],
-    "VCM 595": [
-      "MVS Integrative Learning Experience",
-      {
-        "B": [
-          "71850",
-          [
-            [
-              50,
-              "R",
-              "ONLINE",
-              0,
-              [
-                "Blair, B"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          8,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "The Master of Veterinary Science (MVS) Integrative Learning Experience provides students with an opportunity to synthesize, integrate, and apply knowledge and skills acquired in MVS approved coursework. Students will work on a comprehensive project simulating an experience in a professional setting. The capstone project must integrate theory and practical experience, draw upon students’ originality and creativity within appropriate scope, and stretch their research, analytical, writing, critical thinking, and other intellectual abilities. Course registration is restricted to MVS degree seeking students and requires approval from the instructor. The comprehensive capstone project will take a year to complete requiring students to register for this course the last two semesters of the degree program.",
-      []
-    ],
     "VCM 594": [
       "Applied Veterinary Science Capstone",
       {
@@ -309298,6 +309268,66 @@
       "Culminating the knowledge and skills acquired throughout the degree into an applied veterinary science capstone project. Students will draw upon their creativity for innovation, integrating theory, practical experience, research, data collection, analytic skills, and critical thinking into solving a real-world problem.",
       []
     ],
+    "VCM 595": [
+      "MVS Integrative Learning Experience",
+      {
+        "B": [
+          "71850",
+          [
+            [
+              50,
+              "R",
+              "ONLINE",
+              0,
+              [
+                "Blair, B"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "The Master of Veterinary Science (MVS) Integrative Learning Experience provides students with an opportunity to synthesize, integrate, and apply knowledge and skills acquired in MVS approved coursework. Students will work on a comprehensive project simulating an experience in a professional setting. The capstone project must integrate theory and practical experience, draw upon students’ originality and creativity within appropriate scope, and stretch their research, analytical, writing, critical thinking, and other intellectual abilities. Course registration is restricted to MVS degree seeking students and requires approval from the instructor. The comprehensive capstone project will take a year to complete requiring students to register for this course the last two semesters of the degree program.",
+      []
+    ],
+    "VCM 608": [
+      "Equine Veterinary Husbandry",
+      {
+        "E": [
+          "53825",
+          [
+            [
+              29,
+              "TR",
+              "100 Veterinary Teaching Hospital",
+              54,
+              [
+                "Foreman, J"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Designed to familiarize veterinary students with the basic principles of equine husbandry, including biosecurity, infectious disease prevention, anti-parasite programs, dental care, transport, and nutrition.",
+      []
+    ],
     "VCM 598": [
       "Manuscript Research",
       {
@@ -309358,18 +309388,19 @@
       "Designed to familiarize veterinary students with the basic principles of equine farriery including anatomic considerations, infectious disease prevention, the effect of transport, and nutrition.",
       []
     ],
-    "VCM 608": [
-      "Equine Veterinary Husbandry",
+    "VCM 627": [
+      "Equine Infectious Disease",
       {
         "E": [
-          "53825",
+          "55873",
           [
             [
-              29,
-              "TR",
-              "100 Veterinary Teaching Hospital",
+              53,
+              "M",
+              "E-080 Veterinary Teaching Hospital",
               54,
               [
+                "Austin, S",
                 "Foreman, J"
               ],
               -1,
@@ -309385,7 +309416,7 @@
         ]
       },
       [],
-      "Designed to familiarize veterinary students with the basic principles of equine husbandry, including biosecurity, infectious disease prevention, anti-parasite programs, dental care, transport, and nutrition.",
+      "Provides an in-depth review of common equine infectious diseases (viral, bacterial, parasitic) according to body systems. Primarily uses a lecture-based format to review the key aspects of disease pathogenesis, common clinical signs and most appropriate diagnostic test(s) for pathogen identification. Lectures are followed by several (3-4) cases that the lecturer will review in class with the students. These cases will be designed to emphasize the essential aspects of the different infectious diseases and generate critical thinking by the students with regards to developing an appropriate diagnostic plan.",
       []
     ],
     "VCM 625": [
@@ -309420,37 +309451,6 @@
       },
       [],
       "Zoological Companion Mammal Medicine is an elective course for veterinary students in their third year of the veterinary curriculum or graduate students. Students will learn clinical aspects of comparative anatomy, physiology, husbandry and handling of zoological companion mammal species encountered in companion zoological practice including rodents (Guinea Pigs, rats, hamsters, chinchillas), lagomorph (domestic rabbit), marsupials (sugar glider), carnivores (ferret), and more (African pygmy hedgehogs). The most commonly encountered diseases of these species will also be discussed.",
-      []
-    ],
-    "VCM 627": [
-      "Equine Infectious Disease",
-      {
-        "E": [
-          "55873",
-          [
-            [
-              53,
-              "M",
-              "E-080 Veterinary Teaching Hospital",
-              54,
-              [
-                "Austin, S",
-                "Foreman, J"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          5,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Provides an in-depth review of common equine infectious diseases (viral, bacterial, parasitic) according to body systems. Primarily uses a lecture-based format to review the key aspects of disease pathogenesis, common clinical signs and most appropriate diagnostic test(s) for pathogen identification. Lectures are followed by several (3-4) cases that the lecturer will review in class with the students. These cases will be designed to emphasize the essential aspects of the different infectious diseases and generate critical thinking by the students with regards to developing an appropriate diagnostic plan.",
       []
     ],
     "VCM 628": [
@@ -309664,6 +309664,39 @@
       "Series of lectures/discussions focusing on the proper application of companion animal rehabilitation modalities. Designed to give an understanding of the basics of rehabilitation and begin the thought process of implementing rehabilitation in to veterinary medicine.",
       []
     ],
+    "VCM 682": [
+      "Wildlife Medicine",
+      {
+        "E1": [
+          "49141",
+          [
+            [
+              5,
+              "R",
+              "ONLINE",
+              0,
+              [
+                "Adamovicz, L",
+                "Lewis, S",
+                "Marrow, J",
+                "Sosa Higareda, M"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "An 8-week elective course for veterinary students offered in their second or third year of the veterinary curriculum. Participation in weekly rounds and team meetings, for the purpose of independent study and training, is required. Students will be required to create a blog style report of an interesting case managed by the student's WMC team or a topic that relates to wildlife medicine, rehabilitation, or conservation. Available to VM2 students during the first 8-week terms of the fall term. Available to VM3 students during the first 8-week terms of the spring term.",
+      []
+    ],
     "VCM 674": [
       "Equine Exercise Physiology",
       {
@@ -309714,39 +309747,6 @@
       },
       [],
       "Designed to familiarize veterinary students with the basic principles of equine exercise, physiology and sports medicine. Topics include physiology, energetics, thermoregulation, fatigue, conventional and alternate training techniques, and drugs and medications used in equine athletes.",
-      []
-    ],
-    "VCM 682": [
-      "Wildlife Medicine",
-      {
-        "E1": [
-          "49141",
-          [
-            [
-              5,
-              "R",
-              "ONLINE",
-              0,
-              [
-                "Adamovicz, L",
-                "Lewis, S",
-                "Marrow, J",
-                "Sosa Higareda, M"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "An 8-week elective course for veterinary students offered in their second or third year of the veterinary curriculum. Participation in weekly rounds and team meetings, for the purpose of independent study and training, is required. Students will be required to create a blog style report of an interesting case managed by the student's WMC team or a topic that relates to wildlife medicine, rehabilitation, or conservation. Available to VM2 students during the first 8-week terms of the fall term. Available to VM3 students during the first 8-week terms of the spring term.",
       []
     ],
     "VCM 688": [
@@ -309807,78 +309807,6 @@
       },
       [],
       "This course is designed to familiarize the student with the basic principles of food supply veterinary medicine. Topics include epidemiologic investigation, veterinary inputs into food supply systems, reproductive aspects associated with production systems and therapeutic standards in food production.",
-      []
-    ],
-    "VCM 692": [
-      "Special Problems",
-      {
-        "10315": [
-          "10315",
-          [
-            [
-              0,
-              "",
-              "TBA",
-              0,
-              [
-                "Unassigned Instructor"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          2,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Individual research on a special problem chosen in consultation with the instructor and department head.",
-      []
-    ],
-    "VCM 529": [
-      "Vet Med Applied Biostatistics",
-      {
-        "A": [
-          "79138",
-          [
-            [
-              64,
-              "R",
-              "E-080 Veterinary Teaching Hospital",
-              54,
-              [
-                "Gal, A Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ],
-            [
-              15,
-              "MW",
-              "E-080 Veterinary Teaching Hospital",
-              54,
-              [
-                "Gal, A Gal, A"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          3,
-          10,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introduces veterinary residents to the principles of biostatistics and clinical study design used in veterinary clinical research. Emphasis is placed on understanding study design, selecting appropriate statistical analyses, interpreting statistical results, and applying these tools to veterinary clinical datasets. Combines didactic lectures with hands-on laboratory sessions. Emphasizes interpretation, critical appraisal of literature, and reproducible research practices.",
       []
     ],
     "VCM 694": [
@@ -309957,6 +309885,151 @@
       },
       [],
       "To be used to designate a trial or experimental course for five or more students, designed to be an elective in the CVM professional curriculum. The course can be taught under this designation for two years or two offerings, whichever time is greater.",
+      []
+    ],
+    "VCM 692": [
+      "Special Problems",
+      {
+        "10315": [
+          "10315",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Unassigned Instructor"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          2,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Individual research on a special problem chosen in consultation with the instructor and department head.",
+      []
+    ],
+    "VCM 529": [
+      "Vet Med Applied Biostatistics",
+      {
+        "A": [
+          "79138",
+          [
+            [
+              64,
+              "R",
+              "E-080 Veterinary Teaching Hospital",
+              54,
+              [
+                "Gal, A Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ],
+            [
+              15,
+              "MW",
+              "E-080 Veterinary Teaching Hospital",
+              54,
+              [
+                "Gal, A Gal, A"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          3,
+          10,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduces veterinary residents to the principles of biostatistics and clinical study design used in veterinary clinical research. Emphasis is placed on understanding study design, selecting appropriate statistical analyses, interpreting statistical results, and applying these tools to veterinary clinical datasets. Combines didactic lectures with hands-on laboratory sessions. Emphasizes interpretation, critical appraisal of literature, and reproducible research practices.",
+      []
+    ],
+    "VM 606": [
+      "Clinical Practice II",
+      {
+        "AL1": [
+          "63493",
+          [
+            [
+              3,
+              "MWF",
+              "2258 Vet Med Basic Sciences Bldg",
+              40,
+              [
+                "Agapis, D",
+                "Aldridge, B",
+                "Aldridge, R",
+                "Allender, M",
+                "Austin, S",
+                "Elston, C",
+                "Fadl-Alla, B",
+                "Fan, T",
+                "Firkins, L",
+                "Fleming, K",
+                "Foreman, J",
+                "Foss, K",
+                "Garrett, E",
+                "Garrett, L",
+                "Graham, L",
+                "Grossman, B",
+                "Gutierrez Nibeyro, S",
+                "Hague, D",
+                "Harper, T",
+                "Hartman, S",
+                "Hexum, S",
+                "Johnson-Walker, Y",
+                "Kling, K",
+                "Knap, K",
+                "Lowe, J",
+                "Lowery, T",
+                "Maddox, C",
+                "Madsen, L",
+                "Marick, D",
+                "Marshall, T",
+                "McCoy, A",
+                "Mitek, A",
+                "Pavlovsky, G",
+                "Phillips, H",
+                "Ridgway, M",
+                "Sharping, S",
+                "Spinella, S",
+                "Stewart, M",
+                "Sullivan, D",
+                "Vaughn, D",
+                "Welle, K",
+                "Whittington, J",
+                "Wilkins, P",
+                "Williams, D"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          4,
+          5,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Teaches in greater depth the clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on exposure to the methodologies used to diagnose, treat, and prevent disease in animals.",
       []
     ],
     "VM 604": [
@@ -311529,6 +311602,68 @@
       "Teaches gross anatomy of the pelvic cavity and head of the dog, cat, horse, ox, sheep, goat and pig; histology of the reproductive, urinary, and special senses systems; reproductive and renal physiology; neurobiology of cranial nerves and special senses; basic animal nutrition; and clinical correlations between these subjects and the clinical experiences of VM 601.",
       []
     ],
+    "VM 612": [
+      "Clinical Practice III",
+      {
+        "A": [
+          "57992",
+          [
+            [
+              0,
+              "",
+              "TBA",
+              0,
+              [
+                "Aldridge, B",
+                "Allison, S",
+                "Austin, S",
+                "Barger, A",
+                "Belding, S",
+                "Connolly, S",
+                "Criley, J",
+                "Fan, T",
+                "Firkins, L",
+                "Fleming, K",
+                "Foreman, J",
+                "Frederico Canisso, I",
+                "Fredrickson, R",
+                "French, D",
+                "Garrett, E",
+                "Garrett, L",
+                "Gutierrez Nibeyro, S",
+                "Harper, T",
+                "Hsiao, S",
+                "Johnson-Walker, Y",
+                "Kling, K",
+                "Lowe, J",
+                "Maddox, C",
+                "McCoy, A",
+                "Phillips, H",
+                "Ridgway, M",
+                "Roady, P",
+                "Sharping, S",
+                "Somrak, A",
+                "Sullivan, D",
+                "Welle, K",
+                "Whittington, J",
+                "Wilkins, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          7,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Teaches clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on experience in the methodologies used to diagnose, treat, and prevent disease in animals.",
+      []
+    ],
     "VM 603": [
       "Structure and Function II",
       {
@@ -312562,141 +312697,6 @@
       "Teaches gross anatomy of the thoracic and abdominal cavity of the dog, cat, horse, ox, sheep, goat and pig; histology and physiology of the cardiovascular, respiratory and gastrointestinal systems; neurobiology of the autonomic system and pain; and clinical correlations between these subjects and the clinical experiences of VM 601.",
       []
     ],
-    "VM 606": [
-      "Clinical Practice II",
-      {
-        "AL1": [
-          "63493",
-          [
-            [
-              3,
-              "MWF",
-              "2258 Vet Med Basic Sciences Bldg",
-              40,
-              [
-                "Agapis, D",
-                "Aldridge, B",
-                "Aldridge, R",
-                "Allender, M",
-                "Austin, S",
-                "Elston, C",
-                "Fadl-Alla, B",
-                "Fan, T",
-                "Firkins, L",
-                "Fleming, K",
-                "Foreman, J",
-                "Foss, K",
-                "Garrett, E",
-                "Garrett, L",
-                "Graham, L",
-                "Grossman, B",
-                "Gutierrez Nibeyro, S",
-                "Hague, D",
-                "Harper, T",
-                "Hartman, S",
-                "Hexum, S",
-                "Johnson-Walker, Y",
-                "Kling, K",
-                "Knap, K",
-                "Lowe, J",
-                "Lowery, T",
-                "Maddox, C",
-                "Madsen, L",
-                "Marick, D",
-                "Marshall, T",
-                "McCoy, A",
-                "Mitek, A",
-                "Pavlovsky, G",
-                "Phillips, H",
-                "Ridgway, M",
-                "Sharping, S",
-                "Spinella, S",
-                "Stewart, M",
-                "Sullivan, D",
-                "Vaughn, D",
-                "Welle, K",
-                "Whittington, J",
-                "Wilkins, P",
-                "Williams, D"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          4,
-          5,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Teaches in greater depth the clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on exposure to the methodologies used to diagnose, treat, and prevent disease in animals.",
-      []
-    ],
-    "VM 612": [
-      "Clinical Practice III",
-      {
-        "A": [
-          "57992",
-          [
-            [
-              0,
-              "",
-              "TBA",
-              0,
-              [
-                "Aldridge, B",
-                "Allison, S",
-                "Austin, S",
-                "Barger, A",
-                "Belding, S",
-                "Connolly, S",
-                "Criley, J",
-                "Fan, T",
-                "Firkins, L",
-                "Fleming, K",
-                "Foreman, J",
-                "Frederico Canisso, I",
-                "Fredrickson, R",
-                "French, D",
-                "Garrett, E",
-                "Garrett, L",
-                "Gutierrez Nibeyro, S",
-                "Harper, T",
-                "Hsiao, S",
-                "Johnson-Walker, Y",
-                "Kling, K",
-                "Lowe, J",
-                "Maddox, C",
-                "McCoy, A",
-                "Phillips, H",
-                "Ridgway, M",
-                "Roady, P",
-                "Sharping, S",
-                "Somrak, A",
-                "Sullivan, D",
-                "Welle, K",
-                "Whittington, J",
-                "Wilkins, P"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          8,
-          7,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Teaches clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on experience in the methodologies used to diagnose, treat, and prevent disease in animals.",
-      []
-    ],
     "VM 608": [
       "Pathobiology III",
       {
@@ -313723,6 +313723,53 @@
       "Pathology, clinical pathology, and imaging of organ systems; epidemiology and food safety; and includes an integrative laboratory covering commonly encountered problems in infectious diseases.",
       []
     ],
+    "VM 617": [
+      "Professional Development",
+      {
+        "A": [
+          "59215",
+          [
+            [
+              290,
+              "MTWRF",
+              "TBA",
+              0,
+              [
+                "Allender, M",
+                "Austin, S",
+                "Barger, A",
+                "Connolly, S",
+                "Firkins, L",
+                "Foreman, J",
+                "Frederico Canisso, I",
+                "French, D",
+                "Hague, D",
+                "Harper, T",
+                "Lowe, J",
+                "McCoy, A",
+                "Phillips, H",
+                "Ridgway, M",
+                "Stewart, M",
+                "Welle, K",
+                "Whittington, J",
+                "Wilkins, P"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          8,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Provides students with a capstone experience near graduation to enhance their educations with advanced professional experiences tailored to their career needs and/or to strengthen perceived areas of weakness in their professional education and development.",
+      []
+    ],
     "VM 616": [
       "Clinical Practice VII",
       {
@@ -313783,53 +313830,6 @@
       "Teaches clinical skills, practices, and procedures used in the Veterinary Teaching Hospital and the Veterinary Diagnostic Laboratory and provides hands-on experience in the methodologies used to diagnose, treat, and prevent disease in animals.",
       []
     ],
-    "VM 617": [
-      "Professional Development",
-      {
-        "A": [
-          "59215",
-          [
-            [
-              290,
-              "MTWRF",
-              "TBA",
-              0,
-              [
-                "Allender, M",
-                "Austin, S",
-                "Barger, A",
-                "Connolly, S",
-                "Firkins, L",
-                "Foreman, J",
-                "Frederico Canisso, I",
-                "French, D",
-                "Hague, D",
-                "Harper, T",
-                "Lowe, J",
-                "McCoy, A",
-                "Phillips, H",
-                "Ridgway, M",
-                "Stewart, M",
-                "Welle, K",
-                "Whittington, J",
-                "Wilkins, P"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          8,
-          1,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Provides students with a capstone experience near graduation to enhance their educations with advanced professional experiences tailored to their career needs and/or to strengthen perceived areas of weakness in their professional education and development.",
-      []
-    ],
     "VM 642": [
       "Contemporary Issues in Vet Med",
       {
@@ -313858,36 +313858,6 @@
       },
       [],
       "An introductory course that enables students to understand their profession by considering current demographics of the field, key ethical challenges facing practitioners and frameworks to approach them, issues of veterinary care and social justice, depictions of vets in popular culture that may influence client's perceptions, and how current research can help students illuminate future visions of their roles in society. Mini-lectures and class discussion will be accompanied by guest presentations.",
-      []
-    ],
-    "VM 645": [
-      "Communications in Practice",
-      {
-        "A": [
-          "51018",
-          [
-            [
-              53,
-              "M",
-              "TBA",
-              0,
-              [
-                "Garrett, L"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          1,
-          1,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "An introductory course for third year veterinary students that will explore the service and communication side of veterinary medicine as well as facilitate in educating students on personal finance, resume development, interviewing contracts and negotiation, and intra and interpersonal communication.",
       []
     ],
     "VM 655": [
@@ -314204,6 +314174,36 @@
       "Teaches the practice of Small Animal Medicine and Surgery in neurology, clinical toxicology, imaging, musculoskeletal disease, oncology, hematology, immune-related diseases, ophthalmology, and animal behavior. Surgery laboratories occur throughout this course and the companion course VM 656.",
       []
     ],
+    "VM 645": [
+      "Communications in Practice",
+      {
+        "A": [
+          "51018",
+          [
+            [
+              53,
+              "M",
+              "TBA",
+              0,
+              [
+                "Garrett, L"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          1,
+          1,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "An introductory course for third year veterinary students that will explore the service and communication side of veterinary medicine as well as facilitate in educating students on personal finance, resume development, interviewing contracts and negotiation, and intra and interpersonal communication.",
+      []
+    ],
     "VM 656": [
       "Large Animal Medicine and Surgery III",
       {
@@ -314280,58 +314280,6 @@
       },
       [],
       "Teaches the practice of Large Animal Medicine and Surgery in neurology, clinical toxicology, imaging, musculoskeletal disease, oncology, hematology, immune-related diseases, ophthalmology, and animal behavior. Surgery laboratories occur throughout this course and the companion course VM 655.",
-      []
-    ],
-    "WLOF 201": [
-      "Elementary Wolof I",
-      {
-        "A": [
-          "55657",
-          [
-            [
-              5,
-              "MTWRF",
-              "1140 Literatures, Cultures, & Ling",
-              29,
-              [
-                "Toure, V"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          1,
-          0,
-          [],
-          -1
-        ],
-        "BTH": [
-          "78344",
-          [
-            [
-              5,
-              "MTWRF",
-              "ONLINE",
-              0,
-              [
-                "Toure, V"
-              ],
-              -1,
-              -1,
-              -1
-            ]
-          ],
-          5,
-          0,
-          0,
-          [],
-          -1
-        ]
-      },
-      [],
-      "Introduction to Wolof; emphasizes grammar, pronunciation, reading, and conversation in standard Wolof.",
       []
     ],
     "WLOF 404": [
@@ -314417,6 +314365,58 @@
       },
       [],
       "Continuation of elementary Wolof, with introduction of more advanced grammar; emphasizes more fluency in speaking, reading, and writing simple sentences in standard Wolof.",
+      []
+    ],
+    "WLOF 201": [
+      "Elementary Wolof I",
+      {
+        "A": [
+          "55657",
+          [
+            [
+              5,
+              "MTWRF",
+              "1140 Literatures, Cultures, & Ling",
+              29,
+              [
+                "Toure, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          1,
+          0,
+          [],
+          -1
+        ],
+        "BTH": [
+          "78344",
+          [
+            [
+              5,
+              "MTWRF",
+              "ONLINE",
+              0,
+              [
+                "Toure, V"
+              ],
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          5,
+          0,
+          0,
+          [],
+          -1
+        ]
+      },
+      [],
+      "Introduction to Wolof; emphasizes grammar, pronunciation, reading, and conversation in standard Wolof.",
       []
     ],
     "WLTE 478": [
@@ -315300,6 +315300,6 @@
     "finalDates": [],
     "finalTimes": []
   },
-  "updatedAt": "2026-12-28T05:47:04.130Z",
+  "updatedAt": "2026-12-28T05:48:35.810Z",
   "version": 3
 }
