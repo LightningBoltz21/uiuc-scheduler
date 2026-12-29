@@ -17,7 +17,6 @@ import { classes, periodToString } from '../../utils/misc';
 import { getCourseExplorerUrl } from '../../utils/semesters';
 import { ActionRow } from '..';
 import { OverlayCrnsContext, ScheduleContext } from '../../contexts';
-import { DELIVERY_MODES } from '../../constants';
 import { Section as SectionBean } from '../../data/beans';
 import { Seating } from '../../data/beans/Section';
 import { ErrorWithFields, softError } from '../../log';
@@ -128,11 +127,7 @@ export default function Section({
       style={pinned ? { backgroundColor: color } : undefined}
     >
       <div className="section-details">
-        <div className="delivery-mode">
-          {section.deliveryMode != null
-            ? DELIVERY_MODES[section.deliveryMode]
-            : ''}
-        </div>
+        <div className="delivery-mode" />
         <div className="meeting-container">
           {section.meetings.map((meeting, i) => {
             return (

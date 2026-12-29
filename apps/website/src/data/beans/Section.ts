@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 import { unique } from '../../utils/misc';
-import { DELIVERY_MODES, AZURE_FUNCTION_BASE_URL } from '../../constants';
+import { AZURE_FUNCTION_BASE_URL } from '../../constants';
 import Course from './Course';
 import Oscar from './Oscar';
 import { CrawlerMeeting, Meeting } from '../../types';
@@ -44,12 +44,6 @@ export default class Section {
 
   scheduleType: string;
 
-  campus: string;
-
-  deliveryMode: string | undefined;
-
-  gradeBasis: string;
-
   meetings: Meeting[];
 
   instructors: string[];
@@ -69,15 +63,7 @@ export default class Section {
     data: SectionConstructionData
   ) {
     this.term = oscar.term;
-    const [
-      crn,
-      meetings,
-      credits,
-      scheduleTypeIndex,
-      campusIndex,
-      attributeIndices,
-      gradeBasisIndex,
-    ] = data;
+    const [crn, meetings, credits, scheduleTypeIndex] = data;
 
     this.course = course;
     this.id = sectionId;
@@ -85,15 +71,6 @@ export default class Section {
     this.seating = [[], 0];
     this.credits = credits;
     this.scheduleType = oscar.scheduleTypes[scheduleTypeIndex] ?? 'unknown';
-    this.campus = oscar.campuses[campusIndex] ?? 'unknown';
-    const attributes = attributeIndices
-      .map((attributeIndex) => oscar.attributes[attributeIndex])
-      .flatMap((attribute) => (attribute == null ? [] : [attribute]));
-    this.deliveryMode = attributes.find(
-      (attribute) => attribute in DELIVERY_MODES
-    );
-
-    this.gradeBasis = oscar.gradeBases[gradeBasisIndex] ?? 'unknown';
     this.meetings = meetings.map<Meeting>(
       ([
         periodIndex,
@@ -102,33 +79,13 @@ export default class Section {
         locationIndex,
         instructors,
         dateRangeIndex,
-        // These fields will be undefined if oscar.version < 3
-        finalDateIndex,
-        finalTimeIndex,
       ]) => ({
         period: oscar.periods[periodIndex],
-        days: days === '&nbsp;' ? [] : days.split(''),
+        days: days.split(''),
         where,
         location: oscar.locations[locationIndex] ?? null,
-        // place instructors with (P) first and trim all elements
-        instructors: instructors
-          .sort((a, b) => {
-            const aHasP = a.endsWith(' (P)');
-            const bHasP = b.endsWith(' (P)');
-            if (aHasP && !bHasP) return -1;
-            if (!aHasP && bHasP) return 1;
-            return 0;
-          })
-          .map((instructor) => instructor.replace(/ \(P\)$/, '').trim()),
+        instructors,
         dateRange: oscar.dateRanges[dateRangeIndex] ?? null,
-        finalDate:
-          finalDateIndex === -1 || oscar.version < 3
-            ? null
-            : oscar.finalDates[finalDateIndex] ?? null,
-        finalTime:
-          finalTimeIndex === -1 || oscar.version < 3
-            ? null
-            : oscar.finalTimes[finalTimeIndex] ?? null,
       })
     );
     this.instructors = unique(

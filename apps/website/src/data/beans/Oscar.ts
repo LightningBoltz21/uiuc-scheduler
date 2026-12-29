@@ -26,17 +26,7 @@ export default class Oscar {
 
   dateRanges: DateRange[];
 
-  finalDates: Date[];
-
-  finalTimes: (Period | null)[];
-
   scheduleTypes: string[];
-
-  campuses: string[];
-
-  attributes: string[];
-
-  gradeBases: string[];
 
   locations: (Location | null)[];
 
@@ -87,33 +77,6 @@ export default class Oscar {
       };
     });
 
-    this.finalTimes =
-      caches.finalTimes === undefined
-        ? []
-        : caches.finalTimes.map((finalTime, i) => {
-            if (finalTime === 'TBA') return null;
-            const finalSegments = finalTime.split(' - ');
-            if (finalSegments.length !== 2) {
-              softError(
-                new ErrorWithFields({
-                  message: 'finalTime did not follow expected format',
-                  fields: {
-                    finalTime,
-                    cacheIndex: i,
-                    term: this.term,
-                  },
-                })
-              );
-              return null;
-            }
-
-            const [start, end] = finalSegments as [string, string];
-            return {
-              start: stringToTime(start),
-              end: stringToTime(end),
-            };
-          });
-
     this.dateRanges = caches.dateRanges.map((dateRange, i) => {
       let segments = dateRange.split(' - ');
       if (segments.length !== 2) {
@@ -137,17 +100,7 @@ export default class Oscar {
       return { from, to };
     });
 
-    this.finalDates =
-      caches.finalDates === undefined
-        ? []
-        : caches.finalDates?.map((date) => {
-            return new Date(date);
-          });
-
     this.scheduleTypes = caches.scheduleTypes;
-    this.campuses = caches.campuses;
-    this.attributes = caches.attributes;
-    this.gradeBases = caches.gradeBases;
     // The crawler stores places it has no coordinates for (like online or
     // "TBA") with `null` coordinates
     this.locations = caches.locations.map(({ lat, long }) =>
