@@ -18,6 +18,7 @@ import {
 import { Oscar } from '../../data/beans';
 import { COURSES } from '../../constants';
 import useDownloadOscarData from '../../data/hooks/useDownloadOscarData';
+import useDownloadSampleOscar from '../../data/hooks/useDownloadSampleOscar';
 import useDownloadTerms from '../../data/hooks/useDownloadTerms';
 import useEnsureValidTerm from '../../data/hooks/useEnsureValidTerm';
 import useExtractFriendInfo from '../../data/hooks/useExtractFriendInfo';
@@ -124,7 +125,8 @@ function TermDataLoader({
 }: TermDataLoaderProps): React.ReactElement {
   // This is the largest download in the app and only depends on the term,
   // so it runs next to the stages below instead of waiting for them
-  const oscarState = useDownloadOscarData(currentTerm);
+  const wholeOscarState = useDownloadOscarData(currentTerm);
+  const sampleOscar = useDownloadSampleOscar(currentTerm);
   // Lets the user switch terms even while the rest of the app is loading
   const termsState = { terms, onChangeTerm: setTerm, currentTerm };
 
@@ -160,7 +162,11 @@ function TermDataLoader({
                   >
                     {(friendScheduleState): React.ReactElement => (
                       <WhenLoaded
-                        state={oscarState}
+                        state={chooseOscar(
+                          wholeOscarState,
+                          sampleOscar,
+                          termScheduleData
+                        )}
                         renderPending={showSkeleton(
                           'Course Explorer data for the current term',
                           skeletonProps
@@ -240,6 +246,29 @@ function TermDataLoader({
       }}
     </Stage>
   );
+}
+
+/**
+ * Picks the course data to show the app with: the whole term once it's here,
+ * and until then the sample courses, if the user's schedules have no others.
+ */
+function chooseOscar(
+  wholeOscarState: LoadingState<Oscar>,
+  sampleOscar: Oscar | null,
+  termScheduleData: Immutable<TermScheduleData>
+): LoadingState<Oscar> {
+  if (wholeOscarState.type === 'loaded' || sampleOscar === null) {
+    return wholeOscarState;
+  }
+  const hasAllCourses = Object.values(termScheduleData.versions).every(
+    ({ schedule }) =>
+      schedule.desiredCourses.every(
+        (courseId) => sampleOscar.findCourse(courseId) !== undefined
+      )
+  );
+  return hasAllCourses
+    ? { type: 'loaded', result: sampleOscar }
+    : wholeOscarState;
 }
 
 type RawScheduleData = Parameters<typeof useMigrateScheduleData>[0];

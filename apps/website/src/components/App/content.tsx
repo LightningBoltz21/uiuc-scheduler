@@ -16,12 +16,28 @@ import {
 } from './navigation';
 import { classes } from '../../utils/misc';
 import lazyWithRetry from '../../utils/lazyWithRetry';
+import { ScheduleContext } from '../../contexts';
 import { AccountContextValue } from '../../contexts/account';
 import { Term } from '../../types';
 
 // The map library is a third of the app's code, so only download it for people
 // who open the Map tab
 const Map = lazyWithRetry(() => import('../Map'));
+
+/**
+ * Starts the analytics scripts in `public/index.html`, which wait for this
+ * so that they don't slow down loading the app.
+ * This is a separate component so that changes to the schedule
+ * don't re-render the whole app.
+ */
+function AnalyticsStarter(): null {
+  const [{ oscar }] = useContext(ScheduleContext);
+  useEffect(() => {
+    if (oscar.isPartial) return;
+    window.dispatchEvent(new Event('app-shown'));
+  }, [oscar.isPartial]);
+  return null;
+}
 
 /**
  * Renders the actual content at the root of the app
@@ -34,14 +50,9 @@ function AppContentBase(): React.ReactElement {
     useContext(AppNavigationContext);
   const captureRef = useRef<HTMLDivElement>(null);
 
-  // Starts the analytics scripts in `public/index.html`, which wait for this
-  // so that they don't slow down loading the app
-  useEffect(() => {
-    window.dispatchEvent(new Event('app-shown'));
-  }, []);
-
   return (
     <>
+      <AnalyticsStarter />
       <AppMobileNav captureRef={captureRef} />
       <Header
         currentTab={currentTabIndex}
