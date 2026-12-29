@@ -21,51 +21,12 @@ export type CourseAddProps = {
   className?: string;
 };
 
-type SortKey = 'deliveryMode' | 'campus';
-
-type SortFilter = {
-  [sortKey in SortKey]: string[];
-};
-
-function isSortKey(sortKey: string): sortKey is SortKey {
-  switch (sortKey) {
-    case 'deliveryMode':
-    case 'campus':
-      return true;
-    default:
-      return false;
-  }
-}
-
-function doesFilterMatchCourse(
-  course: CourseBean,
-  filter: SortFilter
-): boolean {
-  return Object.entries(filter).every(([key, tags]) => {
-    if (!isSortKey(key)) return true;
-
-    return (
-      tags.length === 0 ||
-      course.sections.some((section) => {
-        const sortValue = section[key];
-        if (sortValue == null) return false;
-
-        return tags.includes(sortValue);
-      })
-    );
-  });
-}
-
 export default function CourseAdd({
   className,
 }: CourseAddProps): React.ReactElement {
   const [{ oscar, desiredCourses, colorMap }, { patchSchedule }] =
     useContext(ScheduleContext);
   const [keyword, setKeyword] = useState('');
-  const [filter] = useState<SortFilter>({
-    deliveryMode: [],
-    campus: [],
-  });
   const [activeIndex, setActiveIndex] = useState(0);
   const inputRef = useRef<HTMLInputElement | null>(null);
 
@@ -96,14 +57,12 @@ export default function CourseAdd({
     setActiveIndex(0);
 
     return oscar.courses
-      .filter((course) => {
-        const keywordMatch =
-          course.subject === subject && course.number.startsWith(number);
-        const filterMatch = doesFilterMatchCourse(course, filter);
-        return keywordMatch && filterMatch;
-      })
+      .filter(
+        (course) =>
+          course.subject === subject && course.number.startsWith(number)
+      )
       .filter((course) => !desiredCourses.includes(course.id));
-  }, [oscar, keyword, filter, desiredCourses]);
+  }, [oscar, keyword, desiredCourses]);
 
   const handleAddCourse = useCallback(
     (course: CourseBean) => {
@@ -173,7 +132,6 @@ export default function CourseAdd({
             />
           </div>
         </div>
-        {/* Campus and Delivery Mode filters disabled */}
       </div>
       {courses.length > 0 ? (
         courses.map((course) => (

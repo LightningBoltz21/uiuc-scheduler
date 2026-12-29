@@ -18,7 +18,6 @@ export interface EventBlockPosition extends TimeBlockPosition {
 }
 
 export type EventBlocksProps = {
-  className?: string;
   event: Immutable<Event>;
   owner?: string;
   scheduleName?: string;
@@ -39,7 +38,6 @@ export type EventBlocksProps = {
 };
 
 export default function EventBlocks({
-  className,
   event,
   owner,
   scheduleName,
@@ -121,9 +119,7 @@ export default function EventBlocks({
     // eslint-disable-next-line
     const mouseMoveHandler = (e_: MouseEvent): void => handleMouseMove(e_, ref);
 
-    const handleMouseUp = (
-      ref_: React.RefObject<HTMLDivElement>
-    ): void => {
+    const handleMouseUp = (ref_: React.RefObject<HTMLDivElement>): void => {
       if (!ref_.current) return;
       ref_.current.className = savedClassListRef.current || '';
       ref_.current.style.cssText = savedStyleRef.current || '';
@@ -210,7 +206,6 @@ export default function EventBlocks({
 
   return (
     <TimeBlocks
-      className={className}
       id={event.id}
       meetingIndex={1}
       period={event.period}

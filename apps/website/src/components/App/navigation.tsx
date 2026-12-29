@@ -125,12 +125,12 @@ type AppMobileNavDisplayProps = {
  * not needing valid values for the app data contexts.
  */
 export function AppMobileNavDisplay({
-  onCopyCrns = (): void => undefined,
-  enableCopyCrns = false,
-  onExportCalendar = (): void => undefined,
-  enableExportCalendar = false,
-  onDownloadCalendar = (): void => undefined,
-  enableDownloadCalendar = false,
+  onCopyCrns,
+  enableCopyCrns,
+  onExportCalendar,
+  enableExportCalendar,
+  onDownloadCalendar,
+  enableDownloadCalendar,
   accountState = { type: 'loading' },
 }: AppMobileNavDisplayProps): React.ReactElement | null {
   const mobile = !useScreenWidth(DESKTOP_BREAKPOINT);

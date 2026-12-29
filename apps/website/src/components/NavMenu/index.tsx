@@ -9,8 +9,6 @@ export type NavMenuProps = {
   items: string[];
   currentItem: number;
   onChangeItem: (next: number) => void;
-  className?: string;
-  style?: React.CSSProperties;
 };
 
 /**
@@ -20,11 +18,9 @@ export default function NavMenu({
   items,
   currentItem,
   onChangeItem,
-  className,
-  style,
 }: NavMenuProps): React.ReactElement {
   return (
-    <div className={classes('nav-menu', className)} style={style}>
+    <div className="nav-menu">
       {items.map((item, idx) => (
         <Button
           className={classes('nav-button', currentItem === idx && 'active')}

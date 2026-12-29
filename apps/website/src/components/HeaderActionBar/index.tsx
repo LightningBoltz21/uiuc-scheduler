@@ -6,9 +6,9 @@ import {
   faMugHot,
 } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import React, { useCallback, useState } from 'react';
+import React from 'react';
 
-import { Button, InvitationModal } from '..';
+import { Button } from '..';
 import {
   LARGE_MOBILE_BREAKPOINT,
   LARGE_DESKTOP_BREAKPOINT,
@@ -16,7 +16,6 @@ import {
 } from '../../constants';
 import useMedia from '../../hooks/useMedia';
 import { AccountContextValue } from '../../contexts/account';
-import { classes } from '../../utils/misc';
 import { DropdownMenu, DropdownMenuAction } from '../Select';
 import AccountDropdown from '../AccountDropdown';
 import ShareIcon from '../ShareIcon';
@@ -24,8 +23,6 @@ import ShareIcon from '../ShareIcon';
 import './stylesheet.scss';
 
 export type HeaderActionBarProps = {
-  className?: string;
-  style?: React.CSSProperties;
   accountState: AccountContextValue | { type: 'loading' };
   onCopyCrns?: () => void;
   enableCopyCrns?: boolean;
@@ -43,8 +40,6 @@ export type HeaderActionBarProps = {
  * letting any substantive state be passed in as props.
  */
 export default function HeaderActionBar({
-  className,
-  style,
   accountState,
   onCopyCrns = (): void => undefined,
   enableCopyCrns = false,
@@ -53,10 +48,6 @@ export default function HeaderActionBar({
   onDownloadCalendar = (): void => undefined,
   enableDownloadCalendar = false,
 }: HeaderActionBarProps): React.ReactElement {
-  const [invitationOpen, setInvitationOpen] = useState(false);
-
-  const hideInvitation = useCallback(() => setInvitationOpen(false), []);
-
   // Coalesce the export options into the props for a single <DropdownMenu>
   const enableExport =
     enableCopyCrns || enableDownloadCalendar || enableExportCalendar;
@@ -96,7 +87,7 @@ export default function HeaderActionBar({
   );
 
   return (
-    <div className={classes('header-action-bar', className)} style={style}>
+    <div className="header-action-bar">
       <Button href={DONATE_LINK} className="header-action-bar__button">
         <FontAwesomeIcon
           className="header-action-bar__button-icon"
@@ -119,7 +110,6 @@ export default function HeaderActionBar({
           <FontAwesomeIcon fixedWidth icon={faCaretDown} />
         </div>
       </DropdownMenu>
-      <InvitationModal show={invitationOpen} onHide={hideInvitation} />
 
       <AccountDropdown state={accountState} />
     </div>

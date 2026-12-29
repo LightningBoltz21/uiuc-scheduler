@@ -17,8 +17,6 @@ import './stylesheet.scss';
 
 export type SelectProps<Id extends string | number> = {
   className?: string;
-  style?: React.CSSProperties;
-  menuAnchor?: 'left' | 'right';
   current: Id;
   onChange: (newId: Id) => void;
   options: SelectOption<Id>[];
@@ -86,8 +84,6 @@ export interface ButtonAction<Id extends string | number> {
  */
 export default function Select<Id extends string | number>({
   className,
-  style,
-  menuAnchor = 'left',
   current,
   onChange,
   options,
@@ -168,9 +164,8 @@ export default function Select<Id extends string | number>({
 
   return (
     <div
-      className={classes('Button', 'Select', className, `anchor-${menuAnchor}`)}
+      className={classes('Button', 'Select', className, 'anchor-left')}
       onClick={(): void => trySetOpened(!opened)}
-      style={style}
       id={id}
     >
       <div className="text">{label}</div>
@@ -315,24 +310,12 @@ export default function Select<Id extends string | number>({
   );
 }
 
-export type LoadingSelectProps = {
-  className?: string;
-  label?: string;
-};
-
-/**
- * Visually similar to a `<Select>` component,
- * except it cannot be interacted with and displays the given label text
- * (default: "Loading") next to a small spinner
- */
-export function LoadingSelect({
-  className,
-  label = 'Loading',
-}: LoadingSelectProps): React.ReactElement {
+/** Looks like a disabled `<Select>` with a small spinner */
+export function LoadingSelect(): React.ReactElement {
   return (
-    <div className={classes('Button', 'Select', className, 'disabled')}>
+    <div className="Button Select disabled">
       <Spinner size="small" style={{ marginRight: 12 }} />
-      <div className="text">{label}</div>
+      <div className="text">Loading</div>
       <FontAwesomeIcon fixedWidth icon={faCaretDown} />
     </div>
   );
@@ -340,7 +323,6 @@ export function LoadingSelect({
 
 export type DropdownMenuProps = {
   className?: string;
-  style?: React.CSSProperties;
   menuAnchor?: 'left' | 'right';
   children: React.ReactNode;
   items: DropdownMenuAction[];
@@ -361,7 +343,6 @@ export interface DropdownMenuAction {
  */
 export function DropdownMenu({
   className,
-  style,
   menuAnchor = 'left',
   children,
   items,
@@ -380,7 +361,6 @@ export function DropdownMenu({
       onClick={(): void => {
         if (!disabled) setOpened(!opened);
       }}
-      style={style}
       id="export-button"
     >
       {children}
@@ -437,7 +417,6 @@ export function DropdownMenu({
 
 type AutoFocusInputProps = {
   className?: string;
-  style?: React.CSSProperties;
   value: string;
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
   placeholder?: string;
@@ -451,7 +430,6 @@ type AutoFocusInputProps = {
  */
 export function AutoFocusInput({
   className,
-  style,
   value,
   onChange,
   placeholder,
@@ -468,7 +446,6 @@ export function AutoFocusInput({
   return (
     <input
       className={className}
-      style={style}
       value={value}
       onChange={onChange}
       placeholder={placeholder}

@@ -38,7 +38,7 @@ export default function Scheduler(): React.ReactElement {
   const [{ currentVersion }] = useContext(ScheduleContext);
 
   const { compare, pinned, pinSelf, expanded, setCompareState } =
-    useCompareStateFromStorage({ pinDefault: [currentVersion] });
+    useCompareStateFromStorage([currentVersion]);
   const [overlaySchedules, setOverlaySchedules] = useState<string[]>([]);
 
   const handleCompareSchedules = useCallback(

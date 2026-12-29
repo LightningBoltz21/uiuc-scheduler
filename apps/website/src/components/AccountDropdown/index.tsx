@@ -13,15 +13,12 @@ import { ThemeContext } from '../../contexts';
 import LoginModal from '../LoginModal';
 import { DropdownMenu, DropdownMenuAction } from '../Select';
 import Spinner from '../Spinner';
-import { classes } from '../../utils/misc';
 import { isAuthEnabled } from '../../data/firebase';
 
 import './stylesheet.scss';
 
 export type AccountDropdownProps = {
   state: AccountContextValue | { type: 'loading' };
-  className?: string;
-  style?: React.CSSProperties;
 };
 
 /**
@@ -36,8 +33,6 @@ export type AccountDropdownProps = {
  */
 export default function AccountDropdown({
   state,
-  className,
-  style,
 }: AccountDropdownProps): React.ReactElement | null {
   const [loginOpen, setLoginOpen] = useState(false);
   const hideLogin = useCallback(() => setLoginOpen(false), []);
@@ -116,8 +111,7 @@ export default function AccountDropdown({
         disabled={disabled}
         menuAnchor="right"
         items={items}
-        className={classes('account-dropdown', className)}
-        style={style}
+        className="account-dropdown"
       >
         <div className="account-dropdown__content">
           <div className="account-dropdown__circle">{circleContent}</div>
