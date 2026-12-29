@@ -111,20 +111,30 @@ const app = (
   </AppDataLoader>
 );
 
-// The friends service, which the tests answer by hand
-let answer: (response: { data: unknown }) => void;
-let fail: (error: Error) => void;
-async function settle(respond: () => void): Promise<void> {
+// The request to the friends service that hasn't been answered yet
+type FriendsRequest = {
+  answer: (response: { data: unknown }) => void;
+  fail: (error: Error) => void;
+};
+let request: FriendsRequest | null = null;
+
+// Waits until the app has asked for the friends, and then responds
+async function respond(how: (pending: FriendsRequest) => void): Promise<void> {
+  await waitFor(() => expect(request).not.toBeNull());
   await act(async () => {
-    respond();
+    how(request as FriendsRequest);
+    request = null;
     await Promise.resolve();
   });
 }
+const answerFriends = (): Promise<void> =>
+  respond(({ answer }) => answer({ data: { ...FRIEND_SCHEDULES } }));
 
 describe('loading friends in the background', () => {
   beforeEach(() => {
     window.localStorage.clear();
     renders = [];
+    request = null;
     asMockFunction(useFirebaseAuth).mockReturnValue({
       type: 'loaded',
       result: {
@@ -161,8 +171,7 @@ describe('loading friends in the background', () => {
     ).mockImplementation(
       () =>
         new Promise((resolve, reject) => {
-          answer = resolve;
-          fail = reject;
+          request = { answer: resolve, fail: reject };
         })
     );
   });
@@ -171,7 +180,7 @@ describe('loading friends in the background', () => {
     render(app);
     await screen.findByText('202702: 1 course, friends loading:');
 
-    await settle(() => answer({ data: FRIEND_SCHEDULES }));
+    await answerFriends();
     await screen.findByText('202702: 1 course, friends loaded: Alma');
   });
 
@@ -180,14 +189,14 @@ describe('loading friends in the background', () => {
     render(app);
     await screen.findByText('202702: 1 course, friends loading:');
 
-    await settle(() => fail(new Error('service is down')));
+    await respond(({ fail }) => fail(new Error('service is down')));
     await screen.findByText('202702: 1 course, friends error:');
   });
 
   it('keeps the app on screen when a friend shares another schedule', async () => {
     render(app);
     await screen.findByText('202702: 1 course, friends loading:');
-    await settle(() => answer({ data: FRIEND_SCHEDULES }));
+    await answerFriends();
     await screen.findByText('202702: 1 course, friends loaded: Alma');
 
     act(() =>
@@ -199,15 +208,14 @@ describe('loading friends in the background', () => {
       })
     );
     screen.getByText('202702: 1 course, friends loading:');
-    await waitFor(() => expect(axios).toHaveBeenCalledTimes(2));
-    await settle(() => answer({ data: { ...FRIEND_SCHEDULES } }));
+    await answerFriends();
     await screen.findByText('202702: 1 course, friends loaded: Alma');
   });
 
   it("doesn't show the friends from another term", async () => {
     render(app);
     await screen.findByText('202702: 1 course, friends loading:');
-    await settle(() => answer({ data: FRIEND_SCHEDULES }));
+    await answerFriends();
     await screen.findByText('202702: 1 course, friends loaded: Alma');
 
     act(() => setTerm('202608'));
@@ -216,7 +224,7 @@ describe('loading friends in the background', () => {
     // Going back asks for them again
     act(() => setTerm('202702'));
     await screen.findByText('202702: 1 course, friends loading:');
-    await settle(() => answer({ data: FRIEND_SCHEDULES }));
+    await answerFriends();
     await screen.findByText('202702: 1 course, friends loaded: Alma');
 
     expect(
@@ -227,7 +235,7 @@ describe('loading friends in the background', () => {
   it('settles instead of rendering again and again', async () => {
     render(app);
     await screen.findByText('202702: 1 course, friends loading:');
-    await settle(() => answer({ data: FRIEND_SCHEDULES }));
+    await answerFriends();
     await screen.findByText('202702: 1 course, friends loaded: Alma');
     expect(renders.length).toBeLessThan(10);
   });
