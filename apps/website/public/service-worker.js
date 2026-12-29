@@ -14,6 +14,8 @@
  * To turn it off, publish it with only these two lines instead:
  *   self.addEventListener('install', () => self.skipWaiting());
  *   self.addEventListener('activate', () => self.registration.unregister());
+ * Also remove `registerServiceWorker()` from `src/index.tsx`.
+ * Otherwise browsers keep the two lines above, which do nothing.
  */
 
 // Also used in `registerServiceWorker.ts`
