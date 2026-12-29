@@ -2,13 +2,10 @@ import React from 'react';
 import safeStringify from 'fast-safe-stringify';
 
 import { ErrorWithFields } from '../../log';
-import { classes } from '../../utils/misc';
 
 export type ErrorDetailsFieldProps = {
   name: string;
   children: React.ReactNode;
-  style?: React.CSSProperties;
-  className?: string;
 };
 
 /**
@@ -17,11 +14,9 @@ export type ErrorDetailsFieldProps = {
 export function ErrorDetailsField({
   name,
   children,
-  style,
-  className,
 }: ErrorDetailsFieldProps): React.ReactElement {
   return (
-    <div className={classes(className, 'error-details-field')} style={style}>
+    <div className="error-details-field">
       <strong>{name}</strong>: {children}
     </div>
   );

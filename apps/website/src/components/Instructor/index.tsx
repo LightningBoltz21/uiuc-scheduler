@@ -14,7 +14,6 @@ import { ScheduleContext } from '../../contexts';
 import './stylesheet.scss';
 
 export type InstructorProps = {
-  className?: string;
   color: string | undefined;
   name: string;
   sections: SectionBean[];
@@ -22,7 +21,6 @@ export type InstructorProps = {
 };
 
 export default function Instructor({
-  className,
   color,
   name,
   sections,
@@ -67,13 +65,7 @@ export default function Instructor({
   const ratingsTooltipId = useId();
   const excludeTooltipId = useId();
   return (
-    <div
-      className={classes(
-        'Instructor',
-        !expanded && 'divider-bottom',
-        className
-      )}
-    >
+    <div className={classes('Instructor', !expanded && 'divider-bottom')}>
       <ActionRow
         label={name || 'Not Assigned'}
         actions={[

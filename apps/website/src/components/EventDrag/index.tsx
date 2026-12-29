@@ -17,18 +17,9 @@ import { Event } from '../../types';
 
 export type EventDragProps = {
   enabled?: boolean;
-  className?: string;
-  defaultName?: string;
-  minDuration?: number;
-  snap?: number;
   daysRef: React.RefObject<HTMLDivElement>;
   timesRef: React.RefObject<HTMLDivElement>;
-  overlay?: boolean;
-  includeContent?: boolean;
-  canBeTabFocused?: boolean;
   deviceHasHover?: boolean;
-  scheduleId?: string;
-  onCreate?: (ev: Event) => void;
   containerRef?: React.RefObject<HTMLDivElement>;
 };
 
@@ -36,21 +27,14 @@ type DraftEvent = { day: string; start: number; end: number };
 
 const DRAG_THRESHOLD_PX = 14;
 const MIN_EVENT_DURATION = 14; // minutes
+const SNAP = 15; // minutes
+const DEFAULT_NAME = 'New Recurring Event';
 
 export default function EventDrag({
   enabled = true,
-  className,
-  defaultName = 'New Recurring Event',
-  minDuration = 0,
-  snap = 15,
   daysRef,
   timesRef,
-  overlay = false,
-  includeContent = true,
-  canBeTabFocused = false,
   deviceHasHover = true,
-  scheduleId,
-  onCreate,
   containerRef,
 }: EventDragProps): React.ReactElement | null {
   const [{ colorMap, events }, { patchSchedule, setCourseContainerTab }] =
@@ -67,11 +51,6 @@ export default function EventDrag({
     day: string;
     anchor: number;
   } | null>(null);
-
-  const snapTo = useCallback(
-    (m: number): number => Math.round(m / snap) * snap,
-    [snap]
-  );
 
   const BLOCK_SELECTOR =
     '.meeting, .meeting--dragging, .meeting--clone, [data-meeting], [data-event], .Event';
@@ -132,17 +111,15 @@ export default function EventDrag({
       const day = DAYS[col] ?? null;
 
       const pctY = (clientY - timesTop) / Math.max(1, timesHeight);
-      let minutes = snapTo(OPEN + pctY * (CLOSE - OPEN));
+      let minutes = Math.round((OPEN + pctY * (CLOSE - OPEN)) / SNAP) * SNAP;
       if (minutes < OPEN) minutes = OPEN;
       if (minutes > CLOSE) minutes = CLOSE;
 
       return { day, minutes };
     },
-    [daysRef, timesRef, snapTo]
+    [daysRef, timesRef]
   );
 
-  // Resize the draftEvent as the pointer
-  // moves, respecting bounds and min duration
   const handlePointerDown = useCallback(
     (e: React.PointerEvent): void => {
       if (!enabled) return;
@@ -156,16 +133,14 @@ export default function EventDrag({
 
       pressRef.current = { x: clientX, y: clientY, day, anchor: minutes };
 
-      const start0 = Math.min(minutes, CLOSE - minDuration);
-      const end0 = Math.min(CLOSE, start0 + minDuration);
-      const draft0: DraftEvent = { day, start: start0, end: end0 };
+      const draft0: DraftEvent = { day, start: minutes, end: minutes };
       draftRef.current = draft0;
       setDraftEvent(draft0);
 
       rootRef.current?.setPointerCapture(pointerId);
       e.preventDefault();
     },
-    [enabled, isOverExistingBlock, pointToDayTime, minDuration]
+    [enabled, isOverExistingBlock, pointToDayTime]
   );
 
   // dragging: resize draftEvent as the pointer moves
@@ -185,24 +160,8 @@ export default function EventDrag({
 
       const { minutes: cur } = pointToDayTime(clientX, clientY);
 
-      let start = Math.min(anchor, cur);
-      let end = Math.max(anchor, cur);
-
-      if (end - start < minDuration) {
-        if (cur >= anchor) end = start + minDuration;
-        else start = end - minDuration;
-      }
-
-      if (start < OPEN) {
-        const shift = OPEN - start;
-        start = OPEN;
-        end = Math.min(CLOSE, end + shift);
-      }
-      if (end > CLOSE) {
-        const shift = end - CLOSE;
-        end = CLOSE;
-        start = Math.max(OPEN, start - shift);
-      }
+      const start = Math.min(anchor, cur);
+      const end = Math.max(anchor, cur);
 
       const next: DraftEvent = { day: pressDay, start, end };
       draftRef.current = next;
@@ -210,19 +169,15 @@ export default function EventDrag({
 
       e.preventDefault();
     },
-    [minDuration, pointToDayTime]
+    [pointToDayTime]
   );
 
   // mouse up: commit a new event and switch to the Events tab
   const handlePointerUp = useCallback(
     (e: React.PointerEvent): void => {
       const { pointerId } = e;
-      try {
-        if (rootRef.current?.hasPointerCapture(pointerId)) {
-          rootRef.current.releasePointerCapture(pointerId);
-        }
-      } catch {
-        /* no-op */
+      if (rootRef.current?.hasPointerCapture(pointerId)) {
+        rootRef.current.releasePointerCapture(pointerId);
       }
 
       const { current: d } = draftRef;
@@ -237,7 +192,7 @@ export default function EventDrag({
 
         const newEvent: Event = {
           id: eventId,
-          name: defaultName,
+          name: DEFAULT_NAME,
           days: [d.day],
           period: { start: d.start, end: d.end },
           showEditForm: true,
@@ -248,20 +203,12 @@ export default function EventDrag({
           colorMap: { ...colorMap, [eventId]: getRandomColor() },
         });
 
-        onCreate?.(newEvent);
         setCourseContainerTab(RECURRING_EVENTS);
       }
 
       e.preventDefault();
     },
-    [
-      defaultName,
-      patchSchedule,
-      events,
-      colorMap,
-      onCreate,
-      setCourseContainerTab,
-    ]
+    [patchSchedule, events, colorMap, setCourseContainerTab]
   );
 
   // Scoped pointerdown listener: only inside the calendar root
@@ -304,7 +251,7 @@ export default function EventDrag({
   return (
     <div
       ref={rootRef}
-      className={['event-drag-overlay', className].filter(Boolean).join(' ')}
+      className="event-drag-overlay"
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
@@ -321,7 +268,7 @@ export default function EventDrag({
           period={{ start: draftEvent.start, end: draftEvent.end }}
           tempStart={draftEvent.start}
           days={[draftEvent.day]}
-          contentHeader={[{ className: 'event-name', content: defaultName }]}
+          contentHeader={[{ className: 'event-name', content: DEFAULT_NAME }]}
           contentBody={[
             {
               className: 'period',
@@ -332,7 +279,7 @@ export default function EventDrag({
             },
           ]}
           popover={[
-            { name: 'Name', content: defaultName },
+            { name: 'Name', content: DEFAULT_NAME },
             {
               name: 'Time',
               content: periodToString({
@@ -341,13 +288,10 @@ export default function EventDrag({
               }),
             },
           ]}
-          overlay={overlay}
           capture={false}
           sizeInfo={draftEventSizeInfo}
           includeDetailsPopover={false}
-          includeContent={includeContent}
-          canBeTabFocused={canBeTabFocused}
-          schedule={scheduleId}
+          includeContent
           selectedMeeting={null}
           deviceHasHover={deviceHasHover}
         />

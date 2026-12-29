@@ -9,7 +9,6 @@ export type TabProps = {
   onClick: () => void;
   active?: boolean;
   className?: string;
-  style?: React.CSSProperties;
 };
 
 /**
@@ -20,12 +19,10 @@ export default function Tab({
   active = false,
   onClick,
   className,
-  style,
 }: TabProps): React.ReactElement {
   return (
     <button
       className={classes('Tab', active && 'active', className)}
-      style={style}
       onClick={onClick}
       type="button"
       id={label}

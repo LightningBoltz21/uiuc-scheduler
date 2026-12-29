@@ -16,7 +16,6 @@ export interface SectionBlockPosition extends TimeBlockPosition {
 }
 
 export type SectionBlocksProps = {
-  className?: string;
   crn: string;
   schedule?: string;
   overlay?: boolean;
@@ -33,7 +32,6 @@ export type SectionBlocksProps = {
 };
 
 export default function SectionBlocks({
-  className,
   crn,
   schedule,
   overlay = false,
@@ -60,7 +58,6 @@ export default function SectionBlocks({
         return (
           <TimeBlocks
             key={`${section.course.id}-${section.id}-${i}`}
-            className={className}
             id={section.course.id}
             meetingIndex={i}
             period={period}

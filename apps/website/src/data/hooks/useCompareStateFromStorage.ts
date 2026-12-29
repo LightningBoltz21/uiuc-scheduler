@@ -14,13 +14,6 @@ type HookResult = {
   ) => void;
 };
 
-type Props = {
-  compareDefault?: boolean;
-  pinDefault?: string[];
-  pinSelfDefault?: boolean;
-  expandedDefault?: boolean;
-};
-
 /**
  * Gets the current UI state from local storage.
  * Do not call this function in a non-root component;
@@ -31,37 +24,34 @@ type Props = {
  * with different schedules if desired,
  * but still have the app resume to the last viewed schedule when opened again.
  */
-export default function useCompareStateFromStorage({
-  compareDefault,
-  pinDefault,
-  pinSelfDefault,
-  expandedDefault,
-}: Props): HookResult {
+export default function useCompareStateFromStorage(
+  pinDefault: string[]
+): HookResult {
   const [compare, setCompare] = useLocalStorageState<boolean>(
     'compare-panel-state-compareValue',
     {
-      defaultValue: compareDefault ?? false,
+      defaultValue: false,
       storageSync: false,
     }
   );
   const [pinned, setPinned] = useLocalStorageState<string[]>(
     'compare-panel-state-pinnedSchedules',
     {
-      defaultValue: pinDefault ?? [],
+      defaultValue: pinDefault,
       storageSync: false,
     }
   );
   const [pinSelf, setPinSelf] = useLocalStorageState<boolean>(
     'compare-panel-state-pinSelfValue',
     {
-      defaultValue: pinSelfDefault ?? true,
+      defaultValue: true,
       storageSync: false,
     }
   );
   const [expanded, setExpanded] = useLocalStorageState<boolean>(
     'compare-panel-state-expandedValue',
     {
-      defaultValue: expandedDefault ?? true,
+      defaultValue: true,
       storageSync: false,
     }
   );

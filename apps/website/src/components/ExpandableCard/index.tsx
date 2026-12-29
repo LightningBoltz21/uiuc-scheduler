@@ -2,15 +2,11 @@ import React, { useState } from 'react';
 import { faCaretDown } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
-import { classes } from '../../utils/misc';
-
 import './stylesheet.scss';
 
 export type ExpandableCardProps = {
   label?: string;
   children: React.ReactNode;
-  className?: string;
-  style?: React.CSSProperties;
 };
 
 /**
@@ -20,13 +16,11 @@ export type ExpandableCardProps = {
 export default function ExpandableCard({
   children,
   label = 'Details',
-  className,
-  style,
 }: ExpandableCardProps): React.ReactElement {
   const [showChildren, setShowChildren] = useState(false);
 
   return (
-    <div className={classes('expandable-card', className)} style={style}>
+    <div className="expandable-card">
       <button
         className="expandable-card-button"
         onClick={(): void => setShowChildren(!showChildren)}
