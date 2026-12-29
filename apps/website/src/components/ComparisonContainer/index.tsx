@@ -185,9 +185,6 @@ export default function ComparisonContainer({
               )
             );
             patchSchedule({ colorMap: newColorMap });
-            // updateFriendTermData((draft) => {
-            //   delete draft.accessibleSchedules[senderId];
-            // });
           })
           .catch((err) => {
             throw err;
@@ -301,7 +298,6 @@ export default function ComparisonContainer({
                       selected.includes(version.id) ? colorMap[version.id] : ''
                     }
                     name={version.name}
-                    // placeholder functions
                     handleEditSchedule={(): void => {
                       setEditInfo({
                         id: version.id,
@@ -361,7 +357,6 @@ export default function ComparisonContainer({
                 return (
                   <div key={friendId} className="friend">
                     <ScheduleRow
-                      // change id later on
                       id={friendId}
                       type="User"
                       hasCheck={false}
@@ -639,8 +634,6 @@ function ScheduleRow({
                   setIsOpen={setTooltipHover}
                   delayShow={20}
                   delayHide={100}
-                  // key={deviceHasHover ? 0 : 1}
-                  // events={deviceHasHover ? ['hover'] : []}
                 >
                   <p>{email}</p>
                 </ReactTooltip>

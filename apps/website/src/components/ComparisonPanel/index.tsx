@@ -34,8 +34,6 @@ export default function ComparisonPanel({
   const [hover, setHover] = useState(false);
   const [tooltipY, setTooltipY] = useState(0);
   const [invitationOpen, setInvitationOpen] = useState(false);
-  // const [hoverCompare, setHoverCompare] = useState(false);
-  // const [tooltipYCompare, setTooltipYCompare] = useState(0);
   const tooltipId = useId();
   const [loginOpen, setLoginOpen] = useState(false);
   const hideLogin = useCallback(() => setLoginOpen(false), []);
@@ -100,8 +98,6 @@ export default function ComparisonPanel({
           delayShow={20}
           delayHide={100}
           offset={70 - tooltipY}
-          // key={deviceHasHover ? 0 : 1}
-          // events={deviceHasHover ? ['hover'] : []}
         >
           <p>{expanded ? 'Collapse' : 'Expand for More Options'}</p>
         </ReactTooltip>
@@ -142,33 +138,6 @@ export default function ComparisonPanel({
           <p className="content-title">Schedule Combinations</p>
           <CombinationContainer compare={compare} />
         </div>
-        {/* <div
-          className={classes('comparison-overlay', 'left', compare && 'open')}
-          id="comparison-overlay-left"
-          onMouseEnter={(e: React.MouseEvent): void => {
-            setHoverCompare(true);
-            setTooltipYCompare(e.clientY);
-          }}
-        />
-        <ReactTooltip
-          key={tooltipYCompare}
-          className="overlay-tooltip"
-          variant="dark"
-          anchorId="comparison-overlay-left"
-          isOpen={hoverCompare}
-          setIsOpen={setHoverCompare}
-          delayShow={40}
-          delayHide={100}
-          offset={70 - tooltipYCompare}
-          // key={deviceHasHover ? 0 : 1}
-          // events={deviceHasHover ? ['hover'] : []}
-        >
-          <p>
-            Turn off Compare Schedule
-            <br />
-            to access courses and events
-          </p>
-        </ReactTooltip> */}
         <LoginModal show={loginOpen} onHide={hideLogin} comparison />
       </div>
     </div>
