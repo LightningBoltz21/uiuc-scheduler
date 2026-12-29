@@ -1,6 +1,8 @@
 import { Request, Response } from "express";
 import axios from "axios";
-import * as cheerio from "cheerio";
+// The slim build skips the parser we don't need, so it loads and parses faster
+// eslint-disable-next-line import/no-unresolved -- the rule can't read package exports
+import * as cheerio from "cheerio/slim";
 
 const UIUC_BASE_URL = "https://courses.illinois.edu";
 
