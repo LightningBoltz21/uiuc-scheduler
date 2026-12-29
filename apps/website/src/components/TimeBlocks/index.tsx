@@ -1,11 +1,11 @@
 import React, { useContext, useId } from 'react';
-import { Tooltip as ReactTooltip } from 'react-tooltip';
 import { useRootClose } from 'react-overlays';
 
 import { classes, getContentClassName } from '../../utils/misc';
 import { CLOSE, OPEN, DAYS } from '../../constants';
 import { ScheduleContext } from '../../contexts';
 import { Period } from '../../types';
+import Tooltip from '../Tooltip';
 
 import './stylesheet.scss';
 
@@ -287,7 +287,7 @@ function MeetingDayBlock({
         shows the popover with more opacity, and adds a selection 'halo' around
         the meeting block itself. */}
       {includeDetailsPopover && (
-        <ReactTooltip
+        <Tooltip
           anchorId={tooltipId}
           className="tooltip"
           variant="dark"
@@ -312,7 +312,7 @@ function MeetingDayBlock({
           events={deviceHasHover ? ['hover'] : []}
         >
           <DetailsPopoverContent popover={popover} />
-        </ReactTooltip>
+        </Tooltip>
       )}
     </div>
   );
