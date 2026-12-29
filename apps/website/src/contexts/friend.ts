@@ -50,3 +50,13 @@ export const FriendContext = React.createContext<FriendContextValue>([
     },
   },
 ]);
+
+/**
+ * Whether the schedules that friends have shared are ready to use.
+ * They load in the background while the rest of the app is already usable,
+ * and `FriendContext` has no friends in it until this is `'loaded'`.
+ */
+export type FriendsStatus = 'loading' | 'loaded' | 'error';
+
+export const FriendsStatusContext =
+  React.createContext<FriendsStatus>('loaded');
