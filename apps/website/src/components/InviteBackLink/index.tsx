@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { useLocation, useNavigate, useParams } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
 import axios, { AxiosError, AxiosResponse } from 'axios';
 
 import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
@@ -52,18 +52,9 @@ const handleInvite = async (
 
 export default function InviteBackLink(): React.ReactElement {
   const navigate = useNavigate();
-  const location = useLocation();
 
   const { id } = useParams();
   const [state, setState] = useState(LoadingState.LOADING);
-
-  const redirectURL = useMemo(
-    () =>
-      location.pathname.includes('/#')
-        ? location.pathname.split('/#')[0] ?? '/'
-        : '/',
-    [location]
-  );
 
   const accountContext = useFirebaseAuth();
 
@@ -80,16 +71,12 @@ export default function InviteBackLink(): React.ReactElement {
 
     const { type } = accountContext;
 
-    if (
-      type === 'loaded' &&
-      accountContext.result.type === 'signedIn' &&
-      redirectURL !== undefined
-    ) {
+    if (type === 'loaded' && accountContext.result.type === 'signedIn') {
       handleInviteAsync()
         .then((resp) => {
           setState(LoadingState.SUCCESS);
           navigate(
-            `${redirectURL}?email=${resp?.email ?? ''}&term=${
+            `/?email=${resp?.email ?? ''}&term=${
               resp?.term ?? ''
             }&status=success&inviteId=${id ?? ''}`
           );
@@ -97,21 +84,15 @@ export default function InviteBackLink(): React.ReactElement {
         .catch((err: ServerError) => {
           setState(LoadingState.ERROR);
           navigate(
-            `${redirectURL}?email=none&status=${
-              err.response?.data.message ?? ''
-            }&inviteId=${id ?? ''}`
+            `/?email=none&status=${err.response?.data.message ?? ''}&inviteId=${
+              id ?? ''
+            }`
           );
         });
-    } else if (
-      type === 'loaded' &&
-      accountContext.result.type !== 'signedIn' &&
-      redirectURL !== undefined
-    ) {
-      navigate(
-        `${redirectURL}?email=none&status=not-logged-in&inviteId=${id ?? ''}`
-      );
+    } else if (type === 'loaded' && accountContext.result.type !== 'signedIn') {
+      navigate(`/?email=none&status=not-logged-in&inviteId=${id ?? ''}`);
     }
-  }, [id, navigate, redirectURL, accountContext.type]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [id, navigate, accountContext.type]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (state === LoadingState.LOADING) {
     return (
@@ -139,7 +120,7 @@ export default function InviteBackLink(): React.ReactElement {
         type="button"
         className="continue-button"
         onClick={(): void => {
-          navigate(redirectURL);
+          navigate('/');
         }}
       >
         Continue
