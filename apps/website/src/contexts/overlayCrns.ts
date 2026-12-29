@@ -20,5 +20,3 @@ export const OverlayCrnsContext = React.createContext<OverlayCrnsContextValue>([
     });
   },
 ]);
-
-export const a = 'ouleuouleuouleu';

@@ -176,10 +176,6 @@ export interface FriendTermData {
   accessibleSchedules: FriendIds;
 }
 
-export type ApiErrorResponse = {
-  message: string;
-};
-
 export type FriendInfo = Record<
   string,
   {

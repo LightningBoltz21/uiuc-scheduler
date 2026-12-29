@@ -37,9 +37,6 @@ export type ModalProps = {
    * Default: `true`
    */
   preserveChildrenWhileHiding?: boolean;
-  checkbox?: boolean;
-  setCheckbox?: (checkbox: boolean) => void;
-  checkboxContent?: string;
 };
 
 type TransitionProps = {
@@ -67,9 +64,6 @@ export default function Modal({
   className,
   style,
   preserveChildrenWhileHiding = true,
-  checkbox,
-  setCheckbox,
-  checkboxContent,
 }: ModalProps): React.ReactElement {
   // Empty fragment is used to provide a non-nil default value.
   // This lets an undefined children prop represent a different state
@@ -106,26 +100,8 @@ export default function Modal({
       >
         <div className="modal__content">{derivedChildren}</div>
         {buttons.length > 0 && (
-          <div
-            className={classes(
-              'modal__footer',
-              checkboxContent && 'has-checkbox'
-            )}
-          >
+          <div className="modal__footer">
             {buttonPrompt && <div>{buttonPrompt}</div>}
-            {checkboxContent && (
-              <div className="checkbox">
-                <div
-                  onClick={(): void => {
-                    if (setCheckbox !== undefined) {
-                      setCheckbox(!checkbox);
-                    }
-                  }}
-                  style={checkbox ? { backgroundColor: '#FFFFFF' } : {}}
-                />
-                <p>{checkboxContent}</p>
-              </div>
-            )}
             <div className="button_container">
               {buttons.map((props, i) => (
                 <ModalButton {...props} key={i} />
