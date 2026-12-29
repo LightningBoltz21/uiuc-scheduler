@@ -1,12 +1,11 @@
 import { act, renderHook } from '@testing-library/react';
 import axios from 'axios';
+import useLocalStorageState from 'use-local-storage-state';
 
 // `Oscar` and `beans/index` import each other, and only work in this order
 import '../beans/Oscar';
 import useDownloadOscarData from './useDownloadOscarData';
-import useCompareStateFromStorage, {
-  COMPARE_STORAGE_KEY,
-} from './useCompareStateFromStorage';
+import { COMPARE_STORAGE_KEY } from './useCompareStateFromStorage';
 import useRawFriendScheduleDataFromFirebaseFunction from './useRawFriendScheduleDataFromFirebaseFunction';
 import { asMockFunction } from '../../utils/tests';
 
@@ -127,17 +126,10 @@ describe('refreshing in the background', () => {
       })
     );
     const { result: compareState } = renderHook(() =>
-      useCompareStateFromStorage({})
+      useLocalStorageState(COMPARE_STORAGE_KEY, { defaultValue: false })
     );
     const setCompare = (next: boolean): void =>
-      act(() =>
-        compareState.current.setCompareState(
-          next,
-          undefined,
-          undefined,
-          undefined
-        )
-      );
+      act(() => compareState.current[1](next));
 
     // They still load once, so that they are there when comparing is turned on
     await passTime(8 * HOUR_MS);
