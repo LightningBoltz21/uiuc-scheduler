@@ -4,7 +4,7 @@ import { Immutable, Draft, castDraft, castImmutable } from 'immer';
 import { Oscar } from '../../data/beans';
 import useDownloadOscarData from '../../data/hooks/useDownloadOscarData';
 import useDownloadTerms from '../../data/hooks/useDownloadTerms';
-import { NonEmptyArray, Term } from '../../types';
+import { LoadingState, NonEmptyArray, Term } from '../../types';
 import LoadingDisplay from '../LoadingDisplay';
 import { SkeletonContent, AppSkeleton, AppSkeletonProps } from '../App/content';
 import {
@@ -438,30 +438,48 @@ export function StageExtractTermScheduleData({
   return <>{children({ ...loadingState.result })}</>;
 }
 
+export type StageStartOscarDownloadProps = {
+  term: string;
+  children: (props: { oscarState: LoadingState<Oscar> }) => React.ReactNode;
+};
+
 /**
- * Loads the Course Explorer data from the crawled data,
- * showing loading and error states as needed.
+ * Starts downloading the Course Explorer data for the current term
+ * and renders its children right away with the state of the download.
+ * It is the largest download in the app and only depends on the term,
+ * so it runs alongside the stages that load the user's account and schedules
+ * instead of waiting for them. `StageLoadOscarData` then waits for it.
+ */
+export function StageStartOscarDownload({
+  term,
+  children,
+}: StageStartOscarDownloadProps): React.ReactElement {
+  const oscarState = useDownloadOscarData(term);
+  return <>{children({ oscarState })}</>;
+}
+
+/**
+ * Waits for the Course Explorer data to be downloaded
+ * by `StageStartOscarDownload`.
  * Renders a disabled header & attribution footer even when loading.
  */
 export type StageLoadOscarDataProps = {
   skeletonProps?: StageSkeletonProps;
-  term: string;
+  oscarState: LoadingState<Oscar>;
   children: (props: { oscar: Oscar }) => React.ReactNode;
 };
 
 export function StageLoadOscarData({
   skeletonProps,
-  term,
+  oscarState,
   children,
 }: StageLoadOscarDataProps): React.ReactElement {
-  const loadingState = useDownloadOscarData(term);
-
-  if (loadingState.type !== 'loaded') {
+  if (oscarState.type !== 'loaded') {
     return (
       <AppSkeleton {...skeletonProps}>
         <SkeletonContent>
           <LoadingDisplay
-            state={loadingState}
+            state={oscarState}
             name="Course Explorer data for the current term"
           />
         </SkeletonContent>
@@ -469,7 +487,7 @@ export function StageLoadOscarData({
     );
   }
 
-  return <>{children({ oscar: loadingState.result })}</>;
+  return <>{children({ oscar: oscarState.result })}</>;
 }
 
 export type StageExtractScheduleVersionProps = {
