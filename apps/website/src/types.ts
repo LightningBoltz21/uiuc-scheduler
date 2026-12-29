@@ -265,7 +265,7 @@ export interface CrawlerCaches {
   /**
    * List of the different building locations a class can be at
    */
-  locations: Location[];
+  locations: { lat: number | null; long: number | null }[];
 
   /**
    * List of the all the dates on which finals are happening

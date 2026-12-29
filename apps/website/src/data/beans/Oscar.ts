@@ -148,7 +148,11 @@ export default class Oscar {
     this.campuses = caches.campuses;
     this.attributes = caches.attributes;
     this.gradeBases = caches.gradeBases;
-    this.locations = caches.locations;
+    // The crawler stores places it has no coordinates for (like online or
+    // "TBA") with `null` coordinates
+    this.locations = caches.locations.map(({ lat, long }) =>
+      lat === null || long === null ? null : { lat, long }
+    );
     this.updatedAt = new Date(updatedAt);
     this.version = version;
 
