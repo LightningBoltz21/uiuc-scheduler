@@ -3,9 +3,12 @@ import Oscar from './beans/Oscar';
 // The script runs in plain Node during the deploy, so it isn't TypeScript
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-ignore
-import { slimTermData as slim } from '../../scripts/slimCourseData';
+import * as script from '../../scripts/slimCourseData';
 
-const slimTermData = slim as (data: CrawlerTermData) => CrawlerTermData;
+const { slimTermData, sampleTermData } = script as Record<
+  'slimTermData' | 'sampleTermData',
+  (data: CrawlerTermData) => CrawlerTermData
+>;
 
 const termData: CrawlerTermData = {
   courses: {
@@ -82,5 +85,15 @@ describe('slimTermData', () => {
     expect(slimmed.courses).toEqual(full.courses);
     expect(slimmed.crnMap).toEqual(full.crnMap);
     expect(slimmed.courseMap['CS 225']?.sections).toHaveLength(2);
+  });
+});
+
+describe('sampleTermData', () => {
+  it('keeps only the sample courses', () => {
+    const sample = sampleTermData(termData);
+    expect(sample).toEqual({
+      ...termData,
+      courses: { 'CS 225': termData.courses['CS 225'] },
+    });
   });
 });

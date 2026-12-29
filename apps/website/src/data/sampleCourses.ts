@@ -1,4 +1,5 @@
 import { Course, Oscar, Section } from './beans';
+import sampleCourseIds from './sampleCourseIds.json';
 import { CLOSE, OPEN, PALETTE } from '../constants';
 import { Meeting, Period } from '../types';
 import { hasConflictBetween } from '../utils/misc';
@@ -19,27 +20,11 @@ import { hasConflictBetween } from '../utils/misc';
  * or if none of its sections can actually be drawn on the calendar,
  * which is why the dynamic fallback below exists:
  * summer terms in particular have very few of these.
+ *
+ * They are in a JSON file because `scripts/slimCourseData.js` also uses them:
+ * it puts these courses in a small file that first-time visitors get first.
  */
-const PREFERENCE_LIST = [
-  'CS 124',
-  'MATH 221',
-  'RHET 105',
-  'CS 225',
-  'PSYC 100',
-  'CHEM 102',
-  'ECON 102',
-  'PHYS 211',
-  'MATH 231',
-  'CMN 101',
-  'STAT 100',
-  'MCB 150',
-  'IB 150',
-  'ECE 120',
-  'CS 173',
-  'MATH 241',
-  'PHYS 212',
-  'ECON 103',
-];
+const PREFERENCE_LIST: string[] = sampleCourseIds;
 
 /**
  * Colors assigned to the sample courses (in order).
@@ -360,6 +345,8 @@ export type SampleSchedule = {
  *
  * Returns `null` when the term doesn't have enough schedulable courses,
  * in which case nothing should be seeded at all.
+ * If only part of the term is loaded, it also returns `null` when the result
+ * could be different with the whole term.
  */
 export default function buildSampleSchedule(
   oscar: Oscar
@@ -401,6 +388,9 @@ export default function buildSampleSchedule(
         if (selected !== null) add(course, selected);
       }
     }
+
+    // Everything below depends on the other courses of the term
+    if (oscar.isPartial && !isFull()) return null;
 
     for (const maxLevel of [300, 500, Number.POSITIVE_INFINITY]) {
       for (const { course, level } of ranked) {
