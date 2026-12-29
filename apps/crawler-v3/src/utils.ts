@@ -110,7 +110,14 @@ export async function discoverLatestTerms(numTerms: number): Promise<Array<{ yea
   // Check the most recent 2-3 years to find available terms
   for (const year of years.slice(0, 3)) {
     const terms = await scrapeAvailableTermsForYear(year);
-    
+    if (terms.length === 0) {
+      // Only years with terms are listed, so this request failed or was
+      // blocked. Going on without this year could publish old terms as the
+      // newest ones, so return none, which makes the crawler retry later.
+      console.error(`❌ Could not read the terms of ${year}`);
+      return [];
+    }
+
     for (const term of terms) {
       const order = parseInt(year) * 100 + (termOrder[term.term] ?? 0);
       allTerms.push({ ...term, order });
