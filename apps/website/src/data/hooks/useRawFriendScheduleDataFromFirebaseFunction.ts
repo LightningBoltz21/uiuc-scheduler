@@ -12,6 +12,7 @@ import {
   sleep,
 } from '../../utils/misc';
 import Cancellable from '../../utils/cancellable';
+import waitUntilVisible from '../../utils/waitUntilVisible';
 import { CLOUD_FUNCTION_BASE_URL } from '../../constants';
 import { FriendIds, RawFriendScheduleData } from '../types';
 import useDeepCompareEffect from '../../hooks/useDeepCompareEffect';
@@ -91,9 +92,11 @@ export default function useRawFriendScheduleDataFromFirebaseFunction({
         await load({ initialLoad: isFirst });
         if (loadOperation.isCancelled) return;
 
-        // Sleep for the refresh interval,
+        // Sleep for the refresh interval, and then until the tab is visible,
         // exiting early if cancelled
-        const promise = sleep({ amount_ms: REFRESH_INTERVAL_MIN * 60 * 1000 });
+        const promise = sleep({
+          amount_ms: REFRESH_INTERVAL_MIN * 60 * 1000,
+        }).then(waitUntilVisible);
         const result = await loadOperation.perform(promise);
         if (result.cancelled) {
           return;
