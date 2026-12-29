@@ -91,6 +91,7 @@ export const fetchFriendSchedules = functions
       }
 
       const friendSchedulePayload: SchedulePayload = {};
+      let removedAny = false;
 
       await Promise.all(
         friendIds.map(async (friendId: string) => {
@@ -113,6 +114,7 @@ export const fetchFriendSchedules = functions
           ) {
             // clean up - remove all invalid version IDs
             delete accessibleSchedules[friendId];
+            removedAny = true;
             return;
           }
 
@@ -137,16 +139,24 @@ export const fetchFriendSchedules = functions
 
           // clean up - filter invalid version IDs
           const allVersionIds = new Set(Object.keys(scheduleVersions));
-          accessibleSchedules[friendId] = accessibleSchedules[friendId].filter(
+          const validVersionIds = accessibleSchedules[friendId].filter(
             (versionId: string) => allVersionIds.has(versionId)
           );
+          if (validVersionIds.length < accessibleSchedules[friendId].length) {
+            accessibleSchedules[friendId] = validVersionIds;
+            removedAny = true;
+          }
 
           return;
         })
       ).catch((err) => response.status(400).json(apiError(err)));
 
-      // clean up - remove invalid version IDs from friend data
-      await friendsCollection.doc(userId).set(userFriendData);
+      // clean up - remove invalid version IDs from friend data.
+      // Every open tab calls this every 5 minutes and there is rarely anything
+      // to remove, so only write when there is.
+      if (removedAny) {
+        await friendsCollection.doc(userId).set(userFriendData);
+      }
 
       return response.status(200).json(friendSchedulePayload);
     });
