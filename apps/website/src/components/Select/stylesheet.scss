@@ -146,7 +146,7 @@ $max-item-width: 320px;
   // if the device doesn't have hover
   // or if the screen is mobile.
   @media (hover: none), (max-width: 900px) {
-    &__action_button {
+    &__action-button {
       display: flex;
     }
   }
