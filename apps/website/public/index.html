@@ -1,23 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TPJQQ46MS9"></script>
+    <!--
+      Google Analytics and Google Tag Manager.
+      Their scripts are as big as the whole app, so downloading them right away
+      would make everyone wait longer for their schedule. They start once the
+      app is on the screen, which it says with the `app-shown` event,
+      or after 15 seconds in case it never gets there.
+    -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-    
       gtag('config', 'G-TPJQQ46MS9');
-    </script>
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-PR8WRJSS');</script>
-    <!-- End Google Tag Manager -->
+      (function () {
+        var started = false;
+        function addScript(src) {
+          var script = document.createElement('script');
+          script.async = true;
+          script.src = src;
+          document.head.appendChild(script);
+        }
+        function start() {
+          if (started) return;
+          started = true;
+          addScript('https://www.googletagmanager.com/gtag/js?id=G-TPJQQ46MS9');
+          dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+          addScript('https://www.googletagmanager.com/gtm.js?id=GTM-PR8WRJSS');
+        }
+        window.addEventListener('app-shown', start);
+        setTimeout(start, 15000);
+      })();
+    </script>
 
     <meta charset="utf-8"/>
     <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico"/>
