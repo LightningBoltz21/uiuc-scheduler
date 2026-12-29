@@ -23,7 +23,6 @@
     background-color: var(--theme-bg);
     color: var(--theme-fg);
 
-    //Style for email input
     .top-block {
       display: flex;
       flex-direction: column;
@@ -40,115 +39,6 @@
         font-size: 0.9em;
       }
 
-      .valid-email {
-        text-align: start;
-        color: #22b531;
-        font-size: 12px;
-        font-weight: bold;
-        padding: 3px 0px;
-        opacity: 1;
-      }
-
-      .invalid-email {
-        text-align: start;
-        color: #ff2121;
-        font-size: 12px;
-        font-weight: bold;
-        padding-top: 3px;
-        opacity: 1;
-      }
-
-      .email-input-block {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        padding-top: 5px;
-        align-items: center;
-        column-gap: 5px;
-
-        .email-input {
-          display: flex;
-          flex-direction: column;
-          position: relative;
-          flex-grow: 1;
-
-          .email:has(+ .invalid-email) {
-            border: 1px solid #ff2121;
-          }
-        }
-
-        input[type='email'] {
-          padding: 5px;
-          line-height: 12px;
-          padding: 12px;
-          border-radius: 6px;
-          background-color: rgb(35, 35, 35);
-          border: 1px solid rgb(35, 35, 35);
-          outline: none;
-
-          &:focus {
-            border-color: rgba(255, 255, 255, 0.5);
-          }
-
-          @include light {
-            background-color: rgba($color-neutral, 0.3);
-            border: 1px solid rgba($color-neutral, 0.3);
-
-            &:focus {
-              border-color: rgba(0, 0, 0, 0.5);
-            }
-          }
-        }
-
-        .send-button {
-          width: 50px;
-          align-self: stretch;
-          font-size: 14px;
-          color: white;
-          border-radius: 6px;
-          background-color: #c56e5b;
-          border: none;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-
-          &:hover {
-            background-color: #e2944b;
-            cursor: pointer;
-          }
-        }
-
-        .disabled-send-button {
-          background-color: $color-neutral;
-
-          &:hover {
-            background-color: $color-neutral;
-            cursor: default;
-          }
-        }
-
-        .email-button-spinner {
-          background-color: #d89758;
-
-          &:hover {
-            cursor: default;
-          }
-        }
-
-        .email-button-checkmark {
-          background-color: #22b531;
-
-          &:hover {
-            background-color: #22b531;
-            cursor: default;
-          }
-
-          .email-button-check-icon {
-            width: 20px;
-            height: 20px;
-          }
-        }
-      }
 
       .share-schedule-checkboxes {
         display: flex;
@@ -352,10 +242,6 @@
           margin-right: 5px;
         }
 
-        .copy-link-icon {
-          margin-right: 5px;
-        }
-
         &:hover {
           @include dark {
             background: $modal-foreground-color-light;
@@ -433,20 +319,6 @@
               background-color: var(--theme-card-bg);
             }
           }
-        }
-      }
-    }
-  }
-
-  .mobile.invitation-modal-content {
-    .email-input-block {
-      flex-direction: column;
-      align-items: center;
-      .email-input {
-        max-width: 100%;
-        margin-bottom: 6px;
-        .email {
-          max-width: 100%;
         }
       }
     }
