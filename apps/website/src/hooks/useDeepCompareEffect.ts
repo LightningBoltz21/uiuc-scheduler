@@ -1,5 +1,6 @@
 import { useEffect, EffectCallback, DependencyList, useRef } from 'react';
-import lodash from 'lodash';
+import cloneDeep from 'lodash/cloneDeep';
+import isEqual from 'lodash/isEqual';
 
 /**
  * Inspired by https://github.com/kentcdodds/use-deep-compare-effect
@@ -22,8 +23,8 @@ export default function useDeepCompareEffect(
 ): void {
   const ref = useRef<DependencyList>([]);
 
-  if (!lodash.isEqual(dependencies, ref.current)) {
-    ref.current = lodash.cloneDeep(dependencies);
+  if (!isEqual(dependencies, ref.current)) {
+    ref.current = cloneDeep(dependencies);
   }
 
   // eslint-disable-next-line react-hooks/exhaustive-deps
