@@ -1,7 +1,12 @@
 // Small course data for tests
 
 import Oscar from '../data/beans/Oscar';
-import { CrawlerCourse, CrawlerMeeting, CrawlerSection } from '../types';
+import {
+  CrawlerCourse,
+  CrawlerMeeting,
+  CrawlerSection,
+  CrawlerTermData,
+} from '../types';
 
 export const PERIODS = [
   '900 - 950',
@@ -32,28 +37,32 @@ export function makeCourse(
   return [title, sections, undefined, null];
 }
 
+export function makeTermData(
+  courses: Record<string, CrawlerCourse>
+): CrawlerTermData {
+  return {
+    courses,
+    caches: {
+      periods: PERIODS,
+      dateRanges: ['Aug 17, 2026 - Dec 10, 2026'],
+      scheduleTypes: ['Lecture', 'Discussion/Recitation'],
+      campuses: ['Urbana-Champaign'],
+      attributes: [],
+      gradeBases: ['Letter Graded'],
+      locations: [],
+      finalDates: [],
+      finalTimes: [],
+      fullCourseNames: {},
+    },
+    updatedAt: new Date().toISOString(),
+    version: 3,
+  };
+}
+
 export function makeOscar(
   courses: Record<string, CrawlerCourse>,
-  term = '202608'
+  term = '202608',
+  isPartial = false
 ): Oscar {
-  return new Oscar(
-    {
-      courses,
-      caches: {
-        periods: PERIODS,
-        dateRanges: ['Aug 17, 2026 - Dec 10, 2026'],
-        scheduleTypes: ['Lecture', 'Discussion/Recitation'],
-        campuses: ['Urbana-Champaign'],
-        attributes: [],
-        gradeBases: ['Letter Graded'],
-        locations: [],
-        finalDates: [],
-        finalTimes: [],
-        fullCourseNames: {},
-      },
-      updatedAt: new Date().toISOString(),
-      version: 3,
-    },
-    term
-  );
+  return new Oscar(makeTermData(courses), term, isPartial);
 }

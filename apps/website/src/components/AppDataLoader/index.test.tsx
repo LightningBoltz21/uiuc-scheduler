@@ -51,6 +51,9 @@ const mockGet = asMockFunction(axios.get);
 const requestedUrls = (): unknown[] =>
   mockGet.mock.calls.map(([url]) => url.replace(/^.*\//, ''));
 
+// The sample courses are only for a first visit, like this one
+const DOWNLOADS = ['index.json', '202702.json', '202702.sample.json'];
+
 describe('AppDataLoader', () => {
   beforeEach(() => {
     window.localStorage.clear();
@@ -76,7 +79,7 @@ describe('AppDataLoader', () => {
         setTimeout(resolve, 50);
       });
     });
-    expect(requestedUrls()).toEqual(['index.json', '202702.json']);
+    expect(requestedUrls()).toEqual(DOWNLOADS);
     expect(screen.queryByText('1 course loaded')).toBeNull();
 
     // Once the account is ready, the data is used without another download
@@ -90,6 +93,6 @@ describe('AppDataLoader', () => {
       </AppDataLoader>
     );
     await screen.findByText('1 course loaded');
-    expect(requestedUrls()).toEqual(['index.json', '202702.json']);
+    expect(requestedUrls()).toEqual(DOWNLOADS);
   });
 });

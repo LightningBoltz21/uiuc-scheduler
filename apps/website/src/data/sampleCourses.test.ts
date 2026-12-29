@@ -80,6 +80,43 @@ describe('buildSampleSchedule', () => {
     ]);
   });
 
+  describe('with only part of the term', () => {
+    const COURSES = {
+      'CS 124': makeCourse('A', {
+        A: makeSection('1', [makeMeeting(NINE_AM, 'MW')]),
+      }),
+      'RHET 105': makeCourse('B', {
+        A: makeSection('2', [makeMeeting(NINE_AM, 'TR')]),
+      }),
+      'PSYC 100': makeCourse('C', {
+        A: makeSection('3', [makeMeeting(TEN_AM, 'MW')]),
+      }),
+      'CHEM 102': makeCourse('D', {
+        A: makeSection('4', [makeMeeting(TEN_AM, 'TR')]),
+      }),
+    };
+    const OTHER = {
+      'AAA 101': makeCourse('Other', {
+        A: makeSection('5', [makeMeeting(ELEVEN_AM, 'MWF')]),
+      }),
+    };
+
+    it('gives the same result as the whole term', () => {
+      const whole = makeOscar({ ...OTHER, ...COURSES });
+      const part = makeOscar(COURSES, '202608', true);
+      expect(buildSampleSchedule(part)?.courseIds).toHaveLength(4);
+      expect(buildSampleSchedule(part)).toEqual(buildSampleSchedule(whole));
+    });
+
+    it('gives no result if it would need the other courses', () => {
+      const { 'CS 124': unused, ...three } = COURSES;
+      expect(unused).toBeDefined();
+      expect(buildSampleSchedule(makeOscar(three, '202608', true))).toBeNull();
+      const whole = makeOscar({ ...OTHER, ...three });
+      expect(buildSampleSchedule(whole)?.courseIds).toContain('AAA 101');
+    });
+  });
+
   it('is deterministic', () => {
     const oscar = makeOscar({
       'AAA 101': makeCourse('First', {

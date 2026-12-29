@@ -17,10 +17,15 @@
  *
  * To show descriptions on the website, stop dropping them in `slimTermData`.
  *
+ * It also writes a small `<term>.sample.json` next to each term file, with only
+ * the courses that a first-time visitor's schedule can start with. The website
+ * shows those while the whole term is still downloading.
+ *
  * Usage: node scripts/slimCourseData.js <directory>
  */
 const fs = require('fs');
 const path = require('path');
+const sampleCourseIds = require('../src/data/sampleCourseIds.json');
 
 // Position of the first field in a crawled course that the website doesn't use:
 // [title, sections, prerequisites, description, corequisites]
@@ -34,6 +39,16 @@ function slimTermData(termData) {
   return { ...termData, courses };
 }
 
+/** Keeps only the sample courses of a term */
+function sampleTermData(termData) {
+  const courses = {};
+  sampleCourseIds.forEach((courseId) => {
+    const course = termData.courses[courseId];
+    if (course !== undefined) courses[courseId] = course;
+  });
+  return { ...termData, courses };
+}
+
 function slimDirectory(directory) {
   fs.readdirSync(directory)
     // Term files are named by their term code, like `202702.json`
@@ -41,8 +56,14 @@ function slimDirectory(directory) {
     .forEach((file) => {
       const filePath = path.join(directory, file);
       const before = fs.readFileSync(filePath, 'utf-8');
-      const after = JSON.stringify(slimTermData(JSON.parse(before)));
+      const termData = slimTermData(JSON.parse(before));
+      const after = JSON.stringify(termData);
       fs.writeFileSync(filePath, after, 'utf-8');
+      fs.writeFileSync(
+        filePath.replace(/json$/, 'sample.json'),
+        JSON.stringify(sampleTermData(termData)),
+        'utf-8'
+      );
 
       const toKb = (text) => Math.round(Buffer.byteLength(text) / 1024);
       // eslint-disable-next-line no-console
@@ -50,7 +71,7 @@ function slimDirectory(directory) {
     });
 }
 
-module.exports = { slimTermData, slimDirectory };
+module.exports = { slimTermData, sampleTermData, slimDirectory };
 
 if (require.main === module) {
   const directory = process.argv[2];

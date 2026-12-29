@@ -49,7 +49,8 @@ export default function CourseAdd({
 
   const courses = useMemo(() => {
     const results = /^([A-Z]+) ?((\d.*)?)$/i.exec(keyword.toUpperCase());
-    if (!results) {
+    // Wait for the whole term, instead of finding only a few courses
+    if (!results || oscar.isPartial) {
       return [];
     }
     const [, subject, number] = results as unknown as [string, string, string];
@@ -141,9 +142,11 @@ export default function CourseAdd({
         ))
       ) : (
         <div className="disclaimer">
-          Disclaimer: UIUC Scheduler should be used as general reference only,
-          and users are solely responsible for ensuring any information
-          including registration restrictions.
+          {oscar.isPartial && keyword !== ''
+            ? 'Loading the list of courses...'
+            : 'Disclaimer: UIUC Scheduler should be used as general reference ' +
+              'only, and users are solely responsible for ensuring any ' +
+              'information including registration restrictions.'}
         </div>
       )}
     </div>
