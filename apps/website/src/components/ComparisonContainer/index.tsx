@@ -20,6 +20,7 @@ import { classes, getRandomColor } from '../../utils/misc';
 import {
   ScheduleContext,
   FriendContext,
+  FriendsStatusContext,
   AccountContext,
   SignedIn,
 } from '../../contexts';
@@ -89,6 +90,7 @@ export default function ComparisonContainer({
   ] = useContext(ScheduleContext);
 
   const [{ friends }, { renameFriend }] = useContext(FriendContext);
+  const friendsStatus = useContext(FriendsStatusContext);
 
   const accountContext = useContext(AccountContext);
 
@@ -470,6 +472,14 @@ export default function ComparisonContainer({
                   </div>
                 );
               })
+            ) : friendsStatus !== 'loaded' ? (
+              <div className="no-shared-schedules">
+                <p className="info">
+                  {friendsStatus === 'loading'
+                    ? 'Loading the schedules shared with you...'
+                    : 'Could not load the schedules shared with you. Try refreshing the page.'}
+                </p>
+              </div>
             ) : (
               <div className="no-shared-schedules">
                 <p className="info">
