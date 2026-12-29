@@ -51,19 +51,19 @@ jobs:
           REACT_APP_FIREBASE_MEASUREMENT_ID: ${{ secrets.REACT_APP_FIREBASE_MEASUREMENT_ID }}
           REACT_APP_MAPBOX_TOKEN: ${{ secrets.REACT_APP_MAPBOX_TOKEN }}
 
-      - name: Fetch crawler data
+      - name: Checkout course data
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: course-data
+
+      # Fails the deploy if there is no course data, which leaves the live site
+      # as it was instead of replacing it with one that has no courses
+      - name: Add course data to the build
         run: |
-          # Download crawler data (index.json and term JSON files) from gh-pages
-          mkdir -p build
-          cd build
-          # Get the file listing and download each JSON file
-          curl -sL https://api.github.com/repos/${{ github.repository }}/contents?ref=gh-pages | \
-            grep '"name"' | grep '\.json"' | sed 's/.*": "//;s/".*//' | \
-            while read file; do
-              echo "Downloading $file..."
-              curl -sLO "https://raw.githubusercontent.com/${{ github.repository }}/gh-pages/$file"
-            done
-          ls -la *.json 2>/dev/null || echo "No JSON files downloaded"
+          cp ../../course-data/*.json build/
+          test -s build/index.json
+          ls -la build/*.json
 
       - name: Setup Pages
         uses: actions/configure-pages@v4

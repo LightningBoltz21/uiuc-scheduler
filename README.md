@@ -144,7 +144,7 @@ firebase deploy --project default
 
 ### Crawler Deployment
 
-The crawler runs automatically via GitHub Actions every Monday at midnight UTC (might change in future). It can also be triggered manually via workflow dispatch.
+The crawler runs automatically via GitHub Actions every Monday at midnight UTC (might change in future). It can also be triggered manually via workflow dispatch. When a crawl finishes, it redeploys the website so the new data goes live.
 
 ## Environment Variables
 
