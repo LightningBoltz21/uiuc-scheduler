@@ -81,7 +81,7 @@ export default function Instructor({
             icon: expanded ? faAngleUp : faAngleDown,
             onClick: (): void => setExpanded(!expanded),
           },
-          !['TBA', 'Not Assigned'].includes(name)
+          !['TBA', 'Not Assigned', 'Unassigned Instructor'].includes(name)
             ? {
                 icon: faGraduationCap,
                 tooltip: 'View Instructor Ratings',
