@@ -64,6 +64,7 @@ describe('useRawScheduleDataFromStorage', () => {
               sv_48RC7kqO7YDiBK66qXOd: {
                 name: 'Primary',
                 createdAt: '2021-09-16T00:00:46.191Z',
+                friends: {},
                 schedule: {
                   desiredCourses: ['CS 1100', 'CS 1331'],
                   pinnedCrns: [
@@ -75,6 +76,7 @@ describe('useRawScheduleDataFromStorage', () => {
                     '94424',
                   ],
                   excludedCrns: ['95199'],
+                  events: [],
                   colorMap: { 'CS 1100': '#0062B1', 'CS 1331': '#194D33' },
                   sortingOptionIndex: 0,
                 },
@@ -82,7 +84,7 @@ describe('useRawScheduleDataFromStorage', () => {
             },
           },
         },
-        version: 2,
+        version: 3,
       })
     );
 
@@ -99,6 +101,7 @@ describe('useRawScheduleDataFromStorage', () => {
                 sv_48RC7kqO7YDiBK66qXOd: {
                   name: 'Primary',
                   createdAt: '2021-09-16T00:00:46.191Z',
+                  friends: {},
                   schedule: {
                     desiredCourses: ['CS 1100', 'CS 1331'],
                     pinnedCrns: [
@@ -110,6 +113,7 @@ describe('useRawScheduleDataFromStorage', () => {
                       '94424',
                     ],
                     excludedCrns: ['95199'],
+                    events: [],
                     colorMap: { 'CS 1100': '#0062B1', 'CS 1331': '#194D33' },
                     sortingOptionIndex: 0,
                   },
@@ -117,7 +121,7 @@ describe('useRawScheduleDataFromStorage', () => {
               },
             },
           },
-          version: 2,
+          version: 3,
         },
       },
     });
@@ -220,7 +224,7 @@ describe('useRawScheduleDataFromStorage', () => {
               versions: {},
             },
           },
-          version: 2,
+          version: 3,
         });
       });
 
@@ -235,7 +239,7 @@ describe('useRawScheduleDataFromStorage', () => {
                 versions: {},
               },
             },
-            version: 2,
+            version: 3,
           },
         },
       });
@@ -256,7 +260,7 @@ describe('useRawScheduleDataFromStorage', () => {
               versions: {},
             },
           },
-          version: 2,
+          version: 3,
         });
       });
 
@@ -271,7 +275,7 @@ describe('useRawScheduleDataFromStorage', () => {
             versions: {},
           },
         },
-        version: 2,
+        version: 3,
       });
     });
   });

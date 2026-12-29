@@ -1,58 +1,19 @@
-import Cookies from 'js-cookie';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { asMockFunction, disableLogging } from '../../utils/tests';
 import useMigrateScheduleData from './useMigrateScheduleData';
 import {
   AnyScheduleData,
+  defaultScheduleData,
   LATEST_SCHEDULE_DATA_VERSION,
   ScheduleData,
 } from '../types';
-import * as dataTypes from '../types';
 import * as migrations from '../migrations';
 
-// Mock the `Cookies` object so we can set values
-jest.mock('js-cookie');
-// eslint-disable-next-line jest/unbound-method
-const cookiesGet = Cookies.get;
-
 describe('useMigrateScheduleData', () => {
-  beforeEach(() => {
-    // Mock the current time to January 1, 1970
-    jest.useFakeTimers().setSystemTime(new Date('1970-01-01').getTime());
-
-    // Mock the ID generation to be deterministic
-    let current_id = 0;
-    jest.spyOn(dataTypes, 'generateScheduleVersionId');
-    asMockFunction(dataTypes.generateScheduleVersionId).mockImplementation(
-      () => {
-        const id = `sv_${String(current_id).padStart(20, '0')}`;
-        current_id += 1;
-        return id;
-      }
-    );
-  });
-
-  afterEach(() => {
-    // Ensure we reset the local storage after each test
-    window.localStorage.clear();
-  });
-
-  // Tests that the hook pulls data from cookies and applies migrations,
+  // Tests that a new visitor gets the default data,
   // moving the return value from loading to loaded
-  it('migrates data from cookies', async () => {
-    // The data in this case from cookies, so use the mocked cookiesGet
-    asMockFunction(cookiesGet).mockReturnValue({
-      '202108': JSON.stringify({
-        desiredCourses: ['CS 1100', 'CS 1331'],
-        pinnedCrns: ['87695', '82294', '88999', '90769', '89255', '94424'],
-        excludedCrns: ['95199'],
-        colorMap: { 'CS 1100': '#0062B1', 'CS 1331': '#194D33' },
-        sortingOptionIndex: 0,
-      }),
-      term: '202108',
-    });
-
+  it('starts a new visitor on the default data', async () => {
     type HookProps = {
       rawScheduleData: AnyScheduleData | null;
     };
@@ -70,58 +31,22 @@ describe('useMigrateScheduleData', () => {
       }
     );
 
-    await waitFor(() => expect(result.current.type).toEqual('loading'));
-    expect(result.current).toEqual({
-      type: 'loading',
-    });
-
-    const expectedScheduleData: ScheduleData = {
-      terms: {
-        '202108': {
-          versions: {
-            sv_00000000000000000000: {
-              name: 'Primary',
-              // January 1, 1970 at 0 seconds
-              createdAt: '1970-01-01T00:00:00.000Z',
-              friends: {},
-              schedule: {
-                desiredCourses: ['CS 1100', 'CS 1331'],
-                pinnedCrns: [
-                  '87695',
-                  '82294',
-                  '88999',
-                  '90769',
-                  '89255',
-                  '94424',
-                ],
-                excludedCrns: ['95199'],
-                events: [],
-                colorMap: { 'CS 1100': '#0062B1', 'CS 1331': '#194D33' },
-                sortingOptionIndex: 0,
-              },
-            },
-          },
-        },
-      },
-      version: 3,
-    };
-
-    // The migrated data should have been passed to `setRawScheduleData`
-    // when the effect runs.
+    expect(result.current).toEqual({ type: 'loading' });
     await waitFor(() => {
       expect(setRawScheduleDataMock).toBeCalledTimes(1);
-      expect(setRawScheduleDataMock).toBeCalledWith(expectedScheduleData);
+      expect(setRawScheduleDataMock).toBeCalledWith(defaultScheduleData);
     });
 
     // Running the hook with the updated schedule data
     // (simulating the results of setting the state)
-    // should result in it returning 'done'.
-    rerender({ rawScheduleData: expectedScheduleData });
+    // should result in it returning 'loaded'.
+    const scheduleData: ScheduleData = { terms: {}, version: 3 };
+    rerender({ rawScheduleData: scheduleData });
     await waitFor(() => expect(result.current.type).toEqual('loaded'));
     expect(result.current).toEqual({
       type: 'loaded',
       result: {
-        scheduleData: expectedScheduleData,
+        scheduleData,
         setScheduleData: expect.any(Function) as unknown,
       },
     });
