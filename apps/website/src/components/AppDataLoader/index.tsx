@@ -27,6 +27,7 @@ import useExtractScheduleVersion from '../../data/hooks/useExtractScheduleVersio
 import useExtractTermScheduleData from '../../data/hooks/useExtractTermScheduleData';
 import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
 import useImmerUpdater, { Updater } from '../../data/hooks/useImmerUpdater';
+import useLoadFirestore from '../../data/hooks/useLoadFirestore';
 import useMigrateScheduleData from '../../data/hooks/useMigrateScheduleData';
 import useRawFriendDataFromFirebase from '../../data/hooks/useRawFriendDataFromFirebase';
 import useRawFriendScheduleDataFromFirebaseFunction from '../../data/hooks/useRawFriendScheduleDataFromFirebaseFunction';
@@ -335,14 +336,25 @@ function ScheduleDataLoader({
   return accountState.type === 'signedIn' ? (
     <Stage
       key="cloud"
-      use={useRawScheduleDataFromFirebase}
-      args={[accountState]}
+      use={useLoadFirestore}
+      args={[]}
       renderPending={showSkeleton(
         'schedule data from the cloud',
         skeletonProps
       )}
     >
-      {renderNext}
+      {(): React.ReactElement => (
+        <Stage
+          use={useRawScheduleDataFromFirebase}
+          args={[accountState]}
+          renderPending={showSkeleton(
+            'schedule data from the cloud',
+            skeletonProps
+          )}
+        >
+          {renderNext}
+        </Stage>
+      )}
     </Stage>
   ) : (
     <Stage
