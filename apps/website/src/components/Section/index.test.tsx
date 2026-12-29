@@ -10,8 +10,9 @@ import { Seating } from '../../data/beans/Section';
 // Stands in for the availability tooltip, so that the test can open & close it
 type TooltipProps = { afterShow?: () => void; afterHide?: () => void };
 let mockTooltip: TooltipProps = {};
-jest.mock('react-tooltip', () => ({
-  Tooltip: (props: TooltipProps): null => {
+jest.mock('../Tooltip', () => ({
+  __esModule: true,
+  default: (props: TooltipProps): null => {
     if (props.afterShow) mockTooltip = props;
     return null;
   },
