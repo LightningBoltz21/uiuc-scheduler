@@ -55,6 +55,18 @@ test("one download answers every section of a course", async () => {
   assert.equal(download.mock.callCount(), 1);
 });
 
+test("a section only counts as open if the page says so", async () => {
+  const html = page(row("11111", "Pending"), row("22222", ""));
+  download.mock.mockImplementation(async () => ({ data: html }));
+  const pending = (await lookup("11111")).jsonBody;
+  assert.deepEqual(
+    [pending.availability, pending.status],
+    ["Pending", "unknown"]
+  );
+  const empty = (await lookup("22222")).jsonBody;
+  assert.deepEqual([empty.availability, empty.status], ["Unknown", "unknown"]);
+});
+
 test("a table without <tbody> still works", async () => {
   const html = PAGE.replace(/<\/?tbody>/g, "");
   download.mock.mockImplementation(async () => ({ data: html }));

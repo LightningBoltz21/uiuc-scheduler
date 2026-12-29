@@ -176,7 +176,7 @@ const reply = (status: number, message: string): HttpResponseInit => ({
  * {
  *   crn: string,
  *   availability: string,  // Raw text: "Open", "Closed", "Restricted", etc.
- *   status: "open" | "closed" | "restricted",  // Normalized status
+ *   status: "open" | "closed" | "restricted" | "unknown",  // Normalized status
  *   restrictions: string,
  *   lastUpdated: string
  * }
@@ -233,7 +233,8 @@ export const ClassSectionProxy = async (
     const restrictions = section.restricted || "";
 
     // Normalize to standard status
-    let statusCategory: "open" | "closed" | "restricted" = "open";
+    let statusCategory: "open" | "closed" | "restricted" | "unknown" =
+      "unknown";
     const availLower = availability.toLowerCase();
     if (availLower.includes("closed")) {
       statusCategory = "closed";
@@ -242,6 +243,8 @@ export const ClassSectionProxy = async (
       availLower.includes("reserved")
     ) {
       statusCategory = "restricted";
+    } else if (availLower.includes("open")) {
+      statusCategory = "open";
     }
 
     // Let browsers keep the answer until this copy of the page expires
