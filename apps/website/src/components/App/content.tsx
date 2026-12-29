@@ -1,4 +1,4 @@
-import React, { useContext, useRef } from 'react';
+import React, { Suspense, useContext, useRef } from 'react';
 
 import { Header, Scheduler, Attribution, Calendar } from '..';
 import { ReactErrorDetails } from '../ErrorDetails';
@@ -6,7 +6,7 @@ import ErrorDisplay from '../ErrorDisplay';
 import ErrorHeader from '../ErrorHeader';
 import ErrorBoundary from '../ErrorBoundary';
 import HeaderDisplay from '../HeaderDisplay';
-import Map from '../Map';
+import LoadingDisplay from '../LoadingDisplay';
 import SampleCoursesBanner from '../SampleCoursesBanner';
 import {
   AppNavigationContext,
@@ -15,8 +15,13 @@ import {
   AppMobileNavDisplay,
 } from './navigation';
 import { classes } from '../../utils/misc';
+import lazyWithRetry from '../../utils/lazyWithRetry';
 import { AccountContextValue } from '../../contexts/account';
 import { Term } from '../../types';
+
+// The map library is a third of the app's code, so only download it for people
+// who open the Map tab
+const Map = lazyWithRetry(() => import('../Map'));
 
 /**
  * Renders the actual content at the root of the app
@@ -41,6 +46,8 @@ function AppContentBase(): React.ReactElement {
       />
       <SampleCoursesBanner />
       <ErrorBoundary
+        // Lets the other tab be used if one of them has an error
+        key={currentTabIndex}
         // ErrorBoundary.fallback is a normal render prop, not a component.
         // eslint-disable-next-line react/no-unstable-nested-components
         fallback={(error, errorInfo): React.ReactElement => (
@@ -62,7 +69,17 @@ function AppContentBase(): React.ReactElement {
         )}
       >
         {currentTabIndex === 0 && <Scheduler />}
-        {currentTabIndex === 1 && <Map />}
+        {currentTabIndex === 1 && (
+          <Suspense
+            fallback={
+              <SkeletonContent>
+                <LoadingDisplay state={{ type: 'loading' }} name="map" />
+              </SkeletonContent>
+            }
+          >
+            <Map />
+          </Suspense>
+        )}
         {/* Fake calendar used to capture screenshots */}
         <div className="capture-container" ref={captureRef}>
           <Calendar className="fake-calendar" capture overlayCrns={[]} />
