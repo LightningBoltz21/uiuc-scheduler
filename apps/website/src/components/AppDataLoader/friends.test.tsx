@@ -54,6 +54,7 @@ jest.mock('../../data/firebase', () => {
   return {
     firebaseConfig: {},
     isAuthEnabled: true,
+    loadFirestore: (): Promise<void> => Promise.resolve(),
     auth: { currentUser: { getIdToken: (): string => 'token' } },
     schedulesCollection: collection('schedules', {
       version: 3,

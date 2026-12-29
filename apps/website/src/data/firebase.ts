@@ -1,6 +1,5 @@
 import firebase from 'firebase/app';
 import 'firebase/auth';
-import 'firebase/firestore';
 
 import { ErrorWithFields, softError } from '../log';
 import { AnyScheduleData, FriendData } from './types';
@@ -27,6 +26,7 @@ const FRIEND_COLLECTION = 'friends';
 export const isAuthEnabled =
   firebaseConfig.apiKey != null && firebaseConfig.apiKey !== '';
 
+// These are set by `loadFirestore`, except for `auth`
 /* eslint-disable import/no-mutable-exports */
 let auth: firebase.auth.Auth = null as unknown as firebase.auth.Auth;
 let db: firebase.firestore.Firestore =
@@ -44,12 +44,6 @@ if (isAuthEnabled) {
   const app = firebase.initializeApp(firebaseConfig);
 
   auth = app.auth();
-  db = app.firestore();
-  schedulesCollection = db.collection(
-    SCHEDULE_COLLECTION
-  ) as SchedulesCollection;
-
-  friendsCollection = db.collection(FRIEND_COLLECTION) as FriendsCollection;
 
   auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch((err) => {
     softError(
@@ -62,6 +56,63 @@ if (isAuthEnabled) {
 }
 
 export { auth, db, schedulesCollection, friendsCollection };
+
+const USES_FIRESTORE_STORAGE_KEY = 'uses-firestore';
+
+let firestoreLoad: Promise<void> | null = null;
+
+/**
+ * Downloads Firestore, which holds the data of signed-in accounts.
+ * It's a fifth of the app's code, so it isn't part of the main download:
+ * people who aren't signed in never need it.
+ * `db` and the collections can only be used once this is done.
+ */
+export function loadFirestore(): Promise<void> {
+  if (firestoreLoad === null) {
+    firestoreLoad = import('firebase/firestore').then(
+      () => {
+        db = firebase.app().firestore();
+        schedulesCollection = db.collection(
+          SCHEDULE_COLLECTION
+        ) as SchedulesCollection;
+        friendsCollection = db.collection(
+          FRIEND_COLLECTION
+        ) as FriendsCollection;
+        rememberFirestore();
+      },
+      (err) => {
+        // Let the next call try again
+        firestoreLoad = null;
+        throw err;
+      }
+    );
+  }
+  return firestoreLoad;
+}
+
+// Remembers that this browser needs Firestore, so that next time it can be
+// downloaded along with everything else. Signing out clears local storage.
+function rememberFirestore(): void {
+  try {
+    localStorage.setItem(USES_FIRESTORE_STORAGE_KEY, 'true');
+  } catch {
+    // Local storage is full or blocked. Firestore still works without this.
+  }
+}
+
+function neededFirestoreLastTime(): boolean {
+  try {
+    return localStorage.getItem(USES_FIRESTORE_STORAGE_KEY) !== null;
+  } catch {
+    return false;
+  }
+}
+
+if (isAuthEnabled && neededFirestoreLastTime()) {
+  // If this fails, `useLoadFirestore` tries again
+  loadFirestore().catch(() => undefined);
+}
+
 export { firebase };
 
 // Configure the enabled auth providers that firebase UI displays as options
