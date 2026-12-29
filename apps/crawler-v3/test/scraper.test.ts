@@ -4,7 +4,7 @@ import axios from 'axios';
 import { discoverLatestTerms, getIntConfig } from '../src/utils';
 import * as cheerio from 'cheerio';
 import { parseSubject } from '../src/scraper';
-import { DataWriter } from '../src/writer';
+import { buildTermData } from '../src/writer';
 
 const meeting = (fields: string): string => `<meeting>${fields}</meeting>`;
 
@@ -122,8 +122,7 @@ test('saves each date range once, and -1 for sections without dates', () => {
     `<detailedSection id="${id}">${dates}</detailedSection>`;
   const full = '<startDate>01-19-27Z</startDate><endDate>05-05-27Z</endDate>';
   const half = '<startDate>03-15-27Z</startDate><endDate>05-05-27Z</endDate>';
-  const writer = new DataWriter();
-  const [, sections] = writer.convertCourse(
+  const { courses, caches } = buildTermData([
     parseSections(
       section('1', full) +
         section('2', half) +
@@ -131,12 +130,12 @@ test('saves each date range once, and -1 for sections without dates', () => {
         section('4', '') +
         section('5', '<startDate>soon</startDate><endDate>05-05-27Z</endDate>')
     )
-  );
-  const dateRangeIndices = Object.values(sections).map(
+  ]);
+  const dateRangeIndices = Object.values(courses['CS 101']![1]).map(
     ([, meetings]) => meetings[0]?.[5]
   );
   assert.deepEqual(dateRangeIndices, [0, 1, 0, -1, -1]);
-  assert.deepEqual(writer.generateTermData({}).caches.dateRanges, [
+  assert.deepEqual(caches.dateRanges, [
     'Jan 19, 2027 - May 5, 2027',
     'Mar 15, 2027 - May 5, 2027'
   ]);
