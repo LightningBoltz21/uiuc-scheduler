@@ -6,6 +6,7 @@
   "scripts": {
     "start": "ts-node src/index.ts",
     "build": "tsc",
+    "test": "node -r ts-node/register --test test/scraper.test.ts",
     "dev": "ts-node src/index.ts --watch"
   },
   "dependencies": {
