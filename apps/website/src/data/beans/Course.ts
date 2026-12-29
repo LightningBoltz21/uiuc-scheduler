@@ -1,5 +1,3 @@
-import { decode } from 'html-entities';
-
 import { Oscar, Section } from '.';
 import {
   CourseGpa,
@@ -103,7 +101,7 @@ export default class Course {
     this.subject = subject;
     this.number = number;
 
-    this.title = decode(title);
+    this.title = title;
     this.sections = Object.entries(sections).flatMap<Section>(
       ([sectionId, sectionData]) => {
         if (sectionData == null) return [];

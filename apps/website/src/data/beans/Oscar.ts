@@ -1,5 +1,4 @@
 import { Immutable } from 'immer';
-import { decode } from 'html-entities';
 
 import { Course, Section, SortingOption } from '.';
 import {
@@ -146,7 +145,7 @@ export default class Oscar {
           });
 
     this.scheduleTypes = caches.scheduleTypes;
-    this.campuses = caches.campuses.map((campus: string) => decode(campus));
+    this.campuses = caches.campuses;
     this.attributes = caches.attributes;
     this.gradeBases = caches.gradeBases;
     this.locations = caches.locations;

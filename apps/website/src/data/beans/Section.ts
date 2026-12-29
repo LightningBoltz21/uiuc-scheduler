@@ -1,5 +1,4 @@
 import axios from 'axios';
-import { decode } from 'html-entities';
 
 import { unique } from '../../utils/misc';
 import { DELIVERY_MODES, AZURE_FUNCTION_BASE_URL } from '../../constants';
@@ -109,7 +108,7 @@ export default class Section {
       ]) => ({
         period: oscar.periods[periodIndex],
         days: days === '&nbsp;' ? [] : days.split(''),
-        where: decode(where),
+        where,
         location: oscar.locations[locationIndex] ?? null,
         // place instructors with (P) first and trim all elements
         instructors: instructors
