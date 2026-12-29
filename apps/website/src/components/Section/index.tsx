@@ -1,4 +1,11 @@
-import React, { useCallback, useContext, useId, useState } from 'react';
+import React, {
+  useCallback,
+  useContext,
+  useEffect,
+  useId,
+  useRef,
+  useState,
+} from 'react';
 import { Tooltip as ReactTooltip } from 'react-tooltip';
 import {
   faBan,
@@ -35,28 +42,31 @@ export default function Section({
   const [, setOverlayCrns] = useContext(OverlayCrnsContext);
   const [seating, setSeating] = useState<Seating>([[], 0]);
 
-  let hovering = false;
+  // Only check the availability once the tooltip has been open for a moment,
+  // so that moving the mouse past it doesn't send a request.
+  // This is a ref because the component re-renders while it is hovered.
+  const hoverTimeout = useRef<number | undefined>(undefined);
+  const cancelHover = (): void => window.clearTimeout(hoverTimeout.current);
   const handleHover = (): void => {
-    hovering = true;
-    setTimeout(() => {
-      if (hovering) {
-        section
-          .fetchSeating(term)
-          .then((newSeating) => {
-            setSeating(newSeating);
-          })
-          .catch((err) =>
-            softError(
-              new ErrorWithFields({
-                message: 'error while fetching seating',
-                source: err,
-                fields: { crn: section.crn, term: section.term },
-              })
-            )
-          );
-      }
+    cancelHover();
+    hoverTimeout.current = window.setTimeout(() => {
+      section
+        .fetchSeating(term)
+        .then((newSeating) => {
+          setSeating(newSeating);
+        })
+        .catch((err) =>
+          softError(
+            new ErrorWithFields({
+              message: 'error while fetching seating',
+              source: err,
+              fields: { crn: section.crn, term: section.term },
+            })
+          )
+        );
     }, 333);
   };
+  useEffect(() => cancelHover, []);
 
   const excludeSection = useCallback(
     (sect: SectionBean) => {
@@ -141,9 +151,7 @@ export default function Section({
           variant="dark"
           place="top"
           afterShow={(): void => handleHover()}
-          afterHide={(): void => {
-            hovering = false;
-          }}
+          afterHide={cancelHover}
         >
           {seating[0].length === 0 ? (
             `Loading availability...`
