@@ -1,5 +1,5 @@
-import React, { useMemo } from 'react';
-import { Immutable, Draft, castDraft, castImmutable } from 'immer';
+import React from 'react';
+import { Immutable, Draft, castDraft } from 'immer';
 
 import { Oscar } from '../../data/beans';
 import useDownloadOscarData from '../../data/hooks/useDownloadOscarData';
@@ -9,7 +9,6 @@ import LoadingDisplay from '../LoadingDisplay';
 import { SkeletonContent, AppSkeleton, AppSkeletonProps } from '../App/content';
 import {
   AnyScheduleData,
-  defaultFriendData,
   FriendData,
   FriendTermData,
   FriendIds,
@@ -28,6 +27,7 @@ import useScheduleDataProducer from '../../data/hooks/useScheduleDataProducer';
 import useMigrateScheduleData from '../../data/hooks/useMigrateScheduleData';
 import useUIStateFromStorage from '../../data/hooks/useUIStateFromStorage';
 import { AccountContextValue, SignedIn } from '../../contexts/account';
+import { FriendsStatus } from '../../contexts/friend';
 import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
 import useRawScheduleDataFromFirebase from '../../data/hooks/useRawScheduleDataFromFirebase';
 import useRawFriendDataFromFirebase from '../../data/hooks/useRawFriendDataFromFirebase';
@@ -552,52 +552,18 @@ export function StageExtractScheduleVersion({
   return <>{children({ ...loadingState.result })}</>;
 }
 
-export type StageLoadRawFriendDataProps = {
-  skeletonProps?: StageSkeletonProps;
-  accountState: AccountContextValue;
-  currentTerm: string;
-  children: (props: {
-    rawFriendData: Immutable<FriendData>;
-    setFriendData: (
-      next: ((current: FriendData | null) => FriendData | null) | FriendData
-    ) => void;
-  }) => React.ReactNode;
-};
+/**
+ * Unlike the stages above, the friend stages below don't hold up the app:
+ * they run next to it (see `FriendScheduleLoader`), so while they are loading
+ * or have an error they render this instead of a skeleton.
+ */
+type RenderPendingFriends = (status: FriendsStatus) => React.ReactElement;
 
-export function StageLoadRawFriendData({
-  skeletonProps,
-  accountState,
-  currentTerm,
-  children,
-}: StageLoadRawFriendDataProps): React.ReactElement {
-  const friendDataSignedOut = useMemo(() => {
-    const friendData = castDraft({ ...defaultFriendData });
-    friendData.terms[currentTerm] = { accessibleSchedules: {} };
-    return castImmutable(friendData);
-  }, [currentTerm]);
-
-  if (accountState.type === 'signedOut') {
-    return (
-      <>
-        {children({
-          rawFriendData: friendDataSignedOut,
-          setFriendData: () => {
-            /* empty */
-          },
-        })}
-      </>
-    );
-  }
-
-  return StageLoadRawFriendDataFromFirebase({
-    skeletonProps,
-    accountState,
-    children,
-  });
-}
+const getPendingStatus = (state: { type: string }): FriendsStatus =>
+  state.type === 'loading' ? 'loading' : 'error';
 
 export type StageLoadRawFriendDataFromFirebaseProps = {
-  skeletonProps?: StageSkeletonProps;
+  renderPending: RenderPendingFriends;
   accountState: SignedIn;
   children: (props: {
     rawFriendData: Immutable<FriendData>;
@@ -608,23 +574,14 @@ export type StageLoadRawFriendDataFromFirebaseProps = {
 };
 
 export function StageLoadRawFriendDataFromFirebase({
-  skeletonProps,
+  renderPending,
   accountState,
   children,
 }: StageLoadRawFriendDataFromFirebaseProps): React.ReactElement {
   const loadingState = useRawFriendDataFromFirebase(accountState);
 
   if (loadingState.type !== 'loaded') {
-    return (
-      <AppSkeleton {...skeletonProps}>
-        <SkeletonContent>
-          <LoadingDisplay
-            state={loadingState}
-            name="friend data from the cloud"
-          />
-        </SkeletonContent>
-      </AppSkeleton>
-    );
+    return renderPending(getPendingStatus(loadingState));
   }
 
   return <>{children({ ...loadingState.result })}</>;
@@ -650,8 +607,7 @@ export function StageCreateFriendDataProducer({
 }
 
 export type StageExtractFriendTermDataProps = {
-  skeletonProps?: StageSkeletonProps;
-  accountState: AccountContextValue;
+  renderPending: RenderPendingFriends;
   currentTerm: string;
   rawFriendData: Immutable<FriendData>;
   updateFriendData: (
@@ -668,8 +624,7 @@ export type StageExtractFriendTermDataProps = {
 };
 
 export function StageExtractFriendTermData({
-  skeletonProps,
-  accountState,
+  renderPending,
   currentTerm,
   rawFriendData,
   updateFriendData,
@@ -682,24 +637,14 @@ export function StageExtractFriendTermData({
   });
 
   if (loadingState.type !== 'loaded') {
-    return (
-      <AppSkeleton {...skeletonProps} accountState={accountState}>
-        <SkeletonContent>
-          <LoadingDisplay
-            state={loadingState}
-            name="extract friend data for current term"
-          />
-        </SkeletonContent>
-      </AppSkeleton>
-    );
+    return renderPending(getPendingStatus(loadingState));
   }
 
   return <>{children({ ...loadingState.result })}</>;
 }
 
 export type StageLoadRawFriendScheduleDataFromFirebaseFunctionProps = {
-  skeletonProps?: StageSkeletonProps;
-  accountState: AccountContextValue;
+  renderPending: RenderPendingFriends;
   currentTerm: string;
   termFriendData: Immutable<FriendIds>;
   children: (props: {
@@ -708,8 +653,7 @@ export type StageLoadRawFriendScheduleDataFromFirebaseFunctionProps = {
 };
 
 export function StageLoadRawFriendScheduleDataFromFirebaseFunction({
-  skeletonProps,
-  accountState,
+  renderPending,
   currentTerm,
   termFriendData,
   children,
@@ -721,30 +665,20 @@ StageLoadRawFriendScheduleDataFromFirebaseFunctionProps): React.ReactElement {
   });
 
   if (loadingState.type !== 'loaded') {
-    return (
-      <AppSkeleton {...skeletonProps} accountState={accountState}>
-        <SkeletonContent>
-          <LoadingDisplay
-            state={loadingState}
-            name="fetch friend schedules for current term"
-          />
-        </SkeletonContent>
-      </AppSkeleton>
-    );
+    return renderPending(getPendingStatus(loadingState));
   }
 
   return (
     <>
       {children({
-        rawFriendScheduleData: { ...loadingState.result.friendScheduleData },
+        rawFriendScheduleData: loadingState.result.friendScheduleData,
       })}
     </>
   );
 }
 
 export type StageExtractFriendInfo = {
-  skeletonProps?: StageSkeletonProps;
-  accountState: AccountContextValue;
+  renderPending: RenderPendingFriends;
   rawFriendScheduleData: RawFriendScheduleData;
   friendInfo: Immutable<FriendInfo>;
   updateFriendData: (
@@ -759,8 +693,7 @@ export type StageExtractFriendInfo = {
 };
 
 export function StageExtractFriendInfo({
-  skeletonProps,
-  accountState,
+  renderPending,
   rawFriendScheduleData,
   friendInfo,
   updateFriendData,
@@ -773,16 +706,7 @@ export function StageExtractFriendInfo({
   });
 
   if (loadingState.type !== 'loaded') {
-    return (
-      <AppSkeleton {...skeletonProps} accountState={accountState}>
-        <SkeletonContent>
-          <LoadingDisplay
-            state={loadingState}
-            name="extract friend info for current term"
-          />
-        </SkeletonContent>
-      </AppSkeleton>
-    );
+    return renderPending(getPendingStatus(loadingState));
   }
 
   return (

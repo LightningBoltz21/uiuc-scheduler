@@ -1,5 +1,5 @@
 import produce, { Immutable, Draft, original, castDraft } from 'immer';
-import React, { useCallback, useMemo, useState } from 'react';
+import React, { useCallback, useLayoutEffect, useMemo, useState } from 'react';
 
 import {
   TermsContext,
@@ -7,8 +7,14 @@ import {
   ScheduleContextValue,
   FriendContext,
   FriendContextValue,
+  FriendsStatus,
+  FriendsStatusContext,
 } from '../../contexts';
-import { AccountContext, AccountContextValue } from '../../contexts/account';
+import {
+  AccountContext,
+  AccountContextValue,
+  SignedIn,
+} from '../../contexts/account';
 import { Oscar } from '../../data/beans';
 import { COURSES } from '../../constants';
 import useVersionActions from '../../data/hooks/useVersionActions';
@@ -22,6 +28,7 @@ import {
   FriendInfo,
   FriendScheduleData,
   FriendShareData,
+  defaultFriendScheduleData,
 } from '../../data/types';
 import { lexicographicCompare } from '../../utils/misc';
 import {
@@ -29,7 +36,7 @@ import {
   StageLoadTerms,
   StageEnsureValidTerm,
   StageLoadAccount,
-  StageLoadRawFriendData,
+  StageLoadRawFriendDataFromFirebase,
   StageLoadRawScheduleDataHybrid,
   StageMigrateScheduleData,
   StageCreateScheduleDataProducer,
@@ -118,7 +125,6 @@ export default function DataLoader({
                                   updateTermScheduleData,
                                 }): React.ReactElement => (
                                   <GroupLoadFriendScheduleData
-                                    skeletonProps={{ termsState, accountState }}
                                     accountState={accountState}
                                     currentTerm={currentTerm}
                                   >
@@ -274,41 +280,98 @@ function GroupLoadScheduleData({
   );
 }
 
-type GroupLoadFriendScheduleDataProps = {
-  skeletonProps?: StageSkeletonProps;
-  accountState: AccountContextValue;
-  currentTerm: string;
-  children: (props: {
-    friendScheduleData: Immutable<FriendScheduleData>;
-    updateFriendTermData: (
-      applyDraft: (
-        draft: Draft<FriendTermData>
-      ) => void | Immutable<FriendTermData>
-    ) => void;
-    updateFriendInfo: (
-      applyDraft: (draft: Draft<FriendInfo>) => void | Immutable<FriendInfo>
-    ) => void;
-  }) => React.ReactNode;
+type FriendScheduleState = {
+  friendScheduleData: Immutable<FriendScheduleData>;
+  updateFriendTermData: (
+    applyDraft: (
+      draft: Draft<FriendTermData>
+    ) => void | Immutable<FriendTermData>
+  ) => void;
+  updateFriendInfo: (
+    applyDraft: (draft: Draft<FriendInfo>) => void | Immutable<FriendInfo>
+  ) => void;
 };
 
+type GroupLoadFriendScheduleDataProps = {
+  accountState: AccountContextValue;
+  currentTerm: string;
+  children: (props: FriendScheduleState) => React.ReactNode;
+};
+
+// There is nothing to update when no friends are loaded
+const NO_FRIENDS: FriendScheduleState = {
+  friendScheduleData: defaultFriendScheduleData,
+  updateFriendTermData: () => undefined,
+  updateFriendInfo: () => undefined,
+};
+
+/**
+ * Loads the schedules that friends have shared with the user.
+ * Only the compare panel uses them, and they come from a Cloud Function that
+ * can take seconds to start, so this renders its children right away
+ * (with no friends) and loads them in the background.
+ * `FriendsStatusContext` says whether they have arrived.
+ */
 function GroupLoadFriendScheduleData({
-  skeletonProps,
   accountState,
   currentTerm,
   children,
 }: GroupLoadFriendScheduleDataProps): React.ReactElement {
+  const [loaded, setLoaded] = useState<FriendScheduleState | null>(null);
+  const [pendingStatus, setPendingStatus] = useState<FriendsStatus>('loading');
+
+  let status: FriendsStatus = 'loaded';
+  if (accountState.type === 'signedIn' && loaded === null) {
+    status = pendingStatus;
+  }
+
   return (
-    <StageLoadRawFriendData
-      skeletonProps={skeletonProps}
+    <FriendsStatusContext.Provider value={status}>
+      {accountState.type === 'signedIn' && (
+        <FriendScheduleLoader
+          key={accountState.id}
+          accountState={accountState}
+          currentTerm={currentTerm}
+          setLoaded={setLoaded}
+          setPendingStatus={setPendingStatus}
+        />
+      )}
+      {children(loaded ?? NO_FRIENDS)}
+    </FriendsStatusContext.Provider>
+  );
+}
+
+type FriendScheduleLoaderProps = {
+  accountState: SignedIn;
+  currentTerm: string;
+  setLoaded: (next: FriendScheduleState | null) => void;
+  setPendingStatus: (next: FriendsStatus) => void;
+};
+
+/**
+ * Runs the stages that load friends' schedules without rendering anything,
+ * and passes on the result.
+ */
+function FriendScheduleLoader({
+  accountState,
+  currentTerm,
+  setLoaded,
+  setPendingStatus,
+}: FriendScheduleLoaderProps): React.ReactElement {
+  const renderPending = (status: FriendsStatus): React.ReactElement => (
+    <Report value={status} onChange={setPendingStatus} />
+  );
+
+  return (
+    <StageLoadRawFriendDataFromFirebase
+      renderPending={renderPending}
       accountState={accountState}
-      currentTerm={currentTerm}
     >
       {({ rawFriendData, setFriendData }): React.ReactElement => (
         <StageCreateFriendDataProducer setFriendData={setFriendData}>
           {({ updateFriendData }): React.ReactElement => (
             <StageExtractFriendTermData
-              skeletonProps={skeletonProps}
-              accountState={accountState}
+              renderPending={renderPending}
               currentTerm={currentTerm}
               rawFriendData={rawFriendData}
               updateFriendData={updateFriendData}
@@ -318,15 +381,13 @@ function GroupLoadFriendScheduleData({
                 updateFriendTermData,
               }): React.ReactElement => (
                 <StageLoadRawFriendScheduleDataFromFirebaseFunction
-                  skeletonProps={skeletonProps}
-                  accountState={accountState}
+                  renderPending={renderPending}
                   currentTerm={currentTerm}
                   termFriendData={termFriendData}
                 >
                   {({ rawFriendScheduleData }): React.ReactElement => (
                     <StageExtractFriendInfo
-                      skeletonProps={skeletonProps}
-                      accountState={accountState}
+                      renderPending={renderPending}
                       rawFriendScheduleData={rawFriendScheduleData}
                       friendInfo={rawFriendData.info}
                       updateFriendData={updateFriendData}
@@ -335,13 +396,12 @@ function GroupLoadFriendScheduleData({
                         friendScheduleData,
                         updateFriendInfo,
                       }): React.ReactElement => (
-                        <>
-                          {children({
-                            friendScheduleData,
-                            updateFriendTermData,
-                            updateFriendInfo,
-                          })}
-                        </>
+                        <ReportFriends
+                          friendScheduleData={friendScheduleData}
+                          updateFriendTermData={updateFriendTermData}
+                          updateFriendInfo={updateFriendInfo}
+                          onChange={setLoaded}
+                        />
                       )}
                     </StageExtractFriendInfo>
                   )}
@@ -351,8 +411,37 @@ function GroupLoadFriendScheduleData({
           )}
         </StageCreateFriendDataProducer>
       )}
-    </StageLoadRawFriendData>
+    </StageLoadRawFriendDataFromFirebase>
   );
+}
+
+function Report({
+  value,
+  onChange,
+}: {
+  value: FriendsStatus;
+  onChange: (next: FriendsStatus) => void;
+}): React.ReactElement | null {
+  // This is a layout effect so that friends from a previous term or account
+  // are never shown, not even for a single frame
+  useLayoutEffect(() => onChange(value), [value, onChange]);
+  return null;
+}
+
+function ReportFriends({
+  friendScheduleData,
+  updateFriendTermData,
+  updateFriendInfo,
+  onChange,
+}: FriendScheduleState & {
+  onChange: (next: FriendScheduleState | null) => void;
+}): React.ReactElement | null {
+  useLayoutEffect(() => {
+    onChange({ friendScheduleData, updateFriendTermData, updateFriendInfo });
+  }, [friendScheduleData, updateFriendTermData, updateFriendInfo, onChange]);
+  // Clear them once they stop being loaded, like when the term changes
+  useLayoutEffect(() => (): void => onChange(null), [onChange]);
+  return null;
 }
 
 type ContextProviderProps = {

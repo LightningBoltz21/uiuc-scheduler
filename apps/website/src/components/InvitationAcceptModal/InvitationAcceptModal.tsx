@@ -3,7 +3,11 @@ import { useSearchParams, useNavigate } from 'react-router-dom';
 import React, { useContext, useEffect, useState, useMemo } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
-import { FriendContext, ScheduleContext } from '../../contexts';
+import {
+  FriendContext,
+  FriendsStatusContext,
+  ScheduleContext,
+} from '../../contexts';
 import Button from '../Button';
 import Modal from '../Modal';
 import InvitationModal from '../InvitationModal';
@@ -37,6 +41,7 @@ export default function InvitationAcceptModal({
   const navigate = useNavigate();
 
   const [{ friends }] = useContext(FriendContext);
+  const friendsStatus = useContext(FriendsStatusContext);
   const [{ allFriends, allVersionNames }, { setTerm }] =
     useContext(ScheduleContext);
 
@@ -63,8 +68,7 @@ export default function InvitationAcceptModal({
 
   const schedulesReceived = useMemo((): string[] | undefined => {
     if (friendID) {
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-      return Object.keys(friends[friendID]!.versions)
+      return Object.keys(friends[friendID]?.versions ?? {})
         .map((version_id): string | undefined => {
           return friends[friendID]?.versions[version_id]?.name;
         })
@@ -92,7 +96,8 @@ export default function InvitationAcceptModal({
 
     const tempEmail: string | null = searchParams.get('email');
 
-    if (friends) {
+    // The popup names the friend, so wait until their schedule has loaded
+    if (friendsStatus !== 'loading') {
       Object.keys(friends).forEach((f_i) => {
         if (friends[f_i] && friends[f_i]?.email === tempEmail) {
           setFriendID(f_i);
@@ -109,7 +114,7 @@ export default function InvitationAcceptModal({
       // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
       setTerm(searchParams.get('term')!);
     }
-  }, [searchParams, friends, setTerm]);
+  }, [searchParams, friends, friendsStatus, setTerm]);
 
   const onHide = (): void => {
     setModalOpen(!modalOpen);
