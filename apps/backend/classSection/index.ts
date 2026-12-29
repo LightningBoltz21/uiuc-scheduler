@@ -10,35 +10,36 @@ export async function classSection(
   request: HttpRequest,
   context: InvocationContext
 ): Promise<HttpResponseInit> {
+  const headers: Record<string, string> = {
+    "Content-Type": "application/json",
+  };
+
   // Wrap Express controller for Azure Function
   const mockRes = {
     status: (code: number) => ({
       json: (data: unknown) => {
         return {
           status: code,
-          headers: { "Content-Type": "application/json" },
+          headers,
           jsonBody: data,
         };
       },
       send: (data: unknown) => {
         return {
           status: code,
-          headers: { "Content-Type": "application/json" },
+          headers,
           body: JSON.stringify(data),
         };
       },
     }),
     json: (data: unknown) => {
       return {
-        headers: {
-          "Content-Type": "application/json",
-          "Cache-Control": "max-age=300",
-        },
+        headers,
         jsonBody: data,
       };
     },
     setHeader: (key: string, value: string) => {
-      // Headers are set in the json/send methods above
+      headers[key] = value;
     },
   };
 
