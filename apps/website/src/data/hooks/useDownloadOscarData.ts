@@ -76,6 +76,16 @@ export default function useDownloadOscarData(
       initialLoad: boolean;
     }): Promise<void> {
       if (initialLoad) {
+        // The user can switch to another term and back before it has loaded.
+        // The data for this term is then still here, so show it again.
+        if (loadedOscarRef.current?.term === term) {
+          setState({
+            type: 'loaded',
+            result: loadedOscarRef.current,
+          });
+          return;
+        }
+
         setState({
           type: 'loading',
         });
@@ -95,9 +105,9 @@ export default function useDownloadOscarData(
           // If the data is the same as the currently loaded data,
           // skip loading it
           if (
-            loadedOscarRef.current !== null &&
+            loadedOscarRef.current?.term === term &&
             new Date(json.updatedAt).getTime() ===
-              loadedOscarRef.current?.updatedAt.getTime()
+              loadedOscarRef.current.updatedAt.getTime()
           ) {
             // Skip this update
             return;
