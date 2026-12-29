@@ -1,4 +1,4 @@
-import { Request, Response } from "express";
+import { HttpResponseInit } from "@azure/functions";
 import axios from "axios";
 // The slim build skips the parser we don't need, so it loads and parses faster
 // eslint-disable-next-line import/no-unresolved -- the rule can't read package exports
@@ -152,6 +152,12 @@ function getCoursePage(url: string): CoursePage {
   return page;
 }
 
+/** An error answer, as `{ message }` */
+const reply = (status: number, message: string): HttpResponseInit => ({
+  status,
+  jsonBody: { message },
+});
+
 /**
  * Proxy Controller to fetch real-time section availability from UIUC Course Explorer
  *
@@ -173,16 +179,15 @@ function getCoursePage(url: string): CoursePage {
  * NOTE: UIUC does NOT provide seat counts or enrollment numbers in sectionDataObj
  */
 export const ClassSectionProxy = async (
-  req: Request,
-  res: Response
-): Promise<Response> => {
-  const { term, subject, courseNumber, crn } = req.query;
+  query: Record<string, string>
+): Promise<HttpResponseInit> => {
+  const { term, subject, courseNumber, crn } = query;
 
   if (!term || !subject || !courseNumber || !crn) {
-    return res.status(400).send({
-      message:
-        "Missing required query parameters: term, subject, courseNumber, crn",
-    });
+    return reply(
+      400,
+      "Missing required query parameters: term, subject, courseNumber, crn"
+    );
   }
 
   try {
@@ -204,10 +209,10 @@ export const ClassSectionProxy = async (
     const semester = semesterMap[monthCode];
 
     if (!year || !semester) {
-      return res.status(400).send({
-        message:
-          "Invalid term format. Expected: YYYYMM (e.g., 202602 for Spring 2026)",
-      });
+      return reply(
+        400,
+        "Invalid term format. Expected: YYYYMM (e.g., 202602 for Spring 2026)"
+      );
     }
 
     const url = `${UIUC_BASE_URL}/schedule/${year}/${semester}/${subject}/${courseNumber}`;
@@ -216,9 +221,7 @@ export const ClassSectionProxy = async (
     const section = (await sections).get(String(crn));
 
     if (!section) {
-      return res.status(404).send({
-        message: `Section with CRN ${crn} not found`,
-      });
+      return reply(404, `Section with CRN ${crn} not found`);
     }
 
     const availability = section.availability || "Unknown";
@@ -238,20 +241,22 @@ export const ClassSectionProxy = async (
 
     // Let browsers keep the answer until this copy of the page expires
     const maxAge = Math.ceil((fetchedAt + CACHE_MS - Date.now()) / 1000);
-    res.setHeader("Last-Modified", new Date(fetchedAt).toUTCString());
-    res.setHeader("Cache-Control", `max-age=${Math.max(0, maxAge)}`);
-
-    return res.status(200).json({
-      crn: section.crn,
-      availability,
-      status: statusCategory,
-      restrictions,
-      lastUpdated: new Date(fetchedAt).toISOString(),
-    });
+    return {
+      status: 200,
+      headers: {
+        "Last-Modified": new Date(fetchedAt).toUTCString(),
+        "Cache-Control": `max-age=${Math.max(0, maxAge)}`,
+      },
+      jsonBody: {
+        crn: section.crn,
+        availability,
+        status: statusCategory,
+        restrictions,
+        lastUpdated: new Date(fetchedAt).toISOString(),
+      },
+    };
   } catch (err: any) {
     console.error("Error fetching section data:", err.message);
-    return res.status(502).send({
-      message: `Failed to fetch section data: ${err.message}`,
-    });
+    return reply(502, `Failed to fetch section data: ${err.message}`);
   }
 };

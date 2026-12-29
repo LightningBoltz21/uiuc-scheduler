@@ -105,7 +105,7 @@ test("a failed download is not reused", async () => {
   });
   const failed = await lookup("11111");
   assert.equal(failed.status, 502);
-  assert.equal(failed.headers["Cache-Control"], undefined);
+  assert.equal(failed.headers?.["Cache-Control"], undefined);
 
   download.mock.mockImplementation(async () => ({ data: PAGE }));
   assert.equal((await lookup("11111")).status, 200);
