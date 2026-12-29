@@ -4,7 +4,9 @@ Web scraper for UIUC Course Explorer that generates JSON data for UIUC Scheduler
 
 ## Overview
 
-This crawler scrapes course data from `https://courses.illinois.edu/` and outputs structured JSON files compatible with the UIUC Scheduler frontend.
+This crawler reads course data from Course Explorer's [XML API](https://courses.illinois.edu/cisapp/explorer/schedule.xml) and outputs structured JSON files compatible with the UIUC Scheduler frontend.
+
+One request (`/cisapp/explorer/schedule/<year>/<term>/<subject>.xml?mode=cascade`) returns every course and section of a subject, so a term takes about 190 requests. Each subject is saved as soon as it is fetched, so a run that gets blocked resumes where it stopped.
 
 ## Installation
 
@@ -20,6 +22,9 @@ npm start
 
 # Build TypeScript
 npm run build
+
+# Test the parser
+npm test
 ```
 
 ## Output
