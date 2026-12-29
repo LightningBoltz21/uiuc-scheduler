@@ -26,4 +26,14 @@ describe('Instructor', () => {
     expect(ids).toHaveLength(4);
     expect(new Set(ids).size).toBe(4);
   });
+
+  it('only links real people to their ratings', () => {
+    const links = (name: string): number =>
+      render(
+        <Instructor color="" name={name} sections={[]} gpa="N/A" />
+      ).container.querySelectorAll('a').length;
+    expect(links('Doe, J')).toBe(1);
+    // What the crawler calls sections without an instructor
+    expect(links('Unassigned Instructor')).toBe(0);
+  });
 });
