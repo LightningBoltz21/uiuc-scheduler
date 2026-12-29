@@ -62,9 +62,9 @@ const MIN_COURSE_COUNT = 2;
 
 // Upper bound on the number of combinations the seeded courses may produce
 // once their pins are cleared (via "Reset Sections").
-// `CombinationContainer` calls `Oscar.getCombinations` in a `useMemo`,
-// and unpinned intro courses with dozens of sections each
-// can reach tens of millions of combinations, which freezes the tab.
+// Unpinned intro courses with dozens of sections each
+// can reach tens of millions of combinations,
+// which is a lot more than anyone needs from a sample schedule.
 const COMBINATION_BUDGET = 1000000;
 
 const EARLY_CUTOFF = 9 * 60;

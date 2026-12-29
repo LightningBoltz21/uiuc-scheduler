@@ -8,7 +8,6 @@ import {
 
 import { Button, Calendar, Select } from '..';
 import { OverlayCrnsContext, ScheduleContext } from '../../contexts';
-import { Combination } from '../../types';
 import Modal from '../Modal';
 
 import 'react-virtualized/styles.css';
@@ -19,6 +18,9 @@ import './stylesheet.scss';
 // From https://github.com/bvaughn/react-virtualized/issues/1739#issuecomment-1264276522
 const List = _List as unknown as React.ComponentType<ListProps>;
 const AutoSizer = _AutoSizer as unknown as React.ComponentType<AutoSizerProps>;
+
+// Nobody scrolls through more schedules than this
+const MAX_COMBINATIONS = 1000;
 
 export type ComparisonPanelProps = {
   compare?: boolean;
@@ -45,14 +47,24 @@ export default function CombinationContainer({
     setConfirmReset(true);
   }, []);
 
-  const combinations = useMemo(
+  const { crnsList, hasMore } = useMemo(
     () =>
-      oscar.getCombinations(desiredCourses, pinnedCrns, excludedCrns, events),
-    [oscar, desiredCourses, pinnedCrns, excludedCrns, events]
-  );
-  const sortedCombinations = useMemo(
-    () => oscar.sortCombinations(combinations, sortingOptionIndex, events),
-    [oscar, combinations, sortingOptionIndex, events]
+      oscar.getBestCombinations(
+        desiredCourses,
+        pinnedCrns,
+        excludedCrns,
+        events,
+        sortingOptionIndex,
+        MAX_COMBINATIONS
+      ),
+    [
+      oscar,
+      desiredCourses,
+      pinnedCrns,
+      excludedCrns,
+      events,
+      sortingOptionIndex,
+    ]
   );
 
   return (
@@ -81,10 +93,20 @@ export default function CombinationContainer({
             >
               Reset Sections
             </Button>
-            {sortedCombinations.length === 0 && (
-              <div className="no-combinations-text">
-                No combination fits. Some of these courses or selected sections
-                overlap, so try removing a course or resetting sections.
+            {crnsList.length === 0 && (
+              <div className="combinations-text">
+                {hasMore
+                  ? 'No combination found yet. There are too many to check, so ' +
+                    'try selecting or excluding some sections.'
+                  : 'No combination fits. Some of these courses or selected ' +
+                    'sections overlap, so try removing a course or resetting ' +
+                    'sections.'}
+              </div>
+            )}
+            {crnsList.length > 0 && hasMore && (
+              <div className="combinations-text">
+                Showing the top {crnsList.length.toLocaleString()} schedules.
+                Select or exclude sections to see others.
               </div>
             )}
             <div className="scroller">
@@ -94,7 +116,7 @@ export default function CombinationContainer({
                     width={width}
                     height={height}
                     style={{ outline: 'none' }}
-                    rowCount={sortedCombinations.length}
+                    rowCount={crnsList.length}
                     rowHeight={108}
                     /*
                     List.rowRenderer is a normal render prop,
@@ -107,7 +129,7 @@ export default function CombinationContainer({
                       key,
                       style,
                     }): React.ReactElement => {
-                      const { crns } = sortedCombinations[index] as Combination;
+                      const crns = crnsList[index] as string[];
                       return (
                         <div className="list-item" style={style} key={key}>
                           <div
