@@ -1,8 +1,6 @@
 import * as functions from "firebase-functions";
 import * as firestore from "@google-cloud/firestore";
 
-const firestoreClient = new firestore.v1.FirestoreAdminClient();
-
 // Add collection IDs here to include them in backups.
 // Leave empty to export all collections.
 const backedUpCollections = ["schedules"];
@@ -24,6 +22,10 @@ export const backupFirestore = functions
     if (projectId == null) {
       throw new Error("Could not obtain project ID from environment");
     }
+
+    // Created here, not at the top of the file: every function loads this file
+    // when it starts, and only the backup needs this client.
+    const firestoreClient = new firestore.v1.FirestoreAdminClient();
 
     const timestamp = new Date().toISOString();
     const databaseName = firestoreClient.databasePath(projectId, "(default)");
