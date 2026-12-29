@@ -45,6 +45,9 @@ export default function MapView({
   return (
     <div className="mapbox">
       <ReactMapGL
+        // Mapbox bills for each map that is created, so keep using the same one
+        // when the Map tab is opened again
+        reuseMaps
         height="100%"
         width="100%"
         viewState={viewState}
