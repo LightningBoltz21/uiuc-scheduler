@@ -16,15 +16,6 @@
     @extend %floating-box;
   }
 
-  .pin {
-    display: flex;
-    align-items: center;
-
-    svg {
-      filter: drop-shadow(0px 0px 3px #00000080);
-    }
-  }
-
   .pin-icon {
     // svg icon is 18px x 32px
     transform: translate(-9px, -32px);

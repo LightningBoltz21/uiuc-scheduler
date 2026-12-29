@@ -2,20 +2,6 @@
 
 .login-modal-content {
   &__firebase-ui {
-    .firebaseui-idp-github.firebaseui-id-idp-button {
-      // Fix the GitHub button to not be the same color as the background
-      // when in dark mode.
-      @include dark {
-        background-color: #505050 !important;
-      }
-    }
-
-    .invisible-input {
-      // opacity: 0;
-      // pointer-events: none;
-      position: absolute;
-    }
-
     .firebaseui-container {
       @include dark {
         color: white;
