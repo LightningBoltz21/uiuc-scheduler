@@ -1,9 +1,11 @@
 import axios, { AxiosPromise } from 'axios';
 import { useState, useRef } from 'react';
 import { Immutable } from 'immer';
+import useLocalStorageState from 'use-local-storage-state';
 
 import { auth } from '../firebase';
 import useRateLimiter from '../../hooks/useRateLimiter';
+import useWaitUntil from '../../hooks/useWaitUntil';
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
 import {
@@ -16,6 +18,7 @@ import waitUntilVisible from '../../utils/waitUntilVisible';
 import { CLOUD_FUNCTION_BASE_URL } from '../../constants';
 import { FriendIds, RawFriendScheduleData } from '../types';
 import useDeepCompareEffect from '../../hooks/useDeepCompareEffect';
+import { COMPARE_STORAGE_KEY } from './useCompareStateFromStorage';
 
 interface HookResult {
   friendScheduleData: RawFriendScheduleData;
@@ -41,7 +44,8 @@ const REFRESH_INTERVAL_MIN = 5;
  * and cancels any in-flight downloads if the parent context is unmounted
  * or the term is changed.
  * Once loaded, this also attempts to update the data every 5 minutes
- * in case the friends' schedules have been updated.
+ * in case the friends' schedules have been updated,
+ * but only while the user is comparing schedules.
  */
 export default function useRawFriendScheduleDataFromFirebaseFunction({
   currentTerm,
@@ -60,6 +64,13 @@ export default function useRawFriendScheduleDataFromFirebaseFunction({
       RATE_LIMITER_CAPACITY,
       RATE_LIMITER_INTERVAL_SEC
     );
+
+  // Friends' schedules are only shown while comparing schedules is turned on
+  const [isComparing] = useLocalStorageState<boolean>(COMPARE_STORAGE_KEY, {
+    defaultValue: false,
+    storageSync: false,
+  });
+  const waitUntilComparing = useWaitUntil(isComparing);
 
   // Keep a ref of the latest loaded schedules
   // to check if it is any newer than the current one.
@@ -92,11 +103,13 @@ export default function useRawFriendScheduleDataFromFirebaseFunction({
         await load({ initialLoad: isFirst });
         if (loadOperation.isCancelled) return;
 
-        // Sleep for the refresh interval, and then until the tab is visible,
-        // exiting early if cancelled
+        // Sleep for the refresh interval, and then until the user can see the
+        // schedules, exiting early if cancelled
         const promise = sleep({
           amount_ms: REFRESH_INTERVAL_MIN * 60 * 1000,
-        }).then(waitUntilVisible);
+        })
+          .then(waitUntilComparing)
+          .then(waitUntilVisible);
         const result = await loadOperation.perform(promise);
         if (result.cancelled) {
           return;
@@ -256,6 +269,7 @@ export default function useRawFriendScheduleDataFromFirebaseFunction({
     hasReachedLimit,
     refreshBucket,
     decrementBucketCount,
+    waitUntilComparing,
   ]);
 
   // If we are about to start a new background load

@@ -1,6 +1,8 @@
 import { useCallback } from 'react';
 import useLocalStorageState from 'use-local-storage-state';
 
+export const COMPARE_STORAGE_KEY = 'compare-panel-state-compareValue';
+
 type HookResult = {
   compare: boolean;
   pinned: string[];
@@ -38,7 +40,7 @@ export default function useCompareStateFromStorage({
   expandedDefault,
 }: Props): HookResult {
   const [compare, setCompare] = useLocalStorageState<boolean>(
-    'compare-panel-state-compareValue',
+    COMPARE_STORAGE_KEY,
     {
       defaultValue: compareDefault ?? false,
       storageSync: false,

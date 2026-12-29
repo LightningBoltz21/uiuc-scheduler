@@ -4,6 +4,9 @@ import axios from 'axios';
 // `Oscar` and `beans/index` import each other, and only work in this order
 import '../beans/Oscar';
 import useDownloadOscarData from './useDownloadOscarData';
+import useCompareStateFromStorage, {
+  COMPARE_STORAGE_KEY,
+} from './useCompareStateFromStorage';
 import useRawFriendScheduleDataFromFirebaseFunction from './useRawFriendScheduleDataFromFirebaseFunction';
 import { asMockFunction } from '../../utils/tests';
 
@@ -87,6 +90,7 @@ describe('refreshing in the background', () => {
   });
 
   it('pauses friend schedule refreshes while the tab is hidden', async () => {
+    window.localStorage.setItem(COMPARE_STORAGE_KEY, 'true');
     const request = asMockFunction(
       axios as unknown as () => Promise<unknown>
     ).mockResolvedValue({ data: {} });
@@ -108,6 +112,47 @@ describe('refreshing in the background', () => {
     setHidden(false);
     await passTime(60 * 1000);
     expect(request).toHaveBeenCalledTimes(1);
+    unmount();
+  });
+
+  it('only refreshes friend schedules while comparing schedules', async () => {
+    const request = asMockFunction(
+      axios as unknown as () => Promise<unknown>
+    ).mockResolvedValue({ data: {} });
+    const termFriendData = { friend: ['version'] };
+    const { unmount } = renderHook(() =>
+      useRawFriendScheduleDataFromFirebaseFunction({
+        currentTerm: '202702',
+        termFriendData,
+      })
+    );
+    const { result: compareState } = renderHook(() =>
+      useCompareStateFromStorage({})
+    );
+    const setCompare = (next: boolean): void =>
+      act(() =>
+        compareState.current.setCompareState(
+          next,
+          undefined,
+          undefined,
+          undefined
+        )
+      );
+
+    // They still load once, so that they are there when comparing is turned on
+    await passTime(8 * HOUR_MS);
+    expect(request).toHaveBeenCalledTimes(1);
+
+    // Catches up as soon as it is turned on, and then carries on
+    setCompare(true);
+    await passTime(60 * 1000);
+    expect(request).toHaveBeenCalledTimes(2);
+    await passTime(HOUR_MS);
+    expect(request).toHaveBeenCalledTimes(14);
+
+    setCompare(false);
+    await passTime(8 * HOUR_MS);
+    expect(request).toHaveBeenCalledTimes(14);
     unmount();
   });
 });
