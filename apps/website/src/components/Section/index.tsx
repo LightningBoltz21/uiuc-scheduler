@@ -14,6 +14,7 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 import { classes, periodToString } from '../../utils/misc';
+import { getCourseExplorerUrl } from '../../utils/semesters';
 import { ActionRow } from '..';
 import { OverlayCrnsContext, ScheduleContext } from '../../contexts';
 import { DELIVERY_MODES } from '../../constants';
@@ -115,9 +116,7 @@ export default function Section({
         {
           icon: faChair,
           id: sectionTooltipId,
-          href: `https://courses.illinois.edu/schedule/terms/${
-            section.course.id.split(' ')[0] ?? ''
-          }/${section.crn}`,
+          href: getCourseExplorerUrl(term, section.course.id),
         },
         {
           icon: faBan,

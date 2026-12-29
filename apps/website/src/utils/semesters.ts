@@ -15,6 +15,24 @@ export function isTerm(maybeTerm: string): boolean {
   return true;
 }
 
+const COURSE_EXPLORER_SEASONS: Record<string, string> = {
+  '02': 'spring',
+  '05': 'summer',
+  '08': 'fall',
+  '12': 'winter',
+};
+
+/**
+ * Gets the official page of a course (like "CS 225") in a term,
+ * which lists all of its sections
+ */
+export function getCourseExplorerUrl(term: string, courseId: string): string {
+  const [year, month] = [term.substring(0, 4), term.substring(4)];
+  const season = COURSE_EXPLORER_SEASONS[month] ?? 'spring';
+  const course = courseId.replace(' ', '/');
+  return `https://courses.illinois.edu/schedule/${year}/${season}/${course}`;
+}
+
 /**
  * Gets the human-facing display name of a term/semester
  */
