@@ -31,8 +31,8 @@ export default function Scheduler(): React.ReactElement {
 
   // Memoize the CRN overlay set's context value so it is stable
   const overlayContextValue = useMemo<OverlayCrnsContextValue>(
-    () => [overlayCrns, setOverlayCrns],
-    [overlayCrns, setOverlayCrns]
+    () => [null, setOverlayCrns],
+    [setOverlayCrns]
   );
 
   const [{ currentVersion }] = useContext(ScheduleContext);
@@ -57,6 +57,23 @@ export default function Scheduler(): React.ReactElement {
     [setCompareState, setOverlaySchedules]
   );
 
+  // `overlayCrns` changes each time the mouse moves to another section, but
+  // only the calendar uses it. Reusing these elements means that the rest
+  // doesn't re-render.
+  const courseContainer = useMemo(() => <CourseContainer />, []);
+  const combinationContainer = useMemo(() => <CombinationContainer />, []);
+  const comparisonPanel = useMemo(
+    () => (
+      <ComparisonPanel
+        handleCompareSchedules={handleCompareSchedules}
+        pinnedSchedules={pinned}
+        compare={compare}
+        expanded={expanded}
+      />
+    ),
+    [handleCompareSchedules, pinned, compare, expanded]
+  );
+
   return (
     <>
       {mobile && (
@@ -74,8 +91,8 @@ export default function Scheduler(): React.ReactElement {
       )}
       <OverlayCrnsContext.Provider value={overlayContextValue}>
         <div className="main">
-          {(!mobile || tabIndex === 0) && <CourseContainer />}
-          {mobile && tabIndex === 1 && <CombinationContainer />}
+          {(!mobile || tabIndex === 0) && courseContainer}
+          {mobile && tabIndex === 1 && combinationContainer}
           {(!mobile || tabIndex === 2) && (
             <div className="calendar-container">
               <Calendar
@@ -88,14 +105,7 @@ export default function Scheduler(): React.ReactElement {
               />
             </div>
           )}
-          {(!mobile || tabIndex === 3) && (
-            <ComparisonPanel
-              handleCompareSchedules={handleCompareSchedules}
-              pinnedSchedules={pinned}
-              compare={compare}
-              expanded={expanded}
-            />
-          )}
+          {(!mobile || tabIndex === 3) && comparisonPanel}
         </div>
       </OverlayCrnsContext.Provider>
     </>
