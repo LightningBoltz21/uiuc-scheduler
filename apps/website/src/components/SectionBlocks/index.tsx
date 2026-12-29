@@ -114,10 +114,6 @@ export default function SectionBlocks({
                 name: 'Credit Hours',
                 content: section.credits.toString(),
               },
-              {
-                name: 'Delivery Type',
-                content: section.deliveryMode ?? undefined,
-              },
             ]}
             overlay={overlay}
             capture={capture}

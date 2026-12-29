@@ -51,13 +51,6 @@ const PALETTE = [
   ],
 ];
 
-const DELIVERY_MODES: Record<string, string> = {
-  'Hybrid Course': 'Hybrid',
-  'Remote Synchronous Course': 'Remote Synchronous',
-  'Remote Asynchronous Course': 'Remote Asynchronous',
-  'Residential Course': 'Residential',
-};
-
 const COURSE_TABS = ['Courses', 'Recurring Events'];
 const COURSES = 0;
 const RECURRING_EVENTS = 1;
@@ -91,7 +84,6 @@ export {
   DAYS,
   PNG_SCALE_FACTOR,
   PALETTE,
-  DELIVERY_MODES,
   AZURE_FUNCTION_BASE_URL,
   CLOUD_FUNCTION_BASE_URL,
   DONATE_LINK,

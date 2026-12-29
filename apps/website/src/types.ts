@@ -74,8 +74,6 @@ export interface Meeting {
   instructors: string[];
   // `null` if the crawler doesn't know the dates
   dateRange: DateRange | null;
-  finalDate: Date | null;
-  finalTime: Period | null;
 }
 
 export interface Event {
@@ -89,7 +87,6 @@ export interface Event {
 export interface Term {
   term: string;
   name: string;
-  finalized?: boolean;
 }
 
 export interface CourseGpa {
@@ -191,37 +188,6 @@ export type CrawlerSection = [
   gradeBaseIndex: number
 ];
 
-// Prerequisite types:
-// Copied from https://github.com/lightningboltz21/uiuc-scheduler/blob/main/apps/crawler-v3/src/types.ts
-
-export type MinimumGrade = 'A' | 'B' | 'C' | 'D' | 'T';
-export type PrerequisiteCourse = { id: string; grade?: MinimumGrade };
-export type PrerequisiteClause = PrerequisiteCourse | PrerequisiteSet;
-export type PrerequisiteOperator = 'and' | 'or';
-export type PrerequisiteSet = [
-  operator: PrerequisiteOperator,
-  ...clauses: PrerequisiteClause[]
-];
-
-/**
- * Recursive data structure that is the sequence of all prerequisites in prefix
- * notation, parsed from the information on Course Explorer
- *
- * @example
- *
- * ```json
-   [
-     "and",
-     [
-       "or",
-       {"id":"CS 3510", "grade":"C"},
-       {"id":"CS 3511", "grade":"C"}
-     ]
-   ]
- * ```
- */
-export type CrawlerPrerequisites = PrerequisiteSet | [];
-
 // Caches type (imported as `CrawlerCaches`):
 // Copied from https://github.com/lightningboltz21/uiuc-scheduler/blob/main/apps/crawler-v3/src/types.ts
 
@@ -299,25 +265,8 @@ export type CrawlerCourse = [
    * the section IDs are the keys (`"A"`, `"B"`, `"S2"`, etc.)
    */
   sections: Record<string, CrawlerSection>,
-  /**
-     * a tree of prerequisite classes and the necessary grades in them
-     * (using boolean expressions in prefix order)
-     *
-     * @example
-     *
-     * ```json
-       [
-         "and",
-         [
-            "or",
-            {"id":"CS 3510", "grade":"C"},
-            {"id":"CS 3511", "grade":"C"}
-         ]
-       ]
-     * ```
-     */
-  // ! Type had `undefined` explicitly added to ensure we check when accessing
-  prerequisites: CrawlerPrerequisites | undefined,
+  /** The crawler doesn't collect prerequisites, so this is always empty */
+  prerequisites: unknown,
   /**
    * Description pulled from Course Explorer
    */
