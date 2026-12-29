@@ -40,7 +40,7 @@ function MobileContent(): React.ReactElement {
  * Tells a first-time visitor that the courses already in their schedule
  * were added for them, and gives them a single action to take them back out.
  * The sample courses themselves are seeded much earlier,
- * by `StageSeedSampleSchedule` in the app data loader.
+ * by `useSeedSampleSchedule` in the app data loader.
  *
  * Dismissing the banner (the X) deliberately keeps the courses,
  * since by then the user may have started editing the sample schedule;

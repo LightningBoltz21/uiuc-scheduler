@@ -17,6 +17,22 @@ import {
 } from '../../contexts/account';
 import { Oscar } from '../../data/beans';
 import { COURSES } from '../../constants';
+import useDownloadOscarData from '../../data/hooks/useDownloadOscarData';
+import useDownloadTerms from '../../data/hooks/useDownloadTerms';
+import useEnsureValidTerm from '../../data/hooks/useEnsureValidTerm';
+import useExtractFriendInfo from '../../data/hooks/useExtractFriendInfo';
+import useExtractFriendTermData from '../../data/hooks/useExtractFriendTermData';
+import useExtractScheduleVersion from '../../data/hooks/useExtractScheduleVersion';
+import useExtractTermScheduleData from '../../data/hooks/useExtractTermScheduleData';
+import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
+import useImmerUpdater, { Updater } from '../../data/hooks/useImmerUpdater';
+import useMigrateScheduleData from '../../data/hooks/useMigrateScheduleData';
+import useRawFriendDataFromFirebase from '../../data/hooks/useRawFriendDataFromFirebase';
+import useRawFriendScheduleDataFromFirebaseFunction from '../../data/hooks/useRawFriendScheduleDataFromFirebaseFunction';
+import useRawScheduleDataFromFirebase from '../../data/hooks/useRawScheduleDataFromFirebase';
+import useRawScheduleDataFromStorage from '../../data/hooks/useRawScheduleDataFromStorage';
+import useSeedSampleSchedule from '../../data/hooks/useSeedSampleSchedule';
+import useUIStateFromStorage from '../../data/hooks/useUIStateFromStorage';
 import useVersionActions from '../../data/hooks/useVersionActions';
 import {
   Schedule,
@@ -24,6 +40,7 @@ import {
   TermScheduleData,
   ScheduleVersion,
   ScheduleData,
+  FriendData,
   FriendTermData,
   FriendInfo,
   FriendScheduleData,
@@ -31,252 +48,282 @@ import {
   defaultFriendScheduleData,
 } from '../../data/types';
 import { lexicographicCompare } from '../../utils/misc';
-import {
-  StageLoadUIState,
-  StageLoadTerms,
-  StageEnsureValidTerm,
-  StageLoadAccount,
-  StageLoadRawFriendDataFromFirebase,
-  StageLoadRawScheduleDataHybrid,
-  StageMigrateScheduleData,
-  StageCreateScheduleDataProducer,
-  StageExtractTermScheduleData,
-  StageStartOscarDownload,
-  StageLoadOscarData,
-  StageExtractScheduleVersion,
-  StageSkeletonProps,
-  StageCreateFriendDataProducer,
-  StageExtractFriendTermData,
-  StageLoadRawFriendScheduleDataFromFirebaseFunction,
-  StageExtractFriendInfo,
-  StageSeedSampleSchedule,
-} from './stages';
+import Stage, { showSkeleton, StageSkeletonProps, WhenLoaded } from './Stage';
 import { softError, ErrorWithFields } from '../../log';
-import { Term } from '../../types';
+import { LoadingState, Term } from '../../types';
 
 export type DataLoaderProps = {
   children: React.ReactNode;
 };
 
 /**
- * Handles loading all relevant data and provide valid values
- * for the Terms, Term, and Account contexts before rendering its `children`.
- * Works by having a series of "stages" implemented as components,
- * where each stage doesn't render its children until its ready.
- * Until then, they won't run the function passed in to their `children` prop
- * and will instead show an intermediate loading state,
- * complete with an app "skeleton" that includes the footer/header.
+ * Loads everything the app needs, and provides it through the contexts
+ * before rendering its `children`.
+ * It's a chain of stages, where each one only starts once the one before it
+ * has a result. Until then, a stage shows the app's header and footer around
+ * a loading or error message.
  */
 export default function DataLoader({
   children,
 }: DataLoaderProps): React.ReactElement {
+  // The term and version in the UI state may not exist (any more).
+  // `useEnsureValidTerm` and `useExtractScheduleVersion` take care of that.
+  const uiState = useUIStateFromStorage();
+  const { setTerm, setVersion } = uiState;
+
   return (
-    <StageLoadUIState>
-      {({
-        // The values gotten from `StageLoadUIState` are "raw"--
-        // they may not point to valid terms/versions.
-        // As such, we use the two `StageExtract...` components
-        // to maintain the invariant that there are valid terms/versions,
-        // and the output of those stages are the "non-raw" versions
-        // of `currentTermRaw` and `currentVersionRaw`.
-        currentTerm: currentTermRaw,
-        setTerm,
-        currentVersion: currentVersionRaw,
-        setVersion,
-      }): React.ReactElement => (
-        <StageLoadTerms>
-          {({ terms }): React.ReactElement => (
-            <StageEnsureValidTerm
+    <Stage
+      use={useDownloadTerms}
+      args={[]}
+      renderPending={showSkeleton('list of current terms')}
+    >
+      {(terms): React.ReactElement => (
+        <Stage
+          use={useEnsureValidTerm}
+          args={[{ terms, setTerm, currentTermRaw: uiState.currentTerm }]}
+          renderPending={showSkeleton('current term')}
+        >
+          {({ currentTerm }): React.ReactElement => (
+            <TermDataLoader
               terms={terms}
+              currentTerm={currentTerm}
               setTerm={setTerm}
-              currentTermRaw={currentTermRaw}
+              currentVersionRaw={uiState.currentVersion}
+              setVersion={setVersion}
             >
-              {({ currentTerm }): React.ReactElement => {
-                // From here down, we can pass
-                // the `termsState` value to the `skeletonProps`
-                // prop on each stage to allow the user to switch terms
-                // even as the rest of the app is loading.
-                const termsState = {
-                  terms,
-                  onChangeTerm: setTerm,
-                  currentTerm,
-                };
-                return (
-                  <StageStartOscarDownload term={currentTerm}>
-                    {({ oscarState }): React.ReactElement => (
-                      <StageLoadAccount skeletonProps={{ termsState }}>
-                        {({ accountState }): React.ReactElement => (
-                          <GroupLoadScheduleData
-                            accountState={accountState}
-                            skeletonProps={{ termsState, accountState }}
-                          >
-                            {({
-                              scheduleData,
-                              updateScheduleData,
-                            }): React.ReactElement => (
-                              <StageExtractTermScheduleData
-                                skeletonProps={{ termsState, accountState }}
-                                currentTerm={currentTerm}
-                                scheduleData={scheduleData}
-                                updateScheduleData={updateScheduleData}
-                              >
-                                {({
-                                  termScheduleData,
-                                  updateTermScheduleData,
-                                }): React.ReactElement => (
-                                  <GroupLoadFriendScheduleData
-                                    accountState={accountState}
-                                    currentTerm={currentTerm}
-                                  >
-                                    {({
-                                      friendScheduleData,
-                                      updateFriendTermData,
-                                      updateFriendInfo,
-                                    }): React.ReactElement => (
-                                      <StageLoadOscarData
-                                        skeletonProps={{
-                                          termsState,
-                                          accountState,
-                                        }}
-                                        oscarState={oscarState}
-                                      >
-                                        {({ oscar }): React.ReactElement => (
-                                          <StageExtractScheduleVersion
-                                            skeletonProps={{
-                                              termsState,
-                                              accountState,
-                                            }}
-                                            currentVersionRaw={
-                                              currentVersionRaw
-                                            }
-                                            setVersion={setVersion}
-                                            termScheduleData={termScheduleData}
-                                            updateTermScheduleData={
-                                              updateTermScheduleData
-                                            }
-                                          >
-                                            {({
-                                              currentVersion,
-                                              scheduleVersion,
-                                              updateScheduleVersion,
-                                            }): React.ReactElement => (
-                                              <StageSeedSampleSchedule
-                                                skeletonProps={{
-                                                  termsState,
-                                                  accountState,
-                                                }}
-                                                oscar={oscar}
-                                                scheduleData={scheduleData}
-                                                currentTerm={currentTerm}
-                                                currentVersion={currentVersion}
-                                                updateScheduleVersion={
-                                                  updateScheduleVersion
-                                                }
-                                              >
-                                                {(): React.ReactElement => (
-                                                  <ContextProvider
-                                                    terms={terms}
-                                                    currentTerm={currentTerm}
-                                                    setTerm={setTerm}
-                                                    currentVersion={
-                                                      currentVersion
-                                                    }
-                                                    setVersion={setVersion}
-                                                    oscar={oscar}
-                                                    scheduleVersion={
-                                                      scheduleVersion
-                                                    }
-                                                    updateScheduleVersion={
-                                                      updateScheduleVersion
-                                                    }
-                                                    termScheduleData={
-                                                      termScheduleData
-                                                    }
-                                                    updateTermScheduleData={
-                                                      updateTermScheduleData
-                                                    }
-                                                    accountState={accountState}
-                                                    friendScheduleData={
-                                                      friendScheduleData
-                                                    }
-                                                    updateFriendTermData={
-                                                      updateFriendTermData
-                                                    }
-                                                    updateFriendInfo={
-                                                      updateFriendInfo
-                                                    }
-                                                  >
-                                                    {children}
-                                                  </ContextProvider>
-                                                )}
-                                              </StageSeedSampleSchedule>
-                                            )}
-                                          </StageExtractScheduleVersion>
-                                        )}
-                                      </StageLoadOscarData>
-                                    )}
-                                  </GroupLoadFriendScheduleData>
-                                )}
-                              </StageExtractTermScheduleData>
-                            )}
-                          </GroupLoadScheduleData>
-                        )}
-                      </StageLoadAccount>
-                    )}
-                  </StageStartOscarDownload>
-                );
-              }}
-            </StageEnsureValidTerm>
+              {children}
+            </TermDataLoader>
           )}
-        </StageLoadTerms>
+        </Stage>
       )}
-    </StageLoadUIState>
+    </Stage>
   );
 }
 
 // Private sub-components
 
-type GroupLoadScheduleDataProps = {
-  skeletonProps?: StageSkeletonProps;
-  accountState: AccountContextValue;
-  children: (props: {
-    scheduleData: Immutable<ScheduleData>;
-    updateScheduleData: (
-      applyDraft: (draft: Draft<ScheduleData>) => void | Immutable<ScheduleData>
-    ) => void;
-  }) => React.ReactNode;
+type TermDataLoaderProps = {
+  terms: Term[];
+  currentTerm: string;
+  setTerm: (next: string) => void;
+  currentVersionRaw: string;
+  setVersion: (next: string) => void;
+  children: React.ReactNode;
 };
 
 /**
- * Groups together stages related to loading schedule data
- * and migrating it as needed.
+ * Loads the account, the user's schedules and the course data for a term
  */
-function GroupLoadScheduleData({
-  skeletonProps,
-  accountState,
+function TermDataLoader({
+  terms,
+  currentTerm,
+  setTerm,
+  currentVersionRaw,
+  setVersion,
   children,
-}: GroupLoadScheduleDataProps): React.ReactElement {
+}: TermDataLoaderProps): React.ReactElement {
+  // This is the largest download in the app and only depends on the term,
+  // so it runs next to the stages below instead of waiting for them
+  const oscarState = useDownloadOscarData(currentTerm);
+  // Lets the user switch terms even while the rest of the app is loading
+  const termsState = { terms, onChangeTerm: setTerm, currentTerm };
+
   return (
-    <StageLoadRawScheduleDataHybrid
-      skeletonProps={skeletonProps}
-      accountState={accountState}
+    <Stage
+      use={useFirebaseAuth}
+      args={[]}
+      renderPending={showSkeleton('account', { termsState })}
     >
-      {({ rawScheduleData, setRawScheduleData }): React.ReactElement => (
-        <StageMigrateScheduleData
-          skeletonProps={skeletonProps}
-          rawScheduleData={rawScheduleData}
-          setRawScheduleData={setRawScheduleData}
-        >
-          {({ scheduleData, setScheduleData }): React.ReactElement => (
-            <StageCreateScheduleDataProducer setScheduleData={setScheduleData}>
-              {({ updateScheduleData }): React.ReactElement => (
-                <>{children({ scheduleData, updateScheduleData })}</>
-              )}
-            </StageCreateScheduleDataProducer>
-          )}
-        </StageMigrateScheduleData>
+      {(accountState): React.ReactElement => {
+        const skeletonProps = { termsState, accountState };
+        return (
+          <ScheduleDataLoader
+            accountState={accountState}
+            skeletonProps={skeletonProps}
+          >
+            {(scheduleData, updateScheduleData): React.ReactElement => (
+              <Stage
+                use={useExtractTermScheduleData}
+                args={[{ currentTerm, scheduleData, updateScheduleData }]}
+                renderPending={showSkeleton(
+                  'schedule data for the current term',
+                  skeletonProps
+                )}
+              >
+                {({
+                  termScheduleData,
+                  updateTermScheduleData,
+                }): React.ReactElement => (
+                  <GroupLoadFriendScheduleData
+                    accountState={accountState}
+                    currentTerm={currentTerm}
+                  >
+                    {(friendScheduleState): React.ReactElement => (
+                      <WhenLoaded
+                        state={oscarState}
+                        renderPending={showSkeleton(
+                          'Course Explorer data for the current term',
+                          skeletonProps
+                        )}
+                      >
+                        {(oscar): React.ReactElement => (
+                          <Stage
+                            use={useExtractScheduleVersion}
+                            args={[
+                              {
+                                termScheduleData,
+                                updateTermScheduleData,
+                                currentVersionRaw,
+                                setVersion,
+                              },
+                            ]}
+                            renderPending={showSkeleton(
+                              'current schedule version',
+                              skeletonProps
+                            )}
+                          >
+                            {({
+                              currentVersion,
+                              scheduleVersion,
+                              updateScheduleVersion,
+                            }): React.ReactElement => (
+                              <Stage
+                                use={useSeedSampleSchedule}
+                                args={[
+                                  {
+                                    oscar,
+                                    scheduleData,
+                                    currentTerm,
+                                    currentVersion,
+                                    updateScheduleVersion,
+                                  },
+                                ]}
+                                renderPending={showSkeleton(
+                                  'sample courses',
+                                  skeletonProps
+                                )}
+                              >
+                                {(): React.ReactElement => (
+                                  <ContextProvider
+                                    terms={terms}
+                                    currentTerm={currentTerm}
+                                    setTerm={setTerm}
+                                    currentVersion={currentVersion}
+                                    setVersion={setVersion}
+                                    oscar={oscar}
+                                    scheduleVersion={scheduleVersion}
+                                    updateScheduleVersion={
+                                      updateScheduleVersion
+                                    }
+                                    termScheduleData={termScheduleData}
+                                    updateTermScheduleData={
+                                      updateTermScheduleData
+                                    }
+                                    accountState={accountState}
+                                    {...friendScheduleState}
+                                  >
+                                    {children}
+                                  </ContextProvider>
+                                )}
+                              </Stage>
+                            )}
+                          </Stage>
+                        )}
+                      </WhenLoaded>
+                    )}
+                  </GroupLoadFriendScheduleData>
+                )}
+              </Stage>
+            )}
+          </ScheduleDataLoader>
+        );
+      }}
+    </Stage>
+  );
+}
+
+type RawScheduleData = Parameters<typeof useMigrateScheduleData>[0];
+
+const ignore = (): void => undefined;
+
+/**
+ * `useMigrateScheduleData`, with a function that edits a draft
+ */
+function useScheduleData(raw: RawScheduleData): LoadingState<{
+  scheduleData: Immutable<ScheduleData>;
+  updateScheduleData: Updater<ScheduleData>;
+}> {
+  const state = useMigrateScheduleData(raw);
+  const updateScheduleData = useImmerUpdater<ScheduleData>(
+    state.type === 'loaded' ? state.result.setScheduleData : ignore
+  );
+  if (state.type !== 'loaded') return state;
+  const { scheduleData } = state.result;
+  return { type: 'loaded', result: { scheduleData, updateScheduleData } };
+}
+
+type ScheduleDataLoaderProps = {
+  accountState: AccountContextValue;
+  skeletonProps: StageSkeletonProps;
+  children: (
+    scheduleData: Immutable<ScheduleData>,
+    updateScheduleData: Updater<ScheduleData>
+  ) => React.ReactNode;
+};
+
+/**
+ * Loads all of the user's schedules, from the cloud if they are signed in
+ * and from this browser if not
+ */
+function ScheduleDataLoader({
+  accountState,
+  skeletonProps,
+  children,
+}: ScheduleDataLoaderProps): React.ReactElement {
+  const renderNext = ({
+    rawScheduleData,
+    setRawScheduleData,
+  }: {
+    rawScheduleData: Immutable<RawScheduleData['rawScheduleData']>;
+    setRawScheduleData: RawScheduleData['setRawScheduleData'];
+  }): React.ReactElement => (
+    <Stage
+      use={useScheduleData}
+      args={[
+        { rawScheduleData: castDraft(rawScheduleData), setRawScheduleData },
+      ]}
+      renderPending={showSkeleton(
+        'schema migrations to schedule data',
+        skeletonProps
       )}
-    </StageLoadRawScheduleDataHybrid>
+    >
+      {({ scheduleData, updateScheduleData }): React.ReactNode =>
+        children(scheduleData, updateScheduleData)
+      }
+    </Stage>
+  );
+
+  return accountState.type === 'signedIn' ? (
+    <Stage
+      key="cloud"
+      use={useRawScheduleDataFromFirebase}
+      args={[accountState]}
+      renderPending={showSkeleton(
+        'schedule data from the cloud',
+        skeletonProps
+      )}
+    >
+      {renderNext}
+    </Stage>
+  ) : (
+    <Stage
+      key="local"
+      use={useRawScheduleDataFromStorage}
+      args={[]}
+      renderPending={showSkeleton('local schedule data', skeletonProps)}
+    >
+      {renderNext}
+    </Stage>
   );
 }
 
@@ -349,6 +396,25 @@ type FriendScheduleLoaderProps = {
 };
 
 /**
+ * `useRawFriendDataFromFirebase`, with a function that edits a draft
+ */
+function useFriendData(account: SignedIn): LoadingState<{
+  rawFriendData: Immutable<FriendData>;
+  updateFriendData: Updater<FriendData>;
+}> {
+  const state = useRawFriendDataFromFirebase(account);
+  const setFriendData = state.type === 'loaded' && state.result.setFriendData;
+  const updateFriendData = useImmerUpdater<FriendData>(
+    (setFriendData || ignore) as (
+      next: (current: FriendData) => FriendData
+    ) => void
+  );
+  if (state.type !== 'loaded') return state;
+  const { rawFriendData } = state.result;
+  return { type: 'loaded', result: { rawFriendData, updateFriendData } };
+}
+
+/**
  * Runs the stages that load friends' schedules without rendering anything,
  * and passes on the result.
  */
@@ -358,60 +424,65 @@ function FriendScheduleLoader({
   setLoaded,
   setPendingStatus,
 }: FriendScheduleLoaderProps): React.ReactElement {
-  const renderPending = (status: FriendsStatus): React.ReactElement => (
-    <Report value={status} onChange={setPendingStatus} />
+  // These stages run next to the app and don't hold it up,
+  // so they report their status instead of showing a skeleton
+  const renderPending = ({ type }: { type: string }): React.ReactElement => (
+    <Report
+      value={type === 'loading' ? 'loading' : 'error'}
+      onChange={setPendingStatus}
+    />
   );
 
   return (
-    <StageLoadRawFriendDataFromFirebase
+    <Stage
+      use={useFriendData}
+      args={[accountState]}
       renderPending={renderPending}
-      accountState={accountState}
     >
-      {({ rawFriendData, setFriendData }): React.ReactElement => (
-        <StageCreateFriendDataProducer setFriendData={setFriendData}>
-          {({ updateFriendData }): React.ReactElement => (
-            <StageExtractFriendTermData
+      {({ rawFriendData, updateFriendData }): React.ReactElement => (
+        <Stage
+          use={useExtractFriendTermData}
+          args={[{ currentTerm, rawFriendData, updateFriendData }]}
+          renderPending={renderPending}
+        >
+          {({ termFriendData, updateFriendTermData }): React.ReactElement => (
+            <Stage
+              use={useRawFriendScheduleDataFromFirebaseFunction}
+              args={[{ currentTerm, termFriendData }]}
               renderPending={renderPending}
-              currentTerm={currentTerm}
-              rawFriendData={rawFriendData}
-              updateFriendData={updateFriendData}
             >
               {({
-                termFriendData,
-                updateFriendTermData,
+                friendScheduleData: rawFriendScheduleData,
               }): React.ReactElement => (
-                <StageLoadRawFriendScheduleDataFromFirebaseFunction
+                <Stage
+                  use={useExtractFriendInfo}
+                  args={[
+                    {
+                      rawFriendScheduleData,
+                      friendInfo: rawFriendData.info,
+                      updateFriendData,
+                    },
+                  ]}
                   renderPending={renderPending}
-                  currentTerm={currentTerm}
-                  termFriendData={termFriendData}
                 >
-                  {({ rawFriendScheduleData }): React.ReactElement => (
-                    <StageExtractFriendInfo
-                      renderPending={renderPending}
-                      rawFriendScheduleData={rawFriendScheduleData}
-                      friendInfo={rawFriendData.info}
-                      updateFriendData={updateFriendData}
-                    >
-                      {({
-                        friendScheduleData,
-                        updateFriendInfo,
-                      }): React.ReactElement => (
-                        <ReportFriends
-                          friendScheduleData={friendScheduleData}
-                          updateFriendTermData={updateFriendTermData}
-                          updateFriendInfo={updateFriendInfo}
-                          onChange={setLoaded}
-                        />
-                      )}
-                    </StageExtractFriendInfo>
+                  {({
+                    friendScheduleData,
+                    updateFriendInfo,
+                  }): React.ReactElement => (
+                    <ReportFriends
+                      friendScheduleData={friendScheduleData}
+                      updateFriendTermData={updateFriendTermData}
+                      updateFriendInfo={updateFriendInfo}
+                      onChange={setLoaded}
+                    />
                   )}
-                </StageLoadRawFriendScheduleDataFromFirebaseFunction>
+                </Stage>
               )}
-            </StageExtractFriendTermData>
+            </Stage>
           )}
-        </StageCreateFriendDataProducer>
+        </Stage>
       )}
-    </StageLoadRawFriendDataFromFirebase>
+    </Stage>
   );
 }
 
