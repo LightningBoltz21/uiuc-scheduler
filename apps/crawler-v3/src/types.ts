@@ -104,6 +104,7 @@ export interface ScrapedSection {
   sectionId: string;              // e.g., "A", "B", "AL1"
   scheduleType: string;           // e.g., "Lecture", "Lab"
   attributes: string[];
+  dateRange: string | null;       // e.g., "Jan 19, 2027 - May 5, 2027"
   meetings: ScrapedMeeting[];
 }
 
