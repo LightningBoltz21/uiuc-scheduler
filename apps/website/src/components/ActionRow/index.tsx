@@ -1,9 +1,9 @@
 import React from 'react';
-import { Tooltip as ReactTooltip } from 'react-tooltip';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 import { classes } from '../../utils/misc';
 import Button, { ButtonProps } from '../Button';
+import Tooltip from '../Tooltip';
 
 import './stylesheet.scss';
 
@@ -65,9 +65,9 @@ export default function ActionRow({
                     />
                   </Button>
                   {tooltip && (
-                    <ReactTooltip anchorId={id} variant="dark" place="left">
+                    <Tooltip anchorId={id} variant="dark" place="left">
                       {tooltip}
-                    </ReactTooltip>
+                    </Tooltip>
                   )}
                 </>
               )
