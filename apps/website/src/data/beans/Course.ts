@@ -1,5 +1,3 @@
-import { decode } from 'html-entities';
-
 import { Oscar, Section } from '.';
 import {
   CourseGpa,
@@ -7,11 +5,7 @@ import {
   CrawlerPrerequisites,
   Period,
 } from '../../types';
-import {
-  hasConflictBetween,
-  isLab,
-  isLecture,
-} from '../../utils/misc';
+import { hasConflictBetween, isLab, isLecture } from '../../utils/misc';
 import { ErrorWithFields, softError } from '../../log';
 
 const GPA_CACHE_LOCAL_STORAGE_KEY = 'course-gpa-cache-2';
@@ -76,7 +70,7 @@ export default class Course {
     this.subject = subject;
     this.number = number;
 
-    this.title = decode(title);
+    this.title = title;
     this.sections = Object.entries(sections).flatMap<Section>(
       ([sectionId, sectionData]) => {
         if (sectionData == null) return [];
@@ -365,5 +359,4 @@ export default class Course {
 
     return gpaMap;
   }
-
 }
