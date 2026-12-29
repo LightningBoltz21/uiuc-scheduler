@@ -1,4 +1,3 @@
-import React from 'react';
 import { IBackOffOptions } from 'exponential-backoff';
 import { DelayFactory } from 'exponential-backoff/dist/delay/delay.factory';
 import { getSanitizedOptions } from 'exponential-backoff/dist/options';
@@ -9,15 +8,7 @@ import { Immutable } from 'immer';
 import { Oscar, Section } from '../data/beans';
 import { DAYS, PALETTE, PNG_SCALE_FACTOR } from '../constants';
 import { ErrorWithFields, softError } from '../log';
-import {
-  DateRange,
-  Event,
-  ICS,
-  Meeting,
-  Period,
-  PrerequisiteClause,
-  Theme,
-} from '../types';
+import { DateRange, Event, ICS, Meeting, Period, Theme } from '../types';
 import ics from '../vendor/ics';
 import { getSemesterName } from './semesters';
 
@@ -125,8 +116,6 @@ export const classes = (
   ...classList: (string | boolean | null | undefined)[]
 ): string => classList.filter((c) => c).join(' ');
 
-export const isMobile = (): boolean => window.innerWidth < 1024;
-
 export const simplifyName = (name: string, delimiter?: string): string => {
   const tokens = name.split(' ');
   const firstName = tokens.shift();
@@ -183,75 +172,6 @@ export const isLecture = (section: Section): boolean => {
   // If it's a known type, check if it's a lecture type
   // If it's unknown (neither lab nor lecture), treat as all-in-one (return true)
   return knownLecture || (!knownLab && !knownLecture);
-};
-
-export function humanizeArray<T>(array: T[], conjunction = 'and'): string {
-  if (array.length <= 2) {
-    return array.join(` ${conjunction} `);
-  }
-  const init = [...array];
-  const last = init.pop();
-  return `${init.join(', ')}, ${conjunction} ${String(last)}`;
-}
-
-export function humanizeArrayReact<T>(
-  array: T[],
-  conjunction: React.ReactNode = 'and'
-): React.ReactNode {
-  if (array.length === 0) {
-    return null;
-  }
-  if (array.length === 1) {
-    return String(array[0]);
-  }
-  if (array.length === 2) {
-    return (
-      <>
-        {String(array[0])} {conjunction} {String(array[1])}
-      </>
-    );
-  }
-
-  const init = [...array];
-  const last = init.pop();
-  return (
-    <>
-      {`${init.join(', ')},`.trim()} {conjunction} {String(last)}
-    </>
-  );
-}
-
-export const serializePrereqs = (
-  reqs: PrerequisiteClause,
-  openPar = false,
-  closePar = false
-): string => {
-  // This function accepts the index of a sub-clause
-  // from the sub-clause slice of a compound prereq clause
-  // (i.e. the [...sub-clauses] part of a clause
-  // that itself is of the form [operator, ...sub-clauses]).
-  // As such, we compare to the clause length - 2
-  // (since the sub-clauses[0] is really reqs[1])
-  const last = (i: number): boolean =>
-    Array.isArray(reqs) && i === reqs.length - 2;
-  let string = '';
-
-  if (!Array.isArray(reqs)) {
-    string += (openPar ? '(' : '') + reqs.id + (closePar ? ')' : '');
-  } else if (reqs[0] === 'and') {
-    const [, ...subClauses] = reqs;
-    subClauses.forEach((req, i) => {
-      string +=
-        serializePrereqs(req, i === 0, last(i)) + (last(i) ? '' : ' and ');
-    });
-  } else if (reqs[0] === 'or') {
-    const [, ...subClauses] = reqs;
-    subClauses.forEach((req, i) => {
-      string += serializePrereqs(req) + (last(i) ? '' : ' or ');
-    });
-  }
-
-  return string;
 };
 
 // Determines whether an error is an axios network error,
