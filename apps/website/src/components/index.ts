@@ -12,7 +12,6 @@ export { default as EventAdd } from './EventAdd';
 export { default as FinalBlocks } from './FinalBlocks';
 export { default as Header } from './Header';
 export { default as Instructor } from './Instructor';
-export { default as Map } from './Map';
 export { default as NavDrawer } from './NavDrawer';
 export { default as NavMenu } from './NavMenu';
 export { default as Palette } from './Palette';
