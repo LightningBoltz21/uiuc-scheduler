@@ -52,7 +52,7 @@ const requestedUrls = (): unknown[] =>
   mockGet.mock.calls.map(([url]) => url.replace(/^.*\//, ''));
 
 // The sample courses are only for a first visit, like this one
-const DOWNLOADS = ['index.json', '202702.json', '202702.sample.json'];
+const DOWNLOADS = ['index.json', '202702.sample.json', '202702.json'];
 
 describe('AppDataLoader', () => {
   beforeEach(() => {

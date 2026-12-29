@@ -1,4 +1,3 @@
-import axios from 'axios';
 import { useEffect, useState, useRef } from 'react';
 
 import { Oscar } from '../beans';
@@ -10,6 +9,7 @@ import {
   sleep,
 } from '../../utils/misc';
 import Cancellable from '../../utils/cancellable';
+import { downloadJson, getSavedJson } from '../../utils/savedJson';
 import waitUntilVisible from '../../utils/waitUntilVisible';
 import { CRAWLER_BASE_URL } from '../../constants';
 
@@ -44,8 +44,11 @@ export default function useDownloadOscarData(
   useEffect(() => {
     const loadOperation = new Cancellable();
     const url = constructTermDataUrl(term);
+    // Identifies the version of the data that is currently shown
+    let etag: string | null = null;
     async function loadAndRefresh(): Promise<void> {
-      let isFirst = true;
+      // Show the data from the last visit until the newest data is here
+      let isFirst = !(await loadSaved());
       while (!loadOperation.isCancelled) {
         // Load the Course Explorer data, showing errors only if this is the first time
         // it is being loaded (otherwise, just log errors
@@ -67,6 +70,23 @@ export default function useDownloadOscarData(
         }
 
         isFirst = false;
+      }
+    }
+
+    /** Returns whether there was any saved data */
+    async function loadSaved(): Promise<boolean> {
+      const promise = getSavedJson<CrawlerTermData>(url);
+      const result = await loadOperation.perform(promise);
+      if (result.cancelled || result.value === null) return false;
+      try {
+        const oscar = new Oscar(result.value.data, term);
+        setState({ type: 'loaded', result: oscar });
+        loadedOscarRef.current = oscar;
+        etag = result.value.etag;
+        return true;
+      } catch {
+        // An older version of the website could have used another format
+        return false;
       }
     }
 
@@ -94,13 +114,16 @@ export default function useDownloadOscarData(
       let attemptNumber = 1;
       while (!loadOperation.isCancelled) {
         try {
-          const promise = axios.get<CrawlerTermData>(url);
+          const promise = downloadJson<CrawlerTermData>(url, etag);
           const result = await loadOperation.perform(promise);
           if (result.cancelled) {
             return;
           }
 
+          // We already have the newest data
+          if (result.value === null) return;
           const json = result.value.data;
+          etag = result.value.etag;
 
           // If the data is the same as the currently loaded data,
           // skip loading it
@@ -124,6 +147,8 @@ export default function useDownloadOscarData(
         } catch (err) {
           // Log the error if it's not a network error
           if (!isAxiosNetworkError(err)) {
+            // The data could be broken, so don't count it as something we have
+            etag = null;
             softError(
               new ErrorWithFields({
                 message: 'error fetching crawler data',
