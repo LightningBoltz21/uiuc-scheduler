@@ -55,6 +55,12 @@ test("one download answers every section of a course", async () => {
   assert.equal(download.mock.callCount(), 1);
 });
 
+test("a table without <tbody> still works", async () => {
+  const html = PAGE.replace(/<\/?tbody>/g, "");
+  download.mock.mockImplementation(async () => ({ data: html }));
+  assert.equal((await lookup("22222")).jsonBody.status, "closed");
+});
+
 test("lookups that arrive together share one download", async () => {
   const results = await Promise.all([lookup("11111"), lookup("22222")]);
   assert.deepEqual(

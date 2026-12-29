@@ -61,7 +61,8 @@ function parseSections(html: string): Map<string, SectionData> {
   const crnColumn = columns.crn;
   if (crnColumn === undefined) return sections;
 
-  table.find("tbody tr").each((_index, row) => {
+  // Header rows have no `td`, so they are skipped for lack of a CRN
+  table.find("tr").each((_index, row) => {
     const cells = $(row).find("td");
     const crn = $(cells[crnColumn]).text().trim();
     if (!crn || sections.has(crn)) return;
