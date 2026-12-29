@@ -9,11 +9,14 @@ const TERM = "202702";
 // In-memory stand-in for Firestore. Reads return copies, like the real one.
 let docs;
 let writes;
+let replies;
+let failReads;
 const collection = (name) => ({
   doc: (id) => ({
-    get: async () => ({
-      data: () => structuredClone(docs[name][id]),
-    }),
+    get: async () => {
+      if (failReads === name) throw new Error("database is down");
+      return { data: () => structuredClone(docs[name][id]) };
+    },
     set: async (data) => {
       writes.push({ name, id, data: structuredClone(data) });
       docs[name][id] = structuredClone(data);
@@ -40,6 +43,9 @@ const {
 const version = (name) => ({ name, schedule: { pinnedCrns: [] }, friends: {} });
 
 const fetchSchedules = (friends) =>
+  send(JSON.stringify({ IDToken: "token", friends, term: TERM }));
+
+const send = (data) =>
   new Promise((resolve, reject) => {
     const response = {
       statusCode: 200,
@@ -50,10 +56,11 @@ const fetchSchedules = (friends) =>
         return this;
       },
       json(body) {
-        resolve({ status: this.statusCode, body });
+        replies += 1;
+        // Wait for a moment, in case it replies again
+        setTimeout(() => resolve({ status: this.statusCode, body }), 5);
       },
     };
-    const data = JSON.stringify({ IDToken: "token", friends, term: TERM });
     Promise.resolve(
       fetchFriendSchedules(
         { method: "POST", headers: {}, body: { data } },
@@ -66,6 +73,8 @@ const accessible = () => docs.friends[USER].terms[TERM].accessibleSchedules;
 
 beforeEach(() => {
   writes = [];
+  replies = 0;
+  failReads = undefined;
   docs = {
     friends: {
       [USER]: {
@@ -112,4 +121,20 @@ test("removes a friend who no longer has any schedules", async () => {
   assert.deepEqual(body.sam, { versions: {} });
   assert.deepEqual(accessible(), { alex: ["v1", "v2"] });
   assert.equal(writes.length, 1);
+});
+
+test("replies once to a request it can't read", async () => {
+  const { status, body } = await send("{not json");
+  assert.equal(replies, 1);
+  assert.equal(status, 401);
+  assert.deepEqual(body, { message: "Bad request" });
+});
+
+test("replies once, and changes nothing, if the schedules can't be read", async (t) => {
+  t.mock.method(console, "error", () => {});
+  failReads = "schedules";
+  const { status } = await fetchSchedules({ alex: ["v1"], sam: ["v1"] });
+  assert.equal(replies, 1);
+  assert.equal(status, 400);
+  assert.equal(writes.length, 0);
 });

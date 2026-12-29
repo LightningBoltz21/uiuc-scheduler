@@ -37,7 +37,7 @@ export const fetchFriendSchedules = functions
         // Refer: https://github.com/64json/gt-scheduler/pull/187#issuecomment-1496439246
         request.body = JSON.parse(request.body.data);
       } catch {
-        response.status(401).json(apiError("Bad request"));
+        return response.status(401).json(apiError("Bad request"));
       }
 
       const { IDToken, friends, term } = request.body;
@@ -93,63 +93,70 @@ export const fetchFriendSchedules = functions
       const friendSchedulePayload: SchedulePayload = {};
       let removedAny = false;
 
-      await Promise.all(
-        friendIds.map(async (friendId: string) => {
-          friendSchedulePayload[friendId] = {
-            versions: {},
-          };
+      try {
+        await Promise.all(
+          friendIds.map(async (friendId: string) => {
+            friendSchedulePayload[friendId] = {
+              versions: {},
+            };
 
-          // fetch friend's schedules
-          const friendScheduleData = (await schedulesCollection
-            .doc(friendId)
-            .get()
-            .then((doc) => doc.data())) as AnyScheduleData;
+            // fetch friend's schedules
+            const friendScheduleData = (await schedulesCollection
+              .doc(friendId)
+              .get()
+              .then((doc) => doc.data())) as AnyScheduleData;
 
-          // no schedules found
-          if (
-            !friendScheduleData ||
-            !friendScheduleData.terms ||
-            !friendScheduleData.terms[term] ||
-            !friendScheduleData.terms[term].versions
-          ) {
-            // clean up - remove all invalid version IDs
-            delete accessibleSchedules[friendId];
-            removedAny = true;
+            // no schedules found
+            if (
+              !friendScheduleData ||
+              !friendScheduleData.terms ||
+              !friendScheduleData.terms[term] ||
+              !friendScheduleData.terms[term].versions
+            ) {
+              // clean up - remove all invalid version IDs
+              delete accessibleSchedules[friendId];
+              removedAny = true;
+              return;
+            }
+
+            // obtain schedules
+            const scheduleVersions = friendScheduleData.terms[term].versions;
+
+            const accessibleVersionIds = new Set(accessibleSchedules[friendId]);
+            const requestedVersionIds = new Set(friends[friendId]);
+
+            friendSchedulePayload[friendId].versions = Object.fromEntries(
+              Object.entries(scheduleVersions)
+                .filter(
+                  ([versionId]) =>
+                    requestedVersionIds.has(versionId) &&
+                    accessibleVersionIds.has(versionId)
+                )
+                .map(([versionId, scheduleVersion]) => {
+                  const { name, schedule } = scheduleVersion;
+                  return [versionId, { name, schedule }];
+                })
+            );
+
+            // clean up - filter invalid version IDs
+            const allVersionIds = new Set(Object.keys(scheduleVersions));
+            const validVersionIds = accessibleSchedules[friendId].filter(
+              (versionId: string) => allVersionIds.has(versionId)
+            );
+            if (validVersionIds.length < accessibleSchedules[friendId].length) {
+              accessibleSchedules[friendId] = validVersionIds;
+              removedAny = true;
+            }
+
             return;
-          }
-
-          // obtain schedules
-          const scheduleVersions = friendScheduleData.terms[term].versions;
-
-          const accessibleVersionIds = new Set(accessibleSchedules[friendId]);
-          const requestedVersionIds = new Set(friends[friendId]);
-
-          friendSchedulePayload[friendId].versions = Object.fromEntries(
-            Object.entries(scheduleVersions)
-              .filter(
-                ([versionId]) =>
-                  requestedVersionIds.has(versionId) &&
-                  accessibleVersionIds.has(versionId)
-              )
-              .map(([versionId, scheduleVersion]) => {
-                const { name, schedule } = scheduleVersion;
-                return [versionId, { name, schedule }];
-              })
-          );
-
-          // clean up - filter invalid version IDs
-          const allVersionIds = new Set(Object.keys(scheduleVersions));
-          const validVersionIds = accessibleSchedules[friendId].filter(
-            (versionId: string) => allVersionIds.has(versionId)
-          );
-          if (validVersionIds.length < accessibleSchedules[friendId].length) {
-            accessibleSchedules[friendId] = validVersionIds;
-            removedAny = true;
-          }
-
-          return;
-        })
-      ).catch((err) => response.status(400).json(apiError(err)));
+          })
+        );
+      } catch (err) {
+        console.error("could not read the friends' schedules", err);
+        return response
+          .status(400)
+          .json(apiError("Could not fetch friend schedules"));
+      }
 
       // clean up - remove invalid version IDs from friend data.
       // Every open tab calls this every 5 minutes and there is rarely anything
