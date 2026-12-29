@@ -1,3 +1,7 @@
+// The schedule only shows up a while after the page has loaded.
+// Saving can wait until then, so that it doesn't slow down this visit.
+const DELAY_MS = 5000;
+
 /**
  * Saves the scripts and styles of this page for the service worker.
  * It would do this itself, but Safari would then download them again.
@@ -28,10 +32,11 @@ async function register(): Promise<void> {
 export default function registerServiceWorker(): void {
   if (process.env.NODE_ENV !== 'production') return;
   if (!('serviceWorker' in navigator)) return;
-  // Wait until everything has loaded, so that it doesn't slow down this visit
   window.addEventListener('load', () => {
-    register().catch(() => {
-      // The website works the same without it, just not as fast
-    });
+    setTimeout(() => {
+      register().catch(() => {
+        // The website works the same without it, just not as fast
+      });
+    }, DELAY_MS);
   });
 }
