@@ -102,14 +102,8 @@ export interface ScrapedCourse {
 export interface ScrapedSection {
   crn: string;
   sectionId: string;              // e.g., "A", "B", "AL1"
-  sectionTitle: string;
   scheduleType: string;           // e.g., "Lecture", "Lab"
-  campus: string;
   attributes: string[];
-  restrictions: string[];         // e.g., ["CS Majors Only"]
-  enrollmentStatus: string;       // e.g., "Open", "Closed", "Restricted"
-  seatsAvailable: number;         // Number of seats available
-  gradeBase: string;
   meetings: ScrapedMeeting[];
 }
 
@@ -119,7 +113,6 @@ export interface ScrapedMeeting {
   endTime: number;                // e.g., 530 (8:50 AM in minutes from midnight)
   room: string;                   // e.g., "Siebel Center 1404"
   instructors: string[];          // e.g., ["John Smith (P)"]
-  dateRange: string;              // e.g., "Aug 21, 2025 - Dec 10, 2025"
   isOnline: boolean;              // true for online/arranged classes
 }
 

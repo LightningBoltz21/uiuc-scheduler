@@ -85,7 +85,7 @@ mkdir -p data && cp coordinates.csv data/coordinates.csv
 npm start
 ```
 
-A full scrape is long and UIUC rate-limits aggressively, so the crawler saves progress as it goes and resumes where it left off if re-run. Behavior is configured entirely through environment variables — `SPECIFIED_TERMS`, `CONCURRENCY`, `REQUEST_DELAY_MS`, and the `MAX_SUBJECTS` / `COURSES_PER_SUBJECT` testing limits.
+UIUC rate-limits aggressively, so the crawler saves progress as it goes and resumes where it left off if re-run. Behavior is configured entirely through environment variables — `SPECIFIED_TERMS`, `REQUEST_DELAY_MS`, and the `MAX_SUBJECTS` testing limit.
 
 ### Running Firebase Functions Locally
 

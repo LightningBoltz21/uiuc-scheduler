@@ -12,9 +12,9 @@ on:
         default: '0'
         type: string
       max_retries:
-        # Course Explorer serves ~150 pages per runner before blocking it, so a
-        # full two-term crawl takes ~31 runs. The chain must finish in one go:
-        # the next weekly run discards progress older than 5 days.
+        # A two-term crawl is ~220 requests, and Course Explorer has blocked
+        # runners after ~150, so expect a couple of runs. The chain must finish
+        # in one go: the next weekly run discards progress older than 5 days.
         description: 'Maximum number of retry attempts'
         required: false
         default: '40'
@@ -86,8 +86,6 @@ jobs:
         id: crawler
         continue-on-error: true
         working-directory: ./apps/crawler-v3
-        env:
-          CONCURRENCY: 3
 
         # Exit code 1 = retryable (403/network; progress saved), 2 = a term
         # was rejected and its cache reset, so retrying right away won't help.
