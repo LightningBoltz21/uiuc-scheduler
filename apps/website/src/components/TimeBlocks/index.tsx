@@ -206,7 +206,6 @@ function MeetingDayBlock({
           'meeting',
           contentClassName,
           'default',
-          // day,
           isSelected && 'meeting--selected'
         )}
         style={{
