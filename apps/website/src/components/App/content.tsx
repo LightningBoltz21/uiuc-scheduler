@@ -1,4 +1,4 @@
-import React, { Suspense, useContext, useRef } from 'react';
+import React, { Suspense, useContext, useEffect, useRef } from 'react';
 
 import { Header, Scheduler, Attribution, Calendar } from '..';
 import { ReactErrorDetails } from '../ErrorDetails';
@@ -33,6 +33,12 @@ function AppContentBase(): React.ReactElement {
   const { currentTabIndex, setTabIndex, openDrawer } =
     useContext(AppNavigationContext);
   const captureRef = useRef<HTMLDivElement>(null);
+
+  // Starts the analytics scripts in `public/index.html`, which wait for this
+  // so that they don't slow down loading the app
+  useEffect(() => {
+    window.dispatchEvent(new Event('app-shown'));
+  }, []);
 
   return (
     <>
