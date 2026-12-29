@@ -17,6 +17,7 @@ import {
   Meeting,
 } from '../../types';
 import { ErrorWithFields, softError } from '../../log';
+import findBestCombinations, { BestCombinations } from '../bestCombinations';
 
 // `new Oscar(...)` gets the entirety of the crawler JSON data from Course Explorer
 type OscarConstructionDate = CrawlerTermData;
@@ -180,7 +181,7 @@ export default class Oscar {
     });
 
     this.sortingOptions = [
-      new SortingOption('Most Compact', (combination, events) => {
+      new SortingOption('Most Compact', 'totalSpan', (combination, events) => {
         const { startMap, endMap } = combination;
 
         const eventStartMap = new Map<string, number>();
@@ -214,14 +215,14 @@ export default class Oscar {
         const sum = diffs.reduce((tot, min) => tot + min, 0);
         return +sum;
       }),
-      new SortingOption('Earliest Ending', (combination) => {
+      new SortingOption('Earliest Ending', 'averageEnd', (combination) => {
         const { endMap } = combination;
         const ends = Object.values(endMap);
         const sum = ends.reduce<number>((tot, end) => tot + (end ?? 0), 0);
         const avg = sum / ends.length;
         return +avg;
       }),
-      new SortingOption('Latest Beginning', (combination) => {
+      new SortingOption('Latest Beginning', 'averageStart', (combination) => {
         const { startMap } = combination;
         const starts = Object.values(startMap);
         const sum = starts.reduce<number>((tot, min) => tot + (min ?? 0), 0);
@@ -239,6 +240,35 @@ export default class Oscar {
     return this.crnMap[crn];
   }
 
+  /**
+   * Gets the best combinations according to a sorting option.
+   * This is the same as the start of the sorted list of all combinations,
+   * but unlike `getCombinations`, it is fast no matter how many there are.
+   */
+  getBestCombinations(
+    desiredCourses: readonly string[],
+    pinnedCrns: readonly string[],
+    excludedCrns: readonly string[],
+    events: Immutable<Event[]>,
+    sortingOptionIndex: number,
+    limit: number
+  ): BestCombinations {
+    return findBestCombinations({
+      oscar: this,
+      desiredCourses,
+      pinnedCrns,
+      excludedCrns,
+      events,
+      ranking: this.getSortingOption(sortingOptionIndex).ranking,
+      limit,
+    });
+  }
+
+  /**
+   * Gets every single combination. There can be many millions of them,
+   * so the app uses `getBestCombinations` instead. This is the simple version
+   * of the same rules, which the tests compare it to.
+   */
   getCombinations(
     desiredCourses: readonly string[],
     pinnedCrns: readonly string[],
@@ -396,6 +426,16 @@ export default class Oscar {
     sortingOptionIndex: number,
     events: Immutable<Event[]>
   ): Combination[] {
+    const sortingOption = this.getSortingOption(sortingOptionIndex);
+    return combinations
+      .map((combination) => ({
+        ...combination,
+        factor: sortingOption.calculateFactor(combination, events),
+      }))
+      .sort((a, b) => a.factor - b.factor);
+  }
+
+  private getSortingOption(sortingOptionIndex: number): SortingOption {
     const sortingOption = this.sortingOptions[sortingOptionIndex];
     if (sortingOption === undefined) {
       throw new ErrorWithFields({
@@ -407,13 +447,7 @@ export default class Oscar {
         },
       });
     }
-
-    return combinations
-      .map((combination) => ({
-        ...combination,
-        factor: sortingOption.calculateFactor(combination, events),
-      }))
-      .sort((a, b) => a.factor - b.factor);
+    return sortingOption;
   }
 
   iterateTimeBlocks(

@@ -1,0 +1,215 @@
+import findBestCombinations from './bestCombinations';
+import Oscar from './beans/Oscar';
+import { CrawlerCourse, CrawlerSection, Event } from '../types';
+
+const SCHEDULE_TYPES = ['Lecture', 'Discussion/Recitation', 'Laboratory'];
+const LECTURE = 0;
+const DISCUSSION = 1;
+const LAB = 2;
+// Includes a class without a time, which is stored with -1 as its start & end
+const PERIODS = [
+  '800 - 850',
+  '900 - 950',
+  '930 - 1050',
+  '1000 - 1050',
+  '1100 - 1220',
+  '1300 - 1350',
+  '1400 - 1550',
+  '1700 - 1950',
+  'TBA',
+  'ARRANGED',
+];
+const DAYS = ['MWF', 'TR', 'M', 'T', 'W', 'R', 'F', 'MW', 'S'];
+
+/** Random numbers that are the same every time that the tests run */
+function makeRandom(seed: number): (max: number) => number {
+  let state = seed;
+  return (max) => {
+    state = (state * 1103515245 + 12345) % 2147483648;
+    return Math.floor((state / 2147483648) * max);
+  };
+}
+
+function makeRandomOscar(
+  random: (max: number) => number,
+  courseCount: number,
+  maxSections: number
+): Oscar {
+  const courses: Record<string, CrawlerCourse> = {};
+  let sectionCount = 0;
+  for (let i = 0; i < courseCount; i++) {
+    const sections: Record<string, CrawlerSection> = {};
+    // eslint-disable-next-line no-loop-func
+    const addSections = (scheduleType: number, prefix: string): void => {
+      const count = 1 + random(maxSections);
+      for (let j = 0; j < count; j++) {
+        const meetings = Array.from(
+          { length: random(4) === 0 ? 2 : 1 },
+          (): CrawlerSection[1][number] => [
+            random(PERIODS.length),
+            DAYS[random(DAYS.length)] as string,
+            'Somewhere 101',
+            -1,
+            [],
+            0,
+            -1,
+            -1,
+          ]
+        );
+        sectionCount += 1;
+        const crn = String(10000 + sectionCount);
+        sections[`${prefix}${j}`] = [crn, meetings, 3, scheduleType, 0, [], 0];
+      }
+    };
+    addSections(LECTURE, random(2) ? 'A' : 'L');
+    if (random(3) > 0) addSections(DISCUSSION, 'AD');
+    if (random(3) === 0) addSections(LAB, 'AB');
+    courses[`TEST ${i}`] = [`Test ${i}`, sections, undefined, null];
+  }
+  return new Oscar(
+    {
+      courses,
+      caches: {
+        periods: PERIODS,
+        dateRanges: ['Jan 19, 2027 - May 5, 2027'],
+        scheduleTypes: SCHEDULE_TYPES,
+        campuses: ['Urbana-Champaign'],
+        attributes: [],
+        gradeBases: ['Letter Graded'],
+        locations: [],
+        finalDates: [],
+        finalTimes: [],
+        fullCourseNames: {},
+      },
+      updatedAt: '2027-01-01T00:00:00.000Z',
+      version: 3,
+    },
+    '202702'
+  );
+}
+
+const WORK: Event = {
+  id: 'work',
+  name: 'Work',
+  period: { start: 12 * 60, end: 13 * 60 },
+  days: ['M', 'W'],
+};
+
+describe('findBestCombinations', () => {
+  it('matches sorting every combination', () => {
+    const random = makeRandom(1);
+    let truncatedCount = 0;
+    for (let i = 0; i < 300; i++) {
+      const oscar = makeRandomOscar(random, 1 + random(4), 5);
+      const desiredCourses = oscar.courses.map(({ id }) => id);
+      const crns = Object.keys(oscar.crnMap);
+      const pickCrns = (count: number): string[] =>
+        Array.from({ length: count }, () => crns[random(crns.length)] ?? '');
+      const pinnedCrns = Array.from(new Set(pickCrns(random(3))));
+      const excludedCrns = pickCrns(random(4)).filter(
+        (crn) => !pinnedCrns.includes(crn)
+      );
+      const events = random(3) === 0 ? [WORK] : [];
+      const limit = [1, 7, 100][random(3)] as number;
+
+      const all = oscar.getCombinations(
+        desiredCourses,
+        pinnedCrns,
+        excludedCrns,
+        events
+      );
+      if (all.length > limit) truncatedCount += 1;
+      oscar.sortingOptions.forEach((_, sortingOptionIndex) => {
+        const sorted = oscar
+          .sortCombinations(all, sortingOptionIndex, events)
+          .map(({ crns: combinationCrns }) => combinationCrns);
+        // Averages aren't defined for combinations without any days,
+        // so there is no right order to compare to
+        const hasUndefinedOrder =
+          sortingOptionIndex > 0 &&
+          all.some(({ endMap }) => Object.keys(endMap).length === 0);
+        if (hasUndefinedOrder) return;
+        expect(
+          oscar.getBestCombinations(
+            desiredCourses,
+            pinnedCrns,
+            excludedCrns,
+            events,
+            sortingOptionIndex,
+            limit
+          )
+        ).toEqual({
+          crnsList: sorted.slice(0, limit),
+          hasMore: all.length > limit,
+        });
+      });
+    }
+    // Make sure that this covers the interesting case
+    expect(truncatedCount).toBeGreaterThan(50);
+  });
+
+  it('puts combinations without any class times last', () => {
+    const oscar = makeRandomOscar(makeRandom(1), 1, 1);
+    const { id, sections } = oscar.courses[0] as Oscar['courses'][number];
+    sections.forEach((section) => {
+      section.meetings = [];
+    });
+    expect(oscar.getBestCombinations([id], [], [], [], 1, 10)).toEqual({
+      crnsList: oscar.getCombinations([id], [], [], []).map(({ crns }) => crns),
+      hasMore: false,
+    });
+  });
+
+  it('handles far more combinations than fit into memory', () => {
+    const oscar = makeRandomOscar(makeRandom(5), 8, 40);
+    const desiredCourses = oscar.courses.map(({ id }) => id);
+    oscar.sortingOptions.forEach(({ ranking }) => {
+      const { crnsList, hasMore } = findBestCombinations({
+        oscar,
+        desiredCourses,
+        pinnedCrns: [],
+        excludedCrns: [],
+        events: [],
+        ranking,
+        limit: 1000,
+        // Global variables are very slow in Jest, so don't look for as long
+        maxWork: 200000,
+      });
+      expect(crnsList).toHaveLength(1000);
+      expect(hasMore).toBe(true);
+      expect(new Set(crnsList.map(String)).size).toBe(1000);
+    });
+  });
+
+  it('still returns valid combinations if it has to stop early', () => {
+    const oscar = makeRandomOscar(makeRandom(3), 4, 5);
+    const desiredCourses = oscar.courses.map(({ id }) => id);
+    const all = oscar.getCombinations(desiredCourses, [], [], []);
+    const allCrns = new Set(all.map(({ crns }) => String(crns)));
+    expect(all.length).toBeGreaterThan(100);
+
+    const { crnsList, hasMore } = findBestCombinations({
+      oscar,
+      desiredCourses,
+      pinnedCrns: [],
+      excludedCrns: [],
+      events: [],
+      ranking: 'totalSpan',
+      limit: 100,
+      maxWork: 2000,
+    });
+    expect(hasMore).toBe(true);
+    expect(crnsList.length).toBeGreaterThan(0);
+    expect(new Set(crnsList.map(String)).size).toBe(crnsList.length);
+    crnsList.forEach((crns) => {
+      expect(allCrns.has(String(crns))).toBe(true);
+    });
+  });
+
+  it('returns nothing for an unknown course', () => {
+    const oscar = makeRandomOscar(makeRandom(1), 1, 3);
+    expect(
+      oscar.getBestCombinations(['TEST 0', 'TEST 99'], [], [], [], 0, 10)
+    ).toEqual({ crnsList: [], hasMore: false });
+  });
+});
