@@ -8,6 +8,11 @@ import Tooltip from '../Tooltip';
 import './stylesheet.scss';
 
 type FontAwesomeProps = React.ComponentProps<typeof FontAwesomeIcon>;
+
+// Building an icon takes longer than the rest of its button,
+// and a long course list has hundreds of them that rarely change
+const Icon = React.memo(FontAwesomeIcon);
+
 export type Action = {
   icon: FontAwesomeProps['icon'];
   styling?: React.CSSProperties;
@@ -55,7 +60,7 @@ export default function ActionRow({
               ) => (
                 <>
                   <Button className="action" {...rest} key={i}>
-                    <FontAwesomeIcon
+                    <Icon
                       fixedWidth
                       style={styling}
                       icon={icon}
