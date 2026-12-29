@@ -174,6 +174,10 @@ function parseSection(
     sectionId: childText(sectionEl, 'sectionNumber') || crn,
     scheduleType: childText(meetingEls[0], 'type') || 'Lecture',
     attributes: [],
+    dateRange: parseDateRange(
+      childText(sectionEl, 'startDate'),
+      childText(sectionEl, 'endDate')
+    ),
     meetings
   };
 }
@@ -183,6 +187,24 @@ function parseSection(
 /** Whether a day or building is one of the API's "not assigned" values */
 function isPlaceholder(value: string): boolean {
   return ['', 'n.a.', 'n.a', 'tba', 'location pending'].includes(value.toLowerCase());
+}
+
+const MONTHS = [
+  'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+  'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
+];
+
+/**
+ * Turns the API's dates, like "01-19-27Z", into the format the website reads.
+ * Without them, the website estimates the dates from the term.
+ */
+function parseDateRange(startDate: string, endDate: string): string | null {
+  const [start, end] = [startDate, endDate].map(date => {
+    const [, month, day, year] = date.match(/^(\d{2})-(\d{2})-(\d{2})Z?$/) ?? [];
+    const monthName = MONTHS[Number(month) - 1];
+    return monthName && `${monthName} ${Number(day)}, 20${year}`;
+  });
+  return start && end ? `${start} - ${end}` : null;
 }
 
 function parseTimeToMinutes(timeStr: string): number {

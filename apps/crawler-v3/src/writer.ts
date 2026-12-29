@@ -150,6 +150,10 @@ export class DataWriter {
     const sectionsMap: Record<string, Section> = {};
 
     for (const scrapedSection of scraped.sections) {
+      const dateRangeIndex = scrapedSection.dateRange
+        ? this.addToCache('dateRanges', scrapedSection.dateRange)
+        : -1;
+
       // Convert meetings to tuple format
       const meetings: Meeting[] = scrapedSection.meetings.map(meeting => {
         // Add period using minute offsets
@@ -166,7 +170,7 @@ export class DataWriter {
           meeting.room,
           locationIndex,
           meeting.instructors,
-          -1, // dateRangeIndex (not stored)
+          dateRangeIndex,
           -1, // finalDateIndex (not implemented)
           -1  // finalTimeIndex (not implemented)
         ];
