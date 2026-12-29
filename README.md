@@ -23,7 +23,7 @@ UIUC Scheduler is a web application designed for University of Illinois Urbana-C
 uiuc-scheduler/
 ├── apps/
 │   ├── website/          # React frontend (SPA)
-│   ├── backend/          # Express API server (Azure Functions)
+│   ├── backend/          # Section availability checker (Azure Functions)
 │   └── crawler-v3/       # Course data scraper
 ├── infra/
 │   └── firebase-conf/    # Firebase Functions & Firestore config
@@ -109,7 +109,7 @@ The main React single-page application.
 
 ### Backend (`apps/backend/`)
 
-An Azure Function (`/api/classSection`) that fetches real-time section availability (Open/Closed/Restricted) from courses.illinois.edu on behalf of the website, with a 5-minute cache. Note that Course Explorer does not expose numeric seat counts — only availability status. The Express server under `src/` is inherited from GT Scheduler and is wrapped by the Azure handler rather than deployed on its own. See [AZURE_SETUP.md](AZURE_SETUP.md).
+An Azure Function (`/api/classSection`) that fetches real-time section availability (Open/Closed/Restricted) from courses.illinois.edu on behalf of the website, with a 5-minute cache. Note that Course Explorer does not expose numeric seat counts — only availability status. See [AZURE_SETUP.md](AZURE_SETUP.md).
 
 ### Crawler v3 (`apps/crawler-v3/`)
 
