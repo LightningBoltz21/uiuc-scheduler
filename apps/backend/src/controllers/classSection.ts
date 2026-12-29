@@ -19,6 +19,9 @@ const SECTION_TABLE_SELECTOR = "#schedule-course-table";
 /** How long a course page is reused before it is downloaded again */
 const CACHE_MS = 5 * 60 * 1000;
 
+/** How long to wait for a course page before giving up */
+const DOWNLOAD_TIMEOUT_MS = 10 * 1000;
+
 /** Most course pages kept at once; the oldest is dropped first */
 const MAX_CACHED_PAGES = 200;
 
@@ -113,6 +116,8 @@ function parseSections(html: string): Map<string, SectionData> {
 
 async function fetchSections(url: string): Promise<Map<string, SectionData>> {
   const response = await axios.get(url, {
+    // Lookups share a download, so one that never ends would block them all
+    timeout: DOWNLOAD_TIMEOUT_MS,
     headers: {
       "User-Agent":
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",

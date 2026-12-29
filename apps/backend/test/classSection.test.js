@@ -111,6 +111,28 @@ test("a failed download is not reused", async () => {
   assert.equal((await lookup("11111")).status, 200);
 });
 
+test("a download that never ends is given up, and not reused", async () => {
+  mock.timers.reset();
+  mock.timers.enable({ apis: ["Date", "setTimeout"] });
+  // Like axios, this only gives up if it was given a timeout
+  download.mock.mockImplementation(
+    (_url, { timeout }) =>
+      new Promise((_resolve, reject) => {
+        if (timeout) setTimeout(() => reject(new Error("timeout")), timeout);
+      })
+  );
+  const stuck = lookup("11111");
+  mock.timers.tick(10 * 1000);
+  const answer = await Promise.race([
+    stuck,
+    new Promise((resolve) => setImmediate(resolve, "still waiting")),
+  ]);
+  assert.equal(answer.status, 502);
+
+  download.mock.mockImplementation(async () => ({ data: PAGE }));
+  assert.equal((await lookup("11111")).status, 200);
+});
+
 test("a page without sections is not reused", async () => {
   download.mock.mockImplementation(async () => ({ data: page() }));
   assert.equal((await lookup("11111")).status, 404);
