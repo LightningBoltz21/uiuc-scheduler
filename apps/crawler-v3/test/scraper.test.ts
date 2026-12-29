@@ -1,7 +1,7 @@
 import * as assert from 'node:assert/strict';
 import { test } from 'node:test';
 import axios from 'axios';
-import { discoverLatestTerms } from '../src/utils';
+import { discoverLatestTerms, getIntConfig } from '../src/utils';
 import * as cheerio from 'cheerio';
 import { parseSubject } from '../src/scraper';
 
@@ -156,4 +156,14 @@ test('finds no terms, instead of old ones, if a year cannot be read', async t =>
     });
     assert.deepEqual(await discoverLatestTerms(2), [], name);
   }
+});
+
+test('ignores a setting that is not a number', t => {
+  t.mock.method(console, 'error', () => {});
+  process.env.TEST_SETTING = '250';
+  assert.equal(getIntConfig('TEST_SETTING'), 250);
+  process.env.TEST_SETTING = 'fast';
+  assert.equal(getIntConfig('TEST_SETTING'), null);
+  delete process.env.TEST_SETTING;
+  assert.equal(getIntConfig('TEST_SETTING'), null);
 });

@@ -13,12 +13,12 @@ const UIUC_BASE_URL = 'https://courses.illinois.edu';
 export function getIntConfig(key: string): number | null {
   const value = process.env[key];
   if (value == null) return null;
-  try {
-    return parseInt(value, 10);
-  } catch (err) {
+  const number = parseInt(value, 10);
+  if (Number.isNaN(number)) {
     console.error(`Invalid integer config value provided for ${key}: ${value}`);
     return null;
   }
+  return number;
 }
 
 /**
