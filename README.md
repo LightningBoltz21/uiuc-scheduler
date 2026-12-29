@@ -41,8 +41,6 @@ uiuc-scheduler/
 | Course Data | Custom web scraper (Node.js) |
 | Hosting | GitHub Pages + Cloudflare (website), Azure (API), Firebase (functions) |
 | CI/CD | GitHub Actions |
-| Analytics | Google Analytics |
-| Error Tracking | Sentry |
 
 ## Quick Start
 
@@ -172,8 +170,6 @@ Two additional variables are useful when developing against local services:
 REACT_APP_LOCAL_CRAWLER_URL=<url>    # serve crawler output locally instead of uiucscheduler.org
 REACT_APP_AZURE_FUNCTION_URL=<url>   # point live availability at a local `func start`
 ```
-
-The Sentry DSN is not configured via environment variable; it is hardcoded in [apps/website/src/index.tsx](apps/website/src/index.tsx) and Sentry is only initialized in production builds. CI additionally sets `REACT_APP_SENTRY_VERSION` to the commit SHA to tag the release.
 
 ### Firebase Functions
 

@@ -18,12 +18,7 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "resolveJsonModule": true,
-    // Configure sourcemaps for Sentry
-    // https://docs.sentry.io/platforms/javascript/guides/react/sourcemaps/generating/#typescript
-    "sourceMap": true,
-    "inlineSources": true,
-    "sourceRoot": "/"
+    "resolveJsonModule": true
   },
   "include": ["src"]
 }

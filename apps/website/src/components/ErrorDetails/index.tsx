@@ -87,9 +87,6 @@ export function BaseErrorDetails({
     <>
       <ErrorDetailsField name="Name">{error.name}</ErrorDetailsField>
       <ErrorDetailsField name="Message">{error.message}</ErrorDetailsField>
-      <ErrorDetailsField name="Version">
-        {process.env['REACT_APP_SENTRY_VERSION']}
-      </ErrorDetailsField>
       {error instanceof ErrorWithFields && (
         <ErrorDetailsField name="Fields">
           <pre>

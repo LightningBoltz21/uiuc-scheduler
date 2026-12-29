@@ -122,7 +122,7 @@ export default function useDownloadOscarData(
 
           return;
         } catch (err) {
-          // Report the error to Sentry if not a network error
+          // Log the error if it's not a network error
           if (!isAxiosNetworkError(err)) {
             softError(
               new ErrorWithFields({
