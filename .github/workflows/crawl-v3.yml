@@ -126,6 +126,15 @@ jobs:
           clean: false
           commit-message: 'Update UIUC course data (partial - will retry)'
 
+      # The live site serves the course data that was copied into it when it was
+      # last deployed, so a crawl only reaches users after a deploy. Exit code 2
+      # still publishes the terms that completed.
+      - name: Redeploy the website with the new data
+        if: steps.crawler.outcome == 'success' || steps.crawler.outputs.exit_code == '2'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy-website.yml --ref main
+
       - name: Trigger new workflow run (on retryable failure)
         if: steps.crawler.outcome == 'failure' && steps.crawler.outputs.exit_code != '2'
         env:
