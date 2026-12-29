@@ -1,5 +1,7 @@
 import * as assert from 'node:assert/strict';
 import { test } from 'node:test';
+import axios from 'axios';
+import { discoverLatestTerms, getIntConfig } from '../src/utils';
 import * as cheerio from 'cheerio';
 import { parseSubject } from '../src/scraper';
 
@@ -114,4 +116,54 @@ test('lists all of a section\'s instructors once on every meeting', () => {
 test('a blocked page has no courses', () => {
   const $ = cheerio.load('<html><body>No Sections Available</body></html>', { xml: true });
   assert.deepEqual(parseSubject($), []);
+});
+
+const termListing = (...paths: string[]): string =>
+  `<table><tbody>${paths
+    .map(p => `<tr><td><a href="/schedule/${p}">${p}</a></td></tr>`)
+    .join('')}</tbody></table>`;
+
+const PAGES: Record<string, string> = {
+  '/schedule': termListing('2027', '2026'),
+  '/schedule/2027': termListing('2027/spring', '2027/winter'),
+  '/schedule/2026': termListing('2026/fall', '2026/summer', '2026/spring')
+};
+
+test('finds the newest terms', async t => {
+  t.mock.method(console, 'log', () => {});
+  t.mock.method(axios, 'get', async (url: string) => ({
+    data: PAGES[new URL(url).pathname]
+  }));
+  assert.deepEqual(await discoverLatestTerms(2), [
+    { year: '2027', term: 'spring' },
+    { year: '2027', term: 'winter' }
+  ]);
+});
+
+test('finds no terms, instead of old ones, if a year cannot be read', async t => {
+  t.mock.method(console, 'log', () => {});
+  t.mock.method(console, 'error', () => {});
+  const failures: Record<string, () => unknown> = {
+    'a failed request': () => {
+      throw new Error('403');
+    },
+    'a blocked page': () => ({ data: '<html><body></body></html>' })
+  };
+  for (const [name, fail] of Object.entries(failures)) {
+    t.mock.method(axios, 'get', async (url: string) => {
+      const { pathname } = new URL(url);
+      return pathname === '/schedule/2027' ? fail() : { data: PAGES[pathname] };
+    });
+    assert.deepEqual(await discoverLatestTerms(2), [], name);
+  }
+});
+
+test('ignores a setting that is not a number', t => {
+  t.mock.method(console, 'error', () => {});
+  process.env.TEST_SETTING = '250';
+  assert.equal(getIntConfig('TEST_SETTING'), 250);
+  process.env.TEST_SETTING = 'fast';
+  assert.equal(getIntConfig('TEST_SETTING'), null);
+  delete process.env.TEST_SETTING;
+  assert.equal(getIntConfig('TEST_SETTING'), null);
 });
