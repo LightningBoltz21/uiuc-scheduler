@@ -67,12 +67,9 @@ export default function CourseAdd({
   const handleAddCourse = useCallback(
     (course: CourseBean) => {
       if (desiredCourses.includes(course.id)) return;
-      // Auto-exclusion disabled - all sections enabled by default
-      // Clear excludedCrns to ensure all sections are available for combinations
       patchSchedule({
         desiredCourses: [...desiredCourses, course.id],
         colorMap: { ...colorMap, [course.id]: getRandomColor() },
-        excludedCrns: [],
       });
       setKeyword('');
       inputRef.current?.focus();
