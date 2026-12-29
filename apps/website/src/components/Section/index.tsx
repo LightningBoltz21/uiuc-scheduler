@@ -6,7 +6,6 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { Tooltip as ReactTooltip } from 'react-tooltip';
 import {
   faBan,
   faChair,
@@ -21,6 +20,7 @@ import { DELIVERY_MODES } from '../../constants';
 import { Section as SectionBean } from '../../data/beans';
 import { Seating } from '../../data/beans/Section';
 import { ErrorWithFields, softError } from '../../log';
+import Tooltip from '../Tooltip';
 
 import './stylesheet.scss';
 
@@ -145,7 +145,7 @@ export default function Section({
           })}
         </div>
 
-        <ReactTooltip
+        <Tooltip
           anchorId={sectionTooltipId}
           className="tooltip"
           variant="dark"
@@ -177,7 +177,7 @@ export default function Section({
           ) : (
             `Availability: N/A`
           )}
-        </ReactTooltip>
+        </Tooltip>
       </div>
     </ActionRow>
   );
