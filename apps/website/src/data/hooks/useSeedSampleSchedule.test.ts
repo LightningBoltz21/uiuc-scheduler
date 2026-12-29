@@ -9,7 +9,14 @@ import {
   SAMPLE_SCHEDULE_LOCAL_STORAGE_KEY,
   SampleScheduleRecord,
 } from '../sampleSchedule';
-import { CrawlerCourse, CrawlerMeeting, CrawlerTermData } from '../../types';
+import {
+  makeCourse,
+  makeMeeting,
+  makeOscar,
+  makeSection,
+  NINE_AM,
+  TEN_AM,
+} from '../../utils/testOscar';
 import { ScheduleData, ScheduleVersion } from '../types';
 
 const emptyVersion: ScheduleVersion = {
@@ -147,60 +154,15 @@ describe('isScheduleDataEmpty', () => {
 // a user who removes their last course looks byte-identical to a new user,
 // so only the stored record keeps them from being seeded a second time.
 
-function makeOscar(): Oscar {
-  const meeting: CrawlerMeeting = [
-    0,
-    'MWF',
-    'Somewhere 101',
-    -1,
-    ['Doe, Jane'],
-    0,
-    -1,
-    -1,
-  ];
-  const later: CrawlerMeeting = [
-    1,
-    'MWF',
-    'Somewhere 102',
-    -1,
-    ['Doe, Jane'],
-    0,
-    -1,
-    -1,
-  ];
-  const courses: Record<string, CrawlerCourse> = {
-    'AAA 101': [
-      'Course One',
-      { A: ['10001', [meeting], 3, 0, 0, [], 0] },
-      [],
-      null,
-    ],
-    'BBB 101': [
-      'Course Two',
-      { A: ['10002', [later], 3, 0, 0, [], 0] },
-      [],
-      null,
-    ],
-  };
-  const data: CrawlerTermData = {
-    courses,
-    caches: {
-      periods: ['900 - 950', '1000 - 1050'],
-      dateRanges: ['Aug 17, 2026 - Dec 10, 2026'],
-      scheduleTypes: ['Lecture'],
-      campuses: ['Urbana-Champaign'],
-      attributes: [],
-      gradeBases: ['Letter Graded'],
-      locations: [],
-      finalDates: [],
-      finalTimes: [],
-      fullCourseNames: {},
-    },
-    updatedAt: JSON.parse(JSON.stringify(new Date())) as string,
-    version: 3,
-  };
-  return new Oscar(data, '202608');
-}
+const sampleOscar = (): Oscar =>
+  makeOscar({
+    'AAA 101': makeCourse('Course One', {
+      A: makeSection('10001', [makeMeeting(NINE_AM, 'MWF')]),
+    }),
+    'BBB 101': makeCourse('Course Two', {
+      A: makeSection('10002', [makeMeeting(TEN_AM, 'MWF')]),
+    }),
+  });
 
 /**
  * Renders the hook against a mutable schedule version,
@@ -210,7 +172,7 @@ function renderSeed(scheduleData: ScheduleData): {
   written: ScheduleVersion;
   updates: number;
 } {
-  const oscar = makeOscar();
+  const oscar = sampleOscar();
   let written: ScheduleVersion = {
     ...emptyVersion,
     schedule: { ...emptyVersion.schedule },

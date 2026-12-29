@@ -6,81 +6,20 @@ describe('getNextVersionName', () => {
   });
 
   it('returns elements in the sequence', () => {
-    const tests = [
-      {
-        input: ['Primary'],
-        expected: 'Secondary',
-      },
-      {
-        input: ['Primary', 'Secondary'],
-        expected: 'Tertiary',
-      },
-      {
-        input: ['Primary', 'Secondary', 'Tertiary'],
-        expected: 'Quaternary',
-      },
-      {
-        input: ['Primary', 'Secondary', 'Tertiary', 'Quaternary'],
-        expected: 'Quinary',
-      },
-      {
-        input: ['Primary', 'Secondary', 'Tertiary', 'Quaternary', 'Quinary'],
-        expected: 'Senary',
-      },
-      {
-        input: [
-          'Primary',
-          'Secondary',
-          'Tertiary',
-          'Quaternary',
-          'Quinary',
-          'Senary',
-        ],
-        expected: 'Septenary',
-      },
-      {
-        input: [
-          'Primary',
-          'Secondary',
-          'Tertiary',
-          'Quaternary',
-          'Quinary',
-          'Senary',
-          'Septenary',
-        ],
-        expected: 'Octonary',
-      },
-      {
-        input: [
-          'Primary',
-          'Secondary',
-          'Tertiary',
-          'Quaternary',
-          'Quinary',
-          'Senary',
-          'Septenary',
-          'Octonary',
-        ],
-        expected: 'Nonary',
-      },
-      {
-        input: [
-          'Primary',
-          'Secondary',
-          'Tertiary',
-          'Quaternary',
-          'Quinary',
-          'Senary',
-          'Septenary',
-          'Octonary',
-          'Nonary',
-        ],
-        expected: 'Denary',
-      },
+    const names = [
+      'Primary',
+      'Secondary',
+      'Tertiary',
+      'Quaternary',
+      'Quinary',
+      'Senary',
+      'Septenary',
+      'Octonary',
+      'Nonary',
+      'Denary',
     ];
-
-    tests.forEach(({ input, expected }) => {
-      expect(getNextVersionName(input)).toEqual(expected);
+    names.slice(1).forEach((expected, i) => {
+      expect(getNextVersionName(names.slice(0, i + 1))).toEqual(expected);
     });
   });
 
