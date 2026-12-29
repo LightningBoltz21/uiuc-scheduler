@@ -522,8 +522,3 @@ export function lexicographicCompare(a: string, b: string): number {
 
   return -1;
 }
-
-export function abbreviateLocation(location: string): string {
-  // Building abbreviation logic removed - handled elsewhere in UIUC implementation
-  return location;
-}

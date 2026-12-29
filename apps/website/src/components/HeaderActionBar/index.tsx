@@ -6,9 +6,9 @@ import {
   faMugHot,
 } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import React, { useCallback, useState } from 'react';
+import React from 'react';
 
-import { Button, InvitationModal } from '..';
+import { Button } from '..';
 import {
   LARGE_MOBILE_BREAKPOINT,
   LARGE_DESKTOP_BREAKPOINT,
@@ -53,10 +53,6 @@ export default function HeaderActionBar({
   onDownloadCalendar = (): void => undefined,
   enableDownloadCalendar = false,
 }: HeaderActionBarProps): React.ReactElement {
-  const [invitationOpen, setInvitationOpen] = useState(false);
-
-  const hideInvitation = useCallback(() => setInvitationOpen(false), []);
-
   // Coalesce the export options into the props for a single <DropdownMenu>
   const enableExport =
     enableCopyCrns || enableDownloadCalendar || enableExportCalendar;
@@ -119,7 +115,6 @@ export default function HeaderActionBar({
           <FontAwesomeIcon fixedWidth icon={faCaretDown} />
         </div>
       </DropdownMenu>
-      <InvitationModal show={invitationOpen} onHide={hideInvitation} />
 
       <AccountDropdown state={accountState} />
     </div>

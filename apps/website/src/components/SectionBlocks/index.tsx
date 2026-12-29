@@ -1,6 +1,6 @@
 import React, { useContext } from 'react';
 
-import { abbreviateLocation, periodToString } from '../../utils/misc';
+import { periodToString } from '../../utils/misc';
 import { ScheduleContext } from '../../contexts';
 import { Period } from '../../types';
 import { TimeBlocks } from '..';
@@ -82,7 +82,7 @@ export default function SectionBlocks({
               },
               {
                 className: 'where',
-                content: abbreviateLocation(meeting.where),
+                content: meeting.where,
               },
               {
                 className: 'instructors',
