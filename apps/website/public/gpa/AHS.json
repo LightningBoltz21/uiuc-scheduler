@@ -1,25 +1,8 @@
 {
-  "AHS 125": [
-    { "last": "Gower", "first": "Ryan K", "gpa": 3.915 },
-    { "last": "Kersh", "first": "Renique", "gpa": 3.98 },
-    { "last": "Meinert", "first": "Cassandra J", "gpa": 3.91 },
-    { "last": "Pulley", "first": "Tonya M", "gpa": 3.84 }
-  ],
-  "AHS 199": [
-    { "last": "Mason", "first": "Elizabeth A", "gpa": 3.91 },
-    { "last": "Andrews", "first": "Krystal", "gpa": 3.92 },
-    { "last": "Bobitt", "first": "Julie L", "gpa": 3.8325 },
-    { "last": "Carter", "first": "April L", "gpa": 3.83 },
-    { "last": "Rasberry", "first": "Moses K", "gpa": 3.53 }
-  ],
-  "AHS 365": [{ "last": "Graber", "first": "Kim C", "gpa": 3.95 }],
-  "AHS 375": [{ "last": "Mertes", "first": "Tracy", "gpa": 3.97 }],
-  "AHS 399": [
-    { "last": "Bobitt", "first": "Julie L", "gpa": 3.9 },
-    { "last": "Monday", "first": "Sharon L", "gpa": 3.86 }
-  ],
-  "AHS 494": [
-    { "last": "Offenstein", "first": "Timothy L", "gpa": 3.35 },
-    { "last": "Thompson", "first": "Marc", "gpa": 3.87 }
-  ]
+"AHS 125":[{"last":"Gower","first":"Ryan K","gpa":3.906,"students":64},{"last":"Kersh","first":"Renique","gpa":3.978,"students":31},{"last":"Meinert","first":"Cassandra J","gpa":3.91,"students":52},{"last":"Pulley","first":"Tonya M","gpa":3.831,"students":242}],
+"AHS 199":[{"last":"Andrews","first":"Krystal","gpa":3.917,"students":48},{"last":"Bazan","first":"Christy N","gpa":3.81,"students":21},{"last":"Bobitt","first":"Julie L","gpa":3.823,"students":215},{"last":"Carter","first":"April L","gpa":3.696,"students":206},{"last":"Mason","first":"Elizabeth A","gpa":3.911,"students":131},{"last":"Rasberry","first":"Moses K","gpa":3.615,"students":109}],
+"AHS 365":[{"last":"Graber","first":"Kim C","gpa":3.949,"students":39}],
+"AHS 375":[{"last":"Mertes","first":"Tracy","gpa":3.97,"students":33}],
+"AHS 399":[{"last":"Bobitt","first":"Julie L","gpa":3.896,"students":32},{"last":"Monday","first":"Sharon L","gpa":3.871,"students":62}],
+"AHS 494":[{"last":"Offenstein","first":"Timothy L","gpa":3.681,"students":72},{"last":"Thompson","first":"Marc","gpa":3.428,"students":145}]
 }

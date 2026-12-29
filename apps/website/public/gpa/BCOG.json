@@ -1,10 +1,6 @@
 {
-  "BCOG 100": [
-    { "last": "Willits", "first": "Jon A", "gpa": 3.796666666666667 }
-  ],
-  "BCOG 200": [
-    { "last": "Derringer", "first": "Jaime L", "gpa": 3.42 },
-    { "last": "Uddenberg", "first": "Stefan D", "gpa": 3.36 }
-  ],
-  "BCOG 458": [{ "last": "Hummel", "first": "John E", "gpa": 3.42 }]
+"BCOG 100":[{"last":"Federmeier","first":"Kara D","gpa":3.273,"students":66},{"last":"Lai","first":"Melinh","gpa":3.419,"students":31},{"last":"Willits","first":"Jon A","gpa":3.598,"students":304},{"last":"Yang","first":"Runhan","gpa":3.068,"students":34},{"last":"Zhang","first":"Jingfeng","gpa":3.616,"students":33}],
+"BCOG 200":[{"last":"Adhimoolam","first":"Babu","gpa":3.257,"students":26},{"last":"Derringer","first":"Jaime L","gpa":3.421,"students":38},{"last":"Uddenberg","first":"Stefan D","gpa":3.507,"students":73},{"last":"Willits","first":"Jon A","gpa":3.435,"students":46}],
+"BCOG 301":[{"last":"Barbey","first":"Aron K","gpa":3.493,"students":27}],
+"BCOG 458":[{"last":"Hummel","first":"John E","gpa":3.045,"students":177}]
 }

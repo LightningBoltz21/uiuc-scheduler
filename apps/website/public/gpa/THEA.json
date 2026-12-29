@@ -1,105 +1,37 @@
 {
-  "THEA 100": [
-    { "last": "Benton", "first": "Bridget R", "gpa": 3.9 },
-    { "last": "Ciofalo", "first": "Terry A", "gpa": 3.7531578947368422 },
-    { "last": "Fuller", "first": "Jamie K", "gpa": 3.79 }
-  ],
-  "THEA 101": [
-    { "last": "Booker", "first": "Cynthia R", "gpa": 3.77 },
-    { "last": "Brant", "first": "Jerry R", "gpa": 3.57 },
-    { "last": "Civello", "first": "Mitchel A", "gpa": 3.95 },
-    { "last": "Cooper", "first": "Rachel S", "gpa": 3.8475 },
-    { "last": "Coughtry", "first": "Christopher J", "gpa": 3.48 },
-    { "last": "Cushman", "first": "Cassandra J", "gpa": 3.4 },
-    { "last": "Frydrychowski", "first": "David E", "gpa": 3.5866666666666664 },
-    { "last": "Gleaves", "first": "Jordan A", "gpa": 3.33 },
-    { "last": "Hsieh", "first": "Yu-Yun", "gpa": 3.8449999999999998 },
-    { "last": "Jeon", "first": "Young Ji", "gpa": 3.766666666666667 },
-    { "last": "Kadish", "first": "Jessica M", "gpa": 3.54 },
-    { "last": "Koster", "first": "Brandon G", "gpa": 3.88 },
-    { "last": "Miller", "first": "Mark T", "gpa": 3.24 },
-    { "last": "Miller", "first": "Thomas J", "gpa": 3.5231481481481484 },
-    { "last": "Miller", "first": "Thomas K", "gpa": 3.73 },
-    { "last": "Moeller", "first": "Neal T", "gpa": 3.89 },
-    { "last": "Morrissette", "first": "Jason W", "gpa": 3.655263157894737 },
-    { "last": "Neumann", "first": "Aubrey H", "gpa": 3.77 },
-    { "last": "Pereira", "first": "Shawn R", "gpa": 3.8 },
-    { "last": "Prentiss", "first": "Maya V", "gpa": 3.44 },
-    { "last": "Salerno", "first": "Michelle", "gpa": 3.6383333333333336 },
-    { "last": "Sears", "first": "Raffeal A", "gpa": 3.34 },
-    { "last": "Shryock", "first": "Jessica R", "gpa": 3.47 },
-    { "last": "Thomas", "first": "Kyle A", "gpa": 3.67 },
-    { "last": "Wilson", "first": "Christian D", "gpa": 3.7 },
-    { "last": "Yeh", "first": "Jessica H", "gpa": 3.61 }
-  ],
-  "THEA 102": [
-    { "last": "Gailey", "first": "Benjamin J", "gpa": 3.65 },
-    { "last": "Miller", "first": "Thomas J", "gpa": 3.8166666666666664 },
-    { "last": "Peck", "first": "Ellen M", "gpa": 3.95 },
-    { "last": "Smith", "first": "Lawrence D", "gpa": 3.91 }
-  ],
-  "THEA 103": [
-    { "last": "Day", "first": "Jeremy", "gpa": 3.52 },
-    { "last": "Rundell", "first": "Julie A", "gpa": 3.07 },
-    { "last": "Thompson", "first": "Joe B", "gpa": 2.81 }
-  ],
-  "THEA 104": [{ "last": "Korder", "first": "Thomas V", "gpa": 3.52 }],
-  "THEA 105": [{ "last": "Thompson", "first": "Joe B", "gpa": 3.53 }],
-  "THEA 106": [{ "last": "Ciofalo", "first": "Terry A", "gpa": 2.78 }],
-  "THEA 110": [
-    { "last": "Morrissette", "first": "Jason W", "gpa": 3.736666666666667 }
-  ],
-  "THEA 121": [{ "last": "Robinson", "first": "Brett A", "gpa": 3.76 }],
-  "THEA 122": [{ "last": "Jenkins", "first": "Jeffrey E", "gpa": 3.505 }],
-  "THEA 170": [{ "last": "Morrissette", "first": "Jason W", "gpa": 3.54 }],
-  "THEA 175": [{ "last": "Morrissette", "first": "Jason W", "gpa": 3.29 }],
-  "THEA 200": [{ "last": "Ciofalo", "first": "Terry A", "gpa": 3.7 }],
-  "THEA 208": [
-    { "last": "Carlson", "first": "Vincent J", "gpa": 3.67 },
-    { "last": "Pinholster", "first": "Angela V", "gpa": 3.8 },
-    { "last": "Hohman", "first": "Valleri J", "gpa": 3.7533333333333334 },
-    { "last": "Robinson", "first": "Valleri J", "gpa": 3.63 },
-    { "last": "Ross", "first": "Zackary P", "gpa": 3.03 }
-  ],
-  "THEA 218": [
-    { "last": "Bright", "first": "Latrelle S", "gpa": 3.5583333333333336 }
-  ],
-  "THEA 220": [{ "last": "Thompson", "first": "Joe B", "gpa": 2.96 }],
-  "THEA 262": [
-    { "last": "Bright", "first": "Latrelle S", "gpa": 3.28 },
-    { "last": "Hohman", "first": "Valleri J", "gpa": 3.6375 },
-    { "last": "Robinson", "first": "Valleri J", "gpa": 3.32 }
-  ],
-  "THEA 263": [{ "last": "Perkins", "first": "Kathy A", "gpa": 3.19 }],
-  "THEA 270": [
-    { "last": "Mitchell", "first": "Thomas O", "gpa": 3.8 },
-    { "last": "Sturgis", "first": "Nanka I", "gpa": 3.8 }
-  ],
-  "THEA 271": [
-    { "last": "Steinrock", "first": "Zev W", "gpa": 3.47 },
-    { "last": "Thatcher", "first": "Adam S", "gpa": 3.81 }
-  ],
-  "THEA 304": [{ "last": "Pullen", "first": "Kirsten W", "gpa": 3.245 }],
-  "THEA 360": [
-    { "last": "Davis", "first": "Peter A", "gpa": 2.3625 },
-    { "last": "Jenkins", "first": "Jeffrey E", "gpa": 3.1 }
-  ],
-  "THEA 361": [
-    { "last": "Davis", "first": "Peter A", "gpa": 2.3966666666666665 }
-  ],
-  "THEA 399": [{ "last": "Morrissette", "first": "Jason W", "gpa": 3.92 }],
-  "THEA 400": [
-    { "last": "Anderson", "first": "Robert G", "gpa": 3.88 },
-    { "last": "Dixon", "first": "Lisa G", "gpa": 3.97 },
-    { "last": "Keys", "first": "Henson L", "gpa": 3.78 },
-    { "last": "McFarquhar", "first": "Robin", "gpa": 3.78 }
-  ],
-  "THEA 450": [
-    { "last": "Kocher", "first": "Cynthia", "gpa": 3.776666666666667 }
-  ],
-  "THEA 595": [
-    { "last": "Ciofalo", "first": "Terry A", "gpa": 3.19 },
-    { "last": "Korder", "first": "Thomas V", "gpa": 3.89 },
-    { "last": "Quisenberry", "first": "Karen G", "gpa": 3.9 }
-  ]
+"THEA 100":[{"last":"Benton","first":"Bridget R","gpa":3.923,"students":82},{"last":"Ciofalo","first":"Terry A","gpa":3.735,"students":1632},{"last":"Fuller","first":"Jamie K","gpa":3.759,"students":29}],
+"THEA 101":[{"last":"Bennett","first":"Rachel E","gpa":3.653,"students":94},{"last":"Booker","first":"Cynthia R","gpa":3.767,"students":50},{"last":"Brant","first":"Jerry R","gpa":3.57,"students":48},{"last":"Burditt","first":"Brandon N","gpa":3.643,"students":110},{"last":"Carlson","first":"Vincent J","gpa":3.541,"students":243},{"last":"Civello","first":"Mitchel A","gpa":3.661,"students":111},{"last":"Cooper","first":"Rachel S","gpa":3.848,"students":190},{"last":"Coughtry","first":"Christopher J","gpa":3.408,"students":130},{"last":"Cushman","first":"Cassandra J","gpa":3.395,"students":49},{"last":"Epplett","first":"Shannon C","gpa":3.674,"students":48},{"last":"Fenske","first":"Kelsey N","gpa":3.796,"students":93},{"last":"Fox","first":"Rachael E","gpa":3.65,"students":178},{"last":"Frydrychowski","first":"David E","gpa":3.716,"students":659},{"last":"Gleaves","first":"Jordan A","gpa":3.475,"students":137},{"last":"Goodell","first":"Emily M","gpa":3.366,"students":166},{"last":"Hernandez","first":"Erica C","gpa":3.516,"students":164},{"last":"Higgins","first":"Charence M","gpa":3.637,"students":136},{"last":"Hosseinzadeh Sa","first":"Katayoun","gpa":3.789,"students":136},{"last":"Hsieh","first":"Yu-Yun","gpa":3.796,"students":178},{"last":"Jenkins","first":"J'Laney A","gpa":3.788,"students":88},{"last":"Jeon","first":"Young Ji","gpa":3.769,"students":144},{"last":"Kadish","first":"Jessica M","gpa":3.373,"students":126},{"last":"Kipp","first":"Daniel W","gpa":3.63,"students":277},{"last":"Koster","first":"Brandon G","gpa":3.88,"students":47},{"last":"Landon","first":"Meghan","gpa":3.384,"students":79},{"last":"Miller","first":"Mark T","gpa":3.611,"students":138},{"last":"Miller","first":"Thomas J","gpa":3.481,"students":3978},{"last":"Miller","first":"Thomas K","gpa":3.731,"students":47},{"last":"Moeller","first":"Neal T","gpa":3.893,"students":50},{"last":"Moran","first":"Thomas E","gpa":3.081,"students":41},{"last":"Morgan","first":"Toyosi A","gpa":3.558,"students":52},{"last":"Morrill","first":"Andrew K","gpa":3.586,"students":174},{"last":"Morrissette","first":"Jason W","gpa":3.638,"students":14254},{"last":"Neumann","first":"Aubrey H","gpa":3.773,"students":47},{"last":"Odom","first":"Mary K","gpa":3.323,"students":129},{"last":"Pereira","first":"Shawn R","gpa":3.799,"students":48},{"last":"Prendergast","first":"Ryan M","gpa":3.561,"students":319},{"last":"Prentiss","first":"Maya V","gpa":3.494,"students":139},{"last":"Pullen","first":"Kirsten W","gpa":3.231,"students":139},{"last":"Radice","first":"Treasure L","gpa":3.722,"students":72},{"last":"Ramsey","first":"Nathan M","gpa":3.706,"students":112},{"last":"Rivera","first":"Daniel A","gpa":3.603,"students":130},{"last":"Salerno","first":"Michelle","gpa":3.638,"students":280},{"last":"Salmasi","first":"Katayoun","gpa":3.635,"students":191},{"last":"Scheier","first":"Jennifer L","gpa":3.284,"students":527},{"last":"Sears","first":"Raffeal A","gpa":3.486,"students":142},{"last":"Shryock","first":"Jessica R","gpa":3.67,"students":220},{"last":"Stake","first":"Alison E","gpa":3.522,"students":46},{"last":"Steinrock","first":"Jessica R","gpa":3.61,"students":47},{"last":"Steinrock","first":"Zev W","gpa":3.77,"students":84},{"last":"Thiel","first":"Sara B","gpa":3.735,"students":185},{"last":"Thomas","first":"Kyle A","gpa":3.583,"students":155},{"last":"Toruno","first":"Amy","gpa":3.607,"students":167},{"last":"Webb","first":"Alexis J","gpa":3.559,"students":62},{"last":"Whitesell","first":"Madeline M","gpa":3.698,"students":97},{"last":"Wilson","first":"Christian D","gpa":3.677,"students":134},{"last":"Yeh","first":"Jessica H","gpa":3.61,"students":47},{"last":"Yoerges","first":"Daniel W","gpa":3.702,"students":112}],
+"THEA 102":[{"last":"Gailey","first":"Benjamin J","gpa":3.645,"students":31},{"last":"Miller","first":"Thomas J","gpa":3.743,"students":170},{"last":"Peck","first":"Ellen M","gpa":3.954,"students":29},{"last":"Smith","first":"Lawrence D","gpa":3.907,"students":32}],
+"THEA 103":[{"last":"Ciofalo","first":"Terry A","gpa":3.058,"students":29},{"last":"Day","first":"Jeremy","gpa":3.52,"students":25},{"last":"Jenkins","first":"Jeffrey E","gpa":3.204,"students":72},{"last":"Rundell","first":"Julie A","gpa":3.295,"students":77},{"last":"Thompson","first":"Joe B","gpa":3.032,"students":73}],
+"THEA 104":[{"last":"Korder","first":"Thomas V","gpa":3.515,"students":33}],
+"THEA 105":[{"last":"Thompson","first":"Joe B","gpa":3.532,"students":32}],
+"THEA 106":[{"last":"Ciofalo","first":"Terry A","gpa":2.777,"students":33}],
+"THEA 110":[{"last":"Carlson","first":"Vincent J","gpa":3.659,"students":43},{"last":"Goodell","first":"Emily M","gpa":3.513,"students":98},{"last":"Morrissette","first":"Jason W","gpa":3.764,"students":1747},{"last":"Prendergast","first":"Ryan M","gpa":3.206,"students":21}],
+"THEA 121":[{"last":"McKean","first":"Kimberly A","gpa":3.766,"students":37},{"last":"Morrissette","first":"Jason W","gpa":3.855,"students":39},{"last":"Robinson","first":"Brett A","gpa":3.765,"students":41},{"last":"Sturgis","first":"Nanka I","gpa":3.774,"students":87}],
+"THEA 122":[{"last":"Jenkins","first":"Jeffrey E","gpa":3.621,"students":187}],
+"THEA 123":[{"last":"Ciofalo","first":"Terry A","gpa":3.673,"students":104},{"last":"Miguens","first":"Maria","gpa":3.954,"students":36}],
+"THEA 126":[{"last":"Alguire","first":"Eben P","gpa":3.731,"students":21}],
+"THEA 170":[{"last":"Boland-Taylor","first":"Sara","gpa":3.529,"students":24},{"last":"Morrissette","first":"Jason W","gpa":3.529,"students":244}],
+"THEA 175":[{"last":"Anderson","first":"Robert G","gpa":3.001,"students":23},{"last":"Mitchell","first":"Thomas O","gpa":3.543,"students":27},{"last":"Morrissette","first":"Jason W","gpa":3.516,"students":44},{"last":"Toruno","first":"Amy","gpa":3.666,"students":22}],
+"THEA 199":[{"last":"Pinholster","first":"Angela V","gpa":3.747,"students":25}],
+"THEA 200":[{"last":"Ciofalo","first":"Terry A","gpa":3.842,"students":93}],
+"THEA 208":[{"last":"Carlson","first":"Vincent J","gpa":3.674,"students":47},{"last":"Hohman","first":"Valleri J","gpa":3.758,"students":132},{"last":"Pinholster","first":"Angela V","gpa":3.588,"students":80},{"last":"Robinson","first":"Valleri J","gpa":3.761,"students":258},{"last":"Ross","first":"Zackary P","gpa":3.028,"students":37}],
+"THEA 218":[{"last":"Bright","first":"Latrelle S","gpa":3.552,"students":176}],
+"THEA 220":[{"last":"Thompson","first":"Joe B","gpa":2.959,"students":24}],
+"THEA 262":[{"last":"Bright","first":"Latrelle S","gpa":3.282,"students":39},{"last":"Hohman","first":"Valleri J","gpa":3.616,"students":203},{"last":"Jenkins","first":"Jeffrey E","gpa":3.605,"students":117},{"last":"Robinson","first":"Valleri J","gpa":3.323,"students":88}],
+"THEA 263":[{"last":"Bright","first":"Latrelle S","gpa":3.572,"students":21},{"last":"Perkins","first":"Kathy A","gpa":3.19,"students":21}],
+"THEA 270":[{"last":"Mitchell","first":"Thomas O","gpa":3.804,"students":27},{"last":"Munoz","first":"Aaron","gpa":3.799,"students":48},{"last":"Sturgis","first":"Nanka I","gpa":3.803,"students":22}],
+"THEA 271":[{"last":"Steinrock","first":"Zev W","gpa":3.471,"students":22},{"last":"Sterritt","first":"David","gpa":3.593,"students":27},{"last":"Thatcher","first":"Adam S","gpa":3.808,"students":26}],
+"THEA 304":[{"last":"Pullen","first":"Kirsten W","gpa":3.27,"students":151}],
+"THEA 360":[{"last":"Bunch","first":"Caroline M","gpa":2.734,"students":35},{"last":"Davis","first":"Peter A","gpa":2.395,"students":184},{"last":"Jenkins","first":"Jeffrey E","gpa":3.102,"students":46},{"last":"Pullen","first":"Kirsten W","gpa":2.841,"students":122}],
+"THEA 361":[{"last":"Bunch","first":"Caroline M","gpa":2.688,"students":31},{"last":"Davis","first":"Peter A","gpa":2.45,"students":226},{"last":"Pullen","first":"Kirsten W","gpa":2.987,"students":76},{"last":"Syer","first":"Katherine R","gpa":3.472,"students":48}],
+"THEA 364":[{"last":"Kolaczkowski-Ma","first":"Anne","gpa":3.926,"students":27},{"last":"Salmasi","first":"Katayoun","gpa":3.903,"students":48}],
+"THEA 399":[{"last":"Morrissette","first":"Jason W","gpa":3.92,"students":67}],
+"THEA 400":[{"last":"Anderson","first":"Robert G","gpa":3.89,"students":21},{"last":"Dixon","first":"Lisa G","gpa":3.962,"students":26},{"last":"Keys","first":"Henson L","gpa":3.783,"students":23},{"last":"Kocher","first":"Cynthia","gpa":3.837,"students":43},{"last":"McFarquhar","first":"Robin","gpa":3.8,"students":25}],
+"THEA 404":[{"last":"Sturgis","first":"Nanka I","gpa":3.826,"students":40}],
+"THEA 426":[{"last":"Donley","first":"Adriane B","gpa":3.203,"students":23}],
+"THEA 433":[{"last":"Perry","first":"Robert","gpa":3.707,"students":25}],
+"THEA 450":[{"last":"Ciofalo","first":"Terry A","gpa":3.9,"students":67},{"last":"Kocher","first":"Cynthia","gpa":3.738,"students":146}],
+"THEA 452":[{"last":"Ciofalo","first":"Terry A","gpa":3.014,"students":26}],
+"THEA 595":[{"last":"Boesche","first":"John A","gpa":3.364,"students":86},{"last":"Ciofalo","first":"Terry A","gpa":3.461,"students":247},{"last":"Korder","first":"Thomas V","gpa":3.889,"students":36},{"last":"Quisenberry","first":"Karen G","gpa":3.901,"students":37}]
 }

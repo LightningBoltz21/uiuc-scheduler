@@ -1,360 +1,74 @@
 {
-  "LAW 199": [
-    { "last": "Brinson", "first": "Meghan", "gpa": 3.94 },
-    { "last": "Benson", "first": "Sara R", "gpa": 3.25 }
-  ],
-  "LAW 201": [{ "last": "Amar", "first": "Vikram D", "gpa": 3.17 }],
-  "LAW 301": [
-    { "last": "Pahre", "first": "Jennifer N", "gpa": 3.6479999999999997 },
-    { "last": "Smith", "first": "Bruce", "gpa": 3.27 }
-  ],
-  "LAW 303": [{ "last": "Pahre", "first": "Jennifer N", "gpa": 3.835 }],
-  "LAW 305": [{ "last": "McDade", "first": "Travis W", "gpa": 3.835 }],
-  "LAW 307": [{ "last": "Brinson", "first": "Meghan", "gpa": 3.54 }],
-  "LAW 501": [
-    { "last": "Roebuck", "first": "Amy M", "gpa": 3.3366666666666664 },
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.36 },
-    { "last": "Vogel", "first": "Michael S", "gpa": 3.28 }
-  ],
-  "LAW 601": [
-    { "last": "Brubaker", "first": "Ralph E", "gpa": 3.2525 },
-    { "last": "Kar", "first": "Robin B", "gpa": 3.272 },
-    { "last": "Maggs", "first": "Peter B", "gpa": 3.205 },
-    { "last": "McClane", "first": "Jeremy", "gpa": 3.21 },
-    { "last": "Tabb", "first": "Charles J", "gpa": 3.2025 }
-  ],
-  "LAW 602": [
-    { "last": "Freyfogle", "first": "Eric T", "gpa": 3.166 },
-    { "last": "Hamilton", "first": "Daniel W", "gpa": 3.373333333333333 },
-    { "last": "Morriss", "first": "Andrew P", "gpa": 3.01 },
-    { "last": "Reynolds", "first": "Laura A", "gpa": 3.2133333333333334 },
-    { "last": "Ross", "first": "Richard J", "gpa": 3.1879999999999997 },
-    { "last": "Sherkow", "first": "Jacob S", "gpa": 3.15 },
-    { "last": "Smith", "first": "Bruce", "gpa": 3.235 }
-  ],
-  "LAW 603": [
-    { "last": "Gerke", "first": "Sara", "gpa": 3.2 },
-    { "last": "Hurd", "first": "Heidi M", "gpa": 3.2079999999999997 },
-    { "last": "Hurt", "first": "Angela C", "gpa": 3.26 },
-    { "last": "Murphy", "first": "Colleen", "gpa": 3.2 },
-    { "last": "Robbennolt", "first": "Jennifer K", "gpa": 3.2037500000000003 },
-    { "last": "Wasserman", "first": "Melissa F", "gpa": 3.225 },
-    { "last": "Wexler", "first": "Lesley M", "gpa": 3.164285714285714 }
-  ],
-  "LAW 604": [
-    { "last": "Bilz", "first": "Kenworthey", "gpa": 3.186666666666667 },
-    { "last": "Etienne", "first": "Margareth", "gpa": 3.2116666666666664 },
-    { "last": "Hurd", "first": "Heidi M", "gpa": 3.2133333333333334 },
-    { "last": "Johnson", "first": "Eric A", "gpa": 3.215 },
-    { "last": "Leipold", "first": "Andrew D", "gpa": 3.2457142857142856 },
-    { "last": "Moore", "first": "Michael", "gpa": 3.198 },
-    { "last": "Ross", "first": "Jacqueline E", "gpa": 3.2125 },
-    { "last": "Rushin", "first": "Stephen", "gpa": 3.24 }
-  ],
-  "LAW 605": [
-    { "last": "Johnson", "first": "Eric A", "gpa": 3.35 },
-    { "last": "Leipold", "first": "Andrew D", "gpa": 3.365 },
-    { "last": "Leipold", "first": "Andrew D", "gpa": 3.37 }
-  ],
-  "LAW 606": [
-    { "last": "Amar", "first": "Vikram D", "gpa": 3.22 },
-    { "last": "Hamilton", "first": "Daniel W", "gpa": 3.45 },
-    { "last": "Lash", "first": "Kurt T", "gpa": 3.3166666666666664 },
-    { "last": "Mathews", "first": "Judkins C", "gpa": 3.22 },
-    { "last": "Mazzone", "first": "Jason", "gpa": 3.2463636363636366 },
-    { "last": "Meyer", "first": "David D", "gpa": 3.22 },
-    { "last": "Moore", "first": "Michael", "gpa": 3.1633333333333336 },
-    { "last": "Solum", "first": "Lawrence B", "gpa": 3.205 },
-    { "last": "Watson", "first": "Frederick W", "gpa": 3.2 }
-  ],
-  "LAW 607": [
-    { "last": "Hyman", "first": "David A", "gpa": 3.24 },
-    { "last": "Kesan", "first": "Jay P", "gpa": 3.18 },
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.2128571428571426 },
-    { "last": "Sharpe", "first": "Jamelle C", "gpa": 3.2800000000000002 },
-    { "last": "Solum", "first": "Lawrence B", "gpa": 3.17 },
-    { "last": "Stancil", "first": "Paul J", "gpa": 3.276666666666667 },
-    { "last": "Thomas", "first": "Suja A", "gpa": 3.2225 },
-    { "last": "Winship", "first": "Verity", "gpa": 3.2511111111111113 },
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.33 }
-  ],
-  "LAW 609": [
-    { "last": "Agallianos", "first": "Helen P", "gpa": 3.23 },
-    { "last": "Alam", "first": "Rummana", "gpa": 3.223333333333333 },
-    { "last": "Anderson", "first": "Sean M", "gpa": 3.1533333333333338 },
-    { "last": "Benson", "first": "Sara R", "gpa": 3.22 },
-    { "last": "Moritz", "first": "Shannon M", "gpa": 3.26 },
-    { "last": "Pea", "first": "Janice F", "gpa": 3.2266666666666666 },
-    { "last": "Sanderson", "first": "Kari", "gpa": 3.21 },
-    { "last": "Schulte", "first": "Aylon", "gpa": 3.24 },
-    { "last": "Wykoff", "first": "Julia K", "gpa": 3.21 }
-  ],
-  "LAW 610": [
-    { "last": "Agallianos", "first": "Helen P", "gpa": 3.1950000000000003 },
-    { "last": "Alam", "first": "Rummana", "gpa": 3.1825 },
-    { "last": "Anderson", "first": "Sean M", "gpa": 3.08 },
-    { "last": "Benson", "first": "Sara R", "gpa": 3.26 },
-    { "last": "Moritz", "first": "Shannon M", "gpa": 3.225 },
-    { "last": "Pea", "first": "Janice F", "gpa": 3.24 },
-    { "last": "Sanderson", "first": "Kari", "gpa": 3.24 },
-    { "last": "Schulte", "first": "Aylon", "gpa": 3.22 },
-    { "last": "Wykoff", "first": "Julia K", "gpa": 3.07 }
-  ],
-  "LAW 612": [{ "last": "Lash", "first": "Kurt T", "gpa": 3.3800000000000003 }],
-  "LAW 615": [
-    { "last": "Mathews", "first": "Judkins C", "gpa": 3.365 },
-    { "last": "Rowell", "first": "Arden", "gpa": 3.32 },
-    { "last": "Rowell", "first": "Kristen A", "gpa": 3.41 },
-    { "last": "Sharpe", "first": "Jamelle C", "gpa": 3.444 }
-  ],
-  "LAW 616": [
-    { "last": "Lavey", "first": "Warren", "gpa": 3.4 },
-    { "last": "Rowell", "first": "Kristen A", "gpa": 3.44 }
-  ],
-  "LAW 618": [
-    { "last": "Freyfogle", "first": "Eric T", "gpa": 3.2466666666666666 }
-  ],
-  "LAW 620": [
-    { "last": "Gerke", "first": "Sara", "gpa": 3.4 },
-    { "last": "Rich", "first": "Robert F", "gpa": 3.495 },
-    { "last": "Hyman", "first": "David A", "gpa": 3.41 }
-  ],
-  "LAW 622": [{ "last": "Reynolds", "first": "Laura A", "gpa": 3.29 }],
-  "LAW 624": [
-    { "last": "McDonald", "first": "Ward F", "gpa": 3.332 },
-    { "last": "Perkins", "first": "Scott E", "gpa": 3.44 }
-  ],
-  "LAW 625": [
-    { "last": "LeRoy", "first": "Benjamin A", "gpa": 3.41 },
-    { "last": "Reynolds", "first": "Laura A", "gpa": 3.3299999999999996 }
-  ],
-  "LAW 627": [
-    { "last": "Davidson", "first": "Stephanie", "gpa": 3.13 },
-    { "last": "Dewey", "first": "Michelle A", "gpa": 3.18 },
-    { "last": "Healey", "first": "Paul D", "gpa": 3.186666666666667 },
-    { "last": "Hunter", "first": "Pia M", "gpa": 3.245 },
-    { "last": "McDade", "first": "Travis W", "gpa": 3.2649999999999997 },
-    { "last": "Segota", "first": "Courtney F", "gpa": 3.24 },
-    { "last": "Simmons", "first": "Heather J", "gpa": 3.225 }
-  ],
-  "LAW 629": [
-    { "last": "Brubaker", "first": "Ralph E", "gpa": 3.4 },
-    { "last": "Foohey", "first": "Pamela", "gpa": 3.44 },
-    { "last": "Lawless", "first": "Robert M", "gpa": 3.2 },
-    { "last": "Tabb", "first": "Charles J", "gpa": 3.3349999999999995 }
-  ],
-  "LAW 631": [
-    { "last": "Lawless", "first": "Robert M", "gpa": 3.3033333333333332 }
-  ],
-  "LAW 633": [
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.4 },
-    { "last": "McClane", "first": "Jeremy", "gpa": 3.45 },
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.3 },
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.4 },
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.3983333333333334 },
-    { "last": "Hurt", "first": "Angela C", "gpa": 3.28 },
-    { "last": "Sharpe", "first": "Nicola F", "gpa": 3.3880000000000003 },
-    { "last": "Williams", "first": "Cynthia A", "gpa": 3.27 },
-    { "last": "Winship", "first": "Verity", "gpa": 3.2975 },
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.4 }
-  ],
-  "LAW 634": [
-    { "last": "Hurt", "first": "Angela C", "gpa": 3.4 },
-    { "last": "Johnson", "first": "Kristin", "gpa": 3.39 }
-  ],
-  "LAW 635": [{ "last": "Williams", "first": "Cynthia A", "gpa": 3.72 }],
-  "LAW 636": [
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.4233333333333333 },
-    { "last": "Hurt", "first": "Angela C", "gpa": 3.15 }
-  ],
-  "LAW 638": [{ "last": "Beckett", "first": "J S", "gpa": 3.453333333333333 }],
-  "LAW 639": [{ "last": "Dharmapala", "first": "Anurudha Uden", "gpa": 3.39 }],
-  "LAW 642": [
-    { "last": "Fullerton", "first": "Lawrence R", "gpa": 3.33 },
-    { "last": "Sharpe", "first": "Nicola F", "gpa": 3.4633333333333334 },
-    { "last": "Stancil", "first": "Paul J", "gpa": 3.43 }
-  ],
-  "LAW 643": [
-    { "last": "Maggs", "first": "Peter B", "gpa": 3.4266666666666663 }
-  ],
-  "LAW 644": [
-    { "last": "Heald", "first": "Paul J", "gpa": 3.2366666666666664 }
-  ],
-  "LAW 645": [{ "last": "Kesan", "first": "Jay P", "gpa": 3.4 }],
-  "LAW 647": [
-    { "last": "Colombo", "first": "John D", "gpa": 3.3325 },
-    { "last": "Kaplan", "first": "Richard L", "gpa": 3.3725 }
-  ],
-  "LAW 648": [
-    { "last": "Cauble", "first": "Emily L", "gpa": 3.39 },
-    { "last": "Colombo", "first": "John D", "gpa": 3.4 }
-  ],
-  "LAW 651": [{ "last": "Colombo", "first": "John D", "gpa": 3.61 }],
-  "LAW 653": [
-    { "last": "Heald", "first": "Paul J", "gpa": 3.39 },
-    { "last": "Heald", "first": "Paul J", "gpa": 3.374 },
-    { "last": "Wright", "first": "Margaret", "gpa": 3.23 }
-  ],
-  "LAW 654": [{ "last": "Davey", "first": "William J", "gpa": 3.5625 }],
-  "LAW 656": [
-    { "last": "Boyle", "first": "Francis A", "gpa": 3.47 },
-    { "last": "Keenan", "first": "Patrick J", "gpa": 3.39 }
-  ],
-  "LAW 657": [{ "last": "Boyle", "first": "Francis A", "gpa": 3.56 }],
-  "LAW 660": [{ "last": "Finkin", "first": "Matthew W", "gpa": 3.3 }],
-  "LAW 662": [{ "last": "Finkin", "first": "Matthew W", "gpa": 3.33 }],
-  "LAW 664": [
-    { "last": "Thomas", "first": "Suja A", "gpa": 3.3985714285714286 }
-  ],
-  "LAW 667": [
-    { "last": "Kolb", "first": "Sally K", "gpa": 3.4 },
-    { "last": "Purvis", "first": "Dara", "gpa": 3.4050000000000002 },
-    { "last": "Tarr", "first": "Nina W", "gpa": 3.33 },
-    { "last": "Wilson", "first": "Robin F", "gpa": 3.4466666666666668 }
-  ],
-  "LAW 668": [
-    { "last": "Anderson", "first": "Sean M", "gpa": 3.4 },
-    { "last": "Ross", "first": "Richard J", "gpa": 3.34 },
-    { "last": "Ross", "first": "Richard J", "gpa": 3.255 }
-  ],
-  "LAW 670": [
-    { "last": "Kaplan", "first": "Richard L", "gpa": 3.457777777777778 }
-  ],
-  "LAW 673": [{ "last": "Bonds", "first": "Bruce L", "gpa": 3.43 }],
-  "LAW 675": [{ "last": "Kordik", "first": "Ellen R", "gpa": 3.3725 }],
-  "LAW 676": [
-    { "last": "Hyman", "first": "David A", "gpa": 3.38 },
-    { "last": "Molk", "first": "Peter", "gpa": 3.35 }
-  ],
-  "LAW 679": [
-    { "last": "Leipold", "first": "Andrew D", "gpa": 3.3737500000000002 },
-    { "last": "Leipold", "first": "Andrew D", "gpa": 3.37 }
-  ],
-  "LAW 680": [
-    { "last": "Keenan", "first": "Patrick J", "gpa": 3.22 },
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.3857142857142857 },
-    { "last": "Roebuck", "first": "Amy M", "gpa": 3.46 }
-  ],
-  "LAW 682": [
-    { "last": "Bilz", "first": "Kenworthey", "gpa": 3.355 },
-    { "last": "Ghiotto", "first": "Anthony J", "gpa": 3.4050000000000002 },
-    { "last": "Johnson", "first": "Eric A", "gpa": 3.351 },
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.23 },
-    { "last": "Ross", "first": "Jacqueline E", "gpa": 3.4050000000000002 }
-  ],
-  "LAW 683": [
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.4200000000000004 }
-  ],
-  "LAW 684": [
-    { "last": "Brubaker", "first": "Ralph E", "gpa": 3.4050000000000002 },
-    { "last": "Sharpe", "first": "Jamelle C", "gpa": 3.47 }
-  ],
-  "LAW 685": [
-    { "last": "Leroy", "first": "Michael H", "gpa": 3.4240000000000004 }
-  ],
-  "LAW 686": [
-    { "last": "Anderson", "first": "Sean M", "gpa": 3.315 },
-    { "last": "Pahre", "first": "Jennifer N", "gpa": 3.435 }
-  ],
-  "LAW 687": [
-    { "last": "Boyle", "first": "Francis A", "gpa": 3.215 },
-    { "last": "Murphy", "first": "Colleen", "gpa": 3.41 }
-  ],
-  "LAW 689": [{ "last": "Ulen", "first": "Thomas S", "gpa": 3.47 }],
-  "LAW 694": [
-    { "last": "Beckett", "first": "J S", "gpa": 3.466666666666667 },
-    { "last": "Ghiotto", "first": "Anthony J", "gpa": 3.455 },
-    { "last": "Stahl", "first": "Catherine E", "gpa": 3.45 }
-  ],
-  "LAW 792": [
-    { "last": "Amar", "first": "Vikram D", "gpa": 3.38 },
-    { "last": "Galanos", "first": "Christopher D", "gpa": 3.4 },
-    { "last": "Healey", "first": "Paul D", "gpa": 3.3328571428571427 },
-    { "last": "Hunter", "first": "Pia M", "gpa": 3.41 },
-    { "last": "Bhargava", "first": "Monique N", "gpa": 3.46 },
-    { "last": "Etienne", "first": "Margareth", "gpa": 3.38 },
-    { "last": "Kordik", "first": "Ellen R", "gpa": 3.4400000000000004 },
-    { "last": "Leroy", "first": "Michael H", "gpa": 3.41 },
-    { "last": "Mool", "first": "Deanna S", "gpa": 3.38 },
-    { "last": "Lawless", "first": "Robert M", "gpa": 3.59 },
-    { "last": "Bradford", "first": "John T", "gpa": 3.3 },
-    { "last": "Arnheim", "first": "Ralph L", "gpa": 3.5666666666666664 },
-    { "last": "Rubin", "first": "E L", "gpa": 3.135 },
-    { "last": "Amar", "first": "Vikram D", "gpa": 3.37 },
-    { "last": "Gajda", "first": "Amy", "gpa": 3.76 },
-    { "last": "Lash", "first": "Kurt T", "gpa": 3.44 },
-    { "last": "Mazzone", "first": "Jason", "gpa": 3.4 },
-    { "last": "Keenan", "first": "Patrick J", "gpa": 3.41 },
-    { "last": "Kuenning", "first": "Matthew P", "gpa": 3.27 },
-    { "last": "Colombo", "first": "John D", "gpa": 3.43 },
-    { "last": "Etienne", "first": "Margareth", "gpa": 3.35 },
-    { "last": "Vacketta", "first": "Carl", "gpa": 3.47 },
-    { "last": "Smith", "first": "Bruce", "gpa": 3.43 },
-    { "last": "Vogel", "first": "Michael S", "gpa": 3.49 },
-    { "last": "Purvis", "first": "Dara", "gpa": 3.33 },
-    { "last": "Rubin", "first": "Audrey H", "gpa": 3.28 },
-    { "last": "Ulen", "first": "Thomas S", "gpa": 3.8 },
-    { "last": "Meyer", "first": "David D", "gpa": 3.71 },
-    { "last": "Wexler", "first": "Lesley M", "gpa": 3.37 },
-    { "last": "Watson", "first": "Frederick W", "gpa": 3.4 },
-    { "last": "Hyman", "first": "David A", "gpa": 3.38 },
-    { "last": "Hamilton", "first": "Daniel W", "gpa": 3.55 },
-    { "last": "Trott", "first": "Thomas", "gpa": 3.5300000000000002 },
-    { "last": "Trott", "first": "Thomas", "gpa": 3.45 },
-    { "last": "Trott", "first": "Thomas", "gpa": 3.53 },
-    { "last": "Freyfogle", "first": "Eric T", "gpa": 3.69 },
-    { "last": "Meyer", "first": "David D", "gpa": 3.38 },
-    { "last": "Jones", "first": "Faye", "gpa": 3.49 },
-    { "last": "Bilz", "first": "Kenworthey", "gpa": 3.35 },
-    { "last": "Gorman", "first": "Jerry", "gpa": 3.4450000000000003 },
-    { "last": "McDonald", "first": "Ward F", "gpa": 3.4000000000000004 },
-    { "last": "Perkins", "first": "Scott E", "gpa": 3.44 },
-    { "last": "Meyer", "first": "David D", "gpa": 3.4 },
-    { "last": "Freyfogle", "first": "Eric T", "gpa": 3.56 },
-    { "last": "Sevier", "first": "Justin T", "gpa": 3.45 },
-    { "last": "Wildermuth", "first": "Amy J", "gpa": 3.77 },
-    { "last": "Mazzone", "first": "Jason", "gpa": 3.375 }
-  ],
-  "LAW 793": [
-    { "last": "Geiler", "first": "Lorna K", "gpa": 3.7 },
-    { "last": "Beckett", "first": "J S", "gpa": 3.475 },
-    { "last": "Blockman", "first": "Arnold F", "gpa": 3.806 },
-    { "last": "Steigmann", "first": "Robert J", "gpa": 3.3000000000000003 },
-    { "last": "Bilz", "first": "Kenworthey", "gpa": 3.68 },
-    { "last": "Rojot", "first": "Jacques R", "gpa": 3.46 },
-    { "last": "Pahre", "first": "Jennifer N", "gpa": 3.75 }
-  ],
-  "LAW 794": [
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.42 },
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.48 },
-    { "last": "Yockey", "first": "Joseph W", "gpa": 3.4 },
-    { "last": "Robak", "first": "Michael J", "gpa": 3.56 },
-    { "last": "Anderson", "first": "Sean M", "gpa": 3.34 },
-    { "last": "Aviram", "first": "Amitai", "gpa": 3.39375 },
-    { "last": "Berkson", "first": "Earl R", "gpa": 3.34 },
-    { "last": "Tabb", "first": "Charles J", "gpa": 3.385 }
-  ],
-  "LAW 795": [{ "last": "Keenan", "first": "Patrick J", "gpa": 3.52 }],
-  "LAW 796": [
-    { "last": "Finkin", "first": "Matthew W", "gpa": 3.59 },
-    { "last": "Soares De Olive", "first": "Nuno M", "gpa": 3.625 },
-    { "last": "Kar", "first": "Robin B", "gpa": 3.46 },
-    { "last": "Keenan", "first": "Patrick J", "gpa": 3.41 },
-    { "last": "Weiss", "first": "Manfred", "gpa": 3.14 },
-    { "last": "Keenan", "first": "Patrick J", "gpa": 3.53 },
-    { "last": "Maggs", "first": "Peter B", "gpa": 3.5250000000000004 },
-    { "last": "Benson", "first": "Sara R", "gpa": 3.38 },
-    { "last": "Stewart", "first": "David", "gpa": 3.44 },
-    { "last": "He", "first": "Xin", "gpa": 3.71 }
-  ],
-  "LAW 797": [
-    { "last": "Augustine", "first": "Andrea M", "gpa": 3.466 },
-    { "last": "Kesan", "first": "Jay P", "gpa": 3.3466666666666662 },
-    { "last": "Augustine", "first": "Andrea M", "gpa": 3.48 }
-  ],
-  "LAW 798": [
-    { "last": "Healey", "first": "Paul D", "gpa": 3.29 },
-    { "last": "Benson", "first": "Sara R", "gpa": 3.7350000000000003 },
-    { "last": "Tabb", "first": "Charles J", "gpa": 3.95 }
-  ]
+"LAW 199":[{"last":"Bell","first":"George J","gpa":3.317,"students":40},{"last":"Benson","first":"Sara R","gpa":3.245,"students":68},{"last":"Brinson","first":"Meghan","gpa":3.735,"students":78}],
+"LAW 201":[{"last":"Amar","first":"Vikram D","gpa":3.168,"students":133}],
+"LAW 301":[{"last":"Pahre","first":"Jennifer N","gpa":3.685,"students":2447},{"last":"Smith","first":"Bruce","gpa":3.143,"students":373}],
+"LAW 302":[{"last":"Krupskii","first":"Maksim","gpa":3.53,"students":29},{"last":"Murphy","first":"Colleen","gpa":2.967,"students":49}],
+"LAW 303":[{"last":"Pahre","first":"Jennifer N","gpa":3.797,"students":878}],
+"LAW 305":[{"last":"McDade","first":"Travis W","gpa":3.866,"students":193}],
+"LAW 307":[{"last":"Brinson","first":"Meghan","gpa":3.537,"students":23}],
+"LAW 501":[{"last":"Keenan","first":"Patrick J","gpa":2.942,"students":23},{"last":"Kluegel","first":"Alan J","gpa":3.334,"students":36},{"last":"Kordik","first":"Ellen R","gpa":3.478,"students":328},{"last":"Roebuck","first":"Amy M","gpa":3.359,"students":342},{"last":"Vogel","first":"Michael S","gpa":3.358,"students":124}],
+"LAW 601":[{"last":"Brubaker","first":"Ralph E","gpa":3.24,"students":616},{"last":"Kar","first":"Robin B","gpa":3.233,"students":886},{"last":"Lawsky","first":"Sarah B","gpa":3.183,"students":123},{"last":"Maggs","first":"Peter B","gpa":3.201,"students":189},{"last":"McClane","first":"Jeremy","gpa":3.206,"students":79},{"last":"Rogers","first":"John L","gpa":3.29,"students":60},{"last":"Tabb","first":"Charles J","gpa":3.205,"students":398}],
+"LAW 602":[{"last":"Freyfogle","first":"Eric T","gpa":3.171,"students":298},{"last":"Hamilton","first":"Daniel W","gpa":3.375,"students":153},{"last":"Layser","first":"Michelle D","gpa":3.199,"students":40},{"last":"Morriss","first":"Andrew P","gpa":3.011,"students":57},{"last":"Reynolds","first":"Laura A","gpa":3.208,"students":582},{"last":"Ross","first":"Richard J","gpa":3.191,"students":1093},{"last":"Sherkow","first":"Jacob S","gpa":3.169,"students":383},{"last":"Smith","first":"Bruce","gpa":3.234,"students":208}],
+"LAW 603":[{"last":"Gerke","first":"Sara","gpa":3.2,"students":53},{"last":"Hurd","first":"Heidi M","gpa":3.212,"students":458},{"last":"Hurt","first":"Angela C","gpa":3.263,"students":114},{"last":"Murphy","first":"Colleen","gpa":3.209,"students":105},{"last":"Robbennolt","first":"Jennifer K","gpa":3.207,"students":854},{"last":"Wasserman","first":"Melissa F","gpa":3.222,"students":138},{"last":"Wexler","first":"Lesley M","gpa":3.163,"students":672},{"last":"Williams","first":"Cynthia A","gpa":3.222,"students":45}],
+"LAW 604":[{"last":"Bilz","first":"Kenworthey","gpa":3.19,"students":112},{"last":"Etienne","first":"Margareth","gpa":3.207,"students":295},{"last":"Hurd","first":"Heidi M","gpa":3.208,"students":209},{"last":"Johnson","first":"Eric A","gpa":3.208,"students":364},{"last":"Leipold","first":"Andrew D","gpa":3.231,"students":408},{"last":"Moore","first":"Michael","gpa":3.199,"students":278},{"last":"Ross","first":"Jacqueline E","gpa":3.209,"students":601},{"last":"Rushin","first":"Stephen","gpa":3.239,"students":53}],
+"LAW 605":[{"last":"Johnson","first":"Eric A","gpa":3.353,"students":35},{"last":"Leipold","first":"Andrew D","gpa":3.392,"students":1201}],
+"LAW 606":[{"last":"Amar","first":"Vikram D","gpa":3.174,"students":199},{"last":"Hamilton","first":"Daniel W","gpa":3.379,"students":102},{"last":"Lash","first":"Kurt T","gpa":3.275,"students":248},{"last":"Mathews","first":"Judkins C","gpa":3.241,"students":98},{"last":"Mazzone","first":"Jason","gpa":3.213,"students":1108},{"last":"Meyer","first":"David D","gpa":3.22,"students":173},{"last":"Moore","first":"Michael","gpa":3.159,"students":151},{"last":"Schraub","first":"David H","gpa":3.187,"students":48},{"last":"Solum","first":"Lawrence B","gpa":3.203,"students":110},{"last":"Watson","first":"Frederick W","gpa":3.192,"students":145}],
+"LAW 607":[{"last":"Anderson","first":"Sean M","gpa":3.396,"students":64},{"last":"Hyman","first":"David A","gpa":3.243,"students":100},{"last":"Kesan","first":"Jay P","gpa":3.175,"students":80},{"last":"Kordik","first":"Ellen R","gpa":3.258,"students":844},{"last":"Sharpe","first":"Jamelle C","gpa":3.281,"students":90},{"last":"Solum","first":"Lawrence B","gpa":3.174,"students":61},{"last":"Stancil","first":"Paul J","gpa":3.267,"students":201},{"last":"Thomas","first":"Suja A","gpa":3.202,"students":710},{"last":"Walker","first":"Tammi D","gpa":3.063,"students":53},{"last":"Winship","first":"Verity","gpa":3.245,"students":861}],
+"LAW 609":[{"last":"Agallianos","first":"Helen P","gpa":3.222,"students":102},{"last":"Alam","first":"Rummana","gpa":3.218,"students":286},{"last":"Anderson","first":"Sean M","gpa":3.195,"students":283},{"last":"Benson","first":"Sara R","gpa":3.218,"students":26},{"last":"LaGory","first":"Dennis","gpa":3.202,"students":23},{"last":"Moritz","first":"Shannon M","gpa":3.248,"students":266},{"last":"Pea","first":"Janice F","gpa":3.209,"students":218},{"last":"Ray","first":"Rebecca","gpa":3.208,"students":24},{"last":"Sanderson","first":"Kari","gpa":3.192,"students":187},{"last":"Schulte","first":"Aylon","gpa":3.229,"students":306},{"last":"Wykoff","first":"Julia K","gpa":3.208,"students":24}],
+"LAW 610":[{"last":"Agallianos","first":"Helen P","gpa":3.202,"students":74},{"last":"Alam","first":"Rummana","gpa":3.203,"students":231},{"last":"Anderson","first":"Sean M","gpa":3.129,"students":257},{"last":"Benson","first":"Sara R","gpa":3.257,"students":26},{"last":"LaGory","first":"Dennis","gpa":3.23,"students":23},{"last":"Moritz","first":"Shannon M","gpa":3.217,"students":241},{"last":"Pea","first":"Janice F","gpa":3.188,"students":166},{"last":"Ray","first":"Rebecca","gpa":3.138,"students":24},{"last":"Sanderson","first":"Kari","gpa":3.235,"students":130},{"last":"Schulte","first":"Aylon","gpa":3.212,"students":213},{"last":"Wykoff","first":"Julia K","gpa":3.069,"students":24}],
+"LAW 612":[{"last":"Lash","first":"Kurt T","gpa":3.378,"students":97}],
+"LAW 615":[{"last":"Mathews","first":"Judkins C","gpa":3.358,"students":54},{"last":"Rowell","first":"Arden","gpa":3.334,"students":91},{"last":"Rowell","first":"Kristen A","gpa":3.399,"students":225},{"last":"Sharpe","first":"Jamelle C","gpa":3.438,"students":258}],
+"LAW 616":[{"last":"Hurd","first":"Heidi M","gpa":3.349,"students":22},{"last":"Lavey","first":"Warren","gpa":3.404,"students":28},{"last":"Rowell","first":"Arden","gpa":3.417,"students":28},{"last":"Rowell","first":"Kristen A","gpa":3.456,"students":111}],
+"LAW 618":[{"last":"Freyfogle","first":"Eric T","gpa":3.246,"students":92}],
+"LAW 619":[{"last":"Freyfogle","first":"Eric T","gpa":3.223,"students":33}],
+"LAW 620":[{"last":"Gerke","first":"Sara","gpa":3.402,"students":53},{"last":"Hyman","first":"David A","gpa":3.407,"students":27},{"last":"Rich","first":"Robert F","gpa":3.507,"students":52}],
+"LAW 622":[{"last":"Reynolds","first":"Laura A","gpa":3.296,"students":91}],
+"LAW 624":[{"last":"McDonald","first":"Ward F","gpa":3.335,"students":145},{"last":"Perkins","first":"Scott E","gpa":3.43,"students":55}],
+"LAW 625":[{"last":"LeRoy","first":"Benjamin A","gpa":3.406,"students":32},{"last":"Reynolds","first":"Laura A","gpa":3.318,"students":171}],
+"LAW 627":[{"last":"Braun","first":"Matthew","gpa":3.204,"students":26},{"last":"Braun","first":"Matthew E","gpa":3.201,"students":107},{"last":"Davidson","first":"Stephanie","gpa":3.198,"students":166},{"last":"Dewey","first":"Michelle A","gpa":3.182,"students":31},{"last":"Galanos","first":"Christopher D","gpa":3.211,"students":107},{"last":"Healey","first":"Paul D","gpa":3.189,"students":188},{"last":"Hunter","first":"Pia M","gpa":3.225,"students":253},{"last":"Jones","first":"Faye","gpa":3.171,"students":29},{"last":"Kaplan","first":"Barbara J","gpa":3.192,"students":88},{"last":"Lambert","first":"Jeffrey A","gpa":3.201,"students":61},{"last":"McDade","first":"Travis W","gpa":3.232,"students":223},{"last":"Robbins","first":"Anne E","gpa":3.186,"students":25},{"last":"Segota","first":"Courtney F","gpa":3.208,"students":167},{"last":"Simmons","first":"Heather J","gpa":3.086,"students":135},{"last":"Tomaszewski","first":"Amy L","gpa":3.193,"students":43}],
+"LAW 629":[{"last":"Brubaker","first":"Ralph E","gpa":3.382,"students":127},{"last":"Foohey","first":"Pamela","gpa":3.439,"students":35},{"last":"Lawless","first":"Robert M","gpa":3.338,"students":156},{"last":"Tabb","first":"Charles J","gpa":3.336,"students":358}],
+"LAW 631":[{"last":"Lawless","first":"Robert M","gpa":3.342,"students":655}],
+"LAW 633":[{"last":"Aviram","first":"Amitai","gpa":3.394,"students":2296},{"last":"Hurt","first":"Angela C","gpa":3.285,"students":41},{"last":"Kluegel","first":"Alan J","gpa":3.42,"students":27},{"last":"McClane","first":"Jeremy","gpa":3.451,"students":45},{"last":"Sharpe","first":"Nicola F","gpa":3.431,"students":344},{"last":"Williams","first":"Cynthia A","gpa":3.25,"students":44},{"last":"Winship","first":"Verity","gpa":3.309,"students":203}],
+"LAW 634":[{"last":"Hurt","first":"Angela C","gpa":3.403,"students":24},{"last":"Johnson","first":"Kristin","gpa":3.393,"students":22},{"last":"McClane","first":"Jeremy","gpa":3.402,"students":24},{"last":"Williams","first":"Cynthia A","gpa":3.333,"students":27}],
+"LAW 635":[{"last":"Williams","first":"Cynthia A","gpa":3.722,"students":30}],
+"LAW 636":[{"last":"Aviram","first":"Amitai","gpa":3.413,"students":341},{"last":"Hurt","first":"Angela C","gpa":3.151,"students":22}],
+"LAW 638":[{"last":"Beckett","first":"J S","gpa":3.474,"students":168},{"last":"Bohm","first":"Jason M","gpa":3.417,"students":176},{"last":"Schmitz","first":"Charles D","gpa":3.429,"students":28}],
+"LAW 639":[{"last":"Dharmapala","first":"Anurudha Uden","gpa":3.421,"students":96},{"last":"McClane","first":"Jeremy","gpa":3.485,"students":22}],
+"LAW 642":[{"last":"Fullerton","first":"Lawrence R","gpa":3.333,"students":28},{"last":"Sharpe","first":"Nicola F","gpa":3.47,"students":124},{"last":"Stancil","first":"Paul J","gpa":3.435,"students":23}],
+"LAW 643":[{"last":"Maggs","first":"Peter B","gpa":3.423,"students":183}],
+"LAW 644":[{"last":"Heald","first":"Paul J","gpa":3.268,"students":235}],
+"LAW 645":[{"last":"Kesan","first":"Jay P","gpa":3.4,"students":25},{"last":"Sherkow","first":"Jacob S","gpa":3.263,"students":67}],
+"LAW 647":[{"last":"Baudry","first":"Eric D","gpa":3.447,"students":32},{"last":"Colombo","first":"John D","gpa":3.344,"students":318},{"last":"Kaplan","first":"Richard L","gpa":3.392,"students":884}],
+"LAW 648":[{"last":"Baudry","first":"Eric D","gpa":3.409,"students":22},{"last":"Cauble","first":"Emily L","gpa":3.392,"students":23},{"last":"Colombo","first":"John D","gpa":3.38,"students":93}],
+"LAW 651":[{"last":"Colombo","first":"John D","gpa":3.608,"students":73}],
+"LAW 653":[{"last":"Heald","first":"Paul J","gpa":3.4,"students":314},{"last":"Wright","first":"Margaret","gpa":3.233,"students":23}],
+"LAW 654":[{"last":"Davey","first":"William J","gpa":3.563,"students":190}],
+"LAW 656":[{"last":"Boyle","first":"Francis A","gpa":3.356,"students":472},{"last":"Keenan","first":"Patrick J","gpa":3.094,"students":53}],
+"LAW 657":[{"last":"Boyle","first":"Francis A","gpa":3.544,"students":120},{"last":"Keenan","first":"Patrick J","gpa":3.493,"students":44}],
+"LAW 660":[{"last":"Finkin","first":"Matthew W","gpa":3.515,"students":46}],
+"LAW 662":[{"last":"Finkin","first":"Matthew W","gpa":3.237,"students":73}],
+"LAW 664":[{"last":"Thomas","first":"Suja A","gpa":3.398,"students":267}],
+"LAW 667":[{"last":"Kolb","first":"Sally K","gpa":3.442,"students":135},{"last":"Pea","first":"Janice F","gpa":3.365,"students":155},{"last":"Purvis","first":"Dara","gpa":3.407,"students":159},{"last":"Tarr","first":"Nina W","gpa":3.333,"students":96},{"last":"Wilson","first":"Robin F","gpa":3.449,"students":113}],
+"LAW 668":[{"last":"Anderson","first":"Sean M","gpa":3.405,"students":489},{"last":"Ross","first":"Richard J","gpa":3.305,"students":238}],
+"LAW 670":[{"last":"Kaplan","first":"Richard L","gpa":3.423,"students":814}],
+"LAW 673":[{"last":"Bonds","first":"Bruce L","gpa":3.425,"students":153}],
+"LAW 675":[{"last":"Kordik","first":"Ellen R","gpa":3.373,"students":124}],
+"LAW 676":[{"last":"Hyman","first":"David A","gpa":3.384,"students":59},{"last":"Molk","first":"Peter","gpa":3.347,"students":22}],
+"LAW 679":[{"last":"Leipold","first":"Andrew D","gpa":3.382,"students":1011}],
+"LAW 680":[{"last":"Keenan","first":"Patrick J","gpa":3.306,"students":125},{"last":"Kluegel","first":"Alan J","gpa":3.414,"students":29},{"last":"Kordik","first":"Ellen R","gpa":3.387,"students":1918},{"last":"Roebuck","first":"Amy M","gpa":3.459,"students":306}],
+"LAW 682":[{"last":"Bilz","first":"Kenworthey","gpa":3.349,"students":67},{"last":"Ghiotto","first":"Anthony J","gpa":3.423,"students":127},{"last":"Hoetger Fendric","first":"Lori A","gpa":3.477,"students":21},{"last":"Johnson","first":"Eric A","gpa":3.37,"students":1760},{"last":"Kordik","first":"Ellen R","gpa":3.294,"students":130},{"last":"Ross","first":"Jacqueline E","gpa":3.391,"students":184}],
+"LAW 683":[{"last":"Kordik","first":"Ellen R","gpa":3.42,"students":135}],
+"LAW 684":[{"last":"Brubaker","first":"Ralph E","gpa":3.409,"students":96},{"last":"Sharpe","first":"Jamelle C","gpa":3.48,"students":170}],
+"LAW 685":[{"last":"LeRoy","first":"Michael H","gpa":3.403,"students":29},{"last":"Leroy","first":"Michael H","gpa":3.405,"students":144}],
+"LAW 686":[{"last":"Anderson","first":"Sean M","gpa":3.318,"students":64},{"last":"Pahre","first":"Jennifer N","gpa":3.417,"students":371}],
+"LAW 687":[{"last":"Boyle","first":"Francis A","gpa":3.282,"students":85},{"last":"Murphy","first":"Colleen","gpa":3.409,"students":22},{"last":"Watson","first":"Frederick W","gpa":3.423,"students":41}],
+"LAW 689":[{"last":"Ulen","first":"Thomas S","gpa":3.475,"students":47}],
+"LAW 694":[{"last":"Beckett","first":"J S","gpa":3.451,"students":692},{"last":"Ghiotto","first":"Anthony J","gpa":3.414,"students":371},{"last":"Stahl","first":"Catherine E","gpa":3.455,"students":217},{"last":"Szala","first":"Scott","gpa":3.357,"students":71}],
+"LAW 792":[{"last":"Amar","first":"Vikram D","gpa":3.374,"students":58},{"last":"Anaya","first":"Lauren A","gpa":3.4,"students":30},{"last":"Arnheim","first":"Ralph L","gpa":3.534,"students":168},{"last":"Bhargava","first":"Monique N","gpa":3.456,"students":30},{"last":"Bilz","first":"Kenworthey","gpa":3.439,"students":114},{"last":"Bradford","first":"John T","gpa":3.367,"students":49},{"last":"Bradley","first":"John E","gpa":3.464,"students":53},{"last":"Brown","first":"Kevin","gpa":3.401,"students":54},{"last":"Colombo","first":"John D","gpa":3.44,"students":188},{"last":"Etienne","first":"Margareth","gpa":3.355,"students":77},{"last":"Freyfogle","first":"Eric T","gpa":3.592,"students":132},{"last":"Gajda","first":"Amy","gpa":3.756,"students":68},{"last":"Galanos","first":"Christopher D","gpa":3.397,"students":21},{"last":"Gorman","first":"Jerry","gpa":3.411,"students":223},{"last":"Gover Bannon","first":"Jennifer","gpa":3.411,"students":26},{"last":"Grahn","first":"David","gpa":3.404,"students":47},{"last":"Hamilton","first":"Daniel W","gpa":3.547,"students":28},{"last":"Healey","first":"Paul D","gpa":3.362,"students":412},{"last":"Hunter","first":"Pia M","gpa":3.412,"students":30},{"last":"Hurd","first":"Heidi M","gpa":3.411,"students":21},{"last":"Hyman","first":"David A","gpa":3.382,"students":48},{"last":"Jones","first":"Faye","gpa":3.494,"students":23},{"last":"Keenan","first":"Patrick J","gpa":3.411,"students":26},{"last":"Kolb","first":"Sally K","gpa":3.397,"students":21},{"last":"Kordik","first":"Ellen R","gpa":3.44,"students":125},{"last":"Kucia","first":"Audrey F","gpa":3.542,"students":24},{"last":"Kuenning","first":"Matthew P","gpa":3.27,"students":21},{"last":"Lash","first":"Kurt T","gpa":3.399,"students":55},{"last":"Lawless","first":"Robert M","gpa":3.588,"students":21},{"last":"LeRoy","first":"Benjamin A","gpa":3.417,"students":56},{"last":"Leroy","first":"Michael H","gpa":3.413,"students":100},{"last":"Mazzone","first":"Jason","gpa":3.383,"students":93},{"last":"McDonald","first":"Ward F","gpa":3.369,"students":84},{"last":"Meyer","first":"David D","gpa":3.476,"students":131},{"last":"Miller","first":"Andrea L","gpa":3.841,"students":23},{"last":"Mool","first":"Deanna S","gpa":3.38,"students":22},{"last":"Perkins","first":"Scott E","gpa":3.388,"students":244},{"last":"Purvis","first":"Dara","gpa":3.333,"students":27},{"last":"Rubin","first":"Audrey H","gpa":3.282,"students":26},{"last":"Rubin","first":"E L","gpa":3.107,"students":65},{"last":"Segota","first":"Courtney F","gpa":3.393,"students":28},{"last":"Sevier","first":"Justin T","gpa":3.431,"students":86},{"last":"Smith","first":"Bruce","gpa":3.43,"students":117},{"last":"Trott","first":"Thomas","gpa":3.533,"students":185},{"last":"Ulen","first":"Thomas S","gpa":3.802,"students":37},{"last":"Vacketta","first":"Carl","gpa":3.471,"students":51},{"last":"Vogel","first":"Michael S","gpa":3.492,"students":160},{"last":"Watson","first":"Frederick W","gpa":3.398,"students":77},{"last":"Wexler","first":"Lesley M","gpa":3.325,"students":82},{"last":"White","first":"B J","gpa":3.829,"students":29},{"last":"Wildermuth","first":"Amy J","gpa":3.766,"students":27}],
+"LAW 793":[{"last":"Beckett","first":"J S","gpa":3.472,"students":55},{"last":"Bilz","first":"Kenworthey","gpa":3.683,"students":21},{"last":"Blockman","first":"Arnold F","gpa":3.806,"students":116},{"last":"Geiler","first":"Lorna K","gpa":3.701,"students":89},{"last":"Pahre","first":"Jennifer N","gpa":3.753,"students":35},{"last":"Rojot","first":"Jacques R","gpa":3.462,"students":54},{"last":"Steigmann","first":"Robert J","gpa":3.293,"students":83}],
+"LAW 794":[{"last":"Anderson","first":"Sean M","gpa":3.333,"students":114},{"last":"Aviram","first":"Amitai","gpa":3.398,"students":759},{"last":"Berkson","first":"Earl R","gpa":3.343,"students":69},{"last":"McClane","first":"Jeremy","gpa":3.461,"students":21},{"last":"Robak","first":"Michael J","gpa":3.567,"students":50},{"last":"Tabb","first":"Charles J","gpa":3.387,"students":62},{"last":"Yabe","first":"Kozo","gpa":3.363,"students":67},{"last":"Yockey","first":"Joseph W","gpa":3.396,"students":27}],
+"LAW 795":[{"last":"Keenan","first":"Patrick J","gpa":3.449,"students":46},{"last":"Schmitz","first":"Charles D","gpa":3.401,"students":25},{"last":"Wexler","first":"Lesley M","gpa":3.435,"students":23}],
+"LAW 796":[{"last":"Benson","first":"Sara R","gpa":3.383,"students":79},{"last":"Finkin","first":"Matthew W","gpa":3.59,"students":26},{"last":"Ginsburg","first":"Thomas B","gpa":3.746,"students":21},{"last":"He","first":"Xin","gpa":3.706,"students":26},{"last":"Kar","first":"Robin B","gpa":3.455,"students":148},{"last":"Keenan","first":"Patrick J","gpa":3.365,"students":211},{"last":"Maggs","first":"Peter B","gpa":3.528,"students":46},{"last":"Soares De Olive","first":"Nuno M","gpa":3.628,"students":68},{"last":"Stewart","first":"David","gpa":3.444,"students":21},{"last":"Weiss","first":"Manfred","gpa":3.138,"students":34}],
+"LAW 797":[{"last":"Augustine","first":"Andrea M","gpa":3.46,"students":546},{"last":"Kesan","first":"Jay P","gpa":3.347,"students":72}],
+"LAW 798":[{"last":"Amar","first":"Vikram D","gpa":3.374,"students":49},{"last":"Benson","first":"Sara R","gpa":3.734,"students":81},{"last":"Healey","first":"Paul D","gpa":3.289,"students":37},{"last":"Tabb","first":"Charles J","gpa":3.952,"students":21}]
 }

@@ -1,13 +1,7 @@
 {
-  "ARTF 101": [
-    { "last": "Kienke", "first": "Christopher", "gpa": 3.14 },
-    { "last": "Lucero", "first": "Jorge", "gpa": 3.265 },
-    { "last": "Mette", "first": "Alan T", "gpa": 3.42375 }
-  ],
-  "ARTF 102": [{ "last": "Montgomery", "first": "Jennifer", "gpa": 3.72 }],
-  "ARTF 103": [{ "last": "Rubin", "first": "Tammie R", "gpa": 3.65 }],
-  "ARTF 104": [
-    { "last": "Hammie", "first": "Patrick E", "gpa": 3.41 },
-    { "last": "Hogin", "first": "Lauretta J", "gpa": 3.71 }
-  ]
+"ARTF 101":[{"last":"Bergmark","first":"Jennifer L","gpa":2.927,"students":191},{"last":"Kienke","first":"Christopher","gpa":3.283,"students":541},{"last":"Lucero","first":"Jorge","gpa":3.359,"students":1022},{"last":"Mette","first":"Alan T","gpa":3.443,"students":484},{"last":"Montgomery","first":"Jennifer G","gpa":3.575,"students":153}],
+"ARTF 102":[{"last":"Montgomery","first":"Jennifer","gpa":3.715,"students":21}],
+"ARTF 103":[{"last":"Rubin","first":"Tammie R","gpa":3.651,"students":21}],
+"ARTF 104":[{"last":"Hammie","first":"Patrick E","gpa":3.429,"students":42},{"last":"Hogin","first":"Lauretta J","gpa":3.715,"students":21}],
+"ARTF 105":[{"last":"Reeder","first":"Kevin","gpa":3.763,"students":21},{"last":"Weaver","first":"David D","gpa":3.493,"students":21}]
 }

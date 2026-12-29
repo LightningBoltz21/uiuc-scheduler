@@ -1,20 +1,6 @@
 {
-  "BIOC 445": [
-    { "last": "Huang", "first": "Raven H", "gpa": 3.79 },
-    { "last": "Nair", "first": "Satish K", "gpa": 3.89 }
-  ],
-  "BIOC 446": [
-    { "last": "Gennis", "first": "Robert B", "gpa": 3.4525 },
-    { "last": "Pogorelov", "first": "Taras V", "gpa": 3.37 },
-    { "last": "Zhang", "first": "Kai", "gpa": 3.37 }
-  ],
-  "BIOC 455": [
-    { "last": "Buntrock", "first": "Dustin A", "gpa": 3.4349999999999996 },
-    { "last": "Glekas", "first": "Amy S", "gpa": 3.03 },
-    { "last": "Grabner", "first": "Gail K", "gpa": 3.25 },
-    { "last": "Weitzel", "first": "Christopher S", "gpa": 3.09 }
-  ],
-  "BIOC 460": [
-    { "last": "Shapiro", "first": "David J", "gpa": 3.5300000000000002 }
-  ]
+"BIOC 445":[{"last":"Huang","first":"Raven H","gpa":3.788,"students":22},{"last":"Nair","first":"Satish K","gpa":3.844,"students":45}],
+"BIOC 446":[{"last":"Gennis","first":"Robert B","gpa":3.447,"students":241},{"last":"Pogorelov","first":"Taras V","gpa":3.373,"students":68},{"last":"Zhang","first":"Kai","gpa":3.526,"students":561}],
+"BIOC 455":[{"last":"Buntrock","first":"Dustin A","gpa":3.472,"students":273},{"last":"Glekas","first":"Amy S","gpa":3.094,"students":78},{"last":"Grabner","first":"Gail K","gpa":3.257,"students":139},{"last":"Schurig Briccio","first":"Lici A","gpa":3.265,"students":88},{"last":"Weitzel","first":"Christopher S","gpa":3.083,"students":160}],
+"BIOC 460":[{"last":"Shapiro","first":"David J","gpa":3.5,"students":363}]
 }

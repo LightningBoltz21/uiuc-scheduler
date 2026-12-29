@@ -1,44 +1,12 @@
 {
-  "MDIA 100": [
-    { "last": "Anderson", "first": "Barbara R", "gpa": 3.4066666666666663 },
-    { "last": "Chupp", "first": "Grace F", "gpa": 3.55 },
-    { "last": "Cole", "first": "Terry W", "gpa": 3.16 },
-    { "last": "Dawson", "first": "Stephanie E", "gpa": 3.42 },
-    { "last": "Morley", "first": "Amanda R", "gpa": 3.86 },
-    { "last": "Nelson", "first": "Trent N", "gpa": 3.475 },
-    { "last": "Parrott", "first": "Julian D", "gpa": 3.3049999999999997 },
-    { "last": "Techtow", "first": "Kate E", "gpa": 3.765 },
-    {
-      "last": "Tucker Zwilling",
-      "first": "Megan L",
-      "gpa": 3.4683333333333333
-    },
-    { "last": "Wolff", "first": "Amy E", "gpa": 3.67 },
-    { "last": "Zike", "first": "Heather", "gpa": 3.5533333333333332 }
-  ],
-  "MDIA 199": [
-    { "last": "Zike", "first": "Heather", "gpa": 3.56 },
-    { "last": "Slater", "first": "Janet S", "gpa": 3.94 },
-    { "last": "Bohlmann", "first": "Michael", "gpa": 3.18 },
-    { "last": "Judd", "first": "Taylor A", "gpa": 3.62 },
-    { "last": "Pflum", "first": "Holly N", "gpa": 3.29 }
-  ],
-  "MDIA 223": [{ "last": "Reisner", "first": "Ann E", "gpa": 2.87 }],
-  "MDIA 270": [
-    { "last": "Clifton", "first": "Brett S", "gpa": 3.7699999999999996 },
-    { "last": "Clifton", "first": "Dionne J", "gpa": 3.7 }
-  ],
-  "MDIA 320": [
-    { "last": "Clifton", "first": "Brett S", "gpa": 3.813333333333333 },
-    { "last": "Clifton", "first": "Dionne J", "gpa": 3.53 }
-  ],
-  "MDIA 370": [
-    { "last": "Clifton", "first": "Brett S", "gpa": 3.796666666666667 },
-    { "last": "Clifton", "first": "Dionne J", "gpa": 3.55 }
-  ],
-  "MDIA 380": [{ "last": "Rosenstein", "first": "Jay M", "gpa": 3.545 }],
-  "MDIA 390": [
-    { "last": "Rosenstein", "first": "Jay M", "gpa": 3.66 },
-    { "last": "Johnson", "first": "Brian K", "gpa": 3.7625 }
-  ]
+"MDIA 100":[{"last":"Anderson","first":"Barbara R","gpa":3.415,"students":99},{"last":"Chupp","first":"Grace F","gpa":3.681,"students":94},{"last":"Clark","first":"Kathryn E","gpa":3.339,"students":126},{"last":"Cole","first":"Terry W","gpa":3.156,"students":34},{"last":"Dawson","first":"Stephanie E","gpa":3.417,"students":32},{"last":"Hagman","first":"Jacob C","gpa":3.818,"students":55},{"last":"Morley","first":"Amanda R","gpa":3.782,"students":133},{"last":"Mulvaney","first":"Carrie A","gpa":3.735,"students":89},{"last":"Nelson","first":"Trent N","gpa":3.458,"students":72},{"last":"Njoroge","first":"Edward M","gpa":3.941,"students":28},{"last":"Parrott","first":"Julian D","gpa":3.329,"students":325},{"last":"Techtow","first":"Kate E","gpa":3.76,"students":61},{"last":"Tucker Zwilling","first":"Megan L","gpa":3.426,"students":649},{"last":"Wolff","first":"Amy E","gpa":3.569,"students":185},{"last":"Zike","first":"Heather","gpa":3.551,"students":95}],
+"MDIA 199":[{"last":"Bohlmann","first":"Michael","gpa":3.179,"students":28},{"last":"Judd","first":"Taylor A","gpa":3.621,"students":22},{"last":"Parrott","first":"Julian D","gpa":3.35,"students":21},{"last":"Pflum","first":"Holly N","gpa":3.442,"students":49},{"last":"Slater","first":"Janet S","gpa":3.942,"students":23},{"last":"Zike","first":"Heather","gpa":3.561,"students":22}],
+"MDIA 223":[{"last":"Brazee","first":"Richard J","gpa":2.577,"students":199},{"last":"Reisner","first":"Ann E","gpa":2.693,"students":265}],
+"MDIA 270":[{"last":"Clifton","first":"Brett S","gpa":3.799,"students":347},{"last":"Clifton","first":"Dionne J","gpa":3.654,"students":214}],
+"MDIA 290":[{"last":"McDonald","first":"Jean A","gpa":3.172,"students":37}],
+"MDIA 293":[{"last":"Johnson","first":"Brian K","gpa":3.493,"students":46}],
+"MDIA 320":[{"last":"Clifton","first":"Brett S","gpa":3.812,"students":166},{"last":"Clifton","first":"Dionne J","gpa":3.683,"students":357},{"last":"Raquel","first":"Steve A","gpa":3.734,"students":80}],
+"MDIA 370":[{"last":"Clifton","first":"Brett S","gpa":3.795,"students":152},{"last":"Clifton","first":"Dionne J","gpa":3.46,"students":496},{"last":"Gilliland","first":"Mary L","gpa":3.906,"students":78},{"last":"Raquel","first":"Steve A","gpa":3.585,"students":85}],
+"MDIA 380":[{"last":"Rosenstein","first":"Jay M","gpa":3.584,"students":100},{"last":"Ruehlicke","first":"Andrea","gpa":3.635,"students":31}],
+"MDIA 390":[{"last":"Johnson","first":"Brian K","gpa":3.715,"students":187},{"last":"Rosenstein","first":"Jay M","gpa":3.656,"students":30}]
 }

@@ -1,73 +1,25 @@
 {
-  "GE 100": [{ "last": "Krishnan", "first": "Girish", "gpa": 3.94 }],
-  "GE 101": [{ "last": "Leake", "first": "James M", "gpa": 3.29 }],
-  "GE 161": [
-    { "last": "Wildblood", "first": "Harry S", "gpa": 3.2533333333333334 }
-  ],
-  "GE 261": [{ "last": "Wildblood", "first": "Harry S", "gpa": 3.152 }],
-  "GE 310": [
-    { "last": "Hall", "first": "Wilfred B", "gpa": 3.285 },
-    { "last": "Kim", "first": "Harrison H", "gpa": 3.236666666666667 },
-    { "last": "Krishnan", "first": "Girish", "gpa": 3.5599999999999996 },
-    { "last": "McFarland", "first": "Donald M", "gpa": 3.3633333333333333 }
-  ],
-  "GE 311": [
-    { "last": "Reis", "first": "Henrique M", "gpa": 3.0990909090909096 }
-  ],
-  "GE 312": [
-    { "last": "Reis", "first": "Henrique M", "gpa": 3.2446153846153845 }
-  ],
-  "GE 320": [
-    { "last": "Nedich", "first": "Angelia", "gpa": 3.145 },
-    { "last": "Olshevsky", "first": "Alexander", "gpa": 3.3 },
-    { "last": "Stipanovic", "first": "Dusan M", "gpa": 3.29 },
-    { "last": "Wozniak", "first": "Louis", "gpa": 3.05 },
-    { "last": "Zhou", "first": "Enlu", "gpa": 3.4 }
-  ],
-  "GE 330": [
-    { "last": "Han", "first": "Lanshan", "gpa": 3.21 },
-    { "last": "Kulkarni", "first": "Ankur A", "gpa": 3.51 }
-  ],
-  "GE 331": [
-    { "last": "Chakraborty", "first": "Santanu", "gpa": 2.75 },
-    { "last": "Feng", "first": "Liming", "gpa": 2.72 },
-    { "last": "Keane", "first": "Richard D", "gpa": 1.99 },
-    { "last": "Koksal", "first": "Gulser", "gpa": 2.88 }
-  ],
-  "GE 361": [
-    { "last": "Burgon", "first": "Holli", "gpa": 3.4483333333333337 },
-    { "last": "Price", "first": "Raymond L", "gpa": 3.585 },
-    { "last": "Spencer", "first": "Gayle", "gpa": 3.685 }
-  ],
-  "GE 400": [
-    { "last": "Barich", "first": "Joseph M", "gpa": 3.5900000000000003 },
-    { "last": "Hollis", "first": "Laura L", "gpa": 3.25 }
-  ],
-  "GE 402": [{ "last": "Leake", "first": "James M", "gpa": 3.64 }],
-  "GE 410": [
-    { "last": "Allison", "first": "James", "gpa": 3.393333333333333 },
-    { "last": "Hall", "first": "Wilfred B", "gpa": 3.09 },
-    { "last": "McFarland", "first": "Donald M", "gpa": 3.09 },
-    { "last": "Raeisi Najafi", "first": "Ahmad", "gpa": 3.26 }
-  ],
-  "GE 413": [{ "last": "Allison", "first": "James", "gpa": 3.19 }],
-  "GE 420": [{ "last": "Stipanovic", "first": "Dusan M", "gpa": 3.31 }],
-  "GE 422": [{ "last": "Park", "first": "Hae Won", "gpa": 3.25 }],
-  "GE 423": [{ "last": "Block", "first": "Daniel J", "gpa": 3.774 }],
-  "GE 424": [
-    { "last": "Beck", "first": "Carolyn L", "gpa": 3.2125 },
-    { "last": "Kiyavash", "first": "Negar", "gpa": 3.186 },
-    { "last": "Olshevsky", "first": "Alexander", "gpa": 3.15 },
-    { "last": "Stipanovic", "first": "Dusan M", "gpa": 3.52 }
-  ],
-  "GE 450": [
-    { "last": "Abbas", "first": "Ali E", "gpa": 3.763333333333333 },
-    { "last": "Hupman", "first": "Andrea C", "gpa": 3.76 },
-    { "last": "Thurston", "first": "Deborah L", "gpa": 3.55 }
-  ],
-  "GE 494": [{ "last": "Wildblood", "first": "Harry S", "gpa": 3.8775 }],
-  "GE 495": [
-    { "last": "Wildblood", "first": "Harry S", "gpa": 3.8858333333333337 }
-  ],
-  "GE 530": [{ "last": "Thurston", "first": "Deborah L", "gpa": 3.85 }]
+"GE 100":[{"last":"Krishnan","first":"Girish","gpa":3.856,"students":185}],
+"GE 101":[{"last":"Leake","first":"James M","gpa":3.286,"students":21}],
+"GE 161":[{"last":"Wildblood","first":"Harry S","gpa":3.171,"students":598}],
+"GE 261":[{"last":"Wildblood","first":"Harry S","gpa":3.094,"students":509}],
+"GE 310":[{"last":"Hall","first":"Wilfred B","gpa":3.3,"students":89},{"last":"Kim","first":"Harrison H","gpa":3.241,"students":188},{"last":"Krishnan","first":"Girish","gpa":3.568,"students":77},{"last":"McFarland","first":"Donald M","gpa":3.347,"students":144},{"last":"Singh","first":"Gaurav","gpa":3.274,"students":56}],
+"GE 311":[{"last":"Reis","first":"Henrique M","gpa":3.108,"students":567}],
+"GE 312":[{"last":"Reis","first":"Henrique M","gpa":3.215,"students":566}],
+"GE 320":[{"last":"Liu","first":"Ji","gpa":3.334,"students":55},{"last":"Nedich","first":"Angelia","gpa":3.106,"students":193},{"last":"Olshevsky","first":"Alexander","gpa":3.287,"students":106},{"last":"Stipanovic","first":"Dusan M","gpa":3.388,"students":98},{"last":"Wozniak","first":"Louis","gpa":3.046,"students":43},{"last":"Zhou","first":"Enlu","gpa":3.398,"students":26}],
+"GE 330":[{"last":"Han","first":"Lanshan","gpa":3.215,"students":53},{"last":"Kulkarni","first":"Ankur A","gpa":3.509,"students":38}],
+"GE 331":[{"last":"Chakraborty","first":"Santanu","gpa":2.747,"students":25},{"last":"Feng","first":"Liming","gpa":2.718,"students":59},{"last":"Keane","first":"Richard D","gpa":1.988,"students":25},{"last":"Koksal","first":"Gulser","gpa":2.875,"students":48}],
+"GE 361":[{"last":"Burgon","first":"Holli","gpa":3.457,"students":190},{"last":"Price","first":"Raymond L","gpa":3.588,"students":109},{"last":"Spencer","first":"Gayle","gpa":3.55,"students":85}],
+"GE 400":[{"last":"Barich","first":"Joseph M","gpa":3.594,"students":803},{"last":"Hollis","first":"Laura L","gpa":3.252,"students":87}],
+"GE 402":[{"last":"Leake","first":"James M","gpa":3.544,"students":46}],
+"GE 410":[{"last":"Allison","first":"James","gpa":3.352,"students":111},{"last":"Hall","first":"Wilfred B","gpa":3.093,"students":50},{"last":"McFarland","first":"Donald M","gpa":3.089,"students":45},{"last":"Raeisi Najafi","first":"Ahmad","gpa":3.257,"students":22}],
+"GE 413":[{"last":"Allison","first":"James","gpa":3.089,"students":75}],
+"GE 420":[{"last":"Stipanovic","first":"Dusan M","gpa":3.327,"students":49}],
+"GE 422":[{"last":"Park","first":"Hae Won","gpa":3.106,"students":95}],
+"GE 423":[{"last":"Block","first":"Daniel J","gpa":3.752,"students":228}],
+"GE 424":[{"last":"Beck","first":"Carolyn L","gpa":3.121,"students":227},{"last":"Kiyavash","first":"Negar","gpa":3.192,"students":221},{"last":"Olshevsky","first":"Alexander","gpa":2.927,"students":95},{"last":"Stipanovic","first":"Dusan M","gpa":3.521,"students":80}],
+"GE 450":[{"last":"Abbas","first":"Ali E","gpa":3.755,"students":156},{"last":"Date","first":"Ketan Hemant","gpa":3.182,"students":55},{"last":"Hupman","first":"Andrea C","gpa":3.754,"students":77},{"last":"Thurston","first":"Deborah L","gpa":3.547,"students":70}],
+"GE 494":[{"last":"Wildblood","first":"Harry S","gpa":3.885,"students":190}],
+"GE 495":[{"last":"Wildblood","first":"Harry S","gpa":3.887,"students":930}],
+"GE 530":[{"last":"Thurston","first":"Deborah L","gpa":3.848,"students":22}]
 }

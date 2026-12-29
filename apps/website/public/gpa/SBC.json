@@ -1,22 +1,15 @@
 {
-  "SBC 500": [{ "last": "Meron", "first": "Shachar", "gpa": 3.83 }],
-  "SBC 501": [
-    { "last": "Rindfleisch", "first": "Aric P", "gpa": 3.94 },
-    { "last": "Torelli", "first": "Carlos J", "gpa": 3.7 }
-  ],
-  "SBC 502": [
-    { "last": "Raquel", "first": "Steve A", "gpa": 3.8 },
-    { "last": "Raquel", "first": "Steve A", "gpa": 3.83 }
-  ],
-  "SBC 503": [{ "last": "Hitchon", "first": "Jacqueline C", "gpa": 3.94 }],
-  "SBC 504": [{ "last": "Pieczynski", "first": "Richard J", "gpa": 3.715 }],
-  "SBC 505": [{ "last": "Maslowska", "first": "Ewa H", "gpa": 3.87 }],
-  "SBC 506": [{ "last": "Vargas", "first": "Patrick T", "gpa": 3.715 }],
-  "SBC 508": [{ "last": "Nelson", "first": "Michelle R", "gpa": 3.72 }],
-  "SBC 510": [{ "last": "Mabry-Flynn", "first": "Amanda D", "gpa": 3.83 }],
-  "SBC 511": [{ "last": "Sachdev", "first": "Vishal", "gpa": 3.72 }],
-  "SBC 512": [
-    { "last": "Clifton", "first": "Dionne J", "gpa": 3.86 },
-    { "last": "White", "first": "Tiffany B", "gpa": 3.78 }
-  ]
+"SBC 500":[{"last":"Meron","first":"Shachar","gpa":3.825,"students":346}],
+"SBC 501":[{"last":"Rindfleisch","first":"Aric P","gpa":3.805,"students":157},{"last":"Torelli","first":"Carlos J","gpa":3.728,"students":176},{"last":"Yao","first":"Mike Z","gpa":3.475,"students":33}],
+"SBC 502":[{"last":"Raquel","first":"Steve A","gpa":3.741,"students":344}],
+"SBC 503":[{"last":"Hitchon","first":"Jacqueline C","gpa":3.635,"students":186}],
+"SBC 504":[{"last":"Pieczynski","first":"Richard J","gpa":3.639,"students":180},{"last":"Taghaboni-Dutta","first":"Fataneh","gpa":3.733,"students":176}],
+"SBC 505":[{"last":"Albarracin","first":"Dolores","gpa":3.874,"students":29},{"last":"Duff","first":"Brittany","gpa":3.744,"students":104},{"last":"Maslowska","first":"Ewa H","gpa":3.824,"students":110}],
+"SBC 506":[{"last":"McIlrath","first":"Mary J","gpa":3.542,"students":136},{"last":"Vargas","first":"Patrick T","gpa":3.614,"students":195}],
+"SBC 507":[{"last":"Nelson","first":"Michelle R","gpa":3.61,"students":64}],
+"SBC 508":[{"last":"Nelson","first":"Michelle R","gpa":3.656,"students":147}],
+"SBC 509":[{"last":"Yao","first":"Mike Z","gpa":3.762,"students":264}],
+"SBC 510":[{"last":"Mabry-Flynn","first":"Amanda D","gpa":3.819,"students":208}],
+"SBC 511":[{"last":"Sachdev","first":"Vishal","gpa":3.639,"students":237}],
+"SBC 512":[{"last":"Clifton","first":"Dionne J","gpa":3.921,"students":181},{"last":"White","first":"Tiffany B","gpa":3.839,"students":105}]
 }

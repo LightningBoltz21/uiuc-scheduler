@@ -1,38 +1,7 @@
 {
-  "AIS 101": [
-    { "last": "Byrd", "first": "Jodi", "gpa": 3.37 },
-    { "last": "Clark", "first": "David A", "gpa": 3.365 },
-    { "last": "Davis", "first": "Jennifer L", "gpa": 3.703333333333333 },
-    { "last": "DeLisle", "first": "Christine T", "gpa": 2.85 },
-    { "last": "Diaz", "first": "Vicente M", "gpa": 3.81 },
-    { "last": "Gilbert", "first": "Matthew", "gpa": 3.565 },
-    { "last": "Low", "first": "John", "gpa": 3.46 },
-    { "last": "McKenzie-Jones", "first": "Paul R", "gpa": 3.4509999999999996 },
-    { "last": "Pehl", "first": "Emerson P", "gpa": 3.83 },
-    { "last": "Reed", "first": "Tamilia D", "gpa": 3.1975 },
-    { "last": "Reese", "first": "Debbie", "gpa": 3.72 },
-    { "last": "Ryan Burchfield", "first": "Rennata", "gpa": 3.51 },
-    { "last": "Rymhs", "first": "Deena M", "gpa": 3.42 },
-    { "last": "Soto", "first": "Silvia", "gpa": 3.37 },
-    { "last": "Stanciu", "first": "Cristina", "gpa": 3.3866666666666667 },
-    { "last": "Teves", "first": "Stephanie N", "gpa": 3.565 },
-    { "last": "Whalen", "first": "Kevin P", "gpa": 3.45 },
-    { "last": "Williams", "first": "Kate", "gpa": 3.28 },
-    { "last": "Zundo", "first": "Mary E", "gpa": 3.58 }
-  ],
-  "AIS 140": [
-    { "last": "Gilbert", "first": "Matthew", "gpa": 3.4050000000000002 }
-  ],
-  "AIS 265": [
-    { "last": "Rymhs", "first": "Deena M", "gpa": 3.15 },
-    { "last": "Wilson", "first": "LeAnne H", "gpa": 3.91 }
-  ],
-  "AIS 275": [{ "last": "Diaz", "first": "Vicente M", "gpa": 3.35 }],
-  "AIS 285": [
-    { "last": "Calcaterra", "first": "Angela M", "gpa": 3.4 },
-    { "last": "Davis", "first": "Jennifer L", "gpa": 3.8 },
-    { "last": "Maldonado", "first": "Korinta", "gpa": 3.825 },
-    { "last": "McKenzie-Jones", "first": "Paul R", "gpa": 3.6 },
-    { "last": "Rand", "first": "Jacki T", "gpa": 3.27 }
-  ]
+"AIS 101":[{"last":"Byrd","first":"Jodi","gpa":3.405,"students":98},{"last":"Clark","first":"David A","gpa":3.254,"students":75},{"last":"Cottrell","first":"Courtney","gpa":3.59,"students":30},{"last":"Davis","first":"Jennifer L","gpa":3.744,"students":146},{"last":"DeLisle","first":"Christine T","gpa":2.834,"students":70},{"last":"Diaz","first":"Vicente M","gpa":3.744,"students":87},{"last":"Escobar","first":"Raquel","gpa":3.692,"students":53},{"last":"Gilbert","first":"Matthew","gpa":3.57,"students":137},{"last":"Hoffman","first":"Austin D","gpa":3.802,"students":47},{"last":"Larkin-Gilmore","first":"Juliet C","gpa":3.77,"students":26},{"last":"Low","first":"John","gpa":3.456,"students":38},{"last":"Marshall","first":"Lindsay","gpa":3.722,"students":30},{"last":"McKenzie-Jones","first":"Paul R","gpa":3.456,"students":309},{"last":"Pehl","first":"Emerson P","gpa":3.827,"students":25},{"last":"Reed","first":"Tamilia D","gpa":3.189,"students":111},{"last":"Reese","first":"Debbie","gpa":3.718,"students":84},{"last":"Ridgway","first":"Morgan L","gpa":3.737,"students":76},{"last":"Ryan Burchfield","first":"Rennata","gpa":3.474,"students":85},{"last":"Rymhs","first":"Deena M","gpa":3.236,"students":58},{"last":"Soto","first":"Silvia","gpa":3.371,"students":260},{"last":"Stanciu","first":"Cristina","gpa":3.384,"students":73},{"last":"Teves","first":"Stephanie N","gpa":3.545,"students":60},{"last":"Theobald","first":"Brianna J","gpa":3.621,"students":29},{"last":"Whalen","first":"Kevin P","gpa":3.452,"students":28},{"last":"Williams","first":"Kate","gpa":3.284,"students":27},{"last":"Zundo","first":"Mary E","gpa":3.584,"students":36}],
+"AIS 140":[{"last":"Gilbert","first":"Matthew","gpa":3.387,"students":56}],
+"AIS 265":[{"last":"Rymhs","first":"Deena M","gpa":3.091,"students":172},{"last":"Soto","first":"Silvia","gpa":3.39,"students":24},{"last":"Wilson","first":"LeAnne H","gpa":3.913,"students":23}],
+"AIS 275":[{"last":"Diaz","first":"Vicente M","gpa":3.346,"students":26}],
+"AIS 285":[{"last":"Calcaterra","first":"Angela M","gpa":3.568,"students":57},{"last":"Davis","first":"Jennifer L","gpa":3.797,"students":23},{"last":"DeLisle","first":"Christine T","gpa":2.985,"students":23},{"last":"Larkin-Gilmore","first":"Juliet C","gpa":3.433,"students":54},{"last":"Maldonado","first":"Korinta","gpa":3.636,"students":223},{"last":"McKenzie-Jones","first":"Paul R","gpa":3.597,"students":24},{"last":"Pyle","first":"Kai","gpa":3.722,"students":24},{"last":"Rand","first":"Jacki T","gpa":3.273,"students":22},{"last":"Ryan Burchfield","first":"Rennata","gpa":3.598,"students":24}]
 }

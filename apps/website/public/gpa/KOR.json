@@ -1,18 +1,6 @@
 {
-  "KOR 201": [
-    { "last": "Hur", "first": "Yun Young", "gpa": 3.78 },
-    { "last": "Kim", "first": "So Jung", "gpa": 3.6550000000000002 },
-    { "last": "Pyo", "first": "Jung Wook", "gpa": 3.835 },
-    { "last": "Song", "first": "Jinsub", "gpa": 3.86 },
-    { "last": "You", "first": "Inyoung", "gpa": 3.75 }
-  ],
-  "KOR 202": [
-    { "last": "Maeng", "first": "Junghwan", "gpa": 3.76 },
-    { "last": "Pyo", "first": "Jung Wook", "gpa": 3.85 }
-  ],
-  "KOR 203": [
-    { "last": "Chun", "first": "Audrey S", "gpa": 3.88 },
-    { "last": "Hur", "first": "Yun Young", "gpa": 3.74 }
-  ],
-  "KOR 222": [{ "last": "Chun", "first": "Audrey S", "gpa": 3.59 }]
+"KOR 201":[{"last":"Hur","first":"Yun Young","gpa":3.779,"students":21},{"last":"Kim","first":"Mingyeong","gpa":3.574,"students":43},{"last":"Kim","first":"So Jung","gpa":3.659,"students":43},{"last":"Lee","first":"Chae Eun","gpa":3.413,"students":21},{"last":"Pyo","first":"Jung Wook","gpa":3.834,"students":44},{"last":"Song","first":"Jinsub","gpa":3.849,"students":44},{"last":"You","first":"Inyoung","gpa":3.754,"students":23}],
+"KOR 202":[{"last":"Maeng","first":"Junghwan","gpa":3.757,"students":22},{"last":"Pyo","first":"Jung Wook","gpa":3.853,"students":25},{"last":"Song","first":"Jinsub","gpa":3.834,"students":22}],
+"KOR 203":[{"last":"Chun","first":"Audrey S","gpa":3.884,"students":23},{"last":"Hur","first":"Yun Young","gpa":3.736,"students":24}],
+"KOR 222":[{"last":"Chun","first":"Audrey S","gpa":3.587,"students":21}]
 }

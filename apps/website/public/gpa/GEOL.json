@@ -1,103 +1,29 @@
 {
-  "GEOL 100": [
-    { "last": "Altaner", "first": "Stephen P", "gpa": 3.01 },
-    { "last": "Bryk", "first": "Alexander", "gpa": 3.1533333333333338 },
-    { "last": "Chen", "first": "Chu-Yung", "gpa": 2.3 },
-    { "last": "Cole", "first": "Todd M", "gpa": 3.02 },
-    { "last": "Dwyer", "first": "Samantha E", "gpa": 2.81 },
-    { "last": "Herrstrom", "first": "Eileen A", "gpa": 2.8366666666666664 },
-    { "last": "Hinton", "first": "Jessica S", "gpa": 2.76 },
-    { "last": "Jin", "first": "Jing", "gpa": 3.26 },
-    { "last": "Kehoe", "first": "Kelsey S", "gpa": 2.9166666666666665 },
-    { "last": "Kelly", "first": "Marissa", "gpa": 3.205 },
-    { "last": "Li", "first": "Xiaoxiao", "gpa": 3.106666666666667 },
-    { "last": "Long", "first": "Ann D", "gpa": 3.0994285714285716 },
-    { "last": "Mager", "first": "Stephanie M", "gpa": 2.968 },
-    { "last": "Napieralski", "first": "Stephanie A", "gpa": 3.033333333333333 },
-    { "last": "Slaven", "first": "Samuel", "gpa": 2.81 },
-    { "last": "Torbeck", "first": "Douglas R", "gpa": 3.0211111111111113 },
-    { "last": "Wong", "first": "Karen J", "gpa": 3.1533333333333338 },
-    { "last": "Zhang", "first": "Guimiao", "gpa": 2.73 }
-  ],
-  "GEOL 101": [{ "last": "Long", "first": "Ann D", "gpa": 3.33 }],
-  "GEOL 103": [
-    { "last": "Herrstrom", "first": "Eileen A", "gpa": 2.953333333333333 },
-    { "last": "Sen", "first": "Pragnyadipta", "gpa": 3.2433333333333336 }
-  ],
-  "GEOL 104": [
-    { "last": "Herrstrom", "first": "Eileen A", "gpa": 3.35 },
-    { "last": "Nguyen", "first": "Tan Thai Hung", "gpa": 3.38 }
-  ],
-  "GEOL 107": [
-    { "last": "Armstrong", "first": "Elizabeth L", "gpa": 3.29 },
-    { "last": "Leonard", "first": "Tiffany F", "gpa": 3.176666666666667 },
-    { "last": "Long", "first": "Ann D", "gpa": 3.2659999999999996 }
-  ],
-  "GEOL 110": [
-    { "last": "Altaner", "first": "Stephen P", "gpa": 3.67 },
-    { "last": "Prokocki", "first": "Eric W", "gpa": 3.96 }
-  ],
-  "GEOL 111": [
-    { "last": "Christie", "first": "Max L", "gpa": 2.75 },
-    { "last": "Cole", "first": "Todd M", "gpa": 3 },
-    { "last": "Fouke", "first": "Bruce W", "gpa": 2.58 }
-  ],
-  "GEOL 115": [{ "last": "Christie", "first": "Max L", "gpa": 3.83 }],
-  "GEOL 117": [
-    { "last": "Hurst", "first": "Stephen D", "gpa": 2.9975 },
-    { "last": "Johnson", "first": "Thomas M", "gpa": 3.16 },
-    { "last": "Pettijohn", "first": "Justin C", "gpa": 3.3666666666666667 },
-    { "last": "Stewart", "first": "Michael A", "gpa": 2.9 }
-  ],
-  "GEOL 118": [
-    { "last": "Altaner", "first": "Stephen P", "gpa": 3.0966666666666667 },
-    { "last": "Chen", "first": "Chu-Yung", "gpa": 3.016 },
-    { "last": "Hurst", "first": "Stephen D", "gpa": 3.12 },
-    { "last": "Johnson", "first": "Thomas M", "gpa": 3.1550000000000002 },
-    { "last": "Maguire", "first": "Ross R", "gpa": 3.465 },
-    { "last": "Malinowski", "first": "Jacalyn M", "gpa": 3.2800000000000002 }
-  ],
-  "GEOL 143": [
-    { "last": "Fouke", "first": "Bruce W", "gpa": 3.1666666666666665 },
-    { "last": "Lusk", "first": "Shane", "gpa": 3.4050000000000002 }
-  ],
-  "GEOL 208": [
-    { "last": "Lundstrom", "first": "Craig C", "gpa": 3.4 },
-    { "last": "Malinowski", "first": "Jacalyn M", "gpa": 3.3449999999999998 },
-    { "last": "Stewart", "first": "Michael A", "gpa": 2.896 }
-  ],
-  "GEOL 380": [{ "last": "Altaner", "first": "Stephen P", "gpa": 3.656 }],
-  "GEOL 401": [
-    { "last": "Anders", "first": "Alison M", "gpa": 3.1233333333333335 }
-  ],
-  "GEOL 411": [
-    { "last": "Guenthner", "first": "William", "gpa": 3.7 },
-    { "last": "Marshak", "first": "Stephen", "gpa": 3.0366666666666666 }
-  ],
-  "GEOL 415": [
-    { "last": "Hurst", "first": "Stephen D", "gpa": 3.33 },
-    { "last": "Marshak", "first": "Stephen", "gpa": 3.38 }
-  ],
-  "GEOL 417": [{ "last": "Stewart", "first": "Michael A", "gpa": 2.91 }],
-  "GEOL 432": [
-    { "last": "Stewart", "first": "Michael A", "gpa": 2.6300000000000003 }
-  ],
-  "GEOL 436": [{ "last": "Lundstrom", "first": "Craig C", "gpa": 2.91 }],
-  "GEOL 440": [
-    { "last": "Best", "first": "James L", "gpa": 3.09 },
-    { "last": "Fouke", "first": "Bruce W", "gpa": 3.1050000000000004 },
-    { "last": "Malinowski", "first": "Jacalyn M", "gpa": 3.34 }
-  ],
-  "GEOL 452": [{ "last": "Song", "first": "Xiaodong", "gpa": 3.32 }],
-  "GEOL 470": [
-    { "last": "Bethke", "first": "Craig M", "gpa": 3.11 },
-    { "last": "Cole", "first": "Todd M", "gpa": 2.97 },
-    { "last": "Druhan", "first": "Jennifer", "gpa": 3.18 },
-    { "last": "Roadcap", "first": "George S", "gpa": 3.563333333333334 }
-  ],
-  "GEOL 497": [
-    { "last": "Tomkin", "first": "Jonathan H", "gpa": 3.36 },
-    { "last": "Johnson", "first": "Thomas M", "gpa": 3.61 }
-  ],
-  "GEOL 512": [{ "last": "Marshak", "first": "Stephen", "gpa": 3.7 }]
+"GEOL 100":[{"last":"Albright","first":"John A","gpa":2.875,"students":24},{"last":"Altaner","first":"Stephen P","gpa":3.036,"students":223},{"last":"Bryk","first":"Alexander","gpa":3.151,"students":71},{"last":"Chen","first":"Chu-Yung","gpa":2.304,"students":22},{"last":"Cole","first":"Todd M","gpa":2.966,"students":609},{"last":"Conroy","first":"Jessica","gpa":3.431,"students":82},{"last":"Dwyer","first":"Samantha E","gpa":2.812,"students":23},{"last":"Herrstrom","first":"Eileen A","gpa":2.987,"students":100},{"last":"Hinton","first":"Jessica S","gpa":2.761,"students":21},{"last":"Jin","first":"Jing","gpa":3.264,"students":91},{"last":"Kehoe","first":"Kelsey S","gpa":2.927,"students":68},{"last":"Kelly","first":"Marissa","gpa":3.205,"students":44},{"last":"Li","first":"Xiaoxiao","gpa":3.108,"students":77},{"last":"Long","first":"Ann D","gpa":3.102,"students":1053},{"last":"Mager","first":"Stephanie M","gpa":2.962,"students":114},{"last":"Napieralski","first":"Stephanie A","gpa":3.032,"students":63},{"last":"Pettijohn","first":"Justin C","gpa":2.895,"students":76},{"last":"Slaven","first":"Samuel","gpa":2.812,"students":25},{"last":"Stewart","first":"Michael A","gpa":3.178,"students":118},{"last":"Torbeck","first":"Douglas R","gpa":3.02,"students":218},{"last":"Wong","first":"Karen J","gpa":3.151,"students":71},{"last":"Zhang","first":"Guimiao","gpa":2.73,"students":21},{"last":"Zhao","first":"Fangruo","gpa":3.372,"students":69},{"last":"Zhou","first":"Quan","gpa":3.45,"students":23}],
+"GEOL 101":[{"last":"Long","first":"Ann D","gpa":3.334,"students":25}],
+"GEOL 103":[{"last":"Herrstrom","first":"Eileen A","gpa":2.96,"students":263},{"last":"Long","first":"Ann D","gpa":2.973,"students":24},{"last":"Sen","first":"Pragnyadipta","gpa":3.244,"students":63}],
+"GEOL 104":[{"last":"Herrstrom","first":"Eileen A","gpa":3.347,"students":47},{"last":"Nguyen","first":"Tan Thai Hung","gpa":3.358,"students":82},{"last":"Pettijohn","first":"Justin C","gpa":3.589,"students":464}],
+"GEOL 107":[{"last":"Anders","first":"Alison M","gpa":3.397,"students":21},{"last":"Armstrong","first":"Elizabeth L","gpa":3.293,"students":24},{"last":"Cao","first":"Zebin","gpa":3.407,"students":50},{"last":"Leonard","first":"Tiffany F","gpa":3.167,"students":66},{"last":"Long","first":"Ann D","gpa":3.245,"students":375},{"last":"Veldhuizen","first":"Hannah J","gpa":3.304,"students":46},{"last":"Weaver","first":"Justin R","gpa":3.604,"students":21}],
+"GEOL 110":[{"last":"Altaner","first":"Stephen P","gpa":3.667,"students":21},{"last":"Prokocki","first":"Eric W","gpa":3.957,"students":23}],
+"GEOL 111":[{"last":"Christie","first":"Max L","gpa":2.526,"students":90},{"last":"Cole","first":"Todd M","gpa":2.955,"students":2058},{"last":"Fouke","first":"Bruce W","gpa":2.578,"students":75},{"last":"Meghani","first":"Nooreen A","gpa":2.325,"students":39}],
+"GEOL 115":[{"last":"Christie","first":"Max L","gpa":3.437,"students":74}],
+"GEOL 117":[{"last":"Buckley","first":"Ellen M","gpa":3.148,"students":397},{"last":"Hurst","first":"Stephen D","gpa":2.99,"students":209},{"last":"Johnson","first":"Thomas M","gpa":3.164,"students":63},{"last":"Pettijohn","first":"Justin C","gpa":3.366,"students":1568},{"last":"Stewart","first":"Michael A","gpa":2.869,"students":789}],
+"GEOL 118":[{"last":"Altaner","first":"Stephen P","gpa":3.108,"students":4555},{"last":"Austin","first":"Sarah","gpa":3.269,"students":130},{"last":"Chen","first":"Chu-Yung","gpa":3.024,"students":1145},{"last":"Christie","first":"Max L","gpa":3.144,"students":1060},{"last":"Hurst","first":"Stephen D","gpa":3.116,"students":46},{"last":"Johnson","first":"Thomas M","gpa":3.136,"students":933},{"last":"Maguire","first":"Ross R","gpa":3.47,"students":1044},{"last":"Malinowski","first":"Jacalyn M","gpa":3.152,"students":502}],
+"GEOL 143":[{"last":"Chen","first":"Mingfei","gpa":3.519,"students":45},{"last":"Fouke","first":"Bruce W","gpa":3.175,"students":316},{"last":"Huffaker","first":"Jacob W","gpa":3.652,"students":23},{"last":"Lusk","first":"Shane","gpa":3.506,"students":93},{"last":"Scott","first":"Carlee A","gpa":3.402,"students":24},{"last":"Stiegman","first":"Matthew S","gpa":2.985,"students":22}],
+"GEOL 208":[{"last":"Lundstrom","first":"Craig C","gpa":3.314,"students":52},{"last":"Malinowski","first":"Jacalyn M","gpa":3.342,"students":45},{"last":"Stewart","first":"Michael A","gpa":2.913,"students":152}],
+"GEOL 350":[{"last":"Gregg","first":"Patricia","gpa":3.348,"students":23}],
+"GEOL 380":[{"last":"Altaner","first":"Stephen P","gpa":3.589,"students":170}],
+"GEOL 401":[{"last":"Anders","first":"Alison M","gpa":3.125,"students":67}],
+"GEOL 411":[{"last":"Guenthner","first":"William","gpa":3.487,"students":87},{"last":"Marshak","first":"Stephen","gpa":3.01,"students":205}],
+"GEOL 415":[{"last":"Hurst","first":"Stephen D","gpa":3.333,"students":21},{"last":"Marshak","first":"Stephen","gpa":3.379,"students":23}],
+"GEOL 417":[{"last":"Stewart","first":"Michael A","gpa":2.908,"students":36}],
+"GEOL 432":[{"last":"Stewart","first":"Michael A","gpa":2.601,"students":121}],
+"GEOL 436":[{"last":"Lundstrom","first":"Craig C","gpa":2.913,"students":50}],
+"GEOL 440":[{"last":"Best","first":"James L","gpa":3.169,"students":170},{"last":"Christie","first":"Max L","gpa":3.614,"students":25},{"last":"Fouke","first":"Bruce W","gpa":3.154,"students":78},{"last":"Malinowski","first":"Jacalyn M","gpa":3.338,"students":71}],
+"GEOL 452":[{"last":"Song","first":"Xiaodong","gpa":3.319,"students":22}],
+"GEOL 454":[{"last":"Barklage","first":"Mitchell E","gpa":3.365,"students":21}],
+"GEOL 470":[{"last":"Bethke","first":"Craig M","gpa":3.105,"students":35},{"last":"Cole","first":"Todd M","gpa":3.103,"students":81},{"last":"Druhan","first":"Jennifer","gpa":3.184,"students":29},{"last":"Roadcap","first":"George S","gpa":3.565,"students":98}],
+"GEOL 484":[{"last":"Conroy","first":"Jessica","gpa":3.513,"students":50}],
+"GEOL 497":[{"last":"Johnson","first":"Thomas M","gpa":3.612,"students":30},{"last":"Tomkin","first":"Jonathan H","gpa":3.375,"students":24}],
+"GEOL 512":[{"last":"Marshak","first":"Stephen","gpa":3.699,"students":21}]
 }

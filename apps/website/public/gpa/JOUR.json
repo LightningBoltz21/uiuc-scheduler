@@ -1,68 +1,27 @@
 {
-  "JOUR 101": [{ "last": "Ball", "first": "Christopher A", "gpa": 3.8 }],
-  "JOUR 102": [
-    { "last": "Goncalves", "first": "Alexandre A", "gpa": 3.776666666666667 }
-  ],
-  "JOUR 161": [{ "last": "Carpenter", "first": "Michael R", "gpa": 3.82 }],
-  "JOUR 199": [{ "last": "McDonald", "first": "Jean A", "gpa": 3.64 }],
-  "JOUR 200": [
-    { "last": "Craft", "first": "Stephanie L", "gpa": 3.33 },
-    { "last": "Follis", "first": "Jennifer E", "gpa": 3.3273333333333333 },
-    { "last": "Holden", "first": "Benjamin A", "gpa": 3.33 },
-    { "last": "King", "first": "Colleen C", "gpa": 3.3975 },
-    { "last": "Ng", "first": "Yee Man Margare", "gpa": 3.64 }
-  ],
-  "JOUR 205": [
-    { "last": "Craft", "first": "Stephanie L", "gpa": 2.7079999999999997 },
-    { "last": "Garza", "first": "Melita M", "gpa": 3.34 },
-    { "last": "Heuman", "first": "Joshua M", "gpa": 3.355 }
-  ],
-  "JOUR 250": [
-    { "last": "Benson", "first": "Christopher D", "gpa": 3.8333333333333335 },
-    { "last": "Craft", "first": "Stephanie L", "gpa": 2.9 },
-    { "last": "Feng", "first": "Yayu", "gpa": 3.5 },
-    { "last": "Gajda", "first": "Amy", "gpa": 3.7 },
-    { "last": "Garza", "first": "Melita M", "gpa": 3.73 },
-    { "last": "Harrington", "first": "Walter G", "gpa": 3.24 }
-  ],
-  "JOUR 293": [
-    { "last": "Johnson", "first": "Brian K", "gpa": 3.5949999999999998 }
-  ],
-  "JOUR 310": [{ "last": "Garza", "first": "Melita M", "gpa": 3.585 }],
-  "JOUR 311": [
-    { "last": "Heuman", "first": "Joshua M", "gpa": 3.59 },
-    { "last": "Holden", "first": "Benjamin A", "gpa": 3.468 }
-  ],
-  "JOUR 360": [{ "last": "Tate", "first": "Alexis M", "gpa": 3.82 }],
-  "JOUR 405": [
-    { "last": "Craft", "first": "Stephanie L", "gpa": 2.89 },
-    { "last": "Davis", "first": "Ian K", "gpa": 3.2800000000000002 },
-    { "last": "Dolan", "first": "Kevin M", "gpa": 2.89 },
-    { "last": "Liebovich", "first": "Louis W", "gpa": 2.8000000000000003 }
-  ],
-  "JOUR 411": [
-    { "last": "Helle", "first": "Steven J", "gpa": 2.748571428571428 },
-    { "last": "Benson", "first": "Christopher D", "gpa": 3.8 },
-    { "last": "Helle", "first": "Steven J", "gpa": 2.65 }
-  ],
-  "JOUR 425": [{ "last": "Meyer", "first": "Eric K", "gpa": 3.02 }],
-  "JOUR 450": [{ "last": "Sotirovic", "first": "Mirjana", "gpa": 3.18 }],
-  "JOUR 451": [{ "last": "Ball", "first": "Christopher A", "gpa": 3.84 }],
-  "JOUR 452": [{ "last": "Harrington", "first": "Walter G", "gpa": 3.09 }],
-  "JOUR 453": [
-    { "last": "Holley", "first": "Geralyn K", "gpa": 3.7 },
-    { "last": "Phelan Erdey", "first": "Carla A", "gpa": 3.97 },
-    { "last": "Troy", "first": "Cassandra L", "gpa": 3.5 }
-  ],
-  "JOUR 460": [
-    { "last": "Kieser", "first": "Edward A", "gpa": 2.71 },
-    { "last": "Holley", "first": "Geralyn K", "gpa": 3.4166666666666665 },
-    { "last": "Harrington", "first": "Walter G", "gpa": 3.48 },
-    { "last": "Tate", "first": "Alexis M", "gpa": 3.3233333333333337 },
-    { "last": "Sotirovic", "first": "Mirjana", "gpa": 3.43 }
-  ],
-  "JOUR 471": [
-    { "last": "Averett", "first": "Nancy J", "gpa": 3.16 },
-    { "last": "Sotirovic", "first": "Mirjana", "gpa": 3.42 }
-  ]
+"JOUR 100":[{"last":"Craft","first":"Stephanie L","gpa":3.677,"students":33}],
+"JOUR 101":[{"last":"Ball","first":"Christopher A","gpa":3.737,"students":491}],
+"JOUR 102":[{"last":"Goncalves","first":"Alexandre A","gpa":3.752,"students":148}],
+"JOUR 161":[{"last":"Carpenter","first":"Michael R","gpa":3.646,"students":81},{"last":"Erdey","first":"Kenneth R","gpa":3.561,"students":22}],
+"JOUR 199":[{"last":"Ball","first":"Christopher A","gpa":3.461,"students":34},{"last":"Holden","first":"Benjamin A","gpa":2.971,"students":35},{"last":"McDonald","first":"Jean A","gpa":3.639,"students":48},{"last":"Meyer","first":"Eric K","gpa":3.413,"students":21}],
+"JOUR 200":[{"last":"Averett","first":"Nancy J","gpa":3.091,"students":26},{"last":"Craft","first":"Stephanie L","gpa":3.231,"students":1018},{"last":"Davis","first":"Alison A","gpa":2.924,"students":92},{"last":"Evans","first":"Christopher R","gpa":3.021,"students":374},{"last":"Follis","first":"Jennifer E","gpa":3.327,"students":3392},{"last":"Holden","first":"Benjamin A","gpa":3.236,"students":109},{"last":"King","first":"Colleen C","gpa":3.263,"students":485},{"last":"Ng","first":"Yee Man Margare","gpa":3.497,"students":2145}],
+"JOUR 205":[{"last":"Craft","first":"Stephanie L","gpa":2.801,"students":440},{"last":"Garza","first":"Melita M","gpa":3.328,"students":127},{"last":"Heuman","first":"Joshua M","gpa":3.438,"students":444}],
+"JOUR 215":[{"last":"Johnson","first":"Brian K","gpa":3.2,"students":60},{"last":"Ledford","first":"Charles","gpa":3.428,"students":21}],
+"JOUR 250":[{"last":"Benson","first":"Christopher D","gpa":3.853,"students":175},{"last":"Craft","first":"Stephanie L","gpa":3.454,"students":158},{"last":"Feng","first":"Yayu","gpa":3.267,"students":65},{"last":"Gajda","first":"Amy","gpa":3.696,"students":70},{"last":"Garza","first":"Melita M","gpa":3.68,"students":190},{"last":"Harrington","first":"Walter G","gpa":3.24,"students":25},{"last":"Johnson","first":"Brian K","gpa":3.647,"students":34},{"last":"Usher","first":"Nikki","gpa":3.325,"students":78}],
+"JOUR 293":[{"last":"Johnson","first":"Brian K","gpa":3.561,"students":273},{"last":"Ledford","first":"Charles","gpa":3.903,"students":31}],
+"JOUR 310":[{"last":"Garza","first":"Melita M","gpa":3.541,"students":111}],
+"JOUR 311":[{"last":"Helle","first":"Steven J","gpa":1.928,"students":37},{"last":"Heuman","first":"Joshua M","gpa":3.396,"students":172},{"last":"Holden","first":"Benjamin A","gpa":3.485,"students":773}],
+"JOUR 315":[{"last":"Houston","first":"Joseph B","gpa":3.683,"students":21}],
+"JOUR 360":[{"last":"Phelan Erdey","first":"Carla A","gpa":3.666,"students":38},{"last":"Tate","first":"Alexis M","gpa":3.836,"students":185},{"last":"Warren","first":"Stephen M","gpa":3.892,"students":40}],
+"JOUR 361":[{"last":"Lara-Cinisomo","first":"Vincent","gpa":3.825,"students":40},{"last":"Lewis","first":"Jonothan B","gpa":3.827,"students":25},{"last":"McDonald","first":"Jean A","gpa":3.36,"students":102},{"last":"Warren","first":"Stephen M","gpa":3.688,"students":48}],
+"JOUR 405":[{"last":"Craft","first":"Stephanie L","gpa":2.875,"students":114},{"last":"Davis","first":"Ian K","gpa":3.216,"students":172},{"last":"Dolan","first":"Kevin M","gpa":2.893,"students":56},{"last":"Liebovich","first":"Louis W","gpa":2.801,"students":127}],
+"JOUR 411":[{"last":"Benson","first":"Christopher D","gpa":3.798,"students":79},{"last":"Helle","first":"Steven J","gpa":2.721,"students":313}],
+"JOUR 425":[{"last":"Meyer","first":"Eric K","gpa":3.015,"students":22}],
+"JOUR 427":[{"last":"Kieser","first":"Edward A","gpa":3.267,"students":25}],
+"JOUR 450":[{"last":"Sotirovic","first":"Mirjana","gpa":3.576,"students":147}],
+"JOUR 451":[{"last":"Ball","first":"Christopher A","gpa":3.768,"students":220},{"last":"Goncalves","first":"Alexandre A","gpa":3.534,"students":30},{"last":"Ray","first":"Rik","gpa":2.961,"students":34}],
+"JOUR 452":[{"last":"Harrington","first":"Walter G","gpa":3.091,"students":22}],
+"JOUR 453":[{"last":"Holden","first":"Benjamin A","gpa":3.613,"students":56},{"last":"Holley","first":"Geralyn K","gpa":3.675,"students":177},{"last":"Phelan Erdey","first":"Carla A","gpa":3.922,"students":77},{"last":"Troy","first":"Cassandra L","gpa":3.493,"students":157},{"last":"Warren","first":"Stephen M","gpa":3.878,"students":30}],
+"JOUR 460":[{"last":"Harrington","first":"Walter G","gpa":3.478,"students":23},{"last":"Holley","first":"Geralyn K","gpa":3.422,"students":178},{"last":"Kieser","first":"Edward A","gpa":2.876,"students":86},{"last":"Ledford","first":"Charles","gpa":3.848,"students":24},{"last":"McDonald","first":"Jean A","gpa":3.721,"students":43},{"last":"Rosenstein","first":"Jay M","gpa":3.458,"students":24},{"last":"Sotirovic","first":"Mirjana","gpa":3.428,"students":32},{"last":"Tate","first":"Alexis M","gpa":3.311,"students":86}],
+"JOUR 471":[{"last":"Averett","first":"Nancy J","gpa":3.177,"students":51},{"last":"Goncalves","first":"Alexandre A","gpa":3.733,"students":25},{"last":"Sotirovic","first":"Mirjana","gpa":3.421,"students":23}]
 }

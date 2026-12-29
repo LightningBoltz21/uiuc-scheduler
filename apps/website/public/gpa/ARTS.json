@@ -1,28 +1,16 @@
 {
-  "ARTS 210": [{ "last": "Gu", "first": "Yan", "gpa": 3.94 }],
-  "ARTS 220": [{ "last": "Becker", "first": "Susan E", "gpa": 3.625 }],
-  "ARTS 250": [
-    { "last": "Cross", "first": "Courtney C", "gpa": 3.29 },
-    { "last": "Martinez", "first": "Angelo R", "gpa": 3.84 }
-  ],
-  "ARTS 251": [
-    { "last": "Hammie", "first": "Patrick E", "gpa": 3.52 },
-    { "last": "Wennstrom", "first": "Laura F", "gpa": 3.7 }
-  ],
-  "ARTS 261": [{ "last": "Batten", "first": "Luke", "gpa": 3.98 }],
-  "ARTS 280": [{ "last": "Cartwright", "first": "Stephen", "gpa": 3.46 }],
-  "ARTS 299": [{ "last": "Becker", "first": "Susan E", "gpa": 3.92 }],
-  "ARTS 351": [
-    { "last": "Griffis", "first": "Ryan", "gpa": 3.43 },
-    { "last": "Pokorny", "first": "Melissa", "gpa": 3.6 }
-  ],
-  "ARTS 450": [
-    { "last": "Hammie", "first": "Patrick E", "gpa": 3.12 },
-    { "last": "Pokorny", "first": "Melissa", "gpa": 3.41 }
-  ],
-  "ARTS 451": [
-    { "last": "Cartwright", "first": "Stephen", "gpa": 3.58 },
-    { "last": "Van Laar", "first": "Timothy J", "gpa": 3.65 }
-  ],
-  "ARTS 499": [{ "last": "Kostell", "first": "Steve", "gpa": 3.72 }]
+"ARTS 210":[{"last":"Gu","first":"Yan","gpa":3.937,"students":21}],
+"ARTS 220":[{"last":"Becker","first":"Susan E","gpa":3.762,"students":352}],
+"ARTS 250":[{"last":"Cross","first":"Courtney C","gpa":3.287,"students":21},{"last":"Martinez","first":"Angelo R","gpa":3.841,"students":21}],
+"ARTS 251":[{"last":"Hammie","first":"Patrick E","gpa":3.524,"students":21},{"last":"Wennstrom","first":"Laura F","gpa":3.698,"students":21}],
+"ARTS 261":[{"last":"Batten","first":"Luke","gpa":3.975,"students":27}],
+"ARTS 280":[{"last":"Cartwright","first":"Stephen","gpa":3.46,"students":21}],
+"ARTS 299":[{"last":"Bazzell-Smith","first":"Kofi M","gpa":3.778,"students":21},{"last":"Becker","first":"Susan E","gpa":3.921,"students":21},{"last":"Pokorny","first":"Melissa","gpa":3.541,"students":21}],
+"ARTS 351":[{"last":"Griffis","first":"Ryan","gpa":3.426,"students":25},{"last":"Pokorny","first":"Melissa","gpa":3.41,"students":44},{"last":"Van Laar","first":"Timothy J","gpa":3.548,"students":25}],
+"ARTS 367":[{"last":"Ward","first":"Kendra A","gpa":3.428,"students":21}],
+"ARTS 392":[{"last":"Hogin","first":"Lauretta J","gpa":3.124,"students":43}],
+"ARTS 405":[{"last":"Lingscheit","first":"Emmy","gpa":3.239,"students":21}],
+"ARTS 450":[{"last":"Hammie","first":"Patrick E","gpa":3.115,"students":32},{"last":"Pokorny","first":"Melissa","gpa":3.414,"students":25}],
+"ARTS 451":[{"last":"Cartwright","first":"Stephen","gpa":3.575,"students":29},{"last":"Pokorny","first":"Melissa","gpa":3.098,"students":24},{"last":"Van Laar","first":"Timothy J","gpa":3.651,"students":21}],
+"ARTS 499":[{"last":"Kostell","first":"Steve","gpa":3.715,"students":21},{"last":"Pokorny","first":"Melissa","gpa":3.604,"students":21}]
 }

@@ -1,57 +1,49 @@
 {
-  "EPOL 201": [{ "last": "Mason", "first": "Terrence C", "gpa": 3.81 }],
-  "EPOL 202": [{ "last": "Mason", "first": "Terrence C", "gpa": 3.6275 }],
-  "EPOL 310": [
-    { "last": "Moton", "first": "Theopolies J", "gpa": 3.718888888888889 }
-  ],
-  "EPOL 380": [{ "last": "Lindgren", "first": "Samantha A", "gpa": 3.84 }],
-  "EPOL 403": [
-    { "last": "Hale", "first": "Jon N", "gpa": 3.73 },
-    { "last": "Ransom", "first": "Kimberly C", "gpa": 3.9299999999999997 }
-  ],
-  "EPOL 407": [{ "last": "Taylor", "first": "Rebecca M", "gpa": 3.97 }],
-  "EPOL 409": [{ "last": "Barnett", "first": "Bernice M", "gpa": 3.7 }],
-  "EPOL 410": [{ "last": "Barnett", "first": "Bernice M", "gpa": 3.84 }],
-  "EPOL 470": [{ "last": "Huang", "first": "Wen-Hao", "gpa": 3.94 }],
-  "EPOL 472": [
-    { "last": "Cuesta Hincapie", "first": "Carolina", "gpa": 3.9 },
-    { "last": "Hrubec", "first": "Deborah A", "gpa": 3.55 },
-    { "last": "Oh", "first": "Eunjung", "gpa": 3.51 }
-  ],
-  "EPOL 480": [{ "last": "Tanchuk", "first": "Nicolas J", "gpa": 3.71 }],
-  "EPOL 483": [
-    { "last": "Best", "first": "Kelly J", "gpa": 3.52 },
-    {
-      "last": "Cuesta Hincapie",
-      "first": "Carolina",
-      "gpa": 3.7900000000000005
-    }
-  ],
-  "EPOL 500": [{ "last": "Pak", "first": "Yoon K", "gpa": 3.96 }],
-  "EPOL 515": [{ "last": "Lee", "first": "Sharon S", "gpa": 3.9 }],
-  "EPOL 517": [{ "last": "Adeyemo", "first": "Adeoye O", "gpa": 3.98 }],
-  "EPOL 523": [{ "last": "Herrera", "first": "Linda", "gpa": 3.89 }],
-  "EPOL 524": [{ "last": "Lindgren", "first": "Samantha A", "gpa": 3.98 }],
-  "EPOL 525": [
-    { "last": "Castillo", "first": "Nathan M", "gpa": 3.91 },
-    { "last": "Herrera", "first": "Linda", "gpa": 3.97 }
-  ],
-  "EPOL 528": [{ "last": "Kang", "first": "Hyun-Sook", "gpa": 3.85 }],
-  "EPOL 531": [
-    { "last": "Roegman", "first": "Rachel", "gpa": 3.94 },
-    { "last": "Tapaha", "first": "Oliver G", "gpa": 3.94 }
-  ],
-  "EPOL 535": [{ "last": "Rice", "first": "Patrick", "gpa": 3.83 }],
-  "EPOL 542": [{ "last": "Bruno", "first": "Paul A", "gpa": 3.83 }],
-  "EPOL 550": [
-    { "last": "Adeyemo", "first": "Adeoye O", "gpa": 3.61 },
-    { "last": "Thorstensson Da", "first": "Liv S", "gpa": 3.91 }
-  ],
-  "EPOL 551": [{ "last": "Gantz", "first": "Sarah Z", "gpa": 3.89 }],
-  "EPOL 562": [{ "last": "Baber", "first": "Lorenzo D", "gpa": 3.97 }],
-  "EPOL 570": [{ "last": "Li", "first": "Jie", "gpa": 3.955 }],
-  "EPOL 590": [
-    { "last": "Kang", "first": "Hyun-Sook", "gpa": 3.95 },
-    { "last": "Rodriguez", "first": "Gabriel", "gpa": 3.88 }
-  ]
+"EPOL 201":[{"last":"Mason","first":"Terrence C","gpa":3.731,"students":68},{"last":"Ransom","first":"Kimberly C","gpa":3.837,"students":47}],
+"EPOL 202":[{"last":"Mason","first":"Terrence C","gpa":3.599,"students":181},{"last":"Ransom","first":"Kimberly C","gpa":3.545,"students":22}],
+"EPOL 310":[{"last":"Livingston","first":"Candace","gpa":3.682,"students":22},{"last":"Moton","first":"Theopolies J","gpa":3.761,"students":509},{"last":"Perkins-William","first":"Ruqayyah","gpa":3.786,"students":28},{"last":"Studamire","first":"Dante R","gpa":3.172,"students":29}],
+"EPOL 380":[{"last":"Hale","first":"Jon N","gpa":3.5,"students":28},{"last":"Lindgren","first":"Samantha A","gpa":3.84,"students":27}],
+"EPOL 401":[{"last":"Ransom","first":"Kimberly C","gpa":3.853,"students":27}],
+"EPOL 402":[{"last":"Lee","first":"Sharon S","gpa":3.747,"students":66},{"last":"Pak","first":"Yoon K","gpa":3.797,"students":28}],
+"EPOL 403":[{"last":"Hale","first":"Jon N","gpa":3.777,"students":194},{"last":"Johnson","first":"Jennifer L","gpa":3.806,"students":31},{"last":"Moton","first":"Theopolies J","gpa":3.819,"students":107},{"last":"Pak","first":"Yoon K","gpa":3.877,"students":57},{"last":"Ransom","first":"Kimberly C","gpa":3.934,"students":116}],
+"EPOL 405":[{"last":"Taylor","first":"Rebecca M","gpa":3.822,"students":108}],
+"EPOL 406":[{"last":"Burbules","first":"Nicholas C","gpa":3.737,"students":72}],
+"EPOL 407":[{"last":"Burbules","first":"Nicholas C","gpa":3.784,"students":111},{"last":"Taylor","first":"Rebecca M","gpa":3.966,"students":29}],
+"EPOL 409":[{"last":"Barnett","first":"Bernice M","gpa":3.647,"students":66}],
+"EPOL 410":[{"last":"Barnett","first":"Bernice M","gpa":3.737,"students":172}],
+"EPOL 412":[{"last":"Adeyemo","first":"Adeoye O","gpa":3.841,"students":44},{"last":"Mason","first":"Terrence C","gpa":3.827,"students":104}],
+"EPOL 470":[{"last":"Huang","first":"Wen-Hao","gpa":3.945,"students":24},{"last":"Kwon","first":"Chang Kyu","gpa":3.713,"students":72},{"last":"Pokimica","first":"Jelena","gpa":3.971,"students":23}],
+"EPOL 472":[{"last":"Cuesta Hincapie","first":"Carolina","gpa":3.9,"students":30},{"last":"Hrubec","first":"Deborah A","gpa":3.58,"students":200},{"last":"Oh","first":"Eunjung","gpa":3.613,"students":148}],
+"EPOL 474":[{"last":"Huntt","first":"Margaret B","gpa":3.84,"students":62},{"last":"Kwon","first":"Chang Kyu","gpa":3.959,"students":49}],
+"EPOL 475":[{"last":"Jacobs","first":"Ronald L","gpa":3.737,"students":24}],
+"EPOL 480":[{"last":"Burbules","first":"Nicholas C","gpa":3.829,"students":76},{"last":"Tanchuk","first":"Nicolas J","gpa":3.709,"students":24}],
+"EPOL 483":[{"last":"Best","first":"Kelly J","gpa":3.499,"students":125},{"last":"Cuesta Hincapie","first":"Carolina","gpa":3.808,"students":85},{"last":"Hrubec","first":"Deborah A","gpa":3.601,"students":132},{"last":"Huang","first":"Wen-Hao","gpa":3.908,"students":144},{"last":"Zhu","first":"Xinran","gpa":3.93,"students":24}],
+"EPOL 500":[{"last":"Commodore","first":"Felecia E","gpa":3.886,"students":41},{"last":"Lee","first":"Sharon S","gpa":3.972,"students":201},{"last":"Pak","first":"Yoon K","gpa":3.96,"students":33}],
+"EPOL 515":[{"last":"Del Real Viramo","first":"Jose","gpa":3.774,"students":53},{"last":"Flores","first":"Osly J","gpa":3.761,"students":78},{"last":"Hood","first":"Denice W","gpa":3.903,"students":31},{"last":"Lee","first":"Sharon S","gpa":3.902,"students":34},{"last":"Pak","first":"Yoon K","gpa":3.87,"students":74}],
+"EPOL 517":[{"last":"Adeyemo","first":"Adeoye O","gpa":3.929,"students":107},{"last":"Moton","first":"Theopolies J","gpa":3.898,"students":114}],
+"EPOL 520":[{"last":"McCarthy","first":"Cameron R","gpa":3.963,"students":27}],
+"EPOL 523":[{"last":"Herrera","first":"Linda","gpa":3.912,"students":261},{"last":"McCarthy","first":"Cameron R","gpa":3.939,"students":81}],
+"EPOL 524":[{"last":"Herman","first":"Thaddeus B","gpa":3.983,"students":58},{"last":"Lindgren","first":"Samantha A","gpa":3.953,"students":114}],
+"EPOL 525":[{"last":"Castillo","first":"Nathan M","gpa":3.907,"students":32},{"last":"Herrera","first":"Linda","gpa":3.953,"students":177}],
+"EPOL 526":[{"last":"Herrera","first":"Linda","gpa":3.886,"students":29}],
+"EPOL 528":[{"last":"Kang","first":"Hyun-Sook","gpa":3.924,"students":61}],
+"EPOL 531":[{"last":"Nelson","first":"Jennifer L","gpa":3.816,"students":56},{"last":"Roegman","first":"Rachel","gpa":3.92,"students":79},{"last":"Tapaha","first":"Oliver G","gpa":3.935,"students":46}],
+"EPOL 534":[{"last":"Cope","first":"William","gpa":3.939,"students":98}],
+"EPOL 535":[{"last":"Herrmann","first":"Mary B","gpa":3.899,"students":23},{"last":"Rice","first":"Patrick","gpa":3.835,"students":22}],
+"EPOL 540":[{"last":"Flores","first":"Osly J","gpa":3.941,"students":28}],
+"EPOL 542":[{"last":"Bruno","first":"Paul A","gpa":3.809,"students":73}],
+"EPOL 550":[{"last":"Adeyemo","first":"Adeoye O","gpa":3.738,"students":89},{"last":"Hinze-Pifer","first":"Rebecca","gpa":3.882,"students":45},{"last":"Thorstensson Da","first":"Liv S","gpa":3.924,"students":109}],
+"EPOL 551":[{"last":"Gantz","first":"Sarah Z","gpa":3.894,"students":22}],
+"EPOL 556":[{"last":"Bennett","first":"Stacy M","gpa":3.833,"students":24}],
+"EPOL 557":[{"last":"Nelson","first":"Jennifer L","gpa":3.809,"students":21}],
+"EPOL 562":[{"last":"Baber","first":"Lorenzo D","gpa":3.97,"students":22},{"last":"Del Real Viramo","first":"Jose","gpa":3.889,"students":33}],
+"EPOL 570":[{"last":"Li","first":"Jie","gpa":3.947,"students":131}],
+"EPOL 573":[{"last":"Jacobs","first":"Ronald L","gpa":3.708,"students":33}],
+"EPOL 574":[{"last":"Flesher","first":"Jeffrey W","gpa":3.962,"students":26}],
+"EPOL 576":[{"last":"Flesher","first":"Jeffrey W","gpa":3.873,"students":34}],
+"EPOL 578":[{"last":"Jacobs","first":"Ronald L","gpa":3.699,"students":43}],
+"EPOL 579":[{"last":"Oh","first":"Eunjung","gpa":3.954,"students":29}],
+"EPOL 585":[{"last":"Rahman","first":"Fauzia S","gpa":3.842,"students":65}],
+"EPOL 590":[{"last":"Kang","first":"Hyun-Sook","gpa":3.952,"students":21},{"last":"Rodriguez","first":"Gabriel","gpa":3.884,"students":23},{"last":"Roegman","first":"Rachel","gpa":3.94,"students":22}],
+"EPOL 594":[{"last":"Huang","first":"Wen-Hao","gpa":3.843,"students":83},{"last":"Oh","first":"Eunjung","gpa":3.754,"students":50}]
 }

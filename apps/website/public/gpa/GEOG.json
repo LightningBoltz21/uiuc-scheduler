@@ -1,137 +1,45 @@
 {
-  "GEOG 101": [
-    { "last": "Aadland", "first": "Matthew A", "gpa": 3.065 },
-    { "last": "Berg", "first": "Kevin D", "gpa": 3.16 },
-    { "last": "Cheng", "first": "Benjamin C", "gpa": 3.17875 },
-    { "last": "Chi", "first": "Sang hyun", "gpa": 3.0733333333333337 },
-    { "last": "Chitturi", "first": "Deepika", "gpa": 3.1133333333333333 },
-    { "last": "Coulter", "first": "Kathryn M", "gpa": 3.4799999999999995 },
-    { "last": "Cuerda", "first": "Sasha C", "gpa": 3.0366666666666666 },
-    { "last": "De Leon Alejand", "first": "Jose D", "gpa": 3.16 },
-    { "last": "DeMuynck", "first": "Erin M", "gpa": 3.58 },
-    { "last": "Fischer", "first": "Harry W", "gpa": 3.13 },
-    { "last": "Fogelman", "first": "Charles J", "gpa": 3.475 },
-    { "last": "Goel", "first": "Varun", "gpa": 3.27 },
-    { "last": "Hammerstein", "first": "Katya N", "gpa": 3.1133333333333333 },
-    { "last": "Jusrut", "first": "Poonam V", "gpa": 3.415 },
-    { "last": "Kone", "first": "Moussa", "gpa": 3.5 },
-    { "last": "Lakhanpal", "first": "Shikha", "gpa": 3.125 },
-    { "last": "Lechtenberg", "first": "Devon M", "gpa": 3.626666666666667 },
-    { "last": "Lewis", "first": "Quinn W", "gpa": 3.1766666666666667 },
-    { "last": "Minn", "first": "Michael", "gpa": 3.4850000000000003 },
-    { "last": "Peimer", "first": "Alex", "gpa": 3.02 },
-    { "last": "Rana", "first": "Pushpendra", "gpa": 3.2266666666666666 },
-    { "last": "Tripathy", "first": "Priyam", "gpa": 3.81 },
-    { "last": "Umar", "first": "Muhammad", "gpa": 3.27 },
-    { "last": "Verma", "first": "Tushar", "gpa": 3.725 },
-    { "last": "Heil", "first": "Melissa", "gpa": 3.435 },
-    { "last": "Jusrut", "first": "Poonam V", "gpa": 3.16 },
-    { "last": "Mandondo", "first": "Alois", "gpa": 3.41 },
-    { "last": "Pavlovic", "first": "Nathan", "gpa": 3.33 },
-    { "last": "Planey", "first": "Donald A", "gpa": 3.62 },
-    { "last": "Rai", "first": "Pronoy", "gpa": 3.11 },
-    { "last": "Ramprasad", "first": "Vijay", "gpa": 2.65 },
-    { "last": "Tripathy", "first": "Priyam", "gpa": 3.4 },
-    { "last": "Wong", "first": "Sandy", "gpa": 3.64 }
-  ],
-  "GEOG 103": [
-    { "last": "Cienciala", "first": "Piotr", "gpa": 3.12 },
-    { "last": "Engel", "first": "Frank L", "gpa": 3.63 },
-    { "last": "Liu", "first": "Dong", "gpa": 2.94 },
-    { "last": "Peimer", "first": "Alex", "gpa": 2.69 },
-    { "last": "Rhoads", "first": "Bruce L", "gpa": 3.3049999999999997 },
-    { "last": "Thorn", "first": "Colin E", "gpa": 2.98 },
-    { "last": "Zinger", "first": "Jessica A", "gpa": 3.13 }
-  ],
-  "GEOG 104": [
-    { "last": "McLafferty", "first": "Sara L", "gpa": 3.01 },
-    { "last": "Wilson", "first": "David", "gpa": 3.2359999999999998 }
-  ],
-  "GEOG 105": [
-    { "last": "Cidell", "first": "Julie L", "gpa": 3.04 },
-    { "last": "Jefferson", "first": "Brian J", "gpa": 3.8 },
-    { "last": "Robinson", "first": "Edward", "gpa": 3.27 }
-  ],
-  "GEOG 106": [
-    { "last": "Bernazzoli", "first": "Richelle M", "gpa": 3.685 },
-    { "last": "Birkenholtz", "first": "Trevor", "gpa": 2.7350000000000003 },
-    { "last": "Chhatre", "first": "Ashwini", "gpa": 3.5 },
-    { "last": "Lakhanpal", "first": "Shikha", "gpa": 3.545 },
-    { "last": "Liu", "first": "Dong", "gpa": 3.63 }
-  ],
-  "GEOG 110": [
-    { "last": "Bernazzoli", "first": "Richelle M", "gpa": 3.31 },
-    { "last": "Chi", "first": "Sang hyun", "gpa": 3.67 },
-    { "last": "Flint", "first": "Colin", "gpa": 3.2525 },
-    { "last": "Jefferson", "first": "Brian J", "gpa": 3.1733333333333333 },
-    { "last": "Radil", "first": "Steven M", "gpa": 3.185 },
-    { "last": "Robinson", "first": "Edward", "gpa": 3.09 }
-  ],
-  "GEOG 204": [
-    { "last": "Cidell", "first": "Julie L", "gpa": 3.0033333333333334 },
-    { "last": "Colette", "first": "April L", "gpa": 3.45 },
-    { "last": "DeMuynck", "first": "Erin M", "gpa": 3.705 },
-    { "last": "Kalipeni", "first": "Ezekiel", "gpa": 3.34 }
-  ],
-  "GEOG 205": [
-    { "last": "Hewings", "first": "Geoffrey J", "gpa": 3.01 },
-    { "last": "Yu", "first": "Chenxi", "gpa": 3.685 }
-  ],
-  "GEOG 210": [
-    { "last": "Birkenholtz", "first": "Trevor", "gpa": 3.035 },
-    { "last": "Burga Cahuana", "first": "Carol M", "gpa": 3.3 },
-    { "last": "Fuller", "first": "Trevor K", "gpa": 3.65 },
-    { "last": "Nuesiri", "first": "Emmanuel", "gpa": 3.06 },
-    { "last": "Ribot", "first": "Jesse C", "gpa": 3.11 },
-    { "last": "Thorn", "first": "Colin E", "gpa": 2.67 },
-    { "last": "Birkenholtz", "first": "Trevor", "gpa": 3.1500000000000004 }
-  ],
-  "GEOG 222": [{ "last": "Best", "first": "James L", "gpa": 3.425 }],
-  "GEOG 310": [
-    { "last": "Flint", "first": "Colin", "gpa": 3.2133333333333334 }
-  ],
-  "GEOG 350": [{ "last": "Wilson", "first": "David", "gpa": 3.45 }],
-  "GEOG 371": [{ "last": "McLafferty", "first": "Sara L", "gpa": 3.0275 }],
-  "GEOG 379": [
-    { "last": "Kashem", "first": "Md Shakil B", "gpa": 3.2625 },
-    { "last": "Robinson", "first": "Edward", "gpa": 2.775 },
-    { "last": "Cidell", "first": "Julie L", "gpa": 3.38 },
-    { "last": "Minn", "first": "Michael", "gpa": 3.04 },
-    { "last": "Robinson", "first": "Edward", "gpa": 3.1275 },
-    { "last": "Wang", "first": "Shaowen", "gpa": 2.983333333333333 }
-  ],
-  "GEOG 380": [
-    { "last": "Kashem", "first": "Md Shakil B", "gpa": 3.73 },
-    { "last": "Robinson", "first": "Edward", "gpa": 2.96 }
-  ],
-  "GEOG 384": [{ "last": "Kalipeni", "first": "Ezekiel", "gpa": 3.19 }],
-  "GEOG 406": [
-    { "last": "Rhoads", "first": "Bruce L", "gpa": 3.1500000000000004 }
-  ],
-  "GEOG 410": [{ "last": "Bassett", "first": "Thomas J", "gpa": 3.39 }],
-  "GEOG 438": [{ "last": "McLafferty", "first": "Sara L", "gpa": 3.56 }],
-  "GEOG 455": [{ "last": "Kalipeni", "first": "Ezekiel", "gpa": 3.58 }],
-  "GEOG 465": [
-    { "last": "Cidell", "first": "Julie L", "gpa": 3.615 },
-    { "last": "Cidell", "first": "Julie L", "gpa": 3.35 }
-  ],
-  "GEOG 466": [
-    { "last": "Chhatre", "first": "Ashwini", "gpa": 3.55 },
-    { "last": "Lavey", "first": "Warren", "gpa": 3.47 }
-  ],
-  "GEOG 468": [{ "last": "Hannon", "first": "Bruce M", "gpa": 3.7475 }],
-  "GEOG 471": [{ "last": "Rhoads", "first": "Bruce L", "gpa": 3.89 }],
-  "GEOG 473": [{ "last": "Kashem", "first": "Md Shakil B", "gpa": 3.61 }],
-  "GEOG 476": [{ "last": "Frank", "first": "Thomas D", "gpa": 3.88 }],
-  "GEOG 477": [{ "last": "Greenberg", "first": "Jonathan", "gpa": 2.925 }],
-  "GEOG 479": [
-    { "last": "Robinson", "first": "Edward", "gpa": 3.475 },
-    { "last": "Padmanabhan", "first": "Anand", "gpa": 3.51 },
-    { "last": "Yin", "first": "Junjun", "gpa": 3.68 },
-    { "last": "Robinson", "first": "Edward", "gpa": 3.62 }
-  ],
-  "GEOG 480": [{ "last": "Wang", "first": "Shaowen", "gpa": 3.56 }],
-  "GEOG 481": [{ "last": "Chhatre", "first": "Ashwini", "gpa": 3.44 }],
-  "GEOG 483": [{ "last": "Wilson", "first": "David", "gpa": 3.34 }],
-  "GEOG 489": [{ "last": "Greenberg", "first": "Jonathan", "gpa": 3.54 }]
+"GEOG 100":[{"last":"Frame","first":"Jeffrey","gpa":2.935,"students":102}],
+"GEOG 101":[{"last":"Aadland","first":"Matthew A","gpa":3.069,"students":103},{"last":"Adovor Tsikudo","first":"Alexander","gpa":3.809,"students":698},{"last":"Berg","first":"Kevin D","gpa":3.158,"students":55},{"last":"Butcher","first":"Sian C","gpa":3.755,"students":432},{"last":"Chen","first":"Zhuo","gpa":3.638,"students":24},{"last":"Cheng","first":"Benjamin C","gpa":3.174,"students":237},{"last":"Chi","first":"Sang hyun","gpa":3.091,"students":77},{"last":"Chitturi","first":"Deepika","gpa":3.103,"students":84},{"last":"Coulter","first":"Kathryn M","gpa":3.482,"students":137},{"last":"Cuerda","first":"Sasha C","gpa":3.053,"students":76},{"last":"De Leon Alejand","first":"Jose D","gpa":3.118,"students":105},{"last":"DeMuynck","first":"Erin M","gpa":3.584,"students":96},{"last":"Fischer","first":"Harry W","gpa":3.135,"students":55},{"last":"Fogelman","first":"Charles J","gpa":3.472,"students":108},{"last":"Goel","first":"Varun","gpa":3.267,"students":55},{"last":"Hammerstein","first":"Katya N","gpa":3.122,"students":74},{"last":"Heil","first":"Melissa","gpa":3.504,"students":311},{"last":"Jusrut","first":"Poonam V","gpa":3.362,"students":117},{"last":"Kone","first":"Moussa","gpa":3.5,"students":80},{"last":"Lakhanpal","first":"Shikha","gpa":3.13,"students":49},{"last":"Lechtenberg","first":"Devon M","gpa":3.624,"students":85},{"last":"Lewis","first":"Quinn W","gpa":3.158,"students":230},{"last":"Lindsay","first":"Colleen E","gpa":3.213,"students":44},{"last":"Liu","first":"Dong","gpa":3.688,"students":32},{"last":"Mandondo","first":"Alois","gpa":3.414,"students":25},{"last":"Minn","first":"Michael","gpa":3.499,"students":103},{"last":"Pavlovic","first":"Nathan","gpa":3.334,"students":29},{"last":"Peimer","first":"Alex","gpa":3.026,"students":79},{"last":"Perez","first":"Erron M","gpa":3.081,"students":45},{"last":"Planey","first":"Donald A","gpa":3.678,"students":338},{"last":"Rai","first":"Pronoy","gpa":3.107,"students":22},{"last":"Ramprasad","first":"Vijay","gpa":3.148,"students":45},{"last":"Rana","first":"Pushpendra","gpa":3.342,"students":128},{"last":"Tripathy","first":"Priyam","gpa":3.533,"students":77},{"last":"Umar","first":"Muhammad","gpa":3.267,"students":45},{"last":"Vander Kelen","first":"Amanda L","gpa":3.645,"students":31},{"last":"Verma","first":"Tushar","gpa":3.721,"students":50},{"last":"Weber","first":"Lauren O","gpa":3.396,"students":32},{"last":"Wong","first":"Sandy","gpa":3.643,"students":27},{"last":"Zaimi","first":"Rea","gpa":3.806,"students":31},{"last":"Zovar","first":"Joel E","gpa":3.459,"students":77}],
+"GEOG 103":[{"last":"Cienciala","first":"Piotr","gpa":3.233,"students":396},{"last":"Engel","first":"Frank L","gpa":3.592,"students":159},{"last":"Liu","first":"Dong","gpa":2.605,"students":108},{"last":"Peimer","first":"Alex","gpa":2.685,"students":36},{"last":"Rhoads","first":"Bruce L","gpa":3.227,"students":192},{"last":"Thorn","first":"Colin E","gpa":2.976,"students":86},{"last":"Zinger","first":"Jessica A","gpa":3.157,"students":87}],
+"GEOG 104":[{"last":"McLafferty","first":"Sara L","gpa":3.011,"students":89},{"last":"Wilson","first":"David","gpa":3.231,"students":336}],
+"GEOG 105":[{"last":"Cidell","first":"Julie L","gpa":3.058,"students":355},{"last":"Jefferson","first":"Brian J","gpa":3.557,"students":221},{"last":"Robinson","first":"Edward","gpa":3.345,"students":202}],
+"GEOG 106":[{"last":"Adovor Tsikudo","first":"Alexander","gpa":3.122,"students":71},{"last":"Alvarado","first":"Nikolai A","gpa":3.659,"students":215},{"last":"Bernazzoli","first":"Richelle M","gpa":3.682,"students":214},{"last":"Birkenholtz","first":"Trevor","gpa":2.804,"students":193},{"last":"Chhatre","first":"Ashwini","gpa":3.491,"students":310},{"last":"Lakhanpal","first":"Shikha","gpa":3.544,"students":222},{"last":"Liu","first":"Dong","gpa":3.627,"students":101},{"last":"Planey","first":"Donald A","gpa":2.909,"students":80},{"last":"Rai","first":"Pronoy","gpa":3.227,"students":91},{"last":"Stock","first":"Ryan J","gpa":3.047,"students":129},{"last":"Zaimi","first":"Rea","gpa":3.643,"students":81}],
+"GEOG 110":[{"last":"Bernazzoli","first":"Richelle M","gpa":3.31,"students":316},{"last":"Chi","first":"Sang hyun","gpa":3.675,"students":170},{"last":"Flint","first":"Colin","gpa":3.245,"students":750},{"last":"Jefferson","first":"Brian J","gpa":3.136,"students":243},{"last":"Radil","first":"Steven M","gpa":3.186,"students":354},{"last":"Robinson","first":"Edward","gpa":3.086,"students":105}],
+"GEOG 204":[{"last":"Butcher","first":"Sian C","gpa":3.386,"students":107},{"last":"Cidell","first":"Julie L","gpa":3.031,"students":604},{"last":"Colette","first":"April L","gpa":3.448,"students":29},{"last":"DeMuynck","first":"Erin M","gpa":3.704,"students":72},{"last":"Kalipeni","first":"Ezekiel","gpa":3.335,"students":198},{"last":"Melendez Bernar","first":"Mishel M","gpa":3.116,"students":23},{"last":"Planey","first":"Donald A","gpa":3.589,"students":26},{"last":"Roberts","first":"Nina E","gpa":3.197,"students":44},{"last":"Tripathy","first":"Priyam","gpa":2.626,"students":25}],
+"GEOG 205":[{"last":"Hewings","first":"Geoffrey J","gpa":3.011,"students":31},{"last":"McLafferty","first":"Sara L","gpa":3.176,"students":74},{"last":"Yu","first":"Chenxi","gpa":3.682,"students":66}],
+"GEOG 210":[{"last":"Adovor Tsikudo","first":"Alexander","gpa":3.23,"students":389},{"last":"Alvarado","first":"Nikolai A","gpa":3.138,"students":172},{"last":"Birkenholtz","first":"Trevor","gpa":3.096,"students":443},{"last":"Burga Cahuana","first":"Carol M","gpa":3.3,"students":29},{"last":"Fuller","first":"Trevor K","gpa":3.649,"students":94},{"last":"Nuesiri","first":"Emmanuel","gpa":3.062,"students":71},{"last":"Ribot","first":"Jesse C","gpa":3.282,"students":157},{"last":"Thorn","first":"Colin E","gpa":2.425,"students":163}],
+"GEOG 221":[{"last":"Jefferson","first":"Brian J","gpa":3.518,"students":294}],
+"GEOG 222":[{"last":"Best","first":"James L","gpa":3.314,"students":104}],
+"GEOG 254":[{"last":"Cidell","first":"Julie L","gpa":3.635,"students":21},{"last":"Wilson","first":"David","gpa":3.93,"students":24}],
+"GEOG 280":[{"last":"Wu","first":"Maryalice S","gpa":3.173,"students":31}],
+"GEOG 310":[{"last":"Flint","first":"Colin","gpa":3.212,"students":71}],
+"GEOG 350":[{"last":"Wilson","first":"David","gpa":3.576,"students":82}],
+"GEOG 371":[{"last":"McLafferty","first":"Sara L","gpa":3.128,"students":240},{"last":"Minn","first":"Michael J","gpa":3.357,"students":30}],
+"GEOG 379":[{"last":"Cidell","first":"Julie L","gpa":3.382,"students":55},{"last":"Greenberg","first":"Jonathan","gpa":2.425,"students":59},{"last":"Kashem","first":"Md Shakil B","gpa":3.321,"students":677},{"last":"Minn","first":"Michael","gpa":3.038,"students":45},{"last":"Minn","first":"Michael J","gpa":3.342,"students":206},{"last":"Robinson","first":"Edward","gpa":2.983,"students":412},{"last":"Wang","first":"Shaowen","gpa":2.989,"students":147},{"last":"Winata","first":"Fikriyah","gpa":3.327,"students":140}],
+"GEOG 380":[{"last":"Kashem","first":"Md Shakil B","gpa":3.555,"students":143},{"last":"Robinson","first":"Edward","gpa":2.964,"students":27},{"last":"Wang","first":"Xuantong","gpa":3.577,"students":26}],
+"GEOG 384":[{"last":"Kalipeni","first":"Ezekiel","gpa":3.34,"students":48}],
+"GEOG 406":[{"last":"Rhoads","first":"Bruce L","gpa":3.126,"students":77}],
+"GEOG 407":[{"last":"Padmanabhan","first":"Anand","gpa":3.55,"students":74},{"last":"Wang","first":"Shaowen","gpa":3.487,"students":24}],
+"GEOG 410":[{"last":"Bassett","first":"Thomas J","gpa":3.386,"students":26},{"last":"Pettijohn","first":"Justin C","gpa":3.391,"students":29}],
+"GEOG 412":[{"last":"Cidell","first":"Julie L","gpa":3.459,"students":53}],
+"GEOG 438":[{"last":"McLafferty","first":"Sara L","gpa":3.562,"students":51}],
+"GEOG 440":[{"last":"Kwan","first":"Mei-Po","gpa":3.721,"students":86}],
+"GEOG 455":[{"last":"Kalipeni","first":"Ezekiel","gpa":3.58,"students":27}],
+"GEOG 465":[{"last":"Cidell","first":"Julie L","gpa":3.584,"students":104}],
+"GEOG 466":[{"last":"Chhatre","first":"Ashwini","gpa":3.54,"students":26},{"last":"Lavey","first":"Warren","gpa":3.401,"students":119}],
+"GEOG 468":[{"last":"Hannon","first":"Bruce M","gpa":3.743,"students":118}],
+"GEOG 471":[{"last":"Rhoads","first":"Bruce L","gpa":3.889,"students":21}],
+"GEOG 473":[{"last":"Kashem","first":"Md Shakil B","gpa":3.695,"students":107},{"last":"Minn","first":"Michael J","gpa":3.769,"students":23}],
+"GEOG 476":[{"last":"Frank","first":"Thomas D","gpa":3.882,"students":31}],
+"GEOG 477":[{"last":"Diao","first":"Chunyuan","gpa":3.439,"students":101},{"last":"Greenberg","first":"Jonathan","gpa":2.932,"students":54}],
+"GEOG 479":[{"last":"Padmanabhan","first":"Anand","gpa":3.454,"students":75},{"last":"Robinson","first":"Edward","gpa":3.516,"students":77},{"last":"Wang","first":"Shaowen","gpa":3.945,"students":24},{"last":"Yin","first":"Junjun","gpa":3.683,"students":21}],
+"GEOG 480":[{"last":"Wang","first":"Shaowen","gpa":3.585,"students":53}],
+"GEOG 481":[{"last":"Chhatre","first":"Ashwini","gpa":3.438,"students":45}],
+"GEOG 483":[{"last":"Wilson","first":"David","gpa":3.413,"students":119}],
+"GEOG 489":[{"last":"Diao","first":"Chunyuan","gpa":3.653,"students":26},{"last":"Greenberg","first":"Jonathan","gpa":3.539,"students":21},{"last":"Han","first":"Su Y","gpa":3.857,"students":21},{"last":"Zhang","first":"Zhe","gpa":3.84,"students":25}],
+"GEOG 507":[{"last":"Lyu","first":"Fangzheng","gpa":3.931,"students":29}],
+"GEOG 517":[{"last":"Han","first":"Su Y","gpa":3.625,"students":24}],
+"GEOG 527":[{"last":"Wang","first":"Xuantong","gpa":3.757,"students":26}],
+"GEOG 570":[{"last":"McLafferty","first":"Sara L","gpa":3.493,"students":25}]
 }

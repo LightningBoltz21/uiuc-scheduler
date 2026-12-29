@@ -1,19 +1,6 @@
 {
-  "CW 100": [
-    { "last": "Bales", "first": "Amanda M", "gpa": 3.7 },
-    { "last": "Canipe", "first": "Joshua", "gpa": 3.64 },
-    { "last": "Emmert", "first": "Kay", "gpa": 3.33 },
-    { "last": "Hassinger", "first": "Amy", "gpa": 3.74 },
-    { "last": "Hurley", "first": "Michael J", "gpa": 3.76 },
-    { "last": "Nyikos", "first": "Daniel", "gpa": 3.96 },
-    { "last": "Price", "first": "Julie P", "gpa": 3.8425 },
-    { "last": "Rubins", "first": "John", "gpa": 3.72 }
-  ],
-  "CW 200": [{ "last": "Fash", "first": "Matthew R", "gpa": 3.77 }],
-  "CW 243": [
-    { "last": "McVicker", "first": "Zachariah P", "gpa": 3.06 },
-    { "last": "Mesnard", "first": "Natalie A", "gpa": 3.32 },
-    { "last": "Minicucci", "first": "Matthew P", "gpa": 3.67 },
-    { "last": "Dudek", "first": "John", "gpa": 3.41 }
-  ]
+"CW 100":[{"last":"Bales","first":"Amanda M","gpa":3.633,"students":90},{"last":"Canipe","first":"Joshua","gpa":3.638,"students":23},{"last":"Davenport","first":"Stephen M","gpa":3.418,"students":118},{"last":"Dudek","first":"John","gpa":3.502,"students":113},{"last":"Emmert","first":"Kay","gpa":3.433,"students":67},{"last":"Escamilla","first":"Isabella Pieda","gpa":3.667,"students":22},{"last":"Hassinger","first":"Amy","gpa":3.74,"students":46},{"last":"Hays","first":"Mary L","gpa":3.189,"students":23},{"last":"Hurley","first":"Michael J","gpa":3.764,"students":24},{"last":"Martin","first":"Calgary","gpa":3.806,"students":24},{"last":"McVicker","first":"Zachariah P","gpa":3.524,"students":70},{"last":"Nyikos","first":"Daniel","gpa":3.958,"students":24},{"last":"Price","first":"Julie P","gpa":3.748,"students":480},{"last":"Quaney","first":"Kent J","gpa":3.87,"students":23},{"last":"Rubins","first":"John","gpa":3.722,"students":24},{"last":"Sanders","first":"Ted","gpa":2.698,"students":21},{"last":"VanCalbergh","first":"Michael","gpa":3.793,"students":45}],
+"CW 200":[{"last":"Fash","first":"Matthew R","gpa":3.773,"students":22},{"last":"Lalone","first":"Skyler E","gpa":3.81,"students":21},{"last":"Latham","first":"Callan K","gpa":3.773,"students":22},{"last":"Miller","first":"Benjamin P","gpa":3.076,"students":22},{"last":"Morrow","first":"Weston L","gpa":3.258,"students":22},{"last":"Sannes","first":"Nina","gpa":3.761,"students":21}],
+"CW 243":[{"last":"Dudek","first":"John","gpa":3.519,"students":45},{"last":"Hurley","first":"Michael J","gpa":3.166,"students":22},{"last":"McVicker","first":"Zachariah P","gpa":3.333,"students":64},{"last":"Mesnard","first":"Natalie A","gpa":3.319,"students":21},{"last":"Minicucci","first":"Matthew P","gpa":3.666,"students":22},{"last":"Piacentini","first":"Dino E","gpa":3.111,"students":21}],
+"CW 460":[{"last":"McVicker","first":"Zachariah P","gpa":3.885,"students":23}]
 }

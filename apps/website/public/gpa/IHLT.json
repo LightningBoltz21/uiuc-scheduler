@@ -1,34 +1,10 @@
 {
-  "IHLT 101": [
-    { "last": "Frasca", "first": "Elizabeth A", "gpa": 3.72 },
-    { "last": "Pyrz", "first": "Patty S", "gpa": 3.3425 }
-  ],
-  "IHLT 102": [
-    { "last": "Aguayo", "first": "Liliana", "gpa": 3.06 },
-    { "last": "Bobitt", "first": "Julie L", "gpa": 3.86 },
-    { "last": "DiFilippo", "first": "Kristen N", "gpa": 3.65 },
-    { "last": "Pence", "first": "Ari A", "gpa": 3.8125 },
-    { "last": "Starwalt", "first": "Wendy E", "gpa": 3.21 },
-    { "last": "Stewart", "first": "William P", "gpa": 3.355 }
-  ],
-  "IHLT 230": [{ "last": "DiFilippo", "first": "Kristen N", "gpa": 3.78 }],
-  "IHLT 232": [
-    { "last": "Bobitt", "first": "Julie L", "gpa": 3.59 },
-    { "last": "Frasca", "first": "Elizabeth A", "gpa": 3.65 },
-    { "last": "Lara-Cinisomo", "first": "Sandraluz", "gpa": 3.4 },
-    { "last": "Quintero Silva", "first": "Laura M", "gpa": 3.71 }
-  ],
-  "IHLT 240": [{ "last": "Bobitt", "first": "Julie L", "gpa": 3.69 }],
-  "IHLT 375": [
-    { "last": "Bobitt", "first": "Julie L", "gpa": 3.844 },
-    { "last": "DiFilippo", "first": "Kristen N", "gpa": 3.8200000000000003 }
-  ],
-  "IHLT 474": [
-    { "last": "Frasca", "first": "Elizabeth A", "gpa": 3.6814285714285715 },
-    { "last": "Pence", "first": "Ari A", "gpa": 3.81 }
-  ],
-  "IHLT 475": [
-    { "last": "Frasca", "first": "Elizabeth A", "gpa": 3.878 },
-    { "last": "Pence", "first": "Ari A", "gpa": 3.69 }
-  ]
+"IHLT 101":[{"last":"Frasca","first":"Elizabeth A","gpa":3.639,"students":501},{"last":"Holterman","first":"Christopher J","gpa":3.816,"students":294},{"last":"Pulley","first":"Tonya M","gpa":3.699,"students":146},{"last":"Pyrz","first":"Patty S","gpa":3.345,"students":224}],
+"IHLT 102":[{"last":"Aguayo","first":"Liliana","gpa":3.659,"students":156},{"last":"Bobitt","first":"Julie L","gpa":3.862,"students":58},{"last":"DiFilippo","first":"Kristen N","gpa":3.694,"students":616},{"last":"Pence","first":"Ari A","gpa":3.818,"students":229},{"last":"Rice","first":"Ian M","gpa":3.45,"students":72},{"last":"Starwalt","first":"Wendy E","gpa":3.604,"students":563},{"last":"Stewart","first":"William P","gpa":3.4,"students":100},{"last":"Vizcarra-Catala","first":"Marcela","gpa":3.867,"students":55}],
+"IHLT 230":[{"last":"DiFilippo","first":"Kristen N","gpa":3.801,"students":257}],
+"IHLT 232":[{"last":"Bobitt","first":"Julie L","gpa":3.777,"students":149},{"last":"Cardenas Gonzal","first":"Nancy D","gpa":3.742,"students":40},{"last":"Frasca","first":"Elizabeth A","gpa":3.728,"students":148},{"last":"Lara-Cinisomo","first":"Sandraluz","gpa":3.538,"students":98},{"last":"Quintero Silva","first":"Laura M","gpa":3.642,"students":1156}],
+"IHLT 240":[{"last":"Bensken","first":"Jeanine D","gpa":3.786,"students":28},{"last":"Bobitt","first":"Julie L","gpa":3.723,"students":101},{"last":"Byers","first":"Chelsey","gpa":3.911,"students":30},{"last":"Carlson","first":"Kristin N","gpa":3.273,"students":44},{"last":"Mamaril","first":"Cezar Brian C","gpa":3.921,"students":21}],
+"IHLT 375":[{"last":"Bobitt","first":"Julie L","gpa":3.821,"students":457},{"last":"DiFilippo","first":"Kristen N","gpa":3.751,"students":678}],
+"IHLT 474":[{"last":"DiFilippo","first":"Kristen N","gpa":3.667,"students":123},{"last":"Frasca","first":"Elizabeth A","gpa":3.793,"students":724},{"last":"Pence","first":"Ari A","gpa":3.808,"students":33}],
+"IHLT 475":[{"last":"DiFilippo","first":"Kristen N","gpa":3.823,"students":79},{"last":"Frasca","first":"Elizabeth A","gpa":3.855,"students":495},{"last":"Pence","first":"Ari A","gpa":3.688,"students":32}]
 }

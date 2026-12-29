@@ -1,30 +1,18 @@
 {
-  "EOL 440": [
-    { "last": "Lewis", "first": "Alisha L", "gpa": 3.8737500000000002 }
-  ],
-  "EOL 540": [{ "last": "Welton", "first": "Anjale D", "gpa": 3.91 }],
-  "EOL 541": [
-    { "last": "Hackmann", "first": "Donald", "gpa": 3.56 },
-    { "last": "Hackmann", "first": "Donald", "gpa": 3.79 }
-  ],
-  "EOL 546": [
-    { "last": "Alexander", "first": "Samuel K", "gpa": 3.715 },
-    { "last": "Alexander", "first": "Samuel K", "gpa": 3.75 }
-  ],
-  "EOL 547": [
-    { "last": "Alexander", "first": "Samuel K", "gpa": 3.7249999999999996 },
-    { "last": "Alexander", "first": "Samuel K", "gpa": 3.6500000000000004 }
-  ],
-  "EOL 570": [
-    { "last": "Delaney", "first": "Jennifer A", "gpa": 3.73 },
-    { "last": "Giani", "first": "Matthew S", "gpa": 3.87 },
-    { "last": "Richie", "first": "Deborah", "gpa": 3.59 }
-  ],
-  "EOL 571": [
-    { "last": "Baber", "first": "Lorenzo D", "gpa": 3.93 },
-    { "last": "Cain", "first": "Timothy R", "gpa": 3.775 }
-  ],
-  "EOL 572": [
-    { "last": "Hood", "first": "Denice W", "gpa": 3.9466666666666668 }
-  ]
+"EOL 440":[{"last":"Lewis","first":"Alisha L","gpa":3.862,"students":469}],
+"EOL 540":[{"last":"Welton","first":"Anjale D","gpa":3.913,"students":23}],
+"EOL 541":[{"last":"Hackmann","first":"Donald","gpa":3.716,"students":109}],
+"EOL 542":[{"last":"Roegman","first":"Rachel","gpa":3.815,"students":43}],
+"EOL 543":[{"last":"Clauson","first":"Margaret E","gpa":3.827,"students":23},{"last":"Roegman","first":"Rachel","gpa":3.508,"students":23}],
+"EOL 546":[{"last":"Alexander","first":"Samuel K","gpa":3.727,"students":72},{"last":"Bruno","first":"Paul A","gpa":3.73,"students":32}],
+"EOL 547":[{"last":"Alexander","first":"Samuel K","gpa":3.689,"students":184}],
+"EOL 548":[{"last":"Kucera","first":"Michael F","gpa":3.905,"students":21},{"last":"Mason","first":"Terrence C","gpa":3.855,"students":23},{"last":"Welton","first":"Anjale D","gpa":3.872,"students":26}],
+"EOL 568":[{"last":"Fuller-Hamilton","first":"Asia N","gpa":3.716,"students":218},{"last":"Nelson","first":"Jennifer L","gpa":3.855,"students":62},{"last":"Roegman","first":"Rachel","gpa":3.928,"students":120}],
+"EOL 570":[{"last":"Delaney","first":"Jennifer A","gpa":3.732,"students":26},{"last":"Giani","first":"Matthew S","gpa":3.874,"students":29},{"last":"Richie","first":"Deborah","gpa":3.59,"students":22}],
+"EOL 571":[{"last":"Baber","first":"Lorenzo D","gpa":3.934,"students":30},{"last":"Cain","first":"Timothy R","gpa":3.774,"students":47}],
+"EOL 572":[{"last":"Hood","first":"Denice W","gpa":3.95,"students":80}],
+"EOL 573":[{"last":"Zamani-Gallaher","first":"Eboni M","gpa":3.839,"students":31}],
+"EOL 574":[{"last":"Del Real Viramo","first":"Jose","gpa":3.72,"students":64}],
+"EOL 580":[{"last":"Rockey","first":"Marci","gpa":3.969,"students":32}],
+"EOL 585":[{"last":"Lesht","first":"Faye L","gpa":3.932,"students":49}]
 }

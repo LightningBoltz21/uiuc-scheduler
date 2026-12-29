@@ -1,28 +1,10 @@
 {
-  "SCAN 101": [{ "last": "Safstrom", "first": "Mark D", "gpa": 3.6 }],
-  "SCAN 215": [
-    { "last": "Beach", "first": "Jensen W", "gpa": 3.16 },
-    { "last": "Malekin", "first": "Bjorn", "gpa": 3.2525 }
-  ],
-  "SCAN 225": [
-    { "last": "Safstrom", "first": "Mark D", "gpa": 3.7475 },
-    { "last": "Malekin", "first": "Bjorn", "gpa": 3.23 }
-  ],
-  "SCAN 240": [{ "last": "Safstrom", "first": "Mark D", "gpa": 3.35 }],
-  "SCAN 251": [
-    { "last": "Anglesey", "first": "Kyle B", "gpa": 3.533333333333333 },
-    { "last": "Ayanbode", "first": "Felix A", "gpa": 3.8166666666666664 },
-    { "last": "Horn", "first": "Ryan C", "gpa": 3.873333333333333 },
-    { "last": "Malekin", "first": "Bjorn", "gpa": 2.952 },
-    { "last": "Schwink", "first": "Frederick W", "gpa": 3.175 },
-    { "last": "Smith", "first": "Dustin L", "gpa": 3.283333333333333 },
-    { "last": "Stoeckl", "first": "Stephanie J", "gpa": 3.606666666666667 }
-  ],
-  "SCAN 252": [
-    { "last": "Hoefig", "first": "Verena J", "gpa": 3.86 },
-    { "last": "Horsfall", "first": "Walker J", "gpa": 3.73 },
-    { "last": "Malekin", "first": "Bjorn", "gpa": 3.086 }
-  ],
-  "SCAN 490": [{ "last": "Malekin", "first": "Bjorn", "gpa": 3.12 }],
-  "SCAN 492": [{ "last": "Stenport", "first": "Anna W", "gpa": 3.18 }]
+"SCAN 101":[{"last":"Safstrom","first":"Mark D","gpa":3.596,"students":28}],
+"SCAN 215":[{"last":"Beach","first":"Jensen W","gpa":3.161,"students":31},{"last":"Malekin","first":"Bjorn","gpa":3.107,"students":191}],
+"SCAN 225":[{"last":"Malekin","first":"Bjorn","gpa":3.412,"students":123},{"last":"Safstrom","first":"Mark D","gpa":3.706,"students":136}],
+"SCAN 240":[{"last":"Safstrom","first":"Mark D","gpa":3.347,"students":24}],
+"SCAN 251":[{"last":"Anglesey","first":"Kyle B","gpa":3.536,"students":94},{"last":"Ayanbode","first":"Felix A","gpa":3.759,"students":180},{"last":"Cornell","first":"Megan E","gpa":3.525,"students":87},{"last":"Fam","first":"Matthew Shu Yon","gpa":3.757,"students":89},{"last":"Frohlich","first":"Johannes","gpa":3.624,"students":92},{"last":"Hoefig","first":"Verena J","gpa":3.794,"students":212},{"last":"Horn","first":"Ryan C","gpa":3.871,"students":93},{"last":"Horsfall","first":"Walker","gpa":3.677,"students":94},{"last":"Horsfall","first":"Walker J","gpa":3.674,"students":95},{"last":"Jin","first":"Pu","gpa":3.763,"students":94},{"last":"LaBare","first":"Gabrielle K","gpa":3.407,"students":122},{"last":"Malekin","first":"Bjorn","gpa":2.99,"students":364},{"last":"Schatte","first":"Isabel D","gpa":3.66,"students":96},{"last":"Schwink","first":"Frederick W","gpa":3.044,"students":114},{"last":"Smith","first":"Dustin L","gpa":3.286,"students":180},{"last":"Stoeckl","first":"Stephanie J","gpa":3.517,"students":178},{"last":"Ting","first":"Samantha S","gpa":3.729,"students":59}],
+"SCAN 252":[{"last":"Hoefig","first":"Verena J","gpa":3.681,"students":49},{"last":"Horsfall","first":"Walker J","gpa":3.759,"students":87},{"last":"Malekin","first":"Bjorn","gpa":3.166,"students":169}],
+"SCAN 490":[{"last":"Malekin","first":"Bjorn","gpa":3.087,"students":23}],
+"SCAN 492":[{"last":"Stenport","first":"Anna W","gpa":3.175,"students":21}]
 }

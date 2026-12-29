@@ -1,15 +1,11 @@
 {
-  "PATH 433": [
-    { "last": "Rock", "first": "Daniel L", "gpa": 3.141666666666667 }
-  ],
-  "PATH 439": [{ "last": "O'Hara", "first": "Marilyn S", "gpa": 3.29 }],
-  "PATH 629": [{ "last": "Sander", "first": "William E", "gpa": 3.78 }],
-  "PATH 635": [{ "last": "Zachary", "first": "James F", "gpa": 3.07 }],
-  "PATH 637": [{ "last": "Scherba", "first": "Gail", "gpa": 2.66 }],
-  "PATH 638": [{ "last": "Solter", "first": "Philip F", "gpa": 3.47 }],
-  "PATH 641": [{ "last": "Johnson-Walker", "first": "Yvette J", "gpa": 3.98 }],
-  "PATH 643": [
-    { "last": "Diel", "first": "Diego G", "gpa": 3.54 },
-    { "last": "Kohrt", "first": "Laura J", "gpa": 3.09 }
-  ]
+"PATH 433":[{"last":"Rock","first":"Daniel L","gpa":3.022,"students":342}],
+"PATH 439":[{"last":"O'Hara","first":"Marilyn S","gpa":3.618,"students":48}],
+"PATH 629":[{"last":"Miller","first":"Gay Y","gpa":3.692,"students":65},{"last":"Sander","first":"William E","gpa":3.766,"students":77}],
+"PATH 630":[{"last":"Sander","first":"William E","gpa":3.975,"students":40}],
+"PATH 635":[{"last":"Zachary","first":"James F","gpa":3.068,"students":118}],
+"PATH 637":[{"last":"Scherba","first":"Gail","gpa":2.661,"students":118}],
+"PATH 638":[{"last":"Solter","first":"Philip F","gpa":3.466,"students":118}],
+"PATH 641":[{"last":"Johnson-Walker","first":"Yvette J","gpa":3.983,"students":118}],
+"PATH 643":[{"last":"Diel","first":"Diego G","gpa":3.54,"students":124},{"last":"Kohrt","first":"Laura J","gpa":3.093,"students":115}]
 }

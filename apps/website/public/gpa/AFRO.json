@@ -1,63 +1,24 @@
 {
-  "AFRO 100": [
-    { "last": "Bailey", "first": "Ronald W", "gpa": 2.995 },
-    { "last": "Hamilton", "first": "Jonathan L", "gpa": 3.41 },
-    { "last": "Hoff", "first": "Tamara L", "gpa": 3.135 },
-    { "last": "Johannes", "first": "Mary E", "gpa": 3.21 },
-    { "last": "McMillion", "first": "Desiree Y", "gpa": 3.4433333333333334 }
-  ],
-  "AFRO 101": [
-    { "last": "Cha-Jua", "first": "Sundiata", "gpa": 3.0066666666666664 },
-    { "last": "Hamilton", "first": "Jonathan L", "gpa": 3.19 },
-    { "last": "Hoff", "first": "Tamara L", "gpa": 3.19 },
-    { "last": "McDuffie", "first": "Erik S", "gpa": 3.49 },
-    { "last": "Valgoi", "first": "Maria J", "gpa": 3.0700000000000003 }
-  ],
-  "AFRO 103": [
-    { "last": "Flynn", "first": "Karen", "gpa": 2.5766666666666667 },
-    { "last": "Kwakye", "first": "Chamara", "gpa": 3.77 },
-    { "last": "McDuffie", "first": "Erik S", "gpa": 3.38 },
-    { "last": "Praylow", "first": "Perzavia T", "gpa": 3.54 },
-    { "last": "Wilson", "first": "Gregory D", "gpa": 3.19 }
-  ],
-  "AFRO 105": [
-    { "last": "Jenkins", "first": "Candice M", "gpa": 3.34 },
-    { "last": "Wright", "first": "David", "gpa": 3.38 }
-  ],
-  "AFRO 132": [
-    { "last": "Meyers", "first": "John P", "gpa": 3.3340000000000005 }
-  ],
-  "AFRO 199": [
-    { "last": "James", "first": "Rory G", "gpa": 3.82 },
-    { "last": "Patterson", "first": "William", "gpa": 2.94 },
-    { "last": "Bates", "first": "Nameka R", "gpa": 3.86 },
-    { "last": "James", "first": "Rory G", "gpa": 3.58 }
-  ],
-  "AFRO 226": [{ "last": "McKee", "first": "Malaika W", "gpa": 3.65 }],
-  "AFRO 228": [{ "last": "Meyers", "first": "John P", "gpa": 3.6275 }],
-  "AFRO 231": [{ "last": "Proctor", "first": "Frances A", "gpa": 3.52 }],
-  "AFRO 261": [
-    { "last": "McDuffie", "first": "Erik S", "gpa": 3.55 },
-    { "last": "Murdoch", "first": "H A", "gpa": 3.62 }
-  ],
-  "AFRO 298": [{ "last": "Bailey", "first": "Ronald W", "gpa": 3.85 }],
-  "AFRO 342": [
-    { "last": "Muhammad", "first": "Ray", "gpa": 2.6466666666666665 }
-  ],
-  "AFRO 372": [{ "last": "Lang", "first": "Clarence E", "gpa": 3.26 }],
-  "AFRO 378": [{ "last": "O'Byrn", "first": "Edward E", "gpa": 3.69 }],
-  "AFRO 381": [{ "last": "Noble", "first": "Safiya U", "gpa": 3.79 }],
-  "AFRO 383": [
-    { "last": "McDuffie", "first": "Erik", "gpa": 3.16 },
-    { "last": "McDuffie", "first": "Erik S", "gpa": 3.45 }
-  ],
-  "AFRO 410": [
-    { "last": "Anderson-Cobb", "first": "Nicole D", "gpa": 3.6799999999999997 },
-    { "last": "Benson", "first": "Christopher D", "gpa": 3.9433333333333334 }
-  ],
-  "AFRO 411": [
-    { "last": "Landrum-Brown", "first": "Joycelyn", "gpa": 3.75 },
-    { "last": "Neville", "first": "Helen A", "gpa": 3.266666666666667 },
-    { "last": "Waight", "first": "Cherese E", "gpa": 3.81 }
-  ]
+"AFRO 100":[{"last":"Adams","first":"Yasmine S","gpa":3.545,"students":22},{"last":"Bailey","first":"Ronald W","gpa":3.147,"students":299},{"last":"Hamilton","first":"Jonathan L","gpa":3.4,"students":51},{"last":"Hoff","first":"Tamara L","gpa":3.138,"students":51},{"last":"Johannes","first":"Mary E","gpa":3.207,"students":47},{"last":"McMillion","first":"Desiree Y","gpa":3.361,"students":1103},{"last":"Russell","first":"Tyran","gpa":2.918,"students":73}],
+"AFRO 101":[{"last":"Cha-Jua","first":"Sundiata","gpa":2.68,"students":324},{"last":"Hamilton","first":"Jonathan L","gpa":3.195,"students":24},{"last":"Hoff","first":"Tamara L","gpa":3.197,"students":44},{"last":"Lawton","first":"Bishop W","gpa":2.591,"students":22},{"last":"McDuffie","first":"Erik S","gpa":3.326,"students":258},{"last":"Thomas","first":"Andrew T","gpa":3.001,"students":47},{"last":"Valgoi","first":"Maria J","gpa":3.298,"students":122}],
+"AFRO 103":[{"last":"Flynn","first":"Karen","gpa":2.502,"students":197},{"last":"Kwakye","first":"Chamara","gpa":3.766,"students":47},{"last":"McDuffie","first":"Erik S","gpa":3.494,"students":77},{"last":"Praylow","first":"Perzavia T","gpa":3.535,"students":33},{"last":"Wilson","first":"Gregory D","gpa":3.19,"students":44}],
+"AFRO 105":[{"last":"Hunt","first":"Irvin J","gpa":3.463,"students":111},{"last":"Jenkins","first":"Candice M","gpa":3.283,"students":79},{"last":"Wright","first":"David","gpa":3.379,"students":30}],
+"AFRO 132":[{"last":"Meyers","first":"John P","gpa":3.236,"students":1460}],
+"AFRO 199":[{"last":"Bates","first":"Nameka R","gpa":3.861,"students":67},{"last":"James","first":"Rory G","gpa":3.708,"students":177},{"last":"Patterson","first":"William","gpa":2.937,"students":31}],
+"AFRO 224":[{"last":"Ngumbi","first":"Esther N","gpa":3.917,"students":28},{"last":"O'Byrn","first":"Edward E","gpa":3.68,"students":25},{"last":"Smith","first":"Bobby J","gpa":3.79,"students":84}],
+"AFRO 226":[{"last":"McKee","first":"Malaika W","gpa":3.666,"students":47},{"last":"McMillion","first":"Desiree Y","gpa":3.612,"students":24}],
+"AFRO 227":[{"last":"Thompson-Spires","first":"Nafissa","gpa":3.46,"students":21}],
+"AFRO 228":[{"last":"Meyers","first":"John P","gpa":3.705,"students":316}],
+"AFRO 231":[{"last":"Proctor","first":"Frances A","gpa":3.756,"students":142}],
+"AFRO 243":[{"last":"Bowen","first":"Merle L","gpa":3.405,"students":117},{"last":"Moore","first":"Eugene L","gpa":3.679,"students":57}],
+"AFRO 250":[{"last":"Sullers","first":"Anthony B","gpa":3.5,"students":24}],
+"AFRO 261":[{"last":"Bowen","first":"Merle L","gpa":3.123,"students":30},{"last":"McDuffie","first":"Erik S","gpa":3.36,"students":164},{"last":"Murdoch","first":"H A","gpa":3.615,"students":38}],
+"AFRO 298":[{"last":"Bailey","first":"Ronald W","gpa":3.848,"students":24}],
+"AFRO 342":[{"last":"Muhammad","first":"Ray","gpa":2.493,"students":161}],
+"AFRO 372":[{"last":"Lang","first":"Clarence E","gpa":3.261,"students":64}],
+"AFRO 378":[{"last":"Hogarth","first":"Rana","gpa":3.62,"students":28},{"last":"O'Byrn","first":"Edward E","gpa":3.616,"students":59}],
+"AFRO 381":[{"last":"Noble","first":"Safiya U","gpa":3.79,"students":27}],
+"AFRO 383":[{"last":"Asaka","first":"Ikuko","gpa":3.288,"students":29},{"last":"McDuffie","first":"Erik","gpa":3.162,"students":31},{"last":"McDuffie","first":"Erik S","gpa":3.534,"students":148}],
+"AFRO 410":[{"last":"Anderson-Cobb","first":"Nicole D","gpa":3.655,"students":135},{"last":"Benson","first":"Christopher D","gpa":3.956,"students":181}],
+"AFRO 411":[{"last":"Landrum-Brown","first":"Joycelyn","gpa":3.741,"students":27},{"last":"Neville","first":"Helen A","gpa":3.285,"students":215},{"last":"Waight","first":"Cherese E","gpa":3.811,"students":37}]
 }
