@@ -12,16 +12,11 @@ export interface FriendInviteData {
   friend?: string;
 }
 
-export interface FriendEmailInviteData extends FriendInviteData {
-  friend: string;
-}
-
 export type CreateInviteRequestData = {
   IDToken: string;
   term: string;
   versions: string[];
   redirectURL: string;
-  friendEmail?: string;
   validFor?: number;
 };
 

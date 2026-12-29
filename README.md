@@ -118,7 +118,7 @@ Web scraper that collects course data from courses.illinois.edu and generates JS
 ### Firebase Configuration (`infra/firebase-conf/`)
 
 Firestore rules and Firebase Cloud Functions for:
-- Friend invitation system (creation, links, acceptance)
+- Friend invitation links (creation, acceptance)
 - Fetching and deleting shared schedules
 - Automated Firestore backups
 
