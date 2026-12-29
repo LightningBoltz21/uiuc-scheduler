@@ -1,4 +1,10 @@
-import React, { useCallback, useContext, useMemo, useState } from 'react';
+import React, {
+  useCallback,
+  useContext,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 
 import { classes } from '../../utils/misc';
 import {
@@ -17,6 +23,12 @@ import { DESKTOP_BREAKPOINT } from '../../constants';
 import useCompareStateFromStorage from '../../data/hooks/useCompareStateFromStorage';
 import useScreenWidth from '../../hooks/useScreenWidth';
 
+// Hovering over a section or a combination only changes the calendar,
+// so don't re-render the rest of the page along with it
+const MemoizedCourseContainer = React.memo(CourseContainer);
+const MemoizedCombinationContainer = React.memo(CombinationContainer);
+const MemoizedComparisonPanel = React.memo(ComparisonPanel);
+
 /**
  * Wraps around the root top-level component of the Scheduler tab
  */
@@ -29,10 +41,13 @@ export default function Scheduler(): React.ReactElement {
   // Control second-level navigation between panes on mobile
   const [tabIndex, setTabIndex] = useState<number>(0);
 
+  const overlayCrnsRef = useRef(overlayCrns);
+  overlayCrnsRef.current = overlayCrns;
+
   // Memoize the CRN overlay set's context value so it is stable
   const overlayContextValue = useMemo<OverlayCrnsContextValue>(
-    () => [overlayCrns, setOverlayCrns],
-    [overlayCrns, setOverlayCrns]
+    () => [(): string[] => overlayCrnsRef.current, setOverlayCrns],
+    [setOverlayCrns]
   );
 
   const [{ currentVersion }] = useContext(ScheduleContext);
@@ -74,8 +89,8 @@ export default function Scheduler(): React.ReactElement {
       )}
       <OverlayCrnsContext.Provider value={overlayContextValue}>
         <div className="main">
-          {(!mobile || tabIndex === 0) && <CourseContainer />}
-          {mobile && tabIndex === 1 && <CombinationContainer />}
+          {(!mobile || tabIndex === 0) && <MemoizedCourseContainer />}
+          {mobile && tabIndex === 1 && <MemoizedCombinationContainer />}
           {(!mobile || tabIndex === 2) && (
             <div className="calendar-container">
               <Calendar
@@ -89,7 +104,7 @@ export default function Scheduler(): React.ReactElement {
             </div>
           )}
           {(!mobile || tabIndex === 3) && (
-            <ComparisonPanel
+            <MemoizedComparisonPanel
               handleCompareSchedules={handleCompareSchedules}
               pinnedSchedules={pinned}
               compare={compare}
