@@ -63,6 +63,8 @@ export default function Instructor({
     excludedCrns.includes(section.crn)
   );
 
+  // Not based on the name: an apostrophe in it (O'Brien) crashes ReactTooltip
+  const ratingsTooltipId = useId();
   const excludeTooltipId = useId();
   return (
     <div
@@ -86,7 +88,7 @@ export default function Instructor({
                 href: `http://www.ratemyprofessors.com/search/professors/1112?q=${encodeURIComponent(
                   simplifyName(name)
                 )}`,
-                id: `${simplifyName(name, '-').toLowerCase()}-rmp`,
+                id: ratingsTooltipId,
               }
             : null,
           {
