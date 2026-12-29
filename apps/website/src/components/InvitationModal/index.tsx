@@ -268,7 +268,11 @@ export function InvitationModalContent(): React.ReactElement {
                   {Object.entries(
                     allFriends[v.id] as Record<string, FriendShareData>
                   ).map(([friendId, friend]) => (
-                    <div className="email-and-status" id={friend.email}>
+                    // Not the email as ID: an apostrophe crashes ReactTooltip
+                    <div
+                      className="email-and-status"
+                      id={`${v.id}-${friendId}-status`}
+                    >
                       <div
                         className={classes(
                           'individual-shared-email',
@@ -286,7 +290,7 @@ export function InvitationModalContent(): React.ReactElement {
                           <FontAwesomeIcon className="remove" icon={faClose} />
                         </Button>
                         <ReactTooltip
-                          anchorId={friend.email}
+                          anchorId={`${v.id}-${friendId}-status`}
                           className="status-tooltip"
                           variant="dark"
                           place="top"
