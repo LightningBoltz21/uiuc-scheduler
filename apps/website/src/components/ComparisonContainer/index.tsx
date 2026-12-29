@@ -11,6 +11,7 @@ import {
   faXmark,
   faPalette,
   faShareFromSquare,
+  IconDefinition,
 } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Tooltip as ReactTooltip } from 'react-tooltip';
@@ -562,10 +563,6 @@ function ScheduleRow({
   const tooltipId = useId();
   const [tooltipHover, setTooltipHover] = useState(false);
   const [divHover, setDivHover] = useState(false);
-  const [showPaletteTooltip, setShowPaletteTooltip] = useState(false);
-  const [showShareTooltip, setShowShareTooltip] = useState(false);
-  const [showEditTooltip, setShowEditTooltip] = useState(false);
-  const [showRemoveTooltip, setShowRemoveTooltip] = useState(false);
 
   const edit =
     hasEdit &&
@@ -574,6 +571,7 @@ function ScheduleRow({
     editInfo.id === id &&
     editInfo.owner === owner;
 
+  const showButtons = divHover || edit;
   const palette = hasPalette && paletteInfo === id;
 
   return (
@@ -652,116 +650,37 @@ function ScheduleRow({
             <div className="spacing" />
           </>
         )}
-        {(divHover || edit) && hasPalette && setPaletteInfo && (
-          <div
-            onMouseEnter={(): void => setShowPaletteTooltip(true)}
-            onMouseLeave={(): void => setShowPaletteTooltip(false)}
+        {showButtons && hasPalette && setPaletteInfo && (
+          <RowButton
             id={`${tooltipId}-palette`}
-          >
-            <Button
-              className="icon"
-              onClick={(): void => setPaletteInfo(palette ? '' : id)}
-              key={`${id}-palette`}
-            >
-              <FontAwesomeIcon icon={faPalette} size="xs" />
-            </Button>
-            <ReactTooltip
-              key={`palette-tooltip-${id}`}
-              anchorId={`${tooltipId}-palette`}
-              place="top"
-              isOpen={showPaletteTooltip}
-              setIsOpen={setShowPaletteTooltip}
-              className="tooltip"
-              variant="dark"
-            >
-              Edit Color
-            </ReactTooltip>
-          </div>
+            icon={faPalette}
+            label="Edit Color"
+            onClick={(): void => setPaletteInfo(palette ? '' : id)}
+          />
         )}
-        {(divHover || edit) &&
-          hasEdit &&
-          setInvitationModalOpen !== undefined &&
-          email && (
-            <div
-              onMouseEnter={(): void => setShowShareTooltip(true)}
-              onMouseLeave={(): void => setShowShareTooltip(false)}
-              id={`${tooltipId}-share`}
-            >
-              <Button
-                className="icon"
-                onClick={(): void => {
-                  setInvitationModalOpen(true);
-                }}
-                key={`${id}-share`}
-                data-for={`share-tooltip-${id}`}
-                data-tip="Share"
-              >
-                <FontAwesomeIcon icon={faShareFromSquare} size="xs" />
-              </Button>
-              <ReactTooltip
-                key={`share-tooltip-${id}`}
-                anchorId={`${tooltipId}-share`}
-                place="top"
-                isOpen={showShareTooltip}
-                setIsOpen={setShowShareTooltip}
-                className="tooltip"
-                variant="dark"
-              >
-                Share Back
-              </ReactTooltip>
-            </div>
-          )}
-        {(divHover || edit) && hasEdit && (
-          <div
-            onMouseEnter={(): void => setShowEditTooltip(true)}
-            onMouseLeave={(): void => setShowEditTooltip(false)}
+        {showButtons && hasEdit && setInvitationModalOpen && email && (
+          <RowButton
+            id={`${tooltipId}-share`}
+            icon={faShareFromSquare}
+            label="Share Back"
+            onClick={(): void => setInvitationModalOpen(true)}
+          />
+        )}
+        {showButtons && hasEdit && (
+          <RowButton
             id={`${tooltipId}-edit`}
-          >
-            <Button
-              className="icon"
-              onClick={handleEditSchedule}
-              key={`${id}-edit`}
-            >
-              <FontAwesomeIcon icon={faPencil} size="xs" />
-            </Button>
-            <ReactTooltip
-              key={`edit-tooltip-${id}`}
-              anchorId={`${tooltipId}-edit`}
-              place="top"
-              isOpen={showEditTooltip}
-              setIsOpen={setShowEditTooltip}
-              className="tooltip"
-              variant="dark"
-            >
-              Edit
-            </ReactTooltip>
-          </div>
+            icon={faPencil}
+            label="Edit"
+            onClick={handleEditSchedule}
+          />
         )}
-        {(divHover || edit) && hasDelete && (
-          <div
-            onMouseEnter={(): void => setShowRemoveTooltip(true)}
-            onMouseLeave={(): void => setShowRemoveTooltip(false)}
+        {showButtons && hasDelete && (
+          <RowButton
             id={`${tooltipId}-delete`}
-          >
-            <Button
-              className="icon"
-              onClick={handleRemoveSchedule}
-              key={`${id}-delete`}
-            >
-              <FontAwesomeIcon icon={faCircleXmark} size="xs" />
-            </Button>
-            <ReactTooltip
-              key={`delete-tooltip-${id}`}
-              anchorId={`${tooltipId}-delete`}
-              place="top"
-              isOpen={showRemoveTooltip}
-              setIsOpen={setShowRemoveTooltip}
-              className="tooltip"
-              variant="dark"
-            >
-              Remove
-            </ReactTooltip>
-          </div>
+            icon={faCircleXmark}
+            label="Remove"
+            onClick={handleRemoveSchedule}
+          />
         )}
       </div>
       {hasPalette && palette && setFriendScheduleColor && setPaletteInfo && (
@@ -772,6 +691,44 @@ function ScheduleRow({
           onMouseLeave={(): void => setPaletteInfo('')}
         />
       )}
+    </div>
+  );
+}
+
+type RowButtonProps = {
+  id: string;
+  icon: IconDefinition;
+  label: string;
+  onClick: () => void;
+};
+
+function RowButton({
+  id,
+  icon,
+  label,
+  onClick,
+}: RowButtonProps): React.ReactElement {
+  const [showTooltip, setShowTooltip] = useState(false);
+
+  return (
+    <div
+      onMouseEnter={(): void => setShowTooltip(true)}
+      onMouseLeave={(): void => setShowTooltip(false)}
+      id={id}
+    >
+      <Button className="icon" onClick={onClick}>
+        <FontAwesomeIcon icon={icon} size="xs" />
+      </Button>
+      <ReactTooltip
+        anchorId={id}
+        place="top"
+        isOpen={showTooltip}
+        setIsOpen={setShowTooltip}
+        className="tooltip"
+        variant="dark"
+      >
+        {label}
+      </ReactTooltip>
     </div>
   );
 }
