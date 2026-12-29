@@ -21,12 +21,10 @@
   "main": "lib/src/index.js",
   "dependencies": {
     "@google-cloud/firestore": "^4.15",
-    "@types/nodemailer": "^6.4.7",
     "date-and-time": "^2.0",
     "firebase-admin": "^9.8",
     "firebase-functions": "^3.14",
     "node-fetch": "^2",
-    "nodemailer": "^6.9.1",
     "yarn": "^1.22.19"
   },
   "devDependencies": {
