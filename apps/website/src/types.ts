@@ -72,7 +72,8 @@ export interface Meeting {
   where: string;
   location: Location | null;
   instructors: string[];
-  dateRange: DateRange;
+  // `null` if the crawler doesn't know the dates
+  dateRange: DateRange | null;
   finalDate: Date | null;
   finalTime: Period | null;
 }

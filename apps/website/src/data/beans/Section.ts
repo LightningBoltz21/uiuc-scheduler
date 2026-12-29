@@ -120,11 +120,7 @@ export default class Section {
             return 0;
           })
           .map((instructor) => instructor.replace(/ \(P\)$/, '').trim()),
-        // We need some fallback here
-        dateRange: oscar.dateRanges[dateRangeIndex] ?? {
-          from: new Date(),
-          to: new Date(),
-        },
+        dateRange: oscar.dateRanges[dateRangeIndex] ?? null,
         finalDate:
           finalDateIndex === -1 || oscar.version < 3
             ? null
