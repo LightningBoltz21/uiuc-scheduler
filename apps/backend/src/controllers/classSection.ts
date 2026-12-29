@@ -16,14 +16,33 @@ interface SectionData {
 /** Table holding one row per section on a course page */
 const SECTION_TABLE_SELECTOR = "#schedule-course-table";
 
+/** How long a course page is reused before it is downloaded again */
+const CACHE_MS = 5 * 60 * 1000;
+
+/** Most course pages kept at once; the oldest is dropped first */
+const MAX_CACHED_PAGES = 200;
+
+interface CoursePage {
+  fetchedAt: number;
+  /** A promise, so that lookups arriving together share one download */
+  sections: Promise<Map<string, SectionData>>;
+}
+
 /**
- * Locate a section row by CRN and read its availability out of the rendered
- * section table.
+ * Course pages by URL. A page lists every section of its course, so one
+ * download answers lookups for all of them.
+ */
+const pageCache = new Map<string, CoursePage>();
+
+/**
+ * Read the availability of every section, by CRN, out of the rendered section
+ * table.
  *
  * Columns are resolved by header text rather than by position so that a column
  * being added or reordered upstream doesn't silently shift every field.
  */
-function findSectionByCrn(html: string, crn: string): SectionData | null {
+function parseSections(html: string): Map<string, SectionData> {
+  const sections = new Map<string, SectionData>();
   const $ = cheerio.load(html);
   const table = $(SECTION_TABLE_SELECTOR);
 
@@ -40,13 +59,12 @@ function findSectionByCrn(html: string, crn: string): SectionData | null {
   });
 
   const crnColumn = columns.crn;
-  if (crnColumn === undefined) return null;
+  if (crnColumn === undefined) return sections;
 
-  let match: SectionData | null = null;
   table.find("tbody tr").each((_index, row) => {
-    if (match) return;
     const cells = $(row).find("td");
-    if ($(cells[crnColumn]).text().trim() !== crn) return;
+    const crn = $(cells[crnColumn]).text().trim();
+    if (!crn || sections.has(crn)) return;
 
     // Read the nested definition list in the "Section Details" cell
     const details: Record<string, string> = {};
@@ -80,16 +98,57 @@ function findSectionByCrn(html: string, crn: string): SectionData | null {
       .map((label) => details[label])
       .join("; ");
 
-    match = {
+    sections.set(crn, {
       crn,
       availability:
         details.availability || statusLabel.replace(/^Section\s+/i, ""),
       status: "",
       restricted: restrictions,
-    };
+    });
   });
 
-  return match;
+  return sections;
+}
+
+async function fetchSections(url: string): Promise<Map<string, SectionData>> {
+  const response = await axios.get(url, {
+    headers: {
+      "User-Agent":
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+      Accept: "text/html",
+    },
+  });
+
+  // Sections are rendered server-side into #schedule-course-table.
+  // (Course Explorer previously embedded them as a `var sectionDataObj = [...]`
+  // JavaScript array; that variable no longer exists.)
+  return parseSections(response.data);
+}
+
+/**
+ * Get a course page, from the cache if it was downloaded recently
+ */
+function getCoursePage(url: string): CoursePage {
+  const cached = pageCache.get(url);
+  if (cached && Date.now() - cached.fetchedAt < CACHE_MS) return cached;
+
+  const page = { fetchedAt: Date.now(), sections: fetchSections(url) };
+  pageCache.delete(url); // so that it is added back as the newest
+  pageCache.set(url, page);
+  if (pageCache.size > MAX_CACHED_PAGES) {
+    pageCache.delete(pageCache.keys().next().value as string);
+  }
+
+  // Don't reuse a failed download, or the page without sections that Course
+  // Explorer serves when it is blocking requests
+  const forget = () => {
+    if (pageCache.get(url) === page) pageCache.delete(url);
+  };
+  page.sections.then((sections) => {
+    if (sections.size === 0) forget();
+  }, forget);
+
+  return page;
 }
 
 /**
@@ -152,20 +211,8 @@ export const ClassSectionProxy = async (
 
     const url = `${UIUC_BASE_URL}/schedule/${year}/${semester}/${subject}/${courseNumber}`;
 
-    const response = await axios.get(url, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
-        Accept: "text/html",
-      },
-    });
-
-    const html = response.data;
-
-    // Sections are rendered server-side into #schedule-course-table.
-    // (Course Explorer previously embedded them as a `var sectionDataObj = [...]`
-    // JavaScript array; that variable no longer exists.)
-    const section = findSectionByCrn(html, String(crn));
+    const { fetchedAt, sections } = getCoursePage(url);
+    const section = (await sections).get(String(crn));
 
     if (!section) {
       return res.status(404).send({
@@ -188,15 +235,17 @@ export const ClassSectionProxy = async (
       statusCategory = "restricted";
     }
 
-    res.setHeader("Last-Modified", new Date().toUTCString());
-    res.setHeader("Cache-Control", "max-age=300"); // Cache for 5 minutes
+    // Let browsers keep the answer until this copy of the page expires
+    const maxAge = Math.ceil((fetchedAt + CACHE_MS - Date.now()) / 1000);
+    res.setHeader("Last-Modified", new Date(fetchedAt).toUTCString());
+    res.setHeader("Cache-Control", `max-age=${Math.max(0, maxAge)}`);
 
     return res.status(200).json({
       crn: section.crn,
       availability,
       status: statusCategory,
       restrictions,
-      lastUpdated: new Date().toISOString(),
+      lastUpdated: new Date(fetchedAt).toISOString(),
     });
   } catch (err: any) {
     console.error("Error fetching section data:", err.message);

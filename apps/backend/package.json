@@ -20,6 +20,7 @@
     "serve-debug:windows": "set NODE_EXTRA_CA_CERTS=%cd%/intermediate.pem && nodemon --inspect dist/server.js",
     "watch-debug": "concurrently -k -p \"[{name}]\" -n \"TypeScript,Node\" -c \"cyan.bold,green.bold\" \"yarn watch-ts\" \"yarn serve-debug\"",
     "typecheck": "tsc --noEmit",
+    "test": "tsc && node --test test/classSection.test.js",
     "lint": "eslint \"src/**/*.{js,ts}\"",
     "lint:fix": "eslint \"src/**/*.{js,ts}\" --fix",
     "format": "prettier \"src/**/*.{js,ts,md,json}\" \"*.{js,ts,md,json}\" --write",

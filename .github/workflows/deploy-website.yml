@@ -68,6 +68,11 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
+      # The crawler's files are indented and include course descriptions, which
+      # the website doesn't use
+      - name: Shrink course data
+        run: node scripts/slimCourseData.js build
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,125 @@
+// Runs against the compiled output: `npm test` builds it first.
+const { test, beforeEach, mock } = require("node:test");
+const assert = require("node:assert/strict");
+const axios = require("axios");
+
+const { classSection } = require("../dist/classSection/index.js");
+
+const MINUTE = 60 * 1000;
+
+const row = (crn, availability) => `
+  <tr>
+    <td>${crn}</td>
+    <td><dl><dt>Availability:</dt><dd>${availability}</dd></dl></td>
+  </tr>`;
+
+const page = (...rows) => `
+  <table id="schedule-course-table">
+    <thead><tr><th>CRN</th><th>Section Details</th></tr></thead>
+    <tbody>${rows.join("")}</tbody>
+  </table>`;
+
+const PAGE = page(
+  row("11111", "Open"),
+  row("22222", "Closed"),
+  row("33333", "Open (Restricted)")
+);
+
+let download;
+let course = 0;
+
+const lookup = (crn, courseNumber = course) =>
+  classSection(
+    {
+      url: `https://example.com/api/classSection?term=202702&subject=CS&courseNumber=${courseNumber}&crn=${crn}`,
+    },
+    { error: () => {} }
+  );
+
+beforeEach(() => {
+  mock.restoreAll();
+  mock.timers.reset();
+  mock.timers.enable({ apis: ["Date"], now: Date.UTC(2027, 0, 1) });
+  mock.method(console, "error", () => {});
+  download = mock.method(axios, "get", async () => ({ data: PAGE }));
+  // The cache outlives a test, so each one looks up its own course
+  course += 1;
+});
+
+test("one download answers every section of a course", async () => {
+  const statuses = [];
+  for (const crn of ["11111", "22222", "33333"]) {
+    statuses.push((await lookup(crn)).jsonBody.status);
+  }
+  assert.deepEqual(statuses, ["open", "closed", "restricted"]);
+  assert.equal(download.mock.callCount(), 1);
+});
+
+test("lookups that arrive together share one download", async () => {
+  const results = await Promise.all([lookup("11111"), lookup("22222")]);
+  assert.deepEqual(
+    results.map((result) => result.status),
+    [200, 200]
+  );
+  assert.equal(download.mock.callCount(), 1);
+});
+
+test("a page is downloaded again after 5 minutes", async () => {
+  await lookup("11111");
+  download.mock.mockImplementation(async () => ({
+    data: page(row("11111", "Closed")),
+  }));
+
+  mock.timers.tick(5 * MINUTE - 1);
+  assert.equal((await lookup("11111")).jsonBody.status, "open");
+  mock.timers.tick(1);
+  assert.equal((await lookup("11111")).jsonBody.status, "closed");
+  assert.equal(download.mock.callCount(), 2);
+});
+
+test("browsers may keep an answer only until the page expires", async () => {
+  const first = await lookup("11111");
+  assert.equal(first.headers["Cache-Control"], "max-age=300");
+
+  mock.timers.tick(4 * MINUTE);
+  const second = await lookup("22222");
+  assert.equal(second.headers["Cache-Control"], "max-age=60");
+  assert.equal(second.jsonBody.lastUpdated, first.jsonBody.lastUpdated);
+});
+
+test("courses are cached separately", async () => {
+  await lookup("11111", "a");
+  await lookup("11111", "b");
+  assert.equal(download.mock.callCount(), 2);
+});
+
+test("a failed download is not reused", async () => {
+  download.mock.mockImplementation(async () => {
+    throw new Error("network down");
+  });
+  const failed = await lookup("11111");
+  assert.equal(failed.status, 502);
+  assert.equal(failed.headers["Cache-Control"], undefined);
+
+  download.mock.mockImplementation(async () => ({ data: PAGE }));
+  assert.equal((await lookup("11111")).status, 200);
+});
+
+test("a page without sections is not reused", async () => {
+  download.mock.mockImplementation(async () => ({ data: page() }));
+  assert.equal((await lookup("11111")).status, 404);
+
+  download.mock.mockImplementation(async () => ({ data: PAGE }));
+  assert.equal((await lookup("11111")).status, 200);
+});
+
+test("only the newest 200 courses are kept", async () => {
+  await lookup("11111", "oldest");
+  for (let i = 0; i < 200; i += 1) await lookup("11111", `filler${i}`);
+  download.mock.resetCalls();
+
+  await lookup("11111", "filler199");
+  assert.equal(download.mock.callCount(), 0);
+  await lookup("11111", "oldest");
+  assert.equal(download.mock.callCount(), 1);
+});
