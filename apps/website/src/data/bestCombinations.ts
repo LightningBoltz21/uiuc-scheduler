@@ -350,7 +350,9 @@ export default function findBestCombinations({
     );
   courses.sort((a, b) => countChoices(a) - countChoices(b));
 
-  // Bit sets of the choices that each choice conflicts with
+  // Bit sets of the choices that each choice conflicts with.
+  // Pinned sections are kept even if they overlap with each other,
+  // and the sections that don't fit them have already been left out.
   const wordCount = Math.ceil(choices.length / 32);
   const conflicts = choices.map(() => new Int32Array(wordCount));
   const setBit = (bits: Int32Array, index: number): void => {
@@ -358,8 +360,11 @@ export default function findBestCombinations({
   };
   const hasBit = (bits: Int32Array, index: number): boolean =>
     ((bits[index >> 5] as number) & (1 << (index & 31))) !== 0;
-  choices.forEach((a, i) => {
-    choices.slice(i + 1).forEach((b) => {
+  const unpinnedChoices = choices.filter(
+    ({ section }) => !pinnedSet.has(section.crn)
+  );
+  unpinnedChoices.forEach((a, i) => {
+    unpinnedChoices.slice(i + 1).forEach((b) => {
       if (a.section.course === b.section.course) return;
       if (!hasConflictBetween(a.section, b.section)) return;
       setBit(conflicts[a.index] as Int32Array, b.index);
