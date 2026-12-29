@@ -81,11 +81,6 @@ function startServiceWorker(site: Record<string, Answer>): {
     ): Promise<void> => {
       saved.set(getUrl(request), await response.text());
     },
-    add: async (url: string): Promise<void> => {
-      const response = await fakeFetch(url);
-      if (!response.ok) throw new TypeError('Request failed');
-      saved.set(url, await response.text());
-    },
     keys: (): Promise<{ url: string }[]> =>
       Promise.resolve(Array.from(saved.keys(), (url) => ({ url }))),
     delete: ({ url }: { url: string }): Promise<boolean> =>
@@ -206,6 +201,26 @@ describe('service worker', () => {
     const scriptUrl = `${SITE}static/js/main.v1.js`;
     expect(await worker.open(scriptUrl, { mode: 'no-cors' })).toBe('script v1');
     expect(worker.downloads).toEqual([]);
+  });
+
+  it('downloads a new version only once', async () => {
+    const site = makeSite('v1');
+    const worker = startServiceWorker(site);
+    await worker.install();
+    Object.assign(site, makeSite('v2'));
+    const scriptUrl = `${SITE}static/js/main.v2.js`;
+    site[scriptUrl] = { body: 'script v2', delay: 50 };
+    worker.downloads.length = 0;
+
+    // The page asks for its script while the new version is being saved
+    const [page, script] = await Promise.all([
+      worker.open(SITE),
+      worker.open(scriptUrl, { mode: 'no-cors' }),
+    ]);
+    expect(page).toBe(makePage('v2'));
+    expect(script).toBe('script v2');
+    expect(worker.downloads.filter((url) => url === scriptUrl)).toHaveLength(1);
+    expect(worker.saved.get(scriptUrl)).toBe('script v2');
   });
 
   it('keeps the last two versions', async () => {
