@@ -1,5 +1,6 @@
 import { Immutable, castImmutable, castDraft } from 'immer';
-import { useCallback, useEffect, useState } from 'react';
+import isEqual from 'lodash/isEqual';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
@@ -43,6 +44,14 @@ export default function useRawFriendDataFromFirebase(
   const [friendData, setFriendData] = useState<FriendDataState>({
     type: 'loading',
   });
+  // The newest data, including changes that React hasn't rendered yet.
+  // Reading it from a `setFriendData` callback isn't safe,
+  // because React sometimes runs those later.
+  const latestFriendData = useRef(friendData);
+  const updateFriendData = useCallback((next: FriendDataState): void => {
+    latestFriendData.current = next;
+    setFriendData(next);
+  }, []);
 
   const [permanentError, setPermanentError] = useState<
     LoadingStateError | LoadingStateCustom | null
@@ -59,48 +68,42 @@ export default function useRawFriendDataFromFirebase(
         },
         (doc) => {
           const data = doc.data();
+          const { current } = latestFriendData;
           if (data == null) {
-            setFriendData({ type: 'nonExistant' });
-          } else {
-            setFriendData({
-              type: 'exists',
-              data: doc.data() as FriendData,
-            });
+            updateFriendData({ type: 'nonExistant' });
+          } else if (
+            // Firebase also reports our own changes back, as a new object.
+            // Skip those, or the whole app would process each change twice.
+            current.type !== 'exists' ||
+            !isEqual(current.data, data)
+          ) {
+            updateFriendData({ type: 'exists', data });
           }
         }
       );
     return (): void => {
       removeFriendsSnapshotListener();
     };
-  }, [account.id]);
+  }, [account.id, updateFriendData]);
 
   const setFriendDataPersistent = useCallback(
     (
       next: ((current: FriendData | null) => FriendData | null) | FriendData
     ): void => {
-      let nextFriendData;
-      setFriendData((state: FriendDataState) => {
-        if (typeof next === 'function') {
-          let currentFriendData;
-          if (state.type === 'exists') {
-            currentFriendData = state.data;
-          } else {
-            currentFriendData = null;
-          }
-          nextFriendData = next(currentFriendData);
-        } else {
-          nextFriendData = next;
-        }
-        if (nextFriendData === null) return state;
+      const { current } = latestFriendData;
+      const currentFriendData = current.type === 'exists' ? current.data : null;
+      const nextFriendData =
+        typeof next === 'function' ? next(currentFriendData) : next;
+      // Some callers make an edit that turns out to change nothing
+      if (nextFriendData === null || nextFriendData === currentFriendData)
+        return;
 
-        // Eagerly set the friend data here as well.
-        // It would be okay to wait until Firebase updates the state for us,
-        // (which it will do, even before the network calls are made),
-        // but this allows a window where state can react based on stale state.
-        return { type: 'exists', data: nextFriendData };
-      });
+      // Eagerly set the friend data here as well.
+      // It would be okay to wait until Firebase updates the state for us,
+      // (which it will do, even before the network calls are made),
+      // but this allows a window where state can react based on stale state.
+      updateFriendData({ type: 'exists', data: nextFriendData });
 
-      if (nextFriendData === undefined || nextFriendData === null) return;
       friendsCollection
         .doc(account.id)
         .set(nextFriendData)
@@ -116,7 +119,7 @@ export default function useRawFriendDataFromFirebase(
           );
         });
     },
-    [account.id]
+    [account.id, updateFriendData]
   );
 
   // Perform a transaction if the type is non-existent,

@@ -1,5 +1,6 @@
 import { Immutable, castImmutable, castDraft } from 'immer';
-import { useCallback, useEffect, useState } from 'react';
+import isEqual from 'lodash/isEqual';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
@@ -45,6 +46,14 @@ export default function useRawScheduleDataFromFirebase(
   const [scheduleData, setScheduleData] = useState<ScheduleDataState>({
     type: 'loading',
   });
+  // The newest data, including changes that React hasn't rendered yet.
+  // Reading it from a `setScheduleData` callback isn't safe,
+  // because React sometimes runs those later.
+  const latestScheduleData = useRef(scheduleData);
+  const updateScheduleData = useCallback((next: ScheduleDataState): void => {
+    latestScheduleData.current = next;
+    setScheduleData(next);
+  }, []);
   const [permanentError, setPermanentError] = useState<
     LoadingStateError | LoadingStateCustom | null
   >(null);
@@ -60,18 +69,21 @@ export default function useRawScheduleDataFromFirebase(
         },
         (doc) => {
           const data = doc.data();
+          const { current } = latestScheduleData;
           if (data == null) {
-            setScheduleData({ type: 'nonExistant' });
-          } else {
-            setScheduleData({
-              type: 'exists',
-              data: doc.data() as AnyScheduleData,
-            });
+            updateScheduleData({ type: 'nonExistant' });
+          } else if (
+            // Firebase also reports our own changes back, as a new object.
+            // Skip those, or the whole app would process each change twice.
+            current.type !== 'exists' ||
+            !isEqual(current.data, data)
+          ) {
+            updateScheduleData({ type: 'exists', data });
           }
         }
       );
     return (): void => removeSnapshotListener();
-  }, [account.id]);
+  }, [account.id, updateScheduleData]);
 
   const setScheduleDataPersistent = useCallback(
     (
@@ -79,29 +91,20 @@ export default function useRawScheduleDataFromFirebase(
         | ((current: AnyScheduleData | null) => AnyScheduleData | null)
         | AnyScheduleData
     ): void => {
-      let nextScheduleData;
-      setScheduleData((state: ScheduleDataState) => {
-        if (typeof next === 'function') {
-          let currentScheduleData;
-          if (state.type === 'exists') {
-            currentScheduleData = state.data;
-          } else {
-            currentScheduleData = null;
-          }
-          nextScheduleData = next(currentScheduleData);
-        } else {
-          nextScheduleData = next;
-        }
-        if (nextScheduleData === null) return state;
+      const { current } = latestScheduleData;
+      const currentScheduleData =
+        current.type === 'exists' ? current.data : null;
+      const nextScheduleData =
+        typeof next === 'function' ? next(currentScheduleData) : next;
+      // Some callers make an edit that turns out to change nothing
+      if (nextScheduleData === null || nextScheduleData === currentScheduleData)
+        return;
 
-        // Eagerly set the schedule data here as well.
-        // It would be okay to wait until Firebase updates the state for us,
-        // (which it will do, even before the network calls are made),
-        // but this allows a window where state can react based on stale state.
-        return { type: 'exists', data: nextScheduleData };
-      });
-
-      if (nextScheduleData === undefined || nextScheduleData === null) return;
+      // Eagerly set the schedule data here as well.
+      // It would be okay to wait until Firebase updates the state for us,
+      // (which it will do, even before the network calls are made),
+      // but this allows a window where state can react based on stale state.
+      updateScheduleData({ type: 'exists', data: nextScheduleData });
 
       schedulesCollection
         .doc(account.id)
@@ -118,7 +121,7 @@ export default function useRawScheduleDataFromFirebase(
           );
         });
     },
-    [account.id]
+    [account.id, updateScheduleData]
   );
 
   // Perform a transaction if the type is non-existent,
