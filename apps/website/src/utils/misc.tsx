@@ -299,7 +299,8 @@ export async function sleep({
 }
 
 // Object that stores the estimated date range for a semester.
-// Used to estimate the date range of recurring events.
+// Used to estimate the date range of recurring events,
+// and of classes whose dates aren't known.
 const termDates: Record<string, { from: string; to: string }> = {
   Spring: {
     from: '05 Jan',
@@ -313,7 +314,23 @@ const termDates: Record<string, { from: string; to: string }> = {
     from: '15 Aug',
     to: '15 Dec',
   },
+  // Starts in December of the year before
+  Winter: {
+    from: '15 Dec',
+    to: '20 Jan',
+  },
 };
+
+// The index is the day of the week, starting with Sunday
+const CALENDAR_DAYS = [
+  { day: 'U', ics: 'SU' },
+  { day: 'M', ics: 'MO' },
+  { day: 'T', ics: 'TU' },
+  { day: 'W', ics: 'WE' },
+  { day: 'R', ics: 'TH' },
+  { day: 'F', ics: 'FR' },
+  { day: 'S', ics: 'SA' },
+];
 
 const getDateRange = (term: string): DateRange => {
   const [sem, year] = getSemesterName(term).split(' ');
@@ -323,6 +340,8 @@ const getDateRange = (term: string): DateRange => {
   if (!range) return defaultRange;
   const from = new Date(`${range.from} ${year}`);
   const to = new Date(`${range.to} ${year}`);
+  if (from > to) from.setFullYear(from.getFullYear() - 1);
+  to.setHours(23, 59, 59);
   return { from, to };
 };
 
@@ -361,11 +380,13 @@ export function exportCoursesToCalendar(
     description = '',
     location = ''
   ): void => {
-    const { from } = dateRange;
+    const calendarDays = CALENDAR_DAYS.filter(({ day }) => days.includes(day));
+    // Arranged classes have a time of -1
+    if (calendarDays.length === 0 || period.start < 0) return;
+
+    const { from, to } = dateRange;
     const begin = new Date(from.getTime());
-    while (
-      !days.includes(['-', 'M', 'T', 'W', 'R', 'F', '-'][begin.getDay()] ?? '-')
-    ) {
+    while (!days.includes(CALENDAR_DAYS[begin.getDay()]?.day ?? '')) {
       begin.setDate(begin.getDate() + 1);
     }
     const startTime = period.start;
@@ -375,29 +396,27 @@ export function exportCoursesToCalendar(
     end.setHours(endTime / 60, endTime % 60);
     const rrule = {
       freq: 'WEEKLY',
-      byday: days
-        .map(
-          (day) =>
-            ({ M: 'MO', T: 'TU', W: 'WE', R: 'TH', F: 'FR' }[day] ?? null)
-        )
-        .filter((day) => !!day),
+      until: to.toISOString(),
+      byday: calendarDays.map(({ ics: icsDay }) => icsDay),
     };
     cal.addEvent(subject, description, location, begin, end, rrule);
   };
+
+  const range = getDateRange(term);
 
   pinnedCrns.forEach((crn) => {
     const section = oscar.findSection(crn);
     if (section == null) return;
 
     section.meetings.forEach((meeting) => {
-      if (!meeting.period || !meeting.days.length) return;
+      if (!meeting.period) return;
       const subject = section.course.id;
       const description = section.course.title;
       const location = meeting.where;
       addEventsToCalendar(
         meeting.period,
         meeting.days,
-        meeting.dateRange,
+        meeting.dateRange ?? range,
         subject,
         description,
         location
@@ -405,7 +424,6 @@ export function exportCoursesToCalendar(
     });
   });
 
-  const range = getDateRange(term);
   events.forEach((event) => {
     addEventsToCalendar(
       { ...event.period },

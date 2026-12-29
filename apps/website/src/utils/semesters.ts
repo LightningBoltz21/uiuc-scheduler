@@ -43,8 +43,7 @@ export function getSemesterName(term: string): string {
     }
   })();
 
-  // Winter terms in Dec belong to next year (202612 = Winter 2026/2027)
-  const displayYear =
-    monthNum === 12 ? (parseInt(year, 10) + 1).toString() : year;
-  return `${semester} ${displayYear}`;
+  // Winter terms are named after the year they end in: 202712 starts in
+  // December 2026 and is listed as "Winter 2026-2027"
+  return `${semester} ${year}`;
 }
