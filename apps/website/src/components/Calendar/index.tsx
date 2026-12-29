@@ -5,7 +5,7 @@ import { FriendScheduleData } from '../../data/types';
 import { Section } from '../../data/beans';
 import { CLOSE, DAYS, OPEN, RECURRING_EVENTS } from '../../constants';
 import { classes, timeToShortString } from '../../utils/misc';
-import { SectionBlocks, EventBlocks, CompareBlocks } from '..';
+import { SectionBlocks, EventBlocks } from '..';
 import { ScheduleContext, FriendContext } from '../../contexts';
 import { makeSizeInfoKey } from '../TimeBlocks';
 import { EventBlockPosition } from '../EventBlocks';
@@ -156,8 +156,7 @@ export default function Calendar({
 
   // Sort meetings by meeting length
   meetings.sort(
-    (a, b) =>
-      a.period.end - a.period.start - (b.period.end - b.period.start) ?? 0
+    (a, b) => a.period.end - a.period.start - (b.period.end - b.period.start)
   );
 
   const userSchedules: { data: FriendCrnData; overlay: boolean }[] = [];
@@ -229,8 +228,7 @@ export default function Calendar({
           });
           friendMeetings.sort(
             (a, b) =>
-              a.period.end - a.period.start - (b.period.end - b.period.start) ??
-              0
+              a.period.end - a.period.start - (b.period.end - b.period.start)
           );
           meetings.push(...friendMeetings);
         })
@@ -302,6 +300,20 @@ export default function Calendar({
   type SelectedMeeting = [crn: string, meetingIndex: number, day: string];
   const [selectedMeeting, setSelectedMeeting] =
     React.useState<SelectedMeeting | null>(null);
+
+  const selectionProps = (
+    key: string
+  ): {
+    selectedMeeting: [number, string] | null;
+    onSelectMeeting: (meeting: [number, string] | null) => void;
+  } => ({
+    selectedMeeting:
+      selectedMeeting !== null && selectedMeeting[0] === key
+        ? [selectedMeeting[1], selectedMeeting[2]]
+        : null,
+    onSelectMeeting: (meeting): void =>
+      setSelectedMeeting(meeting && [key, meeting[0], meeting[1]]),
+  });
 
   const deviceHasHover = useMedia('(hover: hover)');
   // Render pinned CRNS in the order of their first meeting in the day,
@@ -383,18 +395,7 @@ export default function Calendar({
             includeDetailsPopover={!isAutosized && !capture}
             includeContent={!preview}
             sizeInfo={meetingSizeInfo[crn] ?? {}}
-            selectedMeeting={
-              selectedMeeting !== null && selectedMeeting[0] === crn
-                ? [selectedMeeting[1], selectedMeeting[2]]
-                : null
-            }
-            onSelectMeeting={(meeting: [number, string] | null): void => {
-              if (meeting === null) {
-                setSelectedMeeting(null);
-              } else {
-                setSelectedMeeting([crn, meeting[0], meeting[1]]);
-              }
-            }}
+            {...selectionProps(crn)}
             deviceHasHover={deviceHasHover}
             canBeTabFocused={!isAutosized && !capture}
           />
@@ -428,50 +429,23 @@ export default function Calendar({
               deviceHasHover={deviceHasHover}
               daysRef={daysRef}
               timesRef={timesRef}
-              selectedMeeting={
-                selectedMeeting !== null && selectedMeeting[0] === event.id
-                  ? [selectedMeeting[1], selectedMeeting[2]]
-                  : null
-              }
-              onSelectMeeting={(meeting: [number, string] | null): void => {
-                if (meeting === null) {
-                  setSelectedMeeting(null);
-                } else {
-                  setSelectedMeeting([event.id, meeting[0], meeting[1]]);
-                }
-              }}
+              {...selectionProps(event.id)}
             />
           ))}
         {compare &&
           userSchedules.map(({ data, overlay }) => (
-            <CompareBlocks
+            <SectionBlocks
               key={`${data.scheduleId}-${data.crn}`}
               crn={data.crn}
               owner={data.friend}
-              scheduleId={data.scheduleId}
+              schedule={data.scheduleId}
               scheduleName={data.scheduleName}
               capture={capture}
               includeDetailsPopover={!isAutosized && !capture}
               includeContent={!preview}
               sizeInfo={meetingSizeInfo[`${data.scheduleId}-${data.crn}`] ?? {}}
               overlay={overlay}
-              selectedMeeting={
-                selectedMeeting !== null &&
-                selectedMeeting[0] === `${data.scheduleId}-${data.crn}`
-                  ? [selectedMeeting[1], selectedMeeting[2]]
-                  : null
-              }
-              onSelectMeeting={(meeting: [number, string] | null): void => {
-                if (meeting === null) {
-                  setSelectedMeeting(null);
-                } else {
-                  setSelectedMeeting([
-                    `${data.scheduleId}-${data.crn}`,
-                    meeting[0],
-                    meeting[1],
-                  ]);
-                }
-              }}
+              {...selectionProps(`${data.scheduleId}-${data.crn}`)}
               deviceHasHover={deviceHasHover}
               canBeTabFocused={!isAutosized && !capture}
             />
@@ -491,23 +465,7 @@ export default function Calendar({
               includeContent={!preview}
               canBeTabFocused={!isAutosized && !capture}
               deviceHasHover={deviceHasHover}
-              selectedMeeting={
-                selectedMeeting !== null &&
-                selectedMeeting[0] === `${data.scheduleId}-${data.id}`
-                  ? [selectedMeeting[1], selectedMeeting[2]]
-                  : null
-              }
-              onSelectMeeting={(meeting: [number, string] | null): void => {
-                if (meeting === null) {
-                  setSelectedMeeting(null);
-                } else {
-                  setSelectedMeeting([
-                    `${data.scheduleId}-${data.id}`,
-                    meeting[0],
-                    meeting[1],
-                  ]);
-                }
-              }}
+              {...selectionProps(`${data.scheduleId}-${data.id}`)}
             />
           ))}
       </div>

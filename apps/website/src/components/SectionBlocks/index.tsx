@@ -19,6 +19,9 @@ export type SectionBlocksProps = {
   className?: string;
   crn: string;
   schedule?: string;
+  // Only shown when comparing schedules
+  owner?: string;
+  scheduleName?: string;
   overlay?: boolean;
   capture: boolean;
   includeDetailsPopover: boolean;
@@ -36,6 +39,8 @@ export default function SectionBlocks({
   className,
   crn,
   schedule,
+  owner,
+  scheduleName,
   overlay = false,
   capture,
   sizeInfo,
@@ -90,6 +95,8 @@ export default function SectionBlocks({
               },
             ]}
             popover={[
+              { name: 'Owner', content: owner },
+              { name: 'Schedule', content: scheduleName },
               {
                 name: 'Course Name',
                 content: section.course.title,
