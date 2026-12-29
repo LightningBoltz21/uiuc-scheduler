@@ -34,6 +34,7 @@ import {
   StageMigrateScheduleData,
   StageCreateScheduleDataProducer,
   StageExtractTermScheduleData,
+  StageStartOscarDownload,
   StageLoadOscarData,
   StageExtractScheduleVersion,
   StageSkeletonProps,
@@ -94,118 +95,129 @@ export default function DataLoader({
                   currentTerm,
                 };
                 return (
-                  <StageLoadAccount skeletonProps={{ termsState }}>
-                    {({ accountState }): React.ReactElement => (
-                      <GroupLoadScheduleData
-                        accountState={accountState}
-                        skeletonProps={{ termsState, accountState }}
-                      >
-                        {({
-                          scheduleData,
-                          updateScheduleData,
-                        }): React.ReactElement => (
-                          <StageExtractTermScheduleData
+                  <StageStartOscarDownload term={currentTerm}>
+                    {({ oscarState }): React.ReactElement => (
+                      <StageLoadAccount skeletonProps={{ termsState }}>
+                        {({ accountState }): React.ReactElement => (
+                          <GroupLoadScheduleData
+                            accountState={accountState}
                             skeletonProps={{ termsState, accountState }}
-                            currentTerm={currentTerm}
-                            scheduleData={scheduleData}
-                            updateScheduleData={updateScheduleData}
                           >
                             {({
-                              termScheduleData,
-                              updateTermScheduleData,
+                              scheduleData,
+                              updateScheduleData,
                             }): React.ReactElement => (
-                              <GroupLoadFriendScheduleData
+                              <StageExtractTermScheduleData
                                 skeletonProps={{ termsState, accountState }}
-                                accountState={accountState}
                                 currentTerm={currentTerm}
+                                scheduleData={scheduleData}
+                                updateScheduleData={updateScheduleData}
                               >
                                 {({
-                                  friendScheduleData,
-                                  updateFriendTermData,
-                                  updateFriendInfo,
+                                  termScheduleData,
+                                  updateTermScheduleData,
                                 }): React.ReactElement => (
-                                  <StageLoadOscarData
+                                  <GroupLoadFriendScheduleData
                                     skeletonProps={{ termsState, accountState }}
-                                    term={currentTerm}
+                                    accountState={accountState}
+                                    currentTerm={currentTerm}
                                   >
-                                    {({ oscar }): React.ReactElement => (
-                                      <StageExtractScheduleVersion
+                                    {({
+                                      friendScheduleData,
+                                      updateFriendTermData,
+                                      updateFriendInfo,
+                                    }): React.ReactElement => (
+                                      <StageLoadOscarData
                                         skeletonProps={{
                                           termsState,
                                           accountState,
                                         }}
-                                        currentVersionRaw={currentVersionRaw}
-                                        setVersion={setVersion}
-                                        termScheduleData={termScheduleData}
-                                        updateTermScheduleData={
-                                          updateTermScheduleData
-                                        }
+                                        oscarState={oscarState}
                                       >
-                                        {({
-                                          currentVersion,
-                                          scheduleVersion,
-                                          updateScheduleVersion,
-                                        }): React.ReactElement => (
-                                          <StageSeedSampleSchedule
+                                        {({ oscar }): React.ReactElement => (
+                                          <StageExtractScheduleVersion
                                             skeletonProps={{
                                               termsState,
                                               accountState,
                                             }}
-                                            oscar={oscar}
-                                            scheduleData={scheduleData}
-                                            currentTerm={currentTerm}
-                                            currentVersion={currentVersion}
-                                            updateScheduleVersion={
-                                              updateScheduleVersion
+                                            currentVersionRaw={
+                                              currentVersionRaw
+                                            }
+                                            setVersion={setVersion}
+                                            termScheduleData={termScheduleData}
+                                            updateTermScheduleData={
+                                              updateTermScheduleData
                                             }
                                           >
-                                            {(): React.ReactElement => (
-                                              <ContextProvider
-                                                terms={terms}
-                                                currentTerm={currentTerm}
-                                                setTerm={setTerm}
-                                                currentVersion={currentVersion}
-                                                setVersion={setVersion}
+                                            {({
+                                              currentVersion,
+                                              scheduleVersion,
+                                              updateScheduleVersion,
+                                            }): React.ReactElement => (
+                                              <StageSeedSampleSchedule
+                                                skeletonProps={{
+                                                  termsState,
+                                                  accountState,
+                                                }}
                                                 oscar={oscar}
-                                                scheduleVersion={
-                                                  scheduleVersion
-                                                }
+                                                scheduleData={scheduleData}
+                                                currentTerm={currentTerm}
+                                                currentVersion={currentVersion}
                                                 updateScheduleVersion={
                                                   updateScheduleVersion
                                                 }
-                                                termScheduleData={
-                                                  termScheduleData
-                                                }
-                                                updateTermScheduleData={
-                                                  updateTermScheduleData
-                                                }
-                                                accountState={accountState}
-                                                friendScheduleData={
-                                                  friendScheduleData
-                                                }
-                                                updateFriendTermData={
-                                                  updateFriendTermData
-                                                }
-                                                updateFriendInfo={
-                                                  updateFriendInfo
-                                                }
                                               >
-                                                {children}
-                                              </ContextProvider>
+                                                {(): React.ReactElement => (
+                                                  <ContextProvider
+                                                    terms={terms}
+                                                    currentTerm={currentTerm}
+                                                    setTerm={setTerm}
+                                                    currentVersion={
+                                                      currentVersion
+                                                    }
+                                                    setVersion={setVersion}
+                                                    oscar={oscar}
+                                                    scheduleVersion={
+                                                      scheduleVersion
+                                                    }
+                                                    updateScheduleVersion={
+                                                      updateScheduleVersion
+                                                    }
+                                                    termScheduleData={
+                                                      termScheduleData
+                                                    }
+                                                    updateTermScheduleData={
+                                                      updateTermScheduleData
+                                                    }
+                                                    accountState={accountState}
+                                                    friendScheduleData={
+                                                      friendScheduleData
+                                                    }
+                                                    updateFriendTermData={
+                                                      updateFriendTermData
+                                                    }
+                                                    updateFriendInfo={
+                                                      updateFriendInfo
+                                                    }
+                                                  >
+                                                    {children}
+                                                  </ContextProvider>
+                                                )}
+                                              </StageSeedSampleSchedule>
                                             )}
-                                          </StageSeedSampleSchedule>
+                                          </StageExtractScheduleVersion>
                                         )}
-                                      </StageExtractScheduleVersion>
+                                      </StageLoadOscarData>
                                     )}
-                                  </StageLoadOscarData>
+                                  </GroupLoadFriendScheduleData>
                                 )}
-                              </GroupLoadFriendScheduleData>
+                              </StageExtractTermScheduleData>
                             )}
-                          </StageExtractTermScheduleData>
+                          </GroupLoadScheduleData>
                         )}
-                      </GroupLoadScheduleData>
+                      </StageLoadAccount>
                     )}
-                  </StageLoadAccount>
+                  </StageStartOscarDownload>
                 );
               }}
             </StageEnsureValidTerm>
