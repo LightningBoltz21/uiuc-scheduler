@@ -282,7 +282,6 @@ type FailureContentProps = {
 function FailureContent({ error }: FailureContentProps): React.ReactElement {
   return (
     <div className="invitation-accept-modal-content">
-      <img src="/mascot.png" alt="buzz" className="buzz-image" />
       <div className="heading">Failed to add new schedules</div>
       <div className="error-sub-heading">
         {error === 'invalid-invite'

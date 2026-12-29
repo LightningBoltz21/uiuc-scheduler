@@ -25,7 +25,6 @@ export default function Maintenance(): React.ReactElement {
               <br />
             </p>
           </div>
-          <img alt="UIUC Scheduler Logo" src="/mascot.png" />
         </div>
       </div>
     </div>
