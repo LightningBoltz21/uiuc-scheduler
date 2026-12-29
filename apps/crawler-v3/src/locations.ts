@@ -68,6 +68,7 @@ const BUILDING_NAME_ALIASES = new Map<string, string>([
   ['Literatures Cultures & Ling', 'Languages, Cultures, and Linguistics Building'],
 
   // Buildings with abbreviated names in scraped data
+  ['Meat Science Laboratory', 'Meat Sciences Laboratory'],
   ['Materials Science & Eng Bld', 'Materials Science and Engineering Building'],
   ['Newmark Civil Engineering Bldg', 'Newmark Civil Engineering Laboratory'],
   ['Sidney Lu Mech Engr Bldg', 'Sidney Lu Mechanical Engineering Building'],
