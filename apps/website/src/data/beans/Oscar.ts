@@ -42,7 +42,15 @@ export default class Oscar {
 
   sortingOptions: SortingOption[];
 
-  constructor(data: OscarConstructionDate, public term: string) {
+  /**
+   * @param isPartial - Whether `data` has only some of the term's courses
+   * (see `useDownloadSampleOscar`)
+   */
+  constructor(
+    data: OscarConstructionDate,
+    public term: string,
+    public isPartial = false
+  ) {
     const { courses, caches, updatedAt, version } = data;
 
     this.periods = caches.periods.map((period, i) => {
