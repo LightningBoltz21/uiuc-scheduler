@@ -15,11 +15,11 @@
     "format:check": "prettier \"src/**/*.{js,ts,md,json}\" \"*.{js,ts,md,json}\" -l"
   },
   "dependencies": {
+    "@azure/functions": "^4.0.0",
     "axios": "^0.21.1",
     "cheerio": "^1.0.0-rc.12"
   },
   "devDependencies": {
-    "@azure/functions": "^4.0.0",
     "@types/cheerio": "^1.0.0",
     "@types/node": "^20.0.0",
     "@typescript-eslint/eslint-plugin": "^4.1.0",
