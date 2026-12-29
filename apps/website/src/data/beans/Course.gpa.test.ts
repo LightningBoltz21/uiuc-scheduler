@@ -12,17 +12,21 @@ const groupBySubject = group as (
   gpaData: Record<string, unknown>
 ) => Record<string, Record<string, unknown>>;
 
-const course: CrawlerCourse = [
+const makeCourse = (instructor: string): CrawlerCourse => [
   'Title',
-  { A: ['1', [[0, 'M', 'Hall', 0, ['Doe, J'], -1, -1, -1]], 3, 0, 0, [], -1] },
+  {
+    A: ['1', [[0, 'M', 'Hall', 0, [instructor], -1, -1, -1]], 3, 0, 0, [], -1],
+  },
   undefined,
   null,
 ];
 
 // The module remembers downloads, so each test uses its own subjects
-function makeOscar(courseIds: string[]): Oscar {
+function makeOscar(courseIds: string[], instructor = 'Doe, J'): Oscar {
   const data: CrawlerTermData = {
-    courses: Object.fromEntries(courseIds.map((id) => [id, course])),
+    courses: Object.fromEntries(
+      courseIds.map((id) => [id, makeCourse(instructor)])
+    ),
     caches: {
       periods: ['0900 - 0950'],
       dateRanges: [],
@@ -86,6 +90,37 @@ describe('Course.fetchGpa', () => {
       '/gpa/CS.json',
       '/gpa/MATH.json',
     ]);
+  });
+
+  it('averages all grades, not all instructors', async () => {
+    mockFetch.mockResolvedValue(
+      respond(200, {
+        'STAT 107': [
+          { last: 'Doe', first: 'Jane', gpa: 3.5, students: 900 },
+          { last: 'Doe', first: 'John', gpa: 2.5, students: 100 },
+          { last: 'Roe', first: 'Kim', gpa: 2, students: 1000 },
+        ],
+      })
+    );
+    const [first] = makeOscar(['STAT 107']).courses;
+    expect(await first?.fetchGpa()).toEqual({
+      averageGpa: 2.7,
+      // Both could be "Doe, J"
+      'Doe, J': 3.4,
+    });
+  });
+
+  it('finds instructors whose long last name is cut off', async () => {
+    mockFetch.mockResolvedValue(
+      respond(200, {
+        'BIOE 100': [{ last: 'Fagen-Ulmschnei', first: 'Wade A', gpa: 3.2 }],
+      })
+    );
+    const [first] = makeOscar(['BIOE 100'], 'Fagen-Ulmschneider, W').courses;
+    expect(await first?.fetchGpa()).toEqual({
+      averageGpa: 3.2,
+      'Fagen-Ulmschneider, W': 3.2,
+    });
   });
 
   it('has no GPA for a subject without a file, and does not ask again', async () => {
