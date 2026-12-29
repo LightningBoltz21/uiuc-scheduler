@@ -45,12 +45,6 @@ export type ICS = {
   ): false | string[];
 };
 
-export interface Combination {
-  crns: string[];
-  startMap: Record<string, number>;
-  endMap: Record<string, number>;
-}
-
 export interface Period {
   start: number;
   end: number;

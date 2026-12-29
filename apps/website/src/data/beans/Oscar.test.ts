@@ -28,11 +28,18 @@ function makeOtherCourse(): CrawlerCourse {
   });
 }
 
-describe('Oscar.getCombinations', () => {
+describe('Oscar.getBestCombinations', () => {
   it('pairs a lecture with a discussion in the same time slot', () => {
     const oscar = makeOscar({ 'AAA 101': makeOverlappingCourse() });
-    const combinations = oscar.getCombinations(['AAA 101'], [], [], []);
-    expect(combinations.map(({ crns }) => crns)).toEqual([
+    const { crnsList } = oscar.getBestCombinations(
+      ['AAA 101'],
+      [],
+      [],
+      [],
+      0,
+      10
+    );
+    expect(crnsList).toEqual([
       ['10001', '10003'],
       ['10001', '10004'],
       ['10002', '10003'],
@@ -42,22 +49,28 @@ describe('Oscar.getCombinations', () => {
 
   it('keeps one result after every section of a combination is pinned', () => {
     const oscar = makeOscar({ 'AAA 101': makeOverlappingCourse() });
-    const combinations = oscar.getCombinations(
+    const { crnsList } = oscar.getBestCombinations(
       ['AAA 101'],
       ['10001', '10003'],
       [],
-      []
+      [],
+      0,
+      10
     );
-    expect(combinations.map(({ crns }) => crns)).toEqual([[]]);
+    expect(crnsList).toEqual([[]]);
   });
 
   it('still offers lectures when only the overlapping discussion is pinned', () => {
     const oscar = makeOscar({ 'AAA 101': makeOverlappingCourse() });
-    const combinations = oscar.getCombinations(['AAA 101'], ['10003'], [], []);
-    expect(combinations.map(({ crns }) => crns)).toEqual([
-      ['10001'],
-      ['10002'],
-    ]);
+    const { crnsList } = oscar.getBestCombinations(
+      ['AAA 101'],
+      ['10003'],
+      [],
+      [],
+      0,
+      10
+    );
+    expect(crnsList).toEqual([['10001'], ['10002']]);
   });
 
   it('still fills in other courses around pinned overlapping sections', () => {
@@ -65,16 +78,15 @@ describe('Oscar.getCombinations', () => {
       'AAA 101': makeOverlappingCourse(),
       'BBB 101': makeOtherCourse(),
     });
-    const combinations = oscar.getCombinations(
+    const { crnsList } = oscar.getBestCombinations(
       ['AAA 101', 'BBB 101'],
       ['10001', '10003'],
       [],
-      []
+      [],
+      0,
+      10
     );
     // 20001 meets at the same time as the pinned sections, so it is left out
-    expect(combinations.map(({ crns }) => crns)).toEqual([
-      ['20002'],
-      ['20003'],
-    ]);
+    expect(crnsList).toEqual([['20002'], ['20003']]);
   });
 });

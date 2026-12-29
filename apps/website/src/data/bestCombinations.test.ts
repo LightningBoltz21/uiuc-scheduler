@@ -1,6 +1,7 @@
-import findBestCombinations from './bestCombinations';
+import findBestCombinations, { SORTING_OPTIONS } from './bestCombinations';
 import Oscar from './beans/Oscar';
 import { CrawlerCourse, CrawlerSection, Event } from '../types';
+import { getAllCombinations, getScore } from '../utils/testCombinations';
 
 const SCHEDULE_TYPES = ['Lecture', 'Discussion/Recitation', 'Laboratory'];
 const LECTURE = 0;
@@ -122,23 +123,30 @@ describe('findBestCombinations', () => {
       const events = random(3) === 0 ? [WORK] : [];
       const limit = [1, 7, 100][random(3)] as number;
 
-      const all = oscar.getCombinations(
+      const all = getAllCombinations(
+        oscar,
         desiredCourses,
         pinnedCrns,
         excludedCrns,
         events
       );
       if (all.length > limit) truncatedCount += 1;
-      oscar.sortingOptions.forEach((_, sortingOptionIndex) => {
-        const sorted = oscar
-          .sortCombinations(all, sortingOptionIndex, events)
-          .map(({ crns: combinationCrns }) => combinationCrns);
+      SORTING_OPTIONS.forEach(({ ranking }, sortingOptionIndex) => {
+        const scored = all.map((combination) => ({
+          combination,
+          score: getScore(
+            oscar,
+            [...pinnedCrns, ...combination],
+            events,
+            ranking
+          ),
+        }));
         // Averages aren't defined for combinations without any days,
         // so there is no right order to compare to
-        const hasUndefinedOrder =
-          sortingOptionIndex > 0 &&
-          all.some(({ endMap }) => Object.keys(endMap).length === 0);
-        if (hasUndefinedOrder) return;
+        if (scored.some(({ score }) => Number.isNaN(score))) return;
+        const sorted = scored
+          .sort((a, b) => a.score - b.score)
+          .map(({ combination }) => combination);
         expect(
           oscar.getBestCombinations(
             desiredCourses,
@@ -203,7 +211,7 @@ describe('findBestCombinations', () => {
       section.meetings = [];
     });
     expect(oscar.getBestCombinations([id], [], [], [], 1, 10)).toEqual({
-      crnsList: oscar.getCombinations([id], [], [], []).map(({ crns }) => crns),
+      crnsList: getAllCombinations(oscar, [id], [], [], []),
       hasMore: false,
     });
   });
@@ -211,7 +219,7 @@ describe('findBestCombinations', () => {
   it('handles far more combinations than fit into memory', () => {
     const oscar = makeRandomOscar(makeRandom(5), 8, 40);
     const desiredCourses = oscar.courses.map(({ id }) => id);
-    oscar.sortingOptions.forEach(({ ranking }) => {
+    SORTING_OPTIONS.forEach(({ ranking }) => {
       const { crnsList, hasMore } = findBestCombinations({
         oscar,
         desiredCourses,
@@ -232,8 +240,8 @@ describe('findBestCombinations', () => {
   it('still returns valid combinations if it has to stop early', () => {
     const oscar = makeRandomOscar(makeRandom(3), 4, 5);
     const desiredCourses = oscar.courses.map(({ id }) => id);
-    const all = oscar.getCombinations(desiredCourses, [], [], []);
-    const allCrns = new Set(all.map(({ crns }) => String(crns)));
+    const all = getAllCombinations(oscar, desiredCourses, [], [], []);
+    const allCrns = new Set(all.map(String));
     expect(all.length).toBeGreaterThan(100);
 
     const { crnsList, hasMore } = findBestCombinations({

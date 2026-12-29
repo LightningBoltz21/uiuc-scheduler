@@ -7,21 +7,36 @@ import {
   hasConflictBetweenSectionAndEvent,
 } from '../utils/misc';
 import type { Course, Oscar, Section } from './beans';
-import type { Ranking } from './beans/SortingOption';
 
 // A handful of ordinary intro courses have millions of valid combinations
 // (PHYS 211 + MATH 231 + CS 128 has over 10 million), so building all of them
 // just to sort them runs the tab out of memory. This file finds the best ones
 // directly with a "branch and bound" search:
-//  - it picks sections course by course, like `Oscar.getCombinations`,
+//  - it picks sections course by course, like `getAllCombinations`,
 //    and keeps track of when each day starts and ends so far;
 //  - at every step it works out the best score that any schedule containing
 //    the sections picked so far could still get,
 //    and gives up on them if that can't make it into the results.
 //
 // The results are the same as sorting everything and taking the first `limit`,
-// including the order of ties. `bestCombinations.test.ts` checks that
-// against `Oscar.getCombinations`.
+// including the order of ties. `bestCombinations.test.ts` checks that against
+// `getAllCombinations`, a simple version of the same rules for tests.
+
+/**
+ * What a sorting option compares. Lower is always better:
+ *  - `totalSpan`: time from the first class to the last class of each day
+ *  - `averageEnd`: average time that the last class of each day ends
+ *  - `averageStart`: average time that the first class of each day starts,
+ *    negated so that later is better
+ */
+export type Ranking = 'totalSpan' | 'averageEnd' | 'averageStart';
+
+/** Schedules store the index of one of these, so the order can't change */
+export const SORTING_OPTIONS: { label: string; ranking: Ranking }[] = [
+  { label: 'Most Compact', ranking: 'totalSpan' },
+  { label: 'Earliest Ending', ranking: 'averageEnd' },
+  { label: 'Latest Beginning', ranking: 'averageStart' },
+];
 
 // How many times the search may look at a section or add a schedule
 // before it settles for what it has. Finding schedules is NP-hard,
@@ -92,7 +107,7 @@ type Result = {
   score: number;
   /**
    * The position of each section among its alternatives, by course.
-   * `Oscar.getCombinations` lists schedules in the order of their paths.
+   * `getAllCombinations` lists schedules in the order of their paths.
    */
   path: number[];
   crns: string[];
@@ -181,7 +196,7 @@ function calculateScore(ranking: Ranking, { starts, ends }: DayRanges): number {
 
 /**
  * Lists every way to take a course, in the same order
- * (and with the same rules) as `Oscar.getCombinations`.
+ * (and with the same rules) as `getAllCombinations`.
  */
 function getBranches(
   course: Course,
@@ -323,8 +338,9 @@ export default function findBestCombinations({
             course,
             (section) => pinnedSet.has(section.crn),
             (section) => !excludedSet.has(section.crn),
-            // Sections of the same course never conflict with each other;
-            // see `Oscar.getCombinations`
+            // Sections of the same course never conflict with each other:
+            // UIUC lists some lectures and their discussions/labs in the same
+            // time slot (CS 233, PHYS 211)
             (section) =>
               !pinnedSections.some(
                 (pinned) =>
