@@ -30,6 +30,29 @@ function makeRandom(seed: number): (max: number) => number {
   };
 }
 
+function makeOscar(courses: Record<string, CrawlerCourse>): Oscar {
+  return new Oscar(
+    {
+      courses,
+      caches: {
+        periods: PERIODS,
+        dateRanges: ['Jan 19, 2027 - May 5, 2027'],
+        scheduleTypes: SCHEDULE_TYPES,
+        campuses: ['Urbana-Champaign'],
+        attributes: [],
+        gradeBases: ['Letter Graded'],
+        locations: [],
+        finalDates: [],
+        finalTimes: [],
+        fullCourseNames: {},
+      },
+      updatedAt: '2027-01-01T00:00:00.000Z',
+      version: 3,
+    },
+    '202702'
+  );
+}
+
 function makeRandomOscar(
   random: (max: number) => number,
   courseCount: number,
@@ -66,26 +89,7 @@ function makeRandomOscar(
     if (random(3) === 0) addSections(LAB, 'AB');
     courses[`TEST ${i}`] = [`Test ${i}`, sections, undefined, null];
   }
-  return new Oscar(
-    {
-      courses,
-      caches: {
-        periods: PERIODS,
-        dateRanges: ['Jan 19, 2027 - May 5, 2027'],
-        scheduleTypes: SCHEDULE_TYPES,
-        campuses: ['Urbana-Champaign'],
-        attributes: [],
-        gradeBases: ['Letter Graded'],
-        locations: [],
-        finalDates: [],
-        finalTimes: [],
-        fullCourseNames: {},
-      },
-      updatedAt: '2027-01-01T00:00:00.000Z',
-      version: 3,
-    },
-    '202702'
-  );
+  return makeOscar(courses);
 }
 
 const WORK: Event = {
@@ -105,7 +109,13 @@ describe('findBestCombinations', () => {
       const crns = Object.keys(oscar.crnMap);
       const pickCrns = (count: number): string[] =>
         Array.from({ length: count }, () => crns[random(crns.length)] ?? '');
-      const pinnedCrns = Array.from(new Set(pickCrns(random(3))));
+      // Selected sections can overlap, so sometimes select every first lecture
+      const lectureCrns = oscar.courses.map(
+        ({ sections }) => sections[0]?.crn ?? ''
+      );
+      const pinnedCrns = Array.from(
+        new Set(random(4) === 0 ? lectureCrns : pickCrns(random(3)))
+      );
       const excludedCrns = pickCrns(random(4)).filter(
         (crn) => !pinnedCrns.includes(crn)
       );
@@ -146,6 +156,44 @@ describe('findBestCombinations', () => {
     }
     // Make sure that this covers the interesting case
     expect(truncatedCount).toBeGreaterThan(50);
+  });
+
+  it('fills in the rest around selected lectures that overlap', () => {
+    // Both courses have a lecture at the same time, and a lab at another time
+    const makeCourse = (firstCrn: number, labPeriod: number): CrawlerCourse => {
+      const makeSection = (
+        crn: number,
+        periodIndex: number,
+        scheduleType: number
+      ): CrawlerSection => [
+        String(crn),
+        [[periodIndex, 'MWF', 'Somewhere 101', -1, [], 0, -1, -1]],
+        3,
+        scheduleType,
+        0,
+        [],
+        0,
+      ];
+      const sections = {
+        AL1: makeSection(firstCrn, 0, LECTURE),
+        ADA: makeSection(firstCrn + 1, labPeriod, DISCUSSION),
+      };
+      return ['Test', sections, undefined, null];
+    };
+    const oscar = makeOscar({
+      'TEST 1': makeCourse(10001, 3),
+      'TEST 2': makeCourse(20001, 5),
+    });
+    expect(
+      oscar.getBestCombinations(
+        ['TEST 1', 'TEST 2'],
+        ['10001', '20001'],
+        [],
+        [],
+        0,
+        10
+      )
+    ).toEqual({ crnsList: [['10002', '20002']], hasMore: false });
   });
 
   it('puts combinations without any class times last', () => {
