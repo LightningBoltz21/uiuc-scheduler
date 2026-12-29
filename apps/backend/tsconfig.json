@@ -9,6 +9,7 @@
     "strict": true,
     "resolveJsonModule": true,
     "paths": {
+      "cheerio/slim": ["node_modules/cheerio/dist/commonjs/slim"],
       "*": ["node_modules/*", "src/types/*"]
     },
     "esModuleInterop": true

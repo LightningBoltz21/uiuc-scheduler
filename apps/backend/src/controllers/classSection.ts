@@ -1,6 +1,8 @@
 import { Request, Response } from "express";
 import axios from "axios";
-import * as cheerio from "cheerio";
+// The slim build skips the parser we don't need, so it loads and parses faster
+// eslint-disable-next-line import/no-unresolved -- the rule can't read package exports
+import * as cheerio from "cheerio/slim";
 
 const UIUC_BASE_URL = "https://courses.illinois.edu";
 
@@ -59,7 +61,8 @@ function parseSections(html: string): Map<string, SectionData> {
   const crnColumn = columns.crn;
   if (crnColumn === undefined) return sections;
 
-  table.find("tbody tr").each((_index, row) => {
+  // Header rows have no `td`, so they are skipped for lack of a CRN
+  table.find("tr").each((_index, row) => {
     const cells = $(row).find("td");
     const crn = $(cells[crnColumn]).text().trim();
     if (!crn || sections.has(crn)) return;
