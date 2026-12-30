@@ -1,11 +1,18 @@
 import produce, { castDraft, Immutable } from 'immer';
-import { useCallback, useEffect, useMemo } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
+import addGuestSchedules from '../addGuestSchedules';
 import { schedulesCollection } from '../firebase';
 import migrateScheduleData from '../migrations';
+import {
+  asSeededSampleSchedule,
+  SAMPLE_SCHEDULE_LOCAL_STORAGE_KEY,
+  SampleScheduleRecord,
+  SeededSampleSchedule,
+} from '../sampleSchedule';
 import {
   AnyScheduleData,
   defaultSchedule,
@@ -20,9 +27,14 @@ type HookResult = {
   setRawScheduleData: SetDoc<AnyScheduleData>;
 };
 
+// Sign-ins whose schedules from before were added. Doing it again could bring
+// back a schedule that was deleted since then.
+const finishedSignIns = new WeakSet<SignedIn>();
+
 /**
  * Gets the current schedule data from Firebase.
- * A new account starts with the schedules in this browser.
+ * A new account starts with the schedules in this browser,
+ * and they are added to an account that already has some.
  * Do not call this function in a non-root component;
  * it should only be called once in a root component (i.e. <App>).
  */
@@ -53,7 +65,26 @@ export default function useRawScheduleDataFromFirebase(
     if (cleanData !== data) setCleanData((current) => current);
   }, [cleanData, data, setCleanData]);
 
+  // Do this before showing the account's schedules,
+  // so that the schedule that is on the screen stays there
+  const [isAddingGuest, setIsAddingGuest] = useState(
+    () => account.hasJustSignedIn && !finishedSignIns.has(account)
+  );
+  const isLoaded = data !== null;
+  useEffect(() => {
+    if (!isAddingGuest || !isLoaded) return;
+    const guestData = getLocalScheduleData(account.id);
+    const sample = getLocalSample();
+    setCleanData(
+      (current) =>
+        current && castDraft(addGuestSchedules(current, guestData, sample))
+    );
+    finishedSignIns.add(account);
+    setIsAddingGuest(false);
+  }, [account, isAddingGuest, isLoaded, setCleanData]);
+
   if (state.type !== 'loaded') return state;
+  if (isAddingGuest) return { type: 'loading' };
   return {
     type: 'loaded',
     result: { rawScheduleData: cleanData, setRawScheduleData: setCleanData },
@@ -97,5 +128,16 @@ function getLocalScheduleData(accountId: string): Immutable<ScheduleData> {
       })
     );
     return defaultScheduleData;
+  }
+}
+
+function getLocalSample(): SeededSampleSchedule | null {
+  try {
+    const json = window.localStorage.getItem(SAMPLE_SCHEDULE_LOCAL_STORAGE_KEY);
+    return asSeededSampleSchedule(
+      JSON.parse(json ?? 'null') as SampleScheduleRecord | null
+    );
+  } catch {
+    return null;
   }
 }
