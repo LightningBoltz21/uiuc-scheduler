@@ -81,6 +81,8 @@ async function savePage(response) {
     new Response(html, { headers: { 'Content-Type': 'text/html' } })
   );
 
+  // There is no older version to clean up yet
+  if (!previousPage) return;
   // Clean up older versions, except for the last one,
   // since a tab could still be loading it
   const urlsToKeep = [PAGE_URL, ...files, ...findStaticFiles(previousHtml)];

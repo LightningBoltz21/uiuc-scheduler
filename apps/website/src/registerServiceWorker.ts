@@ -3,19 +3,19 @@
 const DELAY_MS = 5000;
 
 /**
- * Saves the scripts and styles of this page for the service worker.
- * It would do this itself, but Safari would then download them again.
+ * Saves the scripts and styles that this visit used for the service worker,
+ * including the ones that were only downloaded later on (like Firestore).
+ * It can't save those itself, since it isn't in charge of the first visit.
+ * It could save the others, but Safari would then download them again.
  */
 async function saveStaticFiles(): Promise<void> {
   const cache = await window.caches.open('website');
-  const urls = [
-    ...Array.from(document.scripts, ({ src }) => src),
-    ...Array.from(
-      document.querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"]'),
-      ({ href }) => href
-    ),
-  ].filter((url) => url.startsWith(new URL('static/', document.baseURI).href));
-  await Promise.all(urls.map((url) => cache.add(url)));
+  const staticUrl = new URL('static/', document.baseURI).href;
+  const urls = performance
+    .getEntriesByType('resource')
+    .map(({ name }) => name)
+    .filter((url) => url.startsWith(staticUrl));
+  await Promise.all(Array.from(new Set(urls), (url) => cache.add(url)));
 }
 
 async function register(): Promise<void> {

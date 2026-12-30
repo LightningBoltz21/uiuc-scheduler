@@ -223,6 +223,14 @@ describe('service worker', () => {
     expect(worker.saved.get(scriptUrl)).toBe('script v2');
   });
 
+  it('keeps files that the page saved before it was installed', async () => {
+    const worker = startServiceWorker(makeSite('v1'));
+    const laterUrl = `${SITE}static/js/later.v1.chunk.js`;
+    worker.saved.set(laterUrl, 'script that is not in the page');
+    await worker.install();
+    expect(worker.saved.has(laterUrl)).toBe(true);
+  });
+
   it('keeps the last two versions', async () => {
     const site = makeSite('v1');
     const worker = startServiceWorker(site);
