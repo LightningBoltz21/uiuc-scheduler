@@ -54,3 +54,14 @@ it('shows both rooms of a class that has two at the same time', () => {
   const location = screen.getByText('Location').closest('tr');
   expect(location?.textContent).toBe('LocationStudio 12 & Studio 228');
 });
+
+it('draws it as wide as any other class', () => {
+  const { container } = render(<TestCalendar />);
+  const blocks = Array.from(
+    container.querySelectorAll<HTMLElement>('.meeting')
+  );
+  expect(blocks.map(({ style }) => [style.left, style.width])).toEqual([
+    ['0%', '20%'],
+    ['0%', '20%'],
+  ]);
+});
