@@ -41,16 +41,15 @@ export function LoginModalContent({
     <div className="login-modal-content">
       {comparison ? (
         <p className="compare-text">
-          You must <span className="underline">sign in</span> to use the Compare
-          Schedule Feature!
+          You must <span className="underline">sign in</span> to share or
+          compare schedules!
         </p>
       ) : (
         <h1>Sign in</h1>
       )}
       <div className={classes(comparison && 'compare-subtext')}>
         <p className="login-modal-content__body">
-          Sign in using one of the below identity providers to start syncing
-          your schedules across devices.
+          Sign in below to start syncing your schedules across devices.
         </p>
       </div>
       <div style={{ minHeight }}>
