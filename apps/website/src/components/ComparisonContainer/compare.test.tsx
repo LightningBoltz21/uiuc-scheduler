@@ -259,6 +259,14 @@ describe('comparing schedules', () => {
     fireEvent.change(input, { target: { value: ' New name ' } });
     fireEvent.keyDown(input, { key: 'Enter' });
     expect(rename.mock.calls).toEqual([[id, 'New name']]);
+
+    // Clicking somewhere else keeps the new name too
+    clickButton(name, 'Edit');
+    const again = screen.getByPlaceholderText(name);
+    fireEvent.change(again, { target: { value: 'Newer name' } });
+    fireEvent.blur(again);
+    expect(rename.mock.calls[1]).toEqual([id, 'Newer name']);
+    expect(screen.queryByPlaceholderText(name)).toBeNull();
   });
 
   it('can change the color of one', () => {
