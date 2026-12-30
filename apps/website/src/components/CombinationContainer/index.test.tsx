@@ -76,4 +76,21 @@ describe('CombinationContainer', () => {
     expect(patchSchedule).toHaveBeenCalledTimes(1);
     expect(setOverlayCrns).toHaveBeenLastCalledWith([]);
   });
+
+  it('can be used with the keyboard', () => {
+    patchSchedule.mockClear();
+    renderWith(['CS 225', 'CS 233']);
+    const only = screen.getByRole('button', {
+      name: 'Schedule 1, CS 225 AL1, CS 233 BL1',
+    });
+    only.focus();
+    expect(document.activeElement).toBe(only);
+    expect(setOverlayCrns).toHaveBeenLastCalledWith(['10001', '10003']);
+
+    fireEvent.keyDown(only, { key: 'Enter' });
+    expect(patchSchedule).toHaveBeenLastCalledWith({
+      pinnedCrns: ['10001', '10003'],
+    });
+    expect(setOverlayCrns).toHaveBeenLastCalledWith([]);
+  });
 });
