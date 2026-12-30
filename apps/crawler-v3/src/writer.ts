@@ -70,6 +70,7 @@ function convertCourse(scraped: ScrapedCourse, caches: Caches): Course {
       section.attributes.map(attribute => indexIn(caches.attributes, attribute)),
       -1  // gradeBasisIndex (not implemented)
     ];
+    if (section.title) sections[section.sectionId][7] = section.title;
   }
 
   return [

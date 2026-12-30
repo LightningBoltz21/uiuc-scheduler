@@ -174,6 +174,7 @@ function parseSection(
     sectionId: childText(sectionEl, 'sectionNumber') || crn,
     scheduleType: childText(meetingEls[0], 'type') || 'Lecture',
     attributes: [],
+    title: childText(sectionEl, 'sectionTitle') || null,
     dateRange: parseDateRange(
       childText(sectionEl, 'startDate'),
       childText(sectionEl, 'endDate')

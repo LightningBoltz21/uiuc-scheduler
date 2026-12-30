@@ -21,6 +21,7 @@ const course = (number: string, times: [number, number][]): ScrapedCourse => ({
       sectionId: 'A',
       scheduleType: 'Lecture',
       attributes: [],
+      title: null,
       dateRange: null,
       meetings: times.map(
         ([startTime, endTime]): ScrapedMeeting => ({
