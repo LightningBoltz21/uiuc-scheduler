@@ -157,25 +157,45 @@
             width: 27px;
             height: 22px;
             padding: 0px;
-            opacity: 0;
           }
 
-          &:hover {
-            background-color: $color-border;
+          // The keyboard can always reach these, but they only show up and take
+          // space in the row that is used
+          .row-buttons {
+            display: flex;
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+          }
 
-            .icon {
-              opacity: 1;
-            }
+          @mixin active-row {
+            background-color: $color-border;
 
             .name {
               margin-right: 0px;
             }
           }
 
-          &.editing {
-            .icon {
+          @mixin visible-buttons {
+            .row-buttons {
+              position: static;
               opacity: 1;
+              pointer-events: auto;
             }
+          }
+
+          &:hover {
+            @include active-row;
+            @include visible-buttons;
+          }
+
+          &:not(.editing):has(:focus-visible) {
+            @include active-row;
+            @include visible-buttons;
+          }
+
+          &.editing {
+            @include visible-buttons;
           }
 
           &.schedule-checkbox {

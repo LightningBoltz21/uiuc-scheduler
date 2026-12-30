@@ -4,6 +4,7 @@ import React, {
   useCallback,
   useId,
   useEffect,
+  useRef,
 } from 'react';
 import {
   faPencil,
@@ -557,7 +558,8 @@ function ScheduleRow({
 }: ScheduleRowProps): React.ReactElement {
   const tooltipId = useId();
   const [tooltipHover, setTooltipHover] = useState(false);
-  const [divHover, setDivHover] = useState(false);
+  const rowRef = useRef<HTMLDivElement>(null);
+  const shouldFocusEditButton = useRef(false);
 
   const edit =
     hasEdit &&
@@ -566,8 +568,15 @@ function ScheduleRow({
     editInfo.id === id &&
     editInfo.owner === owner;
 
-  const showButtons = divHover || edit;
   const palette = hasPalette && paletteInfo === id;
+
+  // The input disappears after Enter or Escape, so go back to where it was
+  // opened from
+  useEffect(() => {
+    if (edit || !shouldFocusEditButton.current) return;
+    shouldFocusEditButton.current = false;
+    rowRef.current?.querySelector<HTMLElement>('.edit-button .icon')?.focus();
+  }, [edit]);
 
   return (
     <div
@@ -589,13 +598,21 @@ function ScheduleRow({
           edit && 'editing',
           type === 'Schedule' && 'schedule-checkbox'
         )}
-        onMouseEnter={(): void => setDivHover(true)}
-        onMouseLeave={(): void => setDivHover(false)}
+        ref={rowRef}
       >
         {hasCheck && (
           <div
             className={classes('checkbox', type === 'Schedule' && 'indented')}
+            role="checkbox"
+            aria-checked={checkboxColor !== ''}
+            aria-label={name}
+            tabIndex={0}
             onClick={onClick}
+            onKeyDown={(e): void => {
+              if (e.key !== 'Enter' && e.key !== ' ') return;
+              e.preventDefault();
+              onClick?.();
+            }}
             style={{ backgroundColor: checkboxColor }}
           />
         )}
@@ -605,7 +622,11 @@ function ScheduleRow({
             value={editValue ?? ''}
             onChange={editOnChange}
             placeholder={name}
-            onKeyDown={editOnKeyDown}
+            onKeyDown={(e): void => {
+              shouldFocusEditButton.current =
+                e.key === 'Enter' || e.key === 'Escape';
+              editOnKeyDown?.(e);
+            }}
             onBlur={handleNameEditOnBlur}
           />
         )}
@@ -645,38 +666,45 @@ function ScheduleRow({
             <div className="spacing" />
           </>
         )}
-        {showButtons && hasPalette && setPaletteInfo && (
-          <RowButton
-            id={`${tooltipId}-palette`}
-            icon={faPalette}
-            label="Edit Color"
-            onClick={(): void => setPaletteInfo(palette ? '' : id)}
-          />
-        )}
-        {showButtons && hasEdit && setInvitationModalOpen && email && (
-          <RowButton
-            id={`${tooltipId}-share`}
-            icon={faShareFromSquare}
-            label="Share Back"
-            onClick={(): void => setInvitationModalOpen(true)}
-          />
-        )}
-        {showButtons && hasEdit && (
-          <RowButton
-            id={`${tooltipId}-edit`}
-            icon={faPencil}
-            label="Edit"
-            onClick={handleEditSchedule}
-          />
-        )}
-        {showButtons && hasDelete && (
-          <RowButton
-            id={`${tooltipId}-delete`}
-            icon={faCircleXmark}
-            label="Remove"
-            onClick={handleRemoveSchedule}
-          />
-        )}
+        <div className="row-buttons">
+          {hasPalette && setPaletteInfo && (
+            <RowButton
+              id={`${tooltipId}-palette`}
+              icon={faPalette}
+              label="Edit Color"
+              name={name}
+              onClick={(): void => setPaletteInfo(palette ? '' : id)}
+            />
+          )}
+          {hasEdit && setInvitationModalOpen && email && (
+            <RowButton
+              id={`${tooltipId}-share`}
+              icon={faShareFromSquare}
+              label="Share Back"
+              name={name}
+              onClick={(): void => setInvitationModalOpen(true)}
+            />
+          )}
+          {hasEdit && (
+            <RowButton
+              id={`${tooltipId}-edit`}
+              className="edit-button"
+              icon={faPencil}
+              label="Edit"
+              name={name}
+              onClick={handleEditSchedule}
+            />
+          )}
+          {hasDelete && (
+            <RowButton
+              id={`${tooltipId}-delete`}
+              icon={faCircleXmark}
+              label="Remove"
+              name={name}
+              onClick={handleRemoveSchedule}
+            />
+          )}
+        </div>
       </div>
       {hasPalette && palette && setFriendScheduleColor && setPaletteInfo && (
         <Palette
@@ -692,15 +720,20 @@ function ScheduleRow({
 
 type RowButtonProps = {
   id: string;
+  className?: string;
   icon: IconDefinition;
   label: string;
+  // What the row is about, for screen readers
+  name: string;
   onClick: () => void;
 };
 
 function RowButton({
   id,
+  className,
   icon,
   label,
+  name,
   onClick,
 }: RowButtonProps): React.ReactElement {
   const [showTooltip, setShowTooltip] = useState(false);
@@ -710,8 +743,13 @@ function RowButton({
       onMouseEnter={(): void => setShowTooltip(true)}
       onMouseLeave={(): void => setShowTooltip(false)}
       id={id}
+      className={className}
     >
-      <Button className="icon" onClick={onClick} aria-label={label}>
+      <Button
+        className="icon"
+        onClick={onClick}
+        aria-label={`${label}: ${name}`}
+      >
         <FontAwesomeIcon icon={icon} size="xs" />
       </Button>
       <ReactTooltip
