@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 
 import Event from '.';
 import { ScheduleContext, ScheduleContextValue } from '../../contexts';
@@ -12,8 +12,13 @@ const gym: EventData = {
   days: ['M'],
 };
 
+/** What dragging the event on the calendar does */
+let moveEvent: (moved: Partial<EventData>) => void;
+
 function TestEvent(): React.ReactElement {
   const [state, setState] = useState({ events: [gym], colorMap: {} });
+  moveEvent = (moved): void =>
+    setState({ ...state, events: [{ ...gym, ...moved }] });
   const value = useMemo(
     () => [
       state,
@@ -58,5 +63,24 @@ describe('Event', () => {
     cancel(startEditing());
     screen.getByText('Gym');
     expect(screen.queryByText('Save')).toBeNull();
+  });
+
+  it('keeps what was typed when the event is dragged', () => {
+    const input = startEditing() as HTMLInputElement;
+    const isChosen = (day: string): string | null =>
+      screen.getByLabelText(day).getAttribute('aria-pressed');
+
+    fireEvent.click(screen.getByLabelText('Friday'));
+    act(() => moveEvent({ period: { start: 660, end: 720 } }));
+    expect(input.value).toBe('Yoga');
+    expect(isChosen('Friday')).toBe('true');
+    screen.getByDisplayValue('11:00');
+    screen.getByDisplayValue('12:00');
+
+    act(() => moveEvent({ days: ['T'] }));
+    expect(isChosen('Monday')).toBe('false');
+    expect(isChosen('Tuesday')).toBe('true');
+    fireEvent.click(screen.getByText('Save'));
+    screen.getByText('Yoga');
   });
 });
