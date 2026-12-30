@@ -28,9 +28,12 @@ export type CalendarProps = {
   isAutosized?: boolean;
 };
 
-/** Whether a class has a set time. An arranged time is stored as -1. */
-const hasTime = ({ period }: Meeting): boolean =>
-  period !== undefined && period.start >= 0;
+/**
+ * Whether the calendar can show a class. It can't if the time is unknown,
+ * arranged (which is stored as -1), or completely before 8 am or after 10 pm.
+ */
+const isInView = ({ period }: Meeting): boolean =>
+  period !== undefined && period.end > OPEN && period.start < CLOSE;
 
 // Object for storing Event object and Meeting object in the same array.
 type CommonMeetingObject = {
@@ -127,7 +130,7 @@ export default function Calendar({
     .flatMap((crn) => {
       const section = oscar.findSection(crn);
       if (section == null) return null;
-      const temp = section.meetings.filter(hasTime).map((meeting) => {
+      const temp = section.meetings.filter(isInView).map((meeting) => {
         return {
           id: crn,
           days: meeting.days,
@@ -199,7 +202,7 @@ export default function Calendar({
 
             const section = oscar.findSection(crn);
             if (section == null) return;
-            section.meetings.filter(hasTime).forEach((meeting) => {
+            section.meetings.filter(isInView).forEach((meeting) => {
               friendMeetings.push({
                 id: `${schedule[0]}-${crn}`,
                 days: meeting.days,
@@ -340,7 +343,8 @@ export default function Calendar({
     }
   });
 
-  // Filter for hidden sections (i.e., TBA, arranged and weekend sections)
+  // Filter for hidden sections (i.e., TBA, arranged, weekend and very early
+  // sections)
   const hiddenSections: Section[] = crns
     .map((crn) => oscar.findSection(crn))
     .filter(
@@ -348,7 +352,7 @@ export default function Calendar({
         section !== undefined &&
         section.meetings.some(
           (meeting) =>
-            !hasTime(meeting) ||
+            !isInView(meeting) ||
             meeting.days.includes('S') ||
             meeting.days.includes('U')
         )
