@@ -1,20 +1,13 @@
 {
-  "FAA 101": [
-    { "last": "Daniels", "first": "Reba J", "gpa": 3.82 },
-    { "last": "Edwards", "first": "Mary M", "gpa": 3.74 },
-    { "last": "Mette", "first": "Alan T", "gpa": 3.31 }
-  ],
-  "FAA 201": [{ "last": "Russell", "first": "Tyran", "gpa": 2.99 }],
-  "FAA 202": [
-    { "last": "Allen", "first": "Betty J", "gpa": 3.89 },
-    { "last": "Whyte", "first": "April H", "gpa": 3.96 }
-  ],
-  "FAA 220": [
-    { "last": "Becker", "first": "Susan E", "gpa": 3.8425000000000002 }
-  ],
-  "FAA 230": [{ "last": "Hodgin Jones", "first": "Karin L", "gpa": 3.86 }],
-  "FAA 330": [{ "last": "Taylor", "first": "Mark", "gpa": 3.665 }],
-  "FAA 430": [{ "last": "Stallmeyer", "first": "John C", "gpa": 3.6 }],
-  "FAA 431": [{ "last": "Benson", "first": "Eric", "gpa": 3.42 }],
-  "FAA 499": [{ "last": "Carroll", "first": "Sandra", "gpa": 3.53 }]
+"FAA 101":[{"last":"Daniels","first":"Reba J","gpa":3.752,"students":1242},{"last":"Edwards","first":"Mary M","gpa":3.692,"students":2459},{"last":"Mette","first":"Alan T","gpa":3.305,"students":310}],
+"FAA 102":[{"last":"Briggs","first":"Molly C","gpa":3.266,"students":236},{"last":"Pinholster","first":"Jacob D","gpa":3.465,"students":23}],
+"FAA 110":[{"last":"Rivera","first":"Monique E","gpa":3.952,"students":21}],
+"FAA 201":[{"last":"Russell","first":"Tyran","gpa":3.263,"students":664}],
+"FAA 202":[{"last":"Allen","first":"Betty J","gpa":3.855,"students":389},{"last":"Chiaramonte","first":"Laura J","gpa":3.887,"students":162},{"last":"Edwards","first":"Lindsay A","gpa":3.928,"students":74},{"last":"Parsons","first":"Marilyn A","gpa":3.472,"students":77},{"last":"Whyte","first":"April H","gpa":3.956,"students":76}],
+"FAA 220":[{"last":"Becker","first":"Susan E","gpa":3.861,"students":307}],
+"FAA 230":[{"last":"Hodgin Jones","first":"Karin L","gpa":3.844,"students":115},{"last":"Schneider","first":"Daniel W","gpa":3.218,"students":26}],
+"FAA 330":[{"last":"Taylor","first":"Mark","gpa":3.634,"students":165}],
+"FAA 430":[{"last":"Dharwadker","first":"Aneesha","gpa":3.783,"students":23},{"last":"Stallmeyer","first":"John C","gpa":3.578,"students":60},{"last":"Taylor","first":"Mark","gpa":3.942,"students":29}],
+"FAA 431":[{"last":"Benson","first":"Eric","gpa":3.458,"students":113}],
+"FAA 499":[{"last":"Carroll","first":"Sandra","gpa":3.527,"students":47},{"last":"Tilley","first":"Michael P","gpa":3.847,"students":37}]
 }

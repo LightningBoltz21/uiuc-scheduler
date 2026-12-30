@@ -1,16 +1,5 @@
-import fs from 'fs';
-import path from 'path';
-
 import Oscar from './Oscar';
 import { CrawlerCourse, CrawlerTermData } from '../../types';
-// The script runs in plain Node, so it isn't TypeScript
-// eslint-disable-next-line @typescript-eslint/ban-ts-comment
-// @ts-ignore
-import { groupBySubject as group } from '../../../scripts/splitGpa';
-
-const groupBySubject = group as (
-  gpaData: Record<string, unknown>
-) => Record<string, Record<string, unknown>>;
 
 const course: CrawlerCourse = [
   'Title',
@@ -106,20 +95,5 @@ describe('Course.fetchGpa', () => {
     expect(await first?.fetchGpa()).toEqual({});
     expect(await first?.fetchGpa()).toEqual({});
     expect(await first?.fetchGpa()).toEqual({ averageGpa: 3, 'Doe, J': 3 });
-  });
-});
-
-describe('public/gpa', () => {
-  it('matches public/gpa.json (run scripts/splitGpa.js if not)', () => {
-    const publicDirectory = path.join(__dirname, '../../../public');
-    const read = (file: string): Record<string, unknown> =>
-      JSON.parse(
-        fs.readFileSync(path.join(publicDirectory, file), 'utf-8')
-      ) as Record<string, unknown>;
-    const files = fs.readdirSync(path.join(publicDirectory, 'gpa'));
-    const split = Object.fromEntries(
-      files.map((file) => [file.replace('.json', ''), read(`gpa/${file}`)])
-    );
-    expect(split).toEqual(groupBySubject(read('gpa.json')));
   });
 });

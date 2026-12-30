@@ -1,15 +1,9 @@
 {
-  "CINE 193": [{ "last": "Vermillion", "first": "Billy B", "gpa": 3.43 }],
-  "CINE 247": [{ "last": "Leskosky", "first": "Richard J", "gpa": 3.44 }],
-  "CINE 261": [{ "last": "Turnock", "first": "Julie", "gpa": 3.48 }],
-  "CINE 262": [
-    { "last": "Turnock", "first": "Julie", "gpa": 3.01 },
-    { "last": "Vermillion", "first": "Billy B", "gpa": 3.17 }
-  ],
-  "CINE 361": [{ "last": "Projansky", "first": "Sarah", "gpa": 3.03 }],
-  "CINE 395": [
-    { "last": "Turnock", "first": "Julie", "gpa": 3.4 },
-    { "last": "Vermillion", "first": "Billy B", "gpa": 3.4 }
-  ],
-  "CINE 495": [{ "last": "Baird", "first": "Robert T", "gpa": 3.33 }]
+"CINE 193":[{"last":"Vermillion","first":"Billy B","gpa":3.428,"students":25}],
+"CINE 247":[{"last":"Leskosky","first":"Richard J","gpa":3.437,"students":29}],
+"CINE 261":[{"last":"Turnock","first":"Julie","gpa":3.485,"students":73}],
+"CINE 262":[{"last":"Turnock","first":"Julie","gpa":3.006,"students":62},{"last":"Vermillion","first":"Billy B","gpa":3.17,"students":108}],
+"CINE 361":[{"last":"Projansky","first":"Sarah","gpa":3.032,"students":21}],
+"CINE 395":[{"last":"Turnock","first":"Julie","gpa":3.402,"students":34},{"last":"Vermillion","first":"Billy B","gpa":3.4,"students":30}],
+"CINE 495":[{"last":"Baird","first":"Robert T","gpa":3.334,"students":21}]
 }

@@ -1,46 +1,27 @@
 {
-  "GGIS 101": [
-    { "last": "Butcher", "first": "Sian C", "gpa": 3.8800000000000003 },
-    { "last": "Weber", "first": "Lauren O", "gpa": 3.63 }
-  ],
-  "GGIS 103": [{ "last": "Wang", "first": "Jida", "gpa": 3.26 }],
-  "GGIS 104": [{ "last": "Campanile", "first": "Phillip", "gpa": 3.8 }],
-  "GGIS 106": [{ "last": "Campanile", "first": "Phillip", "gpa": 3.44 }],
-  "GGIS 204": [
-    { "last": "Butcher", "first": "Sian C", "gpa": 3.89 },
-    { "last": "Kim", "first": "Gyudae", "gpa": 3.69 },
-    { "last": "McAlister", "first": "Jordan", "gpa": 3.55 }
-  ],
-  "GGIS 210": [
-    { "last": "Alvarado", "first": "Nikolai A", "gpa": 3.4499999999999997 }
-  ],
-  "GGIS 221": [{ "last": "Kim", "first": "Gyudae", "gpa": 3.8 }],
-  "GGIS 224": [{ "last": "Hall", "first": "Emma C", "gpa": 3.74 }],
-  "GGIS 254": [
-    { "last": "Cidell", "first": "Julie L", "gpa": 3.48 },
-    { "last": "Wilson", "first": "David", "gpa": 3.76 }
-  ],
-  "GGIS 350": [{ "last": "Wilson", "first": "David", "gpa": 3.55 }],
-  "GGIS 379": [{ "last": "Minn", "first": "Michael J", "gpa": 3.31 }],
-  "GGIS 380": [
-    { "last": "Minn", "first": "Michael J", "gpa": 3.263333333333333 }
-  ],
-  "GGIS 403": [{ "last": "Portelli", "first": "Raechel A", "gpa": 3.93 }],
-  "GGIS 407": [{ "last": "Padmanabhan", "first": "Anand", "gpa": 3.635 }],
-  "GGIS 439": [{ "last": "Kolak", "first": "Marynia A", "gpa": 3.87 }],
-  "GGIS 465": [{ "last": "Cidell", "first": "Julie L", "gpa": 3.69 }],
-  "GGIS 466": [
-    { "last": "Lavey", "first": "Warren", "gpa": 3.67 },
-    { "last": "Zaragocin", "first": "Sofia", "gpa": 3.74 }
-  ],
-  "GGIS 473": [{ "last": "Portelli", "first": "Raechel A", "gpa": 3.46 }],
-  "GGIS 477": [
-    { "last": "Diao", "first": "Chunyuan", "gpa": 3.48 },
-    { "last": "Guo", "first": "Tianci", "gpa": 3.69 },
-    { "last": "Zhou", "first": "Zhijie", "gpa": 3.7 }
-  ],
-  "GGIS 480": [{ "last": "Umar", "first": "Muhammad", "gpa": 3.06 }],
-  "GGIS 496": [{ "last": "Zaragocin", "first": "Sofia", "gpa": 3.69 }],
-  "GGIS 517": [{ "last": "Portelli", "first": "Raechel A", "gpa": 3.89 }],
-  "GGIS 527": [{ "last": "Portelli", "first": "Raechel A", "gpa": 3.59 }]
+"GGIS 101":[{"last":"Butcher","first":"Sian C","gpa":3.85,"students":1927},{"last":"Meem","first":"Tasneem Haq","gpa":3.871,"students":31},{"last":"Weber","first":"Lauren O","gpa":3.775,"students":337}],
+"GGIS 103":[{"last":"Shukla","first":"Tanya","gpa":3.525,"students":122},{"last":"Wang","first":"Jida","gpa":3.203,"students":74}],
+"GGIS 104":[{"last":"Campanile","first":"Phillip","gpa":3.795,"students":39},{"last":"Pierce","first":"Colt A","gpa":3.227,"students":25},{"last":"Wilson","first":"David","gpa":3.094,"students":25}],
+"GGIS 105":[{"last":"Jefferson","first":"Brian J","gpa":3.014,"students":49}],
+"GGIS 106":[{"last":"Alvarado","first":"Nikolai A","gpa":3.495,"students":62},{"last":"Campanile","first":"Phillip","gpa":3.441,"students":94},{"last":"McAlister","first":"Jordan","gpa":3.634,"students":50}],
+"GGIS 204":[{"last":"Butcher","first":"Sian C","gpa":3.837,"students":51},{"last":"Cidell","first":"Julie L","gpa":3.38,"students":152},{"last":"Kim","first":"Gyudae","gpa":3.626,"students":98},{"last":"McAlister","first":"Jordan","gpa":3.55,"students":102},{"last":"Pierce","first":"Colt A","gpa":3.73,"students":21}],
+"GGIS 210":[{"last":"Alvarado","first":"Nikolai A","gpa":3.411,"students":689}],
+"GGIS 221":[{"last":"Jefferson","first":"Brian J","gpa":3.683,"students":84},{"last":"Kim","first":"Gyudae","gpa":3.803,"students":49}],
+"GGIS 224":[{"last":"Hall","first":"Emma C","gpa":3.736,"students":24},{"last":"Kolak","first":"Marynia A","gpa":3.73,"students":21},{"last":"Wang","first":"Jida","gpa":3.488,"students":28}],
+"GGIS 254":[{"last":"Cidell","first":"Julie L","gpa":3.49,"students":136},{"last":"Wilson","first":"David","gpa":3.65,"students":141}],
+"GGIS 350":[{"last":"Wilson","first":"David","gpa":3.614,"students":85}],
+"GGIS 371":[{"last":"Minn","first":"Michael J","gpa":3.374,"students":25}],
+"GGIS 379":[{"last":"Minn","first":"Michael J","gpa":3.249,"students":561}],
+"GGIS 380":[{"last":"Minn","first":"Michael J","gpa":3.371,"students":168}],
+"GGIS 403":[{"last":"Portelli","first":"Raechel A","gpa":3.678,"students":90}],
+"GGIS 407":[{"last":"Padmanabhan","first":"Anand","gpa":3.666,"students":290},{"last":"Umar","first":"Muhammad","gpa":3.725,"students":23}],
+"GGIS 439":[{"last":"Kolak","first":"Marynia A","gpa":3.87,"students":28}],
+"GGIS 465":[{"last":"Cidell","first":"Julie L","gpa":3.606,"students":55}],
+"GGIS 466":[{"last":"Lavey","first":"Warren","gpa":3.402,"students":59},{"last":"Zaragocin","first":"Sofia","gpa":3.729,"students":27}],
+"GGIS 473":[{"last":"Portelli","first":"Raechel A","gpa":3.612,"students":103}],
+"GGIS 477":[{"last":"Diao","first":"Chunyuan","gpa":3.537,"students":72},{"last":"Guo","first":"Tianci","gpa":3.693,"students":26},{"last":"Wang","first":"Fangyi","gpa":3.534,"students":25},{"last":"Zhou","first":"Zhijie","gpa":3.702,"students":29}],
+"GGIS 480":[{"last":"Umar","first":"Muhammad","gpa":3.409,"students":75}],
+"GGIS 496":[{"last":"Zaragocin","first":"Sofia","gpa":3.623,"students":46}],
+"GGIS 517":[{"last":"Portelli","first":"Raechel A","gpa":3.889,"students":21}],
+"GGIS 527":[{"last":"Portelli","first":"Raechel A","gpa":3.588,"students":21}]
 }

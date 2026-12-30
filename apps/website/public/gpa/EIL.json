@@ -1,29 +1,11 @@
 {
-  "EIL 411": [
-    { "last": "Bishop", "first": "Hugh", "gpa": 3.7866666666666666 },
-    { "last": "Franks", "first": "Suzanne C", "gpa": 3.84 },
-    { "last": "Walters", "first": "Francis S", "gpa": 3.81 }
-  ],
-  "EIL 422": [
-    { "last": "Davidson", "first": "Frederick G", "gpa": 3.925 },
-    { "last": "Franks", "first": "Suzanne C", "gpa": 3.74 },
-    { "last": "Ionin", "first": "Tania", "gpa": 3.5233333333333334 },
-    { "last": "Schreiner", "first": "Sylvia L", "gpa": 3.81 }
-  ],
-  "EIL 445": [{ "last": "Sadler", "first": "Randall W", "gpa": 3.835 }],
-  "EIL 456": [{ "last": "Koshik", "first": "Irene A", "gpa": 3.67 }],
-  "EIL 460": [
-    { "last": "Tywoniw", "first": "Rurik L", "gpa": 3.96 },
-    { "last": "Walters", "first": "Francis S", "gpa": 3.7133333333333334 },
-    { "last": "Yan", "first": "Xun", "gpa": 3.96 }
-  ],
-  "EIL 486": [
-    { "last": "Bhatt", "first": "Rakesh M", "gpa": 3.58 },
-    { "last": "Ingels", "first": "Sue A", "gpa": 3.84 }
-  ],
-  "EIL 489": [
-    { "last": "Bishop", "first": "Hugh", "gpa": 3.91 },
-    { "last": "Markee", "first": "Numa P", "gpa": 3.44 },
-    { "last": "Tanner", "first": "Darren S", "gpa": 3.51 }
-  ]
+"EIL 411":[{"last":"Atiles","first":"Amy Y","gpa":3.938,"students":32},{"last":"Bishop","first":"Hugh","gpa":3.837,"students":149},{"last":"Franks","first":"Suzanne C","gpa":3.815,"students":63},{"last":"Koshik","first":"Irene A","gpa":3.884,"students":43},{"last":"Pierce","first":"Lisa R","gpa":3.133,"students":25},{"last":"Walters","first":"Francis S","gpa":3.8,"students":45}],
+"EIL 422":[{"last":"Atiles","first":"Amy Y","gpa":3.588,"students":21},{"last":"Davidson","first":"Frederick G","gpa":3.917,"students":48},{"last":"Franks","first":"Suzanne C","gpa":3.753,"students":27},{"last":"Ionin","first":"Tania","gpa":3.52,"students":147},{"last":"Pierce","first":"Lisa R","gpa":3.094,"students":25},{"last":"Schreiner","first":"Sylvia L","gpa":3.805,"students":29}],
+"EIL 445":[{"last":"Sadler","first":"Randall W","gpa":3.856,"students":167}],
+"EIL 456":[{"last":"Koshik","first":"Irene A","gpa":3.538,"students":44}],
+"EIL 460":[{"last":"Tywoniw","first":"Rurik L","gpa":3.952,"students":21},{"last":"Walters","first":"Francis S","gpa":3.724,"students":118},{"last":"Yan","first":"Xun","gpa":3.661,"students":100}],
+"EIL 486":[{"last":"Bhatt","first":"Rakesh M","gpa":3.59,"students":26},{"last":"Ingels","first":"Sue A","gpa":3.833,"students":22}],
+"EIL 487":[{"last":"Bishop","first":"Hugh","gpa":3.819,"students":22}],
+"EIL 488":[{"last":"Franks","first":"Suzanne C","gpa":3.584,"students":72}],
+"EIL 489":[{"last":"Bishop","first":"Hugh","gpa":3.905,"students":21},{"last":"Markee","first":"Numa P","gpa":3.406,"students":23},{"last":"Tanner","first":"Darren S","gpa":3.466,"students":25}]
 }

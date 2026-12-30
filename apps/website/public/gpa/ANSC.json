@@ -1,219 +1,69 @@
 {
-  "ANSC 100": [
-    { "last": "Harsh", "first": "Bailey N", "gpa": 3.61 },
-    { "last": "Parrett", "first": "Douglas F", "gpa": 3.2392307692307694 }
-  ],
-  "ANSC 101": [
-    { "last": "Dilger", "first": "Anna C", "gpa": 3.83 },
-    { "last": "Johnson", "first": "Janeen L", "gpa": 3.504 }
-  ],
-  "ANSC 103": [
-    { "last": "Cobb", "first": "Alan R", "gpa": 3.9600000000000004 },
-    { "last": "Emmert", "first": "Jason L", "gpa": 3.97 },
-    { "last": "Parsons", "first": "Carl M", "gpa": 3.97 }
-  ],
-  "ANSC 109": [{ "last": "McKeith", "first": "Floyd K", "gpa": 3.55 }],
-  "ANSC 110": [
-    { "last": "Allen", "first": "Crystal A", "gpa": 3.655 },
-    { "last": "Kesler", "first": "Darrel J", "gpa": 3.7800000000000002 }
-  ],
-  "ANSC 120": [{ "last": "Richardson", "first": "Sarah D", "gpa": 3.76 }],
-  "ANSC 198": [{ "last": "Richardson", "first": "Sarah D", "gpa": 3.65 }],
-  "ANSC 199": [
-    { "last": "Emmert", "first": "Jason L", "gpa": 3.323333333333333 },
-    { "last": "Richardson", "first": "Sarah D", "gpa": 3.77 }
-  ],
-  "ANSC 201": [
-    { "last": "Cardoso", "first": "Felipe", "gpa": 3.85 },
-    { "last": "Hutjens", "first": "Michael F", "gpa": 3.57 }
-  ],
-  "ANSC 205": [
-    { "last": "Emmert", "first": "Jason L", "gpa": 3.565 },
-    { "last": "Parsons", "first": "Carl M", "gpa": 3.5949999999999998 }
-  ],
-  "ANSC 206": [
-    { "last": "Glowacz", "first": "Megan A", "gpa": 3.65 },
-    { "last": "Kline", "first": "Kevin H", "gpa": 3.782857142857143 }
-  ],
-  "ANSC 207": [
-    { "last": "Albert", "first": "Sarah D", "gpa": 3.65 },
-    { "last": "Brandt", "first": "Adam L", "gpa": 3.055 },
-    { "last": "Brandt", "first": "Jessica R", "gpa": 3.23875 },
-    { "last": "Elliott", "first": "Alexandria F", "gpa": 3.483333333333333 },
-    { "last": "Faber", "first": "Trevor A", "gpa": 3.53 },
-    { "last": "Guevara Zubilla", "first": "Marcial", "gpa": 3.28 },
-    { "last": "Lewis", "first": "Justin D", "gpa": 3.6799999999999997 },
-    { "last": "Myers", "first": "Kayla A", "gpa": 3.77 },
-    { "last": "Schneider", "first": "Alicia M", "gpa": 3.36 },
-    { "last": "Serao", "first": "Mariana C", "gpa": 3.3466666666666662 },
-    { "last": "Zhao", "first": "Kai", "gpa": 3.6 },
-    { "last": "de Flamingh", "first": "Alida", "gpa": 3.565 },
-    { "last": "Schneider", "first": "Alicia M", "gpa": 3.67 }
-  ],
-  "ANSC 209": [{ "last": "Carr", "first": "Tom R", "gpa": 3.28 }],
-  "ANSC 210": [
-    { "last": "Bell", "first": "Shamon P", "gpa": 3.87 },
-    { "last": "Downey", "first": "Caroline J", "gpa": 3.93 }
-  ],
-  "ANSC 221": [
-    { "last": "Beever", "first": "Jonathan E", "gpa": 2.91 },
-    { "last": "Loman", "first": "Brett R", "gpa": 2.58 }
-  ],
-  "ANSC 222": [
-    { "last": "Beverly", "first": "Joseph L", "gpa": 2.105 },
-    { "last": "Dean", "first": "Matthew J", "gpa": 2.74 },
-    { "last": "Wheeler", "first": "Matthew B", "gpa": 2.7079999999999997 }
-  ],
-  "ANSC 223": [
-    { "last": "Dilger", "first": "Ryan N", "gpa": 2.9499999999999997 }
-  ],
-  "ANSC 224": [
-    { "last": "Miller", "first": "David J", "gpa": 2.815714285714286 }
-  ],
-  "ANSC 250": [
-    { "last": "Albert", "first": "Sarah D", "gpa": 3.712142857142857 },
-    { "last": "Brandt", "first": "Adam L", "gpa": 3.526666666666667 },
-    { "last": "Brandt", "first": "Jessica R", "gpa": 3.696 },
-    { "last": "Faber", "first": "Trevor A", "gpa": 3.72 },
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.3475 },
-    { "last": "Richardson", "first": "Sarah D", "gpa": 3.7 },
-    { "last": "Serao", "first": "Mariana C", "gpa": 3.7525 }
-  ],
-  "ANSC 251": [
-    { "last": "Steelman", "first": "Andrew J", "gpa": 2.9749999999999996 }
-  ],
-  "ANSC 255": [
-    { "last": "Shike", "first": "Daniel W", "gpa": 3.8333333333333335 }
-  ],
-  "ANSC 294": [{ "last": "Kline", "first": "Kevin H", "gpa": 3.93 }],
-  "ANSC 298": [
-    { "last": "Emmert", "first": "Jason L", "gpa": 3.76 },
-    { "last": "Morris", "first": "Caitlin M", "gpa": 3.84 },
-    { "last": "Clark", "first": "Jimmy H", "gpa": 3.88 },
-    { "last": "Hurley", "first": "Walter L", "gpa": 3.90375 },
-    { "last": "Jones-Hamlow", "first": "Katelyn A", "gpa": 3.73 }
-  ],
-  "ANSC 299": [{ "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.83 }],
-  "ANSC 305": [
-    { "last": "Albert", "first": "Sarah D", "gpa": 3.717777777777778 },
-    { "last": "Richardson", "first": "Sarah D", "gpa": 3.52 }
-  ],
-  "ANSC 306": [
-    { "last": "Kline", "first": "Kevin H", "gpa": 3.6981818181818182 }
-  ],
-  "ANSC 307": [
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.0216666666666665 }
-  ],
-  "ANSC 309": [{ "last": "Boler", "first": "Dustin D", "gpa": 3.63 }],
-  "ANSC 321": [{ "last": "Loor", "first": "Juan J", "gpa": 3.19 }],
-  "ANSC 322": [{ "last": "Felix", "first": "Tara L", "gpa": 3.1 }],
-  "ANSC 331": [
-    { "last": "Miller", "first": "David J", "gpa": 2.91 },
-    { "last": "Nowak", "first": "Romana A", "gpa": 3.495 }
-  ],
-  "ANSC 350": [
-    { "last": "Ridlon", "first": "Jason M", "gpa": 3.36 },
-    { "last": "White", "first": "Bryan A", "gpa": 3.8449999999999998 }
-  ],
-  "ANSC 362": [{ "last": "Beverly", "first": "Joseph L", "gpa": 2.43 }],
-  "ANSC 363": [
-    { "last": "Johnson", "first": "Janeen L", "gpa": 3.85 },
-    { "last": "Koelkebeck", "first": "Kenneth W", "gpa": 3.825 },
-    { "last": "Kukekova", "first": "Anna V", "gpa": 3.5200000000000005 }
-  ],
-  "ANSC 370": [
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.2733333333333334 }
-  ],
-  "ANSC 398": [
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.8166666666666664 },
-    { "last": "Albert", "first": "Sarah D", "gpa": 3.87 },
-    { "last": "Albert", "first": "Sarah D", "gpa": 3.953333333333333 },
-    { "last": "Johnson", "first": "Janeen L", "gpa": 3.85 },
-    { "last": "Kukekova", "first": "Anna V", "gpa": 3.94 },
-    { "last": "Shike", "first": "Daniel W", "gpa": 3.94 }
-  ],
-  "ANSC 400": [
-    { "last": "Cardoso", "first": "Felipe", "gpa": 3.94 },
-    { "last": "Hutjens", "first": "Michael F", "gpa": 3.78 }
-  ],
-  "ANSC 401": [
-    { "last": "Parrett", "first": "Douglas F", "gpa": 3.7116666666666664 },
-    { "last": "Shike", "first": "Daniel W", "gpa": 3.77 }
-  ],
-  "ANSC 402": [{ "last": "Cobb", "first": "Alan R", "gpa": 3.836 }],
-  "ANSC 403": [{ "last": "Ellis", "first": "Michael", "gpa": 3.64 }],
-  "ANSC 404": [
-    { "last": "Parsons", "first": "Carl M", "gpa": 3.8666666666666667 }
-  ],
-  "ANSC 406": [
-    { "last": "Krisher", "first": "Rebecca L", "gpa": 3.6 },
-    { "last": "Roca", "first": "Alfred L", "gpa": 3.4600000000000004 }
-  ],
-  "ANSC 407": [
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.061666666666667 }
-  ],
-  "ANSC 409": [
-    { "last": "Dilger", "first": "Anna C", "gpa": 2.87 },
-    { "last": "Harsh", "first": "Bailey N", "gpa": 3.58 },
-    { "last": "McKeith", "first": "Floyd K", "gpa": 3.49 }
-  ],
-  "ANSC 420": [
-    { "last": "Drackley", "first": "James K", "gpa": 3.044285714285714 },
-    { "last": "Loor", "first": "Juan J", "gpa": 3.29 }
-  ],
-  "ANSC 421": [{ "last": "Beverly", "first": "Joseph L", "gpa": 3.67 }],
-  "ANSC 422": [
-    { "last": "Cattai de Godoy", "first": "Maria Re", "gpa": 3.52 },
-    { "last": "Swanson", "first": "Kelly S", "gpa": 3.28875 }
-  ],
-  "ANSC 424": [{ "last": "Cattai de Godoy", "first": "Maria Re", "gpa": 3.51 }],
-  "ANSC 431": [{ "last": "Nowak", "first": "Romana A", "gpa": 3.30625 }],
-  "ANSC 437": [
-    { "last": "Braundmeier-Fle", "first": "Andrea G", "gpa": 2.99 },
-    { "last": "Hutjens", "first": "Michael F", "gpa": 3.78 }
-  ],
-  "ANSC 438": [{ "last": "Hurley", "first": "Walter L", "gpa": 3.8075 }],
-  "ANSC 442": [{ "last": "Rodriguez Zas", "first": "Sandra L", "gpa": 3.67 }],
-  "ANSC 444": [
-    { "last": "Rodriguez Zas", "first": "Sandra L", "gpa": 3.71 },
-    { "last": "Rodriguez-Zas", "first": "Sandra L", "gpa": 3.88 },
-    { "last": "Shanks", "first": "Roger D", "gpa": 3.41 }
-  ],
-  "ANSC 445": [{ "last": "Rodriguez-Zas", "first": "Sandra L", "gpa": 3.875 }],
-  "ANSC 446": [
-    { "last": "Roca", "first": "Alfred L", "gpa": 3.5324999999999998 }
-  ],
-  "ANSC 450": [
-    { "last": "Gaskins", "first": "H R", "gpa": 3.66 },
-    { "last": "Steelman", "first": "Andrew J", "gpa": 3.0833333333333335 }
-  ],
-  "ANSC 452": [
-    { "last": "Dilger", "first": "Anna C", "gpa": 3.642857142857143 }
-  ],
-  "ANSC 464": [{ "last": "Antonson", "first": "Adrienne M", "gpa": 3.68 }],
-  "ANSC 467": [{ "last": "Johnson", "first": "Janeen L", "gpa": 3.69 }],
-  "ANSC 498": [
-    { "last": "Hurley", "first": "Walter L", "gpa": 3.8880000000000003 },
-    { "last": "Jones-Hamlow", "first": "Katelyn A", "gpa": 3.85 },
-    { "last": "Loerch", "first": "Steven C", "gpa": 3.9299999999999997 },
-    { "last": "Shasteen", "first": "Aimee E", "gpa": 3.7866666666666666 }
-  ],
-  "ANSC 499": [
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.97 },
-    { "last": "Fischer-Brown", "first": "Amy E", "gpa": 3.75 },
-    { "last": "Roca", "first": "Alfred L", "gpa": 3.57 },
-    { "last": "Miller", "first": "Gay Y", "gpa": 2.81 }
-  ],
-  "ANSC 520": [
-    { "last": "Fahey", "first": "George C", "gpa": 3.2750000000000004 },
-    { "last": "Stein", "first": "Hans-Henrik", "gpa": 3.225 }
-  ],
-  "ANSC 526": [
-    {
-      "last": "Cattai de Godoy",
-      "first": "Maria Re",
-      "gpa": 3.6550000000000002
-    }
-  ],
-  "ANSC 542": [{ "last": "Rodriguez-Zas", "first": "Sandra L", "gpa": 3.8775 }]
+"ANSC 100":[{"last":"Dilger","first":"Anna C","gpa":3.814,"students":59},{"last":"Harsh","first":"Bailey N","gpa":3.684,"students":916},{"last":"Parrett","first":"Douglas F","gpa":3.367,"students":2614}],
+"ANSC 101":[{"last":"Dilger","first":"Anna C","gpa":3.731,"students":1188},{"last":"Johnson","first":"Janeen L","gpa":3.522,"students":1310},{"last":"Shike","first":"Daniel W","gpa":3.665,"students":194}],
+"ANSC 103":[{"last":"Cobb","first":"Alan R","gpa":3.969,"students":386},{"last":"Emmert","first":"Jason L","gpa":3.977,"students":622},{"last":"Hurley","first":"Walter L","gpa":3.956,"students":76},{"last":"Parsons","first":"Carl M","gpa":3.944,"students":456}],
+"ANSC 109":[{"last":"McKeith","first":"Floyd K","gpa":3.548,"students":84}],
+"ANSC 110":[{"last":"Allen","first":"Crystal A","gpa":3.647,"students":785},{"last":"Kesler","first":"Darrel J","gpa":3.807,"students":299}],
+"ANSC 120":[{"last":"Richardson","first":"Sarah D","gpa":3.617,"students":67}],
+"ANSC 198":[{"last":"Richardson","first":"Sarah D","gpa":3.697,"students":311}],
+"ANSC 199":[{"last":"Emmert","first":"Jason L","gpa":3.5,"students":333},{"last":"Klehm","first":"Brandon J","gpa":3.637,"students":23},{"last":"Kline","first":"Kevin H","gpa":3.981,"students":53},{"last":"Richardson","first":"Sarah D","gpa":3.773,"students":88}],
+"ANSC 201":[{"last":"Cardoso","first":"Felipe","gpa":3.844,"students":62},{"last":"Hutjens","first":"Michael F","gpa":3.572,"students":21}],
+"ANSC 205":[{"last":"Emmert","first":"Jason L","gpa":3.642,"students":2348},{"last":"Parsons","first":"Carl M","gpa":3.652,"students":1213}],
+"ANSC 206":[{"last":"Glowacz","first":"Megan A","gpa":3.584,"students":56},{"last":"Hagstrom","first":"Debra","gpa":3.667,"students":32},{"last":"Kline","first":"Kevin H","gpa":3.776,"students":683}],
+"ANSC 207":[{"last":"Albert","first":"Sarah D","gpa":3.653,"students":24},{"last":"Andress","first":"John P","gpa":3.851,"students":49},{"last":"Au","first":"Wesley","gpa":3.346,"students":79},{"last":"Brandt","first":"Adam L","gpa":3.084,"students":640},{"last":"Brandt","first":"Jessica R","gpa":3.304,"students":358},{"last":"Elliott","first":"Alexandria F","gpa":3.642,"students":338},{"last":"Faber","first":"Trevor A","gpa":3.534,"students":133},{"last":"Fischer-Brown","first":"Amy E","gpa":3.276,"students":1666},{"last":"Frey","first":"Katherine L","gpa":3.14,"students":186},{"last":"Guevara Zubilla","first":"Marcial","gpa":3.266,"students":80},{"last":"Hackett","first":"Mary E","gpa":3.809,"students":188},{"last":"Hadden","first":"Lauren E","gpa":3.254,"students":88},{"last":"Lewis","first":"Justin D","gpa":3.747,"students":405},{"last":"Myers","first":"Kayla A","gpa":3.736,"students":149},{"last":"Ruiz-Rodriguez","first":"Christina","gpa":3.526,"students":97},{"last":"Schneider","first":"Alicia M","gpa":3.613,"students":1677},{"last":"Serao","first":"Mariana C","gpa":3.321,"students":164},{"last":"Zhao","first":"Kai","gpa":3.606,"students":208},{"last":"de Flamingh","first":"Alida","gpa":3.586,"students":396}],
+"ANSC 209":[{"last":"Carr","first":"Tom R","gpa":3.276,"students":29}],
+"ANSC 210":[{"last":"Bell","first":"Shamon P","gpa":3.874,"students":87},{"last":"Downey","first":"Caroline J","gpa":3.906,"students":173},{"last":"Harsh","first":"Bailey N","gpa":3.976,"students":83},{"last":"Klehm","first":"Brandon J","gpa":3.696,"students":363}],
+"ANSC 221":[{"last":"Beever","first":"Jonathan E","gpa":2.894,"students":1428},{"last":"Gaskins","first":"H R","gpa":2.657,"students":361},{"last":"Loman","first":"Brett R","gpa":2.604,"students":318},{"last":"McKim","first":"Daniel B","gpa":3.129,"students":343},{"last":"Urbano Braz","first":"Camila","gpa":2.49,"students":155}],
+"ANSC 222":[{"last":"Beverly","first":"Joseph L","gpa":2.099,"students":310},{"last":"Dean","first":"Matthew J","gpa":2.743,"students":1085},{"last":"Wheeler","first":"Matthew B","gpa":2.662,"students":1336}],
+"ANSC 223":[{"last":"Dilger","first":"Ryan N","gpa":3.04,"students":2493}],
+"ANSC 224":[{"last":"Miller","first":"David J","gpa":2.825,"students":2447}],
+"ANSC 250":[{"last":"Albert","first":"Sarah D","gpa":3.61,"students":4884},{"last":"Brandt","first":"Adam L","gpa":3.544,"students":250},{"last":"Brandt","first":"Jessica R","gpa":3.722,"students":247},{"last":"Faber","first":"Trevor A","gpa":3.715,"students":34},{"last":"Fischer-Brown","first":"Amy E","gpa":3.616,"students":479},{"last":"Richardson","first":"Sarah D","gpa":3.645,"students":5958},{"last":"Serao","first":"Mariana C","gpa":3.75,"students":156}],
+"ANSC 251":[{"last":"Steelman","first":"Andrew J","gpa":2.907,"students":375},{"last":"Taves","first":"Matthew D","gpa":3.035,"students":57}],
+"ANSC 255":[{"last":"Shike","first":"Daniel W","gpa":3.806,"students":436}],
+"ANSC 256":[{"last":"Hagstrom","first":"Debra","gpa":2.343,"students":184}],
+"ANSC 294":[{"last":"Kline","first":"Kevin H","gpa":3.914,"students":70}],
+"ANSC 298":[{"last":"Clark","first":"Jimmy H","gpa":3.899,"students":353},{"last":"Emmert","first":"Jason L","gpa":3.757,"students":81},{"last":"Hurley","first":"Walter L","gpa":3.907,"students":737},{"last":"Jones-Hamlow","first":"Katelyn A","gpa":3.625,"students":999},{"last":"Morris","first":"Caitlin M","gpa":3.83,"students":336}],
+"ANSC 299":[{"last":"Fischer-Brown","first":"Amy E","gpa":3.833,"students":30}],
+"ANSC 305":[{"last":"Albert","first":"Sarah D","gpa":3.692,"students":469},{"last":"Richardson","first":"Sarah D","gpa":3.66,"students":764}],
+"ANSC 306":[{"last":"Kline","first":"Kevin H","gpa":3.746,"students":426}],
+"ANSC 307":[{"last":"Fischer-Brown","first":"Amy E","gpa":3.025,"students":823}],
+"ANSC 309":[{"last":"Boler","first":"Dustin D","gpa":3.624,"students":71},{"last":"Dilger","first":"Anna C","gpa":3.642,"students":148}],
+"ANSC 321":[{"last":"Loor","first":"Juan J","gpa":3.193,"students":107}],
+"ANSC 322":[{"last":"Felix","first":"Tara L","gpa":3.099,"students":71}],
+"ANSC 331":[{"last":"Miller","first":"David J","gpa":2.906,"students":203},{"last":"Nowak","first":"Romana A","gpa":3.46,"students":84}],
+"ANSC 350":[{"last":"Ridlon","first":"Jason M","gpa":3.11,"students":282},{"last":"White","first":"Bryan A","gpa":3.846,"students":241}],
+"ANSC 362":[{"last":"Beverly","first":"Joseph L","gpa":2.429,"students":102}],
+"ANSC 363":[{"last":"Emmert","first":"Jason L","gpa":3.863,"students":51},{"last":"Johnson","first":"Janeen L","gpa":3.845,"students":69},{"last":"Koelkebeck","first":"Kenneth W","gpa":3.825,"students":143},{"last":"Kukekova","first":"Anna V","gpa":3.509,"students":591}],
+"ANSC 370":[{"last":"Fischer-Brown","first":"Amy E","gpa":3.136,"students":445}],
+"ANSC 398":[{"last":"Albert","first":"Sarah D","gpa":3.909,"students":235},{"last":"Fischer-Brown","first":"Amy E","gpa":3.851,"students":128},{"last":"Johnson","first":"Janeen L","gpa":3.909,"students":22},{"last":"Kukekova","first":"Anna V","gpa":3.92,"students":25},{"last":"Nolan","first":"Derek T","gpa":3.952,"students":21},{"last":"Shike","first":"Daniel W","gpa":3.894,"students":22}],
+"ANSC 400":[{"last":"Cardoso","first":"Felipe","gpa":3.944,"students":24},{"last":"Hutjens","first":"Michael F","gpa":3.778,"students":33}],
+"ANSC 401":[{"last":"McCann","first":"Joshua C","gpa":3.409,"students":22},{"last":"Parrett","first":"Douglas F","gpa":3.717,"students":412},{"last":"Shike","first":"Daniel W","gpa":3.568,"students":78}],
+"ANSC 402":[{"last":"Cobb","first":"Alan R","gpa":3.797,"students":341}],
+"ANSC 403":[{"last":"Ellis","first":"Michael","gpa":3.623,"students":68}],
+"ANSC 404":[{"last":"Parsons","first":"Carl M","gpa":3.857,"students":93}],
+"ANSC 406":[{"last":"Krisher","first":"Rebecca L","gpa":3.603,"students":58},{"last":"Roca","first":"Alfred L","gpa":3.417,"students":873}],
+"ANSC 407":[{"last":"Fischer-Brown","first":"Amy E","gpa":3.076,"students":444}],
+"ANSC 409":[{"last":"Boler","first":"Dustin D","gpa":3.939,"students":27},{"last":"Dilger","first":"Anna C","gpa":3.479,"students":73},{"last":"Harsh","first":"Bailey N","gpa":3.61,"students":261},{"last":"McKeith","first":"Floyd K","gpa":3.5,"students":100}],
+"ANSC 420":[{"last":"Drackley","first":"James K","gpa":3.021,"students":491},{"last":"Loor","first":"Juan J","gpa":3.292,"students":24}],
+"ANSC 421":[{"last":"Beverly","first":"Joseph L","gpa":3.667,"students":25}],
+"ANSC 422":[{"last":"Cattai de Godoy","first":"Maria Re","gpa":3.351,"students":133},{"last":"Swanson","first":"Kelly S","gpa":3.272,"students":1025}],
+"ANSC 424":[{"last":"Cattai de Godoy","first":"Maria Re","gpa":3.537,"students":261}],
+"ANSC 431":[{"last":"Nowak","first":"Romana A","gpa":3.33,"students":807}],
+"ANSC 437":[{"last":"Braundmeier-Fle","first":"Andrea G","gpa":2.99,"students":63},{"last":"Hutjens","first":"Michael F","gpa":3.779,"students":21}],
+"ANSC 438":[{"last":"Drackley","first":"James K","gpa":3.557,"students":85},{"last":"Hurley","first":"Walter L","gpa":3.823,"students":322}],
+"ANSC 442":[{"last":"Rodriguez Zas","first":"Sandra L","gpa":3.667,"students":23}],
+"ANSC 444":[{"last":"Rodriguez Zas","first":"Sandra L","gpa":3.705,"students":26},{"last":"Rodriguez-Zas","first":"Sandra L","gpa":3.86,"students":45},{"last":"Shanks","first":"Roger D","gpa":3.413,"students":42}],
+"ANSC 445":[{"last":"Rodriguez Zas","first":"Sandra L","gpa":3.835,"students":93},{"last":"Rodriguez-Zas","first":"Sandra L","gpa":3.859,"students":182}],
+"ANSC 446":[{"last":"Roca","first":"Alfred L","gpa":3.452,"students":288}],
+"ANSC 450":[{"last":"Gaskins","first":"H R","gpa":3.718,"students":124},{"last":"Steelman","first":"Andrew J","gpa":2.874,"students":540}],
+"ANSC 452":[{"last":"Dilger","first":"Anna C","gpa":3.509,"students":767}],
+"ANSC 464":[{"last":"Antonson","first":"Adrienne M","gpa":3.652,"students":131}],
+"ANSC 467":[{"last":"Johnson","first":"Janeen L","gpa":3.717,"students":340}],
+"ANSC 470":[{"last":"Richardson","first":"Sarah D","gpa":3.812,"students":76}],
+"ANSC 498":[{"last":"Hurley","first":"Walter L","gpa":3.892,"students":314},{"last":"Jones-Hamlow","first":"Katelyn A","gpa":3.869,"students":186},{"last":"Loerch","first":"Steven C","gpa":3.894,"students":353},{"last":"Schneider","first":"Alicia M","gpa":3.742,"students":616},{"last":"Shasteen","first":"Aimee E","gpa":3.839,"students":407}],
+"ANSC 499":[{"last":"Albert","first":"Sarah D","gpa":3.643,"students":43},{"last":"Cardoso","first":"Felipe","gpa":3.016,"students":21},{"last":"Fischer-Brown","first":"Amy E","gpa":3.685,"students":90},{"last":"Miller","first":"Gay Y","gpa":2.815,"students":27},{"last":"Roca","first":"Alfred L","gpa":3.528,"students":146}],
+"ANSC 520":[{"last":"Fahey","first":"George C","gpa":3.255,"students":51},{"last":"Stein","first":"Hans-Henrik","gpa":3.334,"students":239}],
+"ANSC 526":[{"last":"Cattai de Godoy","first":"Maria Re","gpa":3.548,"students":141},{"last":"Swanson","first":"Kelly S","gpa":3.779,"students":68}],
+"ANSC 542":[{"last":"Rodriguez Zas","first":"Sandra L","gpa":3.191,"students":21},{"last":"Rodriguez-Zas","first":"Sandra L","gpa":3.894,"students":116}],
+"ANSC 561":[{"last":"Johnson","first":"Janeen L","gpa":3.778,"students":24}]
 }

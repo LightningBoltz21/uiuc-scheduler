@@ -1,13 +1,11 @@
 {
-  "RUSS 115": [
-    { "last": "Dzyadevych", "first": "Tetyana", "gpa": 3.68 },
-    { "last": "Tempest", "first": "Richard V", "gpa": 3.58 }
-  ],
-  "RUSS 122": [{ "last": "Tempest", "first": "Richard V", "gpa": 3.335 }],
-  "RUSS 202": [{ "last": "Shafter", "first": "Morgan B", "gpa": 3.52 }],
-  "RUSS 220": [
-    { "last": "Finke", "first": "Michael C", "gpa": 2.6399999999999997 }
-  ],
-  "RUSS 225": [{ "last": "Sobol", "first": "Valeria", "gpa": 2.86 }],
-  "RUSS 323": [{ "last": "Sobol", "first": "Valeria", "gpa": 3.74 }]
+"RUSS 115":[{"last":"Dzyadevych","first":"Tetyana","gpa":3.679,"students":27},{"last":"Tempest","first":"Richard V","gpa":3.573,"students":60}],
+"RUSS 122":[{"last":"Fedjanina","first":"Marija","gpa":3.693,"students":26},{"last":"Tempest","first":"Richard V","gpa":3.339,"students":124}],
+"RUSS 199":[{"last":"Murav","first":"Harriet L","gpa":3.282,"students":51}],
+"RUSS 201":[{"last":"Kustova","first":"Maria","gpa":3.363,"students":23}],
+"RUSS 202":[{"last":"Shafter","first":"Morgan B","gpa":3.522,"students":23}],
+"RUSS 220":[{"last":"Cooper","first":"David","gpa":3.595,"students":23},{"last":"Finke","first":"Michael C","gpa":2.637,"students":45},{"last":"Sobol","first":"Valeria","gpa":3.334,"students":25}],
+"RUSS 225":[{"last":"Finke","first":"Michael C","gpa":3.043,"students":23},{"last":"Sobol","first":"Valeria","gpa":2.857,"students":21}],
+"RUSS 322":[{"last":"Cooper","first":"David","gpa":3.687,"students":33},{"last":"Murav","first":"Harriet L","gpa":3.834,"students":66}],
+"RUSS 323":[{"last":"Sobol","first":"Valeria","gpa":3.609,"students":148}]
 }

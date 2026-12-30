@@ -1,212 +1,65 @@
 {
-  "ARCH 101": [
-    { "last": "Andrejasich", "first": "Michael J", "gpa": 3.68 },
-    { "last": "Hicks", "first": "Stewart R", "gpa": 2.91 },
-    { "last": "Rodriguez Suare", "first": "Francisc", "gpa": 3.42 },
-    { "last": "Waldrep", "first": "Lee W", "gpa": 3.6975 }
-  ],
-  "ARCH 171": [
-    { "last": "Dearborn", "first": "Lynne M", "gpa": 3.25 },
-    { "last": "Swiatek", "first": "Przemyslaw", "gpa": 3.58 }
-  ],
-  "ARCH 172": [
-    { "last": "Clark", "first": "John S", "gpa": 3.21 },
-    { "last": "Hillman", "first": "Isabella", "gpa": 3.7 }
-  ],
-  "ARCH 199": [
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.4933333333333336 },
-    { "last": "Mink", "first": "Barry L", "gpa": 3.58125 }
-  ],
-  "ARCH 210": [
-    { "last": "Grossman", "first": "Heather E", "gpa": 2.96 },
-    { "last": "Cupers", "first": "Kenny R", "gpa": 3.27 },
-    { "last": "Grossman", "first": "Heather E", "gpa": 2.72 },
-    { "last": "Marina", "first": "Areli", "gpa": 3.365 },
-    { "last": "Minor", "first": "Heather H", "gpa": 3.17 },
-    { "last": "Senseney", "first": "John R", "gpa": 3.1799999999999997 }
-  ],
-  "ARCH 231": [
-    { "last": "Deutsch", "first": "Randall", "gpa": 3.315 },
-    { "last": "Taylor", "first": "Mark", "gpa": 3.5549999999999997 }
-  ],
-  "ARCH 232": [
-    { "last": "Uihlein", "first": "Marci", "gpa": 3.1950000000000003 }
-  ],
-  "ARCH 233": [
-    { "last": "Deutsch", "first": "Randall", "gpa": 3.1966666666666668 },
-    { "last": "Podalak", "first": "Craig A", "gpa": 3.15 },
-    { "last": "Podalak", "first": "Craig A", "gpa": 3.53 },
-    { "last": "Reifsteck", "first": "Charles R", "gpa": 3.61 }
-  ],
-  "ARCH 271": [
-    { "last": "Emmons", "first": "David J", "gpa": 3.09 },
-    { "last": "Hamlin", "first": "Lawrence J", "gpa": 3.1257142857142854 },
-    { "last": "Warren", "first": "Allison M", "gpa": 3.26 }
-  ],
-  "ARCH 272": [
-    { "last": "Emmons", "first": "David J", "gpa": 3.13 },
-    { "last": "Hamlin", "first": "Lawrence J", "gpa": 3.194 },
-    { "last": "Warren", "first": "Allison M", "gpa": 3.16 }
-  ],
-  "ARCH 273": [
-    { "last": "Clark", "first": "John S", "gpa": 3.64 },
-    { "last": "Melgarejo De Be", "first": "Andrea L", "gpa": 2.88 }
-  ],
-  "ARCH 274": [
-    { "last": "Swiatek", "first": "Przemyslaw", "gpa": 3.48 },
-    { "last": "Clark", "first": "John S", "gpa": 3.59 }
-  ],
-  "ARCH 321": [{ "last": "Zook", "first": "Julie T", "gpa": 3.83 }],
-  "ARCH 341": [
-    { "last": "Ghoreishi", "first": "Amirhossein", "gpa": 2.79 },
-    { "last": "Strand", "first": "Richard K", "gpa": 2.9354545454545455 }
-  ],
-  "ARCH 342": [
-    { "last": "Boubekri", "first": "Mohamed", "gpa": 2.993 },
-    { "last": "Han", "first": "Sumi", "gpa": 3.11 }
-  ],
-  "ARCH 351": [
-    { "last": "Asem", "first": "Pouyan", "gpa": 2.81 },
-    { "last": "Gimpert", "first": "Adam R", "gpa": 3.165 },
-    { "last": "Kansler", "first": "Jeffrey C", "gpa": 3.1966666666666668 },
-    { "last": "Krishnan", "first": "Sudarshan", "gpa": 3.39 },
-    { "last": "Mitalski", "first": "Marc A", "gpa": 3.32 },
-    { "last": "Uihlein", "first": "Marci S", "gpa": 3.415 }
-  ],
-  "ARCH 352": [
-    { "last": "Gimpert", "first": "Adam R", "gpa": 3.41 },
-    { "last": "Kansler", "first": "Jeffrey C", "gpa": 3.1625 },
-    { "last": "Uihlein", "first": "Marci S", "gpa": 3.285 }
-  ],
-  "ARCH 371": [{ "last": "Lapunzina", "first": "Alejandro", "gpa": 3.81 }],
-  "ARCH 372": [{ "last": "Lapunzina", "first": "Alejandro", "gpa": 3.67 }],
-  "ARCH 373": [
-    { "last": "Dearborn", "first": "Lynne M", "gpa": 3.13 },
-    { "last": "Erickson", "first": "Kevin N", "gpa": 3.16 },
-    { "last": "Kaha", "first": "Arthur L", "gpa": 3.34 },
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.47 },
-    { "last": "Newmeyer", "first": "Allison R", "gpa": 3.28 }
-  ],
-  "ARCH 374": [
-    { "last": "Erickson", "first": "Kevin N", "gpa": 3.49 },
-    { "last": "Greenlee", "first": "Camden L", "gpa": 2.94 },
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.42 },
-    { "last": "Lewis", "first": "Carl G", "gpa": 3.27 },
-    { "last": "Niermann", "first": "Matthew W", "gpa": 3.415 }
-  ],
-  "ARCH 403": [
-    { "last": "Grossman", "first": "Heather E", "gpa": 3.23 },
-    { "last": "Grossman", "first": "Heather E", "gpa": 2.95 }
-  ],
-  "ARCH 407": [
-    { "last": "Grossman", "first": "Heather E", "gpa": 3.06 },
-    { "last": "Grossman", "first": "Heather E", "gpa": 3.33 },
-    { "last": "Minor", "first": "Heather H", "gpa": 3.29 }
-  ],
-  "ARCH 409": [
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.5199999999999996 },
-    { "last": "Meehan", "first": "Patricia", "gpa": 3.4766666666666666 },
-    { "last": "Garcia", "first": "Carolina", "gpa": 3.21 },
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.1666666666666665 },
-    { "last": "Martinez Martin", "first": "Raul", "gpa": 3.04 },
-    { "last": "Cruz-Guaqueta", "first": "Monica M", "gpa": 3.58 },
-    { "last": "Sambade", "first": "Monica", "gpa": 3.55 }
-  ],
-  "ARCH 410": [{ "last": "Senseney", "first": "John R", "gpa": 3.02125 }],
-  "ARCH 411": [
-    { "last": "Findley", "first": "Andrew P", "gpa": 2.98 },
-    { "last": "Martinez", "first": "Victor M", "gpa": 3.15 },
-    { "last": "Senseney", "first": "John R", "gpa": 3.274 }
-  ],
-  "ARCH 412": [{ "last": "Grossman", "first": "Heather E", "gpa": 3.02 }],
-  "ARCH 413": [
-    { "last": "Marina", "first": "Areli", "gpa": 3.16 },
-    { "last": "Minor", "first": "Heather H", "gpa": 3.38 }
-  ],
-  "ARCH 414": [
-    { "last": "Minor", "first": "Heather H", "gpa": 3.473333333333333 }
-  ],
-  "ARCH 415": [{ "last": "Kruty", "first": "Paul S", "gpa": 3.08 }],
-  "ARCH 416": [
-    { "last": "Johnson", "first": "Tait R", "gpa": 2.925 },
-    { "last": "Burns", "first": "Jennifer", "gpa": 3.475 },
-    { "last": "Cupers", "first": "Kenny R", "gpa": 3.1399999999999997 },
-    { "last": "Irish", "first": "Sharon L", "gpa": 3.29 },
-    { "last": "Kruty", "first": "Paul S", "gpa": 3.21 }
-  ],
-  "ARCH 417": [
-    { "last": "Burns", "first": "Jennifer", "gpa": 3.55 },
-    { "last": "Cupers", "first": "Kenny R", "gpa": 3.01 },
-    { "last": "Johnson-Roehr", "first": "Susan N", "gpa": 2.74 },
-    { "last": "Kruty", "first": "Paul S", "gpa": 3.48 }
-  ],
-  "ARCH 423": [
-    { "last": "Anthony", "first": "Kathryn H", "gpa": 3.796666666666667 }
-  ],
-  "ARCH 433": [{ "last": "Aminmansour", "first": "Abbas", "gpa": 2.71 }],
-  "ARCH 434": [{ "last": "Boubekri", "first": "Mohamed", "gpa": 3.66 }],
-  "ARCH 435": [
-    { "last": "Blanco", "first": "David R", "gpa": 2.64 },
-    { "last": "Krishnan", "first": "Sudarshan", "gpa": 3.245 }
-  ],
-  "ARCH 451": [
-    { "last": "Aminmansour", "first": "Abbas", "gpa": 3.3111111111111113 },
-    { "last": "Kansler", "first": "Jeffrey C", "gpa": 3.075 },
-    { "last": "Sanabra Loewe", "first": "Marc", "gpa": 3.03 }
-  ],
-  "ARCH 452": [
-    { "last": "Ali", "first": "Mir M", "gpa": 3.13 },
-    { "last": "Aminmansour", "first": "Abbas", "gpa": 3.5975 },
-    { "last": "Gioja", "first": "Leslie M", "gpa": 3.43 },
-    { "last": "Kansler", "first": "Jeffrey C", "gpa": 3.4400000000000004 },
-    { "last": "Krishnan", "first": "Sudarshan", "gpa": 3.43 },
-    { "last": "Taylor", "first": "Allen", "gpa": 2.91 }
-  ],
-  "ARCH 468": [{ "last": "Lapunzina", "first": "Alejandro", "gpa": 3.56 }],
-  "ARCH 475": [
-    { "last": "Kim", "first": "Michael K", "gpa": 3.75 },
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.21 }
-  ],
-  "ARCH 476": [
-    { "last": "Hicks", "first": "Stewart R", "gpa": 3.55 },
-    { "last": "Lapunzina", "first": "Alejandro", "gpa": 3.42 }
-  ],
-  "ARCH 480": [{ "last": "Deal", "first": "Brian M", "gpa": 3.65 }],
-  "ARCH 490": [{ "last": "Dearborn", "first": "Lynne M", "gpa": 3.58 }],
-  "ARCH 501": [
-    { "last": "Deutsch", "first": "Randall", "gpa": 3.783333333333333 },
-    { "last": "Hall", "first": "Gaines B", "gpa": 3.4066666666666667 }
-  ],
-  "ARCH 502": [
-    { "last": "Kansler", "first": "Jeffrey C", "gpa": 3.39 },
-    { "last": "Krishnan", "first": "Sudarshan", "gpa": 3.505 },
-    { "last": "Mitalski", "first": "Marc A", "gpa": 2.87 }
-  ],
-  "ARCH 517": [
-    { "last": "Bross", "first": "Benjamin A", "gpa": 3.1950000000000003 }
-  ],
-  "ARCH 535": [{ "last": "Pawlikowski", "first": "James J", "gpa": 3.45 }],
-  "ARCH 536": [{ "last": "Krishnan", "first": "Sudarshan", "gpa": 3.485 }],
-  "ARCH 537": [
-    { "last": "Boubekri", "first": "Mohamed", "gpa": 3.5250000000000004 }
-  ],
-  "ARCH 538": [{ "last": "Aminmansour", "first": "Abbas", "gpa": 3.61 }],
-  "ARCH 551": [{ "last": "Krishnan", "first": "Sudarshan", "gpa": 3.42 }],
-  "ARCH 553": [{ "last": "Ali", "first": "Mir M", "gpa": 3.3 }],
-  "ARCH 554": [
-    { "last": "Aminmansour", "first": "Abbas", "gpa": 3.7800000000000002 }
-  ],
-  "ARCH 556": [{ "last": "Mitalski", "first": "Marc A", "gpa": 3.63 }],
-  "ARCH 563": [{ "last": "Dearborn", "first": "Lynne M", "gpa": 3.65 }],
-  "ARCH 577": [
-    { "last": "Stallmeyer", "first": "John C", "gpa": 3.205 },
-    { "last": "Armstrong", "first": "Paul J", "gpa": 2.82 },
-    { "last": "Hinders", "first": "Kevin J", "gpa": 3.13 },
-    { "last": "Stallmeyer", "first": "John C", "gpa": 3.335 }
-  ],
-  "ARCH 593": [{ "last": "Deutsch", "first": "Randall", "gpa": 3.8 }],
-  "ARCH 595": [
-    { "last": "Pawlikowski", "first": "James J", "gpa": 3.57 },
-    { "last": "Aminmansour", "first": "Abbas", "gpa": 3.598333333333333 }
-  ]
+"ARCH 101":[{"last":"Andrejasich","first":"Michael J","gpa":3.685,"students":167},{"last":"Dearborn","first":"Lynne M","gpa":3.303,"students":150},{"last":"Hicks","first":"Stewart R","gpa":2.912,"students":151},{"last":"Rodriguez Suare","first":"Francisc","gpa":3.498,"students":591},{"last":"Waldrep","first":"Lee W","gpa":3.656,"students":878}],
+"ARCH 171":[{"last":"Bliss","first":"AnnaMarie R","gpa":3.241,"students":337},{"last":"Clark","first":"John S","gpa":3.39,"students":374},{"last":"Dearborn","first":"Lynne M","gpa":3.253,"students":302},{"last":"Swiatek","first":"Przemyslaw","gpa":3.607,"students":404}],
+"ARCH 172":[{"last":"Bliss","first":"AnnaMarie R","gpa":3.401,"students":133},{"last":"Brakke","first":"Aaron P","gpa":3.478,"students":518},{"last":"Clark","first":"John S","gpa":3.322,"students":507},{"last":"Hillman","first":"Isabella","gpa":3.696,"students":160}],
+"ARCH 199":[{"last":"Lapunzina","first":"Alejandro","gpa":3.509,"students":270},{"last":"Mink","first":"Barry L","gpa":3.578,"students":915}],
+"ARCH 210":[{"last":"Cupers","first":"Kenny R","gpa":3.265,"students":132},{"last":"Grossman","first":"Heather E","gpa":3.003,"students":1297},{"last":"Marina","first":"Areli","gpa":3.436,"students":179},{"last":"Minor","first":"Heather H","gpa":3.18,"students":383},{"last":"Senseney","first":"John R","gpa":3.191,"students":199}],
+"ARCH 231":[{"last":"Deutsch","first":"Randall","gpa":3.332,"students":1513},{"last":"Taylor","first":"Mark","gpa":3.508,"students":370}],
+"ARCH 232":[{"last":"Aminmansour","first":"Abbas","gpa":3.109,"students":202},{"last":"Deutsch","first":"Randall","gpa":3.34,"students":106},{"last":"Uihlein","first":"Marci","gpa":3.081,"students":682}],
+"ARCH 233":[{"last":"Deutsch","first":"Randall","gpa":3.19,"students":422},{"last":"McCulley","first":"Michael T","gpa":3.446,"students":121},{"last":"Podalak","first":"Craig A","gpa":3.355,"students":238},{"last":"Reifsteck","first":"Charles R","gpa":3.613,"students":137}],
+"ARCH 237":[{"last":"Bross","first":"Benjamin A","gpa":3.602,"students":21}],
+"ARCH 271":[{"last":"Emmons","first":"David J","gpa":2.894,"students":333},{"last":"Hamlin","first":"Lawrence J","gpa":3.127,"students":1002},{"last":"Warren","first":"Allison M","gpa":3.264,"students":62}],
+"ARCH 272":[{"last":"Emmons","first":"David J","gpa":3.006,"students":184},{"last":"Hamlin","first":"Lawrence J","gpa":3.19,"students":537},{"last":"Warren","first":"Allison M","gpa":3.157,"students":112}],
+"ARCH 273":[{"last":"Clark","first":"John S","gpa":3.459,"students":255},{"last":"Hillman","first":"Isabella","gpa":3.437,"students":126},{"last":"Melgarejo De Be","first":"Andrea L","gpa":2.974,"students":564}],
+"ARCH 274":[{"last":"Clark","first":"John S","gpa":3.585,"students":118},{"last":"Emmons","first":"David J","gpa":2.77,"students":194},{"last":"Melgarejo De Be","first":"Andrea L","gpa":3.004,"students":194},{"last":"Swiatek","first":"Przemyslaw","gpa":3.59,"students":234},{"last":"Yi","first":"Yun Kyu","gpa":3.059,"students":193}],
+"ARCH 314":[{"last":"Thomas","first":"Jennifer L","gpa":3.817,"students":31}],
+"ARCH 321":[{"last":"Bollo","first":"Christina S","gpa":3.537,"students":390},{"last":"Zook","first":"Julie T","gpa":3.892,"students":392}],
+"ARCH 341":[{"last":"Ghoreishi","first":"Amirhossein","gpa":2.792,"students":72},{"last":"Schwenk","first":"David M","gpa":3.427,"students":50},{"last":"Strand","first":"Richard K","gpa":2.931,"students":1102}],
+"ARCH 342":[{"last":"Boubekri","first":"Mohamed","gpa":3.069,"students":1077},{"last":"Han","first":"Sumi","gpa":3.114,"students":73}],
+"ARCH 351":[{"last":"Asem","first":"Pouyan","gpa":2.805,"students":87},{"last":"Gimpert","first":"Adam R","gpa":3.164,"students":67},{"last":"Kansler","first":"Jeffrey C","gpa":3.151,"students":252},{"last":"Krishnan","first":"Sudarshan","gpa":3.394,"students":115},{"last":"Mitalski","first":"Marc A","gpa":3.197,"students":318},{"last":"Uihlein","first":"Marci S","gpa":3.419,"students":188}],
+"ARCH 352":[{"last":"Aminmansour","first":"Abbas","gpa":3.177,"students":85},{"last":"Gimpert","first":"Adam R","gpa":3.324,"students":67},{"last":"Kansler","first":"Jeffrey C","gpa":3.109,"students":437},{"last":"Kozak","first":"Derek L","gpa":3.213,"students":102},{"last":"Uihlein","first":"Marci S","gpa":3.33,"students":453}],
+"ARCH 371":[{"last":"Lapunzina","first":"Alejandro","gpa":3.814,"students":25}],
+"ARCH 372":[{"last":"Lapunzina","first":"Alejandro","gpa":3.692,"students":54}],
+"ARCH 373":[{"last":"Dearborn","first":"Lynne M","gpa":3.128,"students":34},{"last":"Erickson","first":"Kevin N","gpa":3.162,"students":31},{"last":"Kaha","first":"Arthur L","gpa":3.344,"students":33},{"last":"Lapunzina","first":"Alejandro","gpa":3.444,"students":115},{"last":"Newmeyer","first":"Allison R","gpa":3.284,"students":34}],
+"ARCH 374":[{"last":"Erickson","first":"Kevin N","gpa":3.428,"students":92},{"last":"Greenlee","first":"Camden L","gpa":2.941,"students":34},{"last":"Lapunzina","first":"Alejandro","gpa":3.415,"students":155},{"last":"Lewis","first":"Carl G","gpa":3.271,"students":32},{"last":"Malnar","first":"Joy M","gpa":3.452,"students":34},{"last":"Niermann","first":"Matthew W","gpa":3.441,"students":75}],
+"ARCH 403":[{"last":"Grossman","first":"Heather E","gpa":3.148,"students":95},{"last":"Leslie","first":"Thomas W","gpa":3.846,"students":26}],
+"ARCH 407":[{"last":"Grossman","first":"Heather E","gpa":3.323,"students":91},{"last":"Minor","first":"Heather H","gpa":3.29,"students":39}],
+"ARCH 409":[{"last":"Cruz-Guaqueta","first":"Monica M","gpa":3.569,"students":61},{"last":"Garcia","first":"Carolina","gpa":3.213,"students":36},{"last":"Lapunzina","first":"Alejandro","gpa":3.445,"students":443},{"last":"Marin Vega","first":"Celia","gpa":3.472,"students":75},{"last":"Martinez Martin","first":"Raul","gpa":3.036,"students":28},{"last":"Meehan","first":"Patricia","gpa":3.483,"students":154},{"last":"Sambade","first":"Monica","gpa":3.549,"students":31}],
+"ARCH 410":[{"last":"Senseney","first":"John R","gpa":3.004,"students":469}],
+"ARCH 411":[{"last":"Findley","first":"Andrew P","gpa":2.975,"students":40},{"last":"Martinez","first":"Victor M","gpa":3.146,"students":94},{"last":"Senseney","first":"John R","gpa":3.262,"students":275}],
+"ARCH 412":[{"last":"Grossman","first":"Heather E","gpa":3.035,"students":268},{"last":"Marina","first":"Areli","gpa":3.315,"students":70}],
+"ARCH 413":[{"last":"Marina","first":"Areli","gpa":3.136,"students":76},{"last":"Minor","first":"Heather H","gpa":3.383,"students":67}],
+"ARCH 414":[{"last":"Minor","first":"Heather H","gpa":3.48,"students":146}],
+"ARCH 415":[{"last":"Grossman","first":"Heather E","gpa":3.325,"students":76},{"last":"Kruty","first":"Paul S","gpa":3.08,"students":29}],
+"ARCH 416":[{"last":"Burns","first":"Jennifer","gpa":3.512,"students":283},{"last":"Cupers","first":"Kenny R","gpa":3.143,"students":158},{"last":"Irish","first":"Sharon L","gpa":3.292,"students":96},{"last":"Johnson","first":"Tait R","gpa":3.072,"students":214},{"last":"Johnson-Roehr","first":"Susan N","gpa":2.762,"students":73},{"last":"Kruty","first":"Paul S","gpa":3.211,"students":111}],
+"ARCH 417":[{"last":"Burns","first":"Jennifer","gpa":3.653,"students":170},{"last":"Cupers","first":"Kenny R","gpa":2.963,"students":108},{"last":"Johnson","first":"Tait R","gpa":3.115,"students":182},{"last":"Johnson-Roehr","first":"Susan N","gpa":2.737,"students":71},{"last":"Kruty","first":"Paul S","gpa":3.483,"students":94}],
+"ARCH 423":[{"last":"Anthony","first":"Kathryn H","gpa":3.797,"students":69}],
+"ARCH 433":[{"last":"Aminmansour","first":"Abbas","gpa":2.922,"students":588},{"last":"Blanco","first":"David R","gpa":3.529,"students":29},{"last":"Inserra","first":"Dana M","gpa":3.468,"students":104}],
+"ARCH 434":[{"last":"Boubekri","first":"Mohamed","gpa":3.6,"students":481},{"last":"Strand","first":"Richard K","gpa":3.444,"students":118}],
+"ARCH 435":[{"last":"Blanco","first":"David R","gpa":2.957,"students":54},{"last":"Inserra","first":"Dana M","gpa":3.08,"students":88},{"last":"Krishnan","first":"Sudarshan","gpa":3.188,"students":488}],
+"ARCH 451":[{"last":"Aminmansour","first":"Abbas","gpa":3.329,"students":1103},{"last":"Kansler","first":"Jeffrey C","gpa":3.199,"students":84},{"last":"Lapunzina","first":"Alejandro","gpa":3.544,"students":57},{"last":"Sanabra Loewe","first":"Marc","gpa":3.035,"students":29}],
+"ARCH 452":[{"last":"Ali","first":"Mir M","gpa":3.129,"students":65},{"last":"Aminmansour","first":"Abbas","gpa":3.57,"students":691},{"last":"Gioja","first":"Leslie M","gpa":3.429,"students":77},{"last":"Kansler","first":"Jeffrey C","gpa":3.426,"students":83},{"last":"Krishnan","first":"Sudarshan","gpa":3.433,"students":84},{"last":"Lapunzina","first":"Alejandro","gpa":3.568,"students":27},{"last":"Mitalski","first":"Marc A","gpa":3.368,"students":30},{"last":"Sanabra Loewe","first":"Marc","gpa":3.299,"students":29},{"last":"Taylor","first":"Allen","gpa":2.964,"students":149}],
+"ARCH 468":[{"last":"Lapunzina","first":"Alejandro","gpa":3.531,"students":566}],
+"ARCH 475":[{"last":"Kim","first":"Michael K","gpa":3.751,"students":24},{"last":"Lapunzina","first":"Alejandro","gpa":3.168,"students":139}],
+"ARCH 476":[{"last":"Folch","first":"Marc","gpa":3.347,"students":24},{"last":"Hemingway","first":"Erik","gpa":3.787,"students":36},{"last":"Hicks","first":"Stewart R","gpa":3.553,"students":35},{"last":"Lapunzina","first":"Alejandro","gpa":3.43,"students":145}],
+"ARCH 480":[{"last":"Deal","first":"Brian M","gpa":3.651,"students":103}],
+"ARCH 485":[{"last":"Planas Casado","first":"Robin","gpa":3.834,"students":22}],
+"ARCH 490":[{"last":"Dearborn","first":"Lynne M","gpa":3.577,"students":26}],
+"ARCH 501":[{"last":"Deutsch","first":"Randall","gpa":3.656,"students":586},{"last":"Hall","first":"Gaines B","gpa":3.405,"students":238},{"last":"Isern","first":"David","gpa":3.836,"students":57}],
+"ARCH 502":[{"last":"Kansler","first":"Jeffrey C","gpa":3.385,"students":58},{"last":"Krishnan","first":"Sudarshan","gpa":3.504,"students":402},{"last":"Mitalski","first":"Marc A","gpa":2.868,"students":58}],
+"ARCH 517":[{"last":"Bross","first":"Benjamin A","gpa":3.436,"students":512},{"last":"Stallmeyer","first":"John C","gpa":3.311,"students":47}],
+"ARCH 535":[{"last":"Pawlikowski","first":"James J","gpa":3.584,"students":48}],
+"ARCH 536":[{"last":"Krishnan","first":"Sudarshan","gpa":3.302,"students":584}],
+"ARCH 537":[{"last":"Boubekri","first":"Mohamed","gpa":3.563,"students":309},{"last":"Mosey","first":"Grant N","gpa":3.441,"students":81}],
+"ARCH 538":[{"last":"Aminmansour","first":"Abbas","gpa":3.557,"students":100}],
+"ARCH 551":[{"last":"Krishnan","first":"Sudarshan","gpa":3.425,"students":22}],
+"ARCH 552":[{"last":"Ali","first":"Mir M","gpa":3.35,"students":21}],
+"ARCH 553":[{"last":"Ali","first":"Mir M","gpa":3.304,"students":22}],
+"ARCH 554":[{"last":"Aminmansour","first":"Abbas","gpa":3.784,"students":43}],
+"ARCH 556":[{"last":"Mitalski","first":"Marc A","gpa":3.626,"students":25}],
+"ARCH 563":[{"last":"Dearborn","first":"Lynne M","gpa":3.65,"students":21}],
+"ARCH 577":[{"last":"Armstrong","first":"Paul J","gpa":2.815,"students":74},{"last":"Hinders","first":"Kevin J","gpa":3.125,"students":107},{"last":"Stallmeyer","first":"John C","gpa":3.233,"students":1008}],
+"ARCH 593":[{"last":"Deutsch","first":"Randall","gpa":3.727,"students":132},{"last":"Johnson","first":"Tait R","gpa":3.69,"students":85}],
+"ARCH 594":[{"last":"Krishnan","first":"Sudarshan","gpa":3.563,"students":29}],
+"ARCH 595":[{"last":"Aminmansour","first":"Abbas","gpa":3.516,"students":314},{"last":"Pawlikowski","first":"James J","gpa":3.566,"students":56}]
 }

@@ -1,108 +1,19 @@
 {
-  "GER 101": [
-    { "last": "Berkovich", "first": "Nadezda", "gpa": 3.58 },
-    { "last": "Bloch", "first": "Helge E", "gpa": 3.48 },
-    { "last": "Colomb", "first": "Monet U", "gpa": 3.65 },
-    { "last": "Fiorini", "first": "Elisa", "gpa": 3.38 },
-    { "last": "Freise", "first": "Stefan P", "gpa": 3.39 },
-    { "last": "Guo", "first": "Lujun", "gpa": 3.36 },
-    { "last": "Kremsner", "first": "Verena", "gpa": 3.67 },
-    { "last": "Metzel", "first": "Peter", "gpa": 3.7 },
-    { "last": "Ottlik", "first": "Victoria-Andrea", "gpa": 3.135 },
-    { "last": "Priebe", "first": "Soren", "gpa": 3.35 },
-    { "last": "Sellinger", "first": "David J", "gpa": 3.575 },
-    { "last": "Slattery", "first": "John P", "gpa": 3.72 },
-    { "last": "Smith", "first": "Dustin L", "gpa": 3.42 },
-    { "last": "Tendera", "first": "Anna", "gpa": 3.63 },
-    { "last": "Uzun", "first": "Ugur", "gpa": 3.216666666666667 },
-    { "last": "VanderPal", "first": "Kelli M", "gpa": 3.115 },
-    { "last": "Yanny-Tillar", "first": "Sara J", "gpa": 3.33 }
-  ],
-  "GER 102": [
-    { "last": "Buchholz", "first": "Bianca", "gpa": 3.125 },
-    { "last": "Castle", "first": "Jeffrey D", "gpa": 3.24 },
-    { "last": "Chambers", "first": "Adam D", "gpa": 3.13 },
-    { "last": "Colomb", "first": "Monet U", "gpa": 3.6100000000000003 },
-    { "last": "Comparato", "first": "Giulietta", "gpa": 3.39 },
-    { "last": "Duntz", "first": "Andrea L", "gpa": 2.84 },
-    { "last": "Frohlich", "first": "Johannes", "gpa": 3.08 },
-    { "last": "Fuchs", "first": "Renata", "gpa": 3.22 },
-    { "last": "Guo", "first": "Lujun", "gpa": 3.25 },
-    { "last": "Hansen", "first": "Lauren M", "gpa": 3.17 },
-    { "last": "Metzel", "first": "Peter", "gpa": 3.49 },
-    { "last": "Mustafaeva", "first": "Tamilya", "gpa": 3.52 },
-    { "last": "Schultz", "first": "Christina R", "gpa": 3.36 },
-    { "last": "Schulz", "first": "Carolin A", "gpa": 2.68 },
-    { "last": "Schwenk", "first": "Andrew C", "gpa": 2.7 },
-    { "last": "Smith", "first": "Dustin L", "gpa": 3.295 },
-    { "last": "VanderPal", "first": "Kelli M", "gpa": 3.19 }
-  ],
-  "GER 103": [
-    { "last": "Castle", "first": "Jeffrey D", "gpa": 3.42 },
-    { "last": "Crane", "first": "Corinne", "gpa": 3.13 },
-    { "last": "Duntz", "first": "Andrea L", "gpa": 2.97 },
-    { "last": "Fischer", "first": "Jenny", "gpa": 3.1399999999999997 },
-    { "last": "Grotovsky", "first": "Zachary P", "gpa": 3.12 },
-    { "last": "Heinz", "first": "Esther Abigail", "gpa": 3.14 },
-    { "last": "Henke", "first": "Anna E", "gpa": 3.29 },
-    { "last": "Hennebohl", "first": "Sarah M", "gpa": 2.9 },
-    { "last": "Istvanits", "first": "Kerstin", "gpa": 3 },
-    { "last": "Kogler", "first": "Magdalena", "gpa": 2.97 },
-    { "last": "Kuligowska", "first": "Kinga", "gpa": 2.72 },
-    { "last": "Schnitzlein", "first": "Esther Abiga", "gpa": 3.22 },
-    { "last": "Sterling", "first": "Jacqueline A", "gpa": 3.59 }
-  ],
-  "GER 104": [
-    { "last": "Hansen", "first": "Lauren M", "gpa": 3.27 },
-    { "last": "Istvanits", "first": "Kerstin", "gpa": 3.28 }
-  ],
-  "GER 201": [
-    { "last": "Hennebohl", "first": "Sarah M", "gpa": 3.27 },
-    { "last": "Jenkins", "first": "Robert J", "gpa": 3.31 },
-    { "last": "Niekerk", "first": "Carl H", "gpa": 3.67 },
-    { "last": "Pinkert", "first": "Anke", "gpa": 3.455 }
-  ],
-  "GER 205": [
-    { "last": "Jenkins", "first": "Robert J", "gpa": 3.45 },
-    { "last": "Yildiz", "first": "Yasemin", "gpa": 3.35 }
-  ],
-  "GER 211": [{ "last": "Castle", "first": "Jeffrey D", "gpa": 3.54 }],
-  "GER 250": [
-    { "last": "Fuchs", "first": "Renata", "gpa": 3.83 },
-    { "last": "Heinz", "first": "Esther Abigail", "gpa": 3.37 },
-    { "last": "Johnson", "first": "Laurie R", "gpa": 3.75 },
-    { "last": "Chen", "first": "Shujun", "gpa": 3.41 },
-    { "last": "Fuchs", "first": "Renata", "gpa": 3.7 },
-    { "last": "Glont", "first": "Anca M", "gpa": 3.54 },
-    { "last": "Grotovsky", "first": "Zachary P", "gpa": 3.67 },
-    { "last": "Johnson", "first": "Laurie R", "gpa": 3.7199999999999998 },
-    { "last": "Kroh", "first": "Regine", "gpa": 3.57 },
-    { "last": "Meyer", "first": "Paul E", "gpa": 3.86 },
-    { "last": "Schnitzlein", "first": "Esther Abiga", "gpa": 3.59 },
-    { "last": "Smith", "first": "Kathleen M", "gpa": 3.55 },
-    { "last": "Sutton", "first": "Matthew A", "gpa": 3.55 }
-  ],
-  "GER 251": [
-    { "last": "Agu", "first": "Basil O", "gpa": 2.6300000000000003 },
-    { "last": "Berkovich", "first": "Nadezda", "gpa": 3.57 },
-    { "last": "Chung", "first": "Stephanie A", "gpa": 3.705 },
-    { "last": "Cohen", "first": "Jared E", "gpa": 3.356666666666667 },
-    { "last": "Horn", "first": "Ryan C", "gpa": 3.75 },
-    { "last": "Jenkins", "first": "Robert J", "gpa": 3.18 },
-    { "last": "Johnson", "first": "Laurie R", "gpa": 3.7 },
-    { "last": "Stoeckl", "first": "Stephanie J", "gpa": 3.4433333333333334 },
-    { "last": "Tendera", "first": "Anna", "gpa": 3.44 }
-  ],
-  "GER 260": [
-    { "last": "Dwyer", "first": "Carola W", "gpa": 3.41 },
-    { "last": "Watzke", "first": "Petra A", "gpa": 3.51 }
-  ],
-  "GER 261": [{ "last": "Hunt", "first": "Anna E", "gpa": 3.97 }],
-  "GER 270": [
-    { "last": "Niekerk", "first": "Carl H", "gpa": 3.5999999999999996 }
-  ],
-  "GER 420": [{ "last": "Johnson", "first": "Laurie R", "gpa": 3.77 }],
-  "GER 465": [{ "last": "Webster", "first": "Charles R", "gpa": 3.62 }],
-  "GER 493": [{ "last": "Tubb", "first": "Isaac J", "gpa": 3.51 }],
-  "GER 494": [{ "last": "Pinkert", "first": "Anke", "gpa": 3.48 }]
+"GER 101":[{"last":"Berding","first":"Raphaela","gpa":3.456,"students":22},{"last":"Berkovich","first":"Nadezda","gpa":3.591,"students":44},{"last":"Bloch","first":"Helge E","gpa":3.48,"students":25},{"last":"Brommer","first":"Janina","gpa":3.017,"students":21},{"last":"Colomb","first":"Monet U","gpa":3.653,"students":24},{"last":"Duntz","first":"Andrea L","gpa":3.794,"students":21},{"last":"Fiorini","first":"Elisa","gpa":3.38,"students":21},{"last":"Freise","first":"Stefan P","gpa":3.393,"students":23},{"last":"Guo","first":"Lujun","gpa":3.365,"students":21},{"last":"Jenson","first":"Jennifer E","gpa":3.057,"students":23},{"last":"Kremsner","first":"Verena","gpa":3.667,"students":23},{"last":"Markiewicz","first":"Sandra","gpa":2.94,"students":44},{"last":"Metzel","first":"Peter","gpa":3.53,"students":46},{"last":"Ottlik","first":"Victoria-Andrea","gpa":3.141,"students":45},{"last":"Priebe","first":"Soren","gpa":3.35,"students":21},{"last":"Rose","first":"Rachel M","gpa":3,"students":24},{"last":"Sellinger","first":"David J","gpa":3.571,"students":45},{"last":"Slattery","first":"John P","gpa":3.722,"students":24},{"last":"Smith","first":"Dustin L","gpa":3.424,"students":22},{"last":"Tendera","first":"Anna","gpa":3.628,"students":44},{"last":"Uzun","first":"Ugur","gpa":3.213,"students":66},{"last":"VanderPal","first":"Kelli M","gpa":3.121,"students":47},{"last":"Yanny-Tillar","first":"Sara J","gpa":3.333,"students":25}],
+"GER 102":[{"last":"Brommer","first":"Janina","gpa":3.08,"students":21},{"last":"Buchholz","first":"Bianca","gpa":3.114,"students":44},{"last":"Castle","first":"Jeffrey D","gpa":3.243,"students":22},{"last":"Chambers","first":"Adam D","gpa":3.127,"students":21},{"last":"Colomb","first":"Monet U","gpa":3.605,"students":43},{"last":"Comparato","first":"Giulietta","gpa":3.394,"students":22},{"last":"Duntz","first":"Andrea L","gpa":2.826,"students":46},{"last":"Frohlich","first":"Johannes","gpa":3.08,"students":21},{"last":"Fuchs","first":"Renata","gpa":3.223,"students":21},{"last":"Guo","first":"Lujun","gpa":3.247,"students":23},{"last":"Hansen","first":"Lauren M","gpa":3.167,"students":22},{"last":"Hunt","first":"Anna E","gpa":3.19,"students":21},{"last":"Jenson","first":"Jennifer E","gpa":3.289,"students":23},{"last":"Metzel","first":"Peter","gpa":3.485,"students":22},{"last":"Mustafaeva","first":"Tamilya","gpa":3.523,"students":21},{"last":"Schneeberger","first":"Alexandra N","gpa":3.395,"students":22},{"last":"Schultz","first":"Christina R","gpa":3.364,"students":22},{"last":"Schulz","first":"Carolin A","gpa":2.682,"students":22},{"last":"Schwenk","first":"Andrew C","gpa":2.698,"students":21},{"last":"Smith","first":"Dustin L","gpa":3.328,"students":65},{"last":"VanderPal","first":"Kelli M","gpa":3.189,"students":23}],
+"GER 103":[{"last":"Bohlin","first":"Sarah Maria Len","gpa":3.53,"students":22},{"last":"Castle","first":"Jeffrey D","gpa":3.421,"students":23},{"last":"Crane","first":"Corinne","gpa":3.127,"students":21},{"last":"Duntz","first":"Andrea L","gpa":2.969,"students":22},{"last":"Fischer","first":"Jenny","gpa":3.141,"students":45},{"last":"Frohlich","first":"Johannes","gpa":2.752,"students":43},{"last":"Grotovsky","first":"Zachary P","gpa":3.12,"students":25},{"last":"Heinz","first":"Esther Abigail","gpa":3.142,"students":47},{"last":"Henke","first":"Anna E","gpa":3.282,"students":46},{"last":"Hennebohl","first":"Sarah M","gpa":2.897,"students":26},{"last":"Istvanits","first":"Kerstin","gpa":3,"students":24},{"last":"Kasper","first":"Bjoern","gpa":2.841,"students":23},{"last":"Kogler","first":"Magdalena","gpa":2.973,"students":24},{"last":"Kuligowska","first":"Kinga","gpa":2.718,"students":26},{"last":"Schnitzlein","first":"Esther Abiga","gpa":3.232,"students":49},{"last":"Sellinger","first":"David J","gpa":3.68,"students":26},{"last":"Slattery","first":"John P","gpa":3.129,"students":44},{"last":"Sterling","first":"Jacqueline A","gpa":3.402,"students":49},{"last":"Stoeckl","first":"Stephanie J","gpa":3,"students":22},{"last":"Stoffer","first":"Lennart","gpa":2.636,"students":22}],
+"GER 104":[{"last":"Chambers","first":"Adam D","gpa":3.764,"students":24},{"last":"Hansen","first":"Lauren M","gpa":3.27,"students":21},{"last":"Istvanits","first":"Kerstin","gpa":3.276,"students":23},{"last":"Kasper","first":"Bjoern","gpa":3.287,"students":22},{"last":"Polzlbauer","first":"Alexandra","gpa":3.387,"students":25}],
+"GER 201":[{"last":"Hennebohl","first":"Sarah M","gpa":3.272,"students":27},{"last":"Jenkins","first":"Robert J","gpa":3.308,"students":27},{"last":"Niekerk","first":"Carl H","gpa":3.667,"students":27},{"last":"Pinkert","first":"Anke","gpa":3.452,"students":48}],
+"GER 205":[{"last":"Jenkins","first":"Robert J","gpa":3.452,"students":45},{"last":"Yildiz","first":"Yasemin","gpa":3.349,"students":22}],
+"GER 211":[{"last":"Castle","first":"Jeffrey D","gpa":3.537,"students":23}],
+"GER 250":[{"last":"Chen","first":"Shujun","gpa":3.413,"students":21},{"last":"Fuchs","first":"Renata","gpa":3.77,"students":45},{"last":"Glont","first":"Anca M","gpa":3.54,"students":21},{"last":"Grotovsky","first":"Zachary P","gpa":3.667,"students":22},{"last":"Heinz","first":"Esther Abigail","gpa":3.365,"students":21},{"last":"Johnson","first":"Laurie R","gpa":3.757,"students":104},{"last":"Kroh","first":"Regine","gpa":3.57,"students":24},{"last":"Malekin","first":"Bjorn","gpa":3.812,"students":46},{"last":"Meyer","first":"Paul E","gpa":3.856,"students":23},{"last":"Schnitzlein","first":"Esther Abiga","gpa":3.588,"students":21},{"last":"Smith","first":"Kathleen M","gpa":3.545,"students":22},{"last":"Sutton","first":"Matthew A","gpa":3.546,"students":22}],
+"GER 251":[{"last":"Agu","first":"Basil O","gpa":2.625,"students":87},{"last":"Berkovich","first":"Nadezda","gpa":3.572,"students":21},{"last":"Chung","first":"Stephanie A","gpa":3.705,"students":44},{"last":"Cohen","first":"Jared E","gpa":3.366,"students":167},{"last":"Cornell","first":"Megan E","gpa":3.627,"students":147},{"last":"Frohlich","first":"Johannes","gpa":3.719,"students":70},{"last":"Guo","first":"Lujun","gpa":3.755,"students":220},{"last":"Horn","first":"Ryan C","gpa":3.753,"students":31},{"last":"Jenkins","first":"Robert J","gpa":3.254,"students":258},{"last":"Jin","first":"Pu","gpa":3.66,"students":99},{"last":"Johnson","first":"Laurie R","gpa":3.756,"students":175},{"last":"Schneeberger","first":"Alexandra N","gpa":3.58,"students":96},{"last":"Slattery","first":"John P","gpa":3.799,"students":86},{"last":"Stoeckl","first":"Stephanie J","gpa":3.473,"students":227},{"last":"Tendera","first":"Anna","gpa":3.438,"students":67},{"last":"Ting","first":"Samantha S","gpa":3.493,"students":23}],
+"GER 260":[{"last":"Dwyer","first":"Carola W","gpa":3.413,"students":21},{"last":"Hunt","first":"Anna E","gpa":3.508,"students":21},{"last":"Taub","first":"Naomi S","gpa":3.269,"students":21},{"last":"Watzke","first":"Petra A","gpa":3.514,"students":100}],
+"GER 261":[{"last":"Hunt","first":"Anna E","gpa":3.896,"students":67},{"last":"Wade","first":"Mara R","gpa":3.546,"students":110}],
+"GER 270":[{"last":"Niekerk","first":"Carl H","gpa":3.621,"students":198}],
+"GER 420":[{"last":"Johnson","first":"Laurie R","gpa":3.773,"students":22}],
+"GER 465":[{"last":"Webster","first":"Charles R","gpa":3.711,"students":45}],
+"GER 493":[{"last":"Tubb","first":"Isaac J","gpa":3.507,"students":25}],
+"GER 494":[{"last":"Pinkert","first":"Anke","gpa":3.478,"students":21}],
+"GER 501":[{"last":"Dwyer","first":"Carola W","gpa":3.841,"students":21}]
 }

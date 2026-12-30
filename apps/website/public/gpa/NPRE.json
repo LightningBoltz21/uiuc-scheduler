@@ -1,116 +1,40 @@
 {
-  "NPRE 100": [
-    { "last": "Stubbins", "first": "James F", "gpa": 3.78 },
-    { "last": "Huff", "first": "Kathryn D", "gpa": 3.73 },
-    { "last": "Stubbins", "first": "James F", "gpa": 3.652 },
-    { "last": "Uddin", "first": "Rizwan", "gpa": 3.77 }
-  ],
-  "NPRE 101": [
-    { "last": "Andruczyk", "first": "Daniel", "gpa": 3.145 },
-    { "last": "Ruzic", "first": "David N", "gpa": 3.18 },
-    { "last": "Stubbins", "first": "James F", "gpa": 3.16 }
-  ],
-  "NPRE 199": [
-    { "last": "Stubbins", "first": "James F", "gpa": 3.84 },
-    { "last": "Stubbins", "first": "James F", "gpa": 3.722 },
-    { "last": "Uddin", "first": "Rizwan", "gpa": 3.935 }
-  ],
-  "NPRE 200": [{ "last": "Alam", "first": "Syed Bahauddin", "gpa": 3.17 }],
-  "NPRE 201": [
-    { "last": "Allain", "first": "Jean Paul", "gpa": 3.89 },
-    { "last": "Singer", "first": "Clifford E", "gpa": 3.5484615384615386 },
-    { "last": "Stubbins", "first": "James F", "gpa": 3.592 },
-    { "last": "Uddin", "first": "Rizwan", "gpa": 3.49 }
-  ],
-  "NPRE 247": [
-    { "last": "Alam", "first": "Syed Bahauddin", "gpa": 3.33 },
-    { "last": "Heuser", "first": "Brent J", "gpa": 2.952 },
-    { "last": "Kozlowski", "first": "Tomasz", "gpa": 2.832857142857143 }
-  ],
-  "NPRE 321": [{ "last": "Andruczyk", "first": "Daniel", "gpa": 3.64 }],
-  "NPRE 330": [{ "last": "Vergari", "first": "Lorenzo", "gpa": 3.38 }],
-  "NPRE 349": [
-    { "last": "Brooks", "first": "Caleb", "gpa": 3.0300000000000002 }
-  ],
-  "NPRE 402": [
-    { "last": "Ragheb", "first": "Magdi", "gpa": 3.496111111111111 }
-  ],
-  "NPRE 412": [{ "last": "Stubbins", "first": "James F", "gpa": 3.285 }],
-  "NPRE 421": [
-    { "last": "Allain", "first": "Jean Paul", "gpa": 3.52 },
-    { "last": "Curreli", "first": "Davide", "gpa": 2.675 },
-    { "last": "Dolan", "first": "Thomas J", "gpa": 2.8150000000000004 },
-    { "last": "Miley", "first": "George H", "gpa": 3.52 },
-    { "last": "Sankaran", "first": "Ramanathan", "gpa": 2.87 }
-  ],
-  "NPRE 429": [
-    { "last": "Liu", "first": "Andrew H", "gpa": 3.43 },
-    { "last": "Ruzic", "first": "David N", "gpa": 3.46 }
-  ],
-  "NPRE 431": [
-    { "last": "Heuser", "first": "Brent J", "gpa": 2.72 },
-    { "last": "Stubbins", "first": "James F", "gpa": 3.25 },
-    { "last": "Heuser", "first": "Brent J", "gpa": 2.94 }
-  ],
-  "NPRE 432": [
-    { "last": "Heuser", "first": "Brent J", "gpa": 3.7 },
-    { "last": "Heuser", "first": "Brent J", "gpa": 3.545 }
-  ],
-  "NPRE 441": [{ "last": "Meng", "first": "Ling J", "gpa": 3.4875 }],
-  "NPRE 442": [{ "last": "Roy", "first": "William R", "gpa": 3.305 }],
-  "NPRE 445": [{ "last": "Xi", "first": "Jianqi", "gpa": 3.86 }],
-  "NPRE 446": [
-    { "last": "Axford", "first": "Roy A", "gpa": 3.6016666666666666 },
-    { "last": "Zhang", "first": "Yang", "gpa": 3.42 }
-  ],
-  "NPRE 447": [
-    { "last": "Axford", "first": "Roy A", "gpa": 3.6566666666666663 }
-  ],
-  "NPRE 448": [
-    { "last": "Jones", "first": "Barclay G", "gpa": 3.44 },
-    { "last": "Brooks", "first": "Caleb", "gpa": 2.865 },
-    { "last": "Jones", "first": "Barclay G", "gpa": 3.29 },
-    { "last": "Uddin", "first": "Rizwan", "gpa": 2.3466666666666662 }
-  ],
-  "NPRE 449": [{ "last": "Brooks", "first": "Caleb", "gpa": 3.01 }],
-  "NPRE 451": [
-    { "last": "Fang", "first": "Ming", "gpa": 3.13 },
-    { "last": "Sullivan", "first": "Clair J", "gpa": 2.9975 }
-  ],
-  "NPRE 455": [
-    { "last": "Novak", "first": "April J", "gpa": 2.855 },
-    { "last": "Uddin", "first": "Rizwan", "gpa": 2.6483333333333334 }
-  ],
-  "NPRE 457": [
-    { "last": "Ragheb", "first": "Magdi", "gpa": 3.7257142857142855 }
-  ],
-  "NPRE 458": [{ "last": "Stubbins", "first": "James F", "gpa": 3.585 }],
-  "NPRE 470": [
-    { "last": "Kim", "first": "Kyu Jung", "gpa": 3.591666666666667 },
-    { "last": "Miley", "first": "George H", "gpa": 3.51 }
-  ],
-  "NPRE 475": [
-    { "last": "Ragheb", "first": "Magdi", "gpa": 3.768 },
-    { "last": "Reihani", "first": "Seyed", "gpa": 3.23 }
-  ],
-  "NPRE 480": [
-    { "last": "Liebenberg", "first": "Leon", "gpa": 3.58 },
-    { "last": "Singer", "first": "Clifford E", "gpa": 3.4633333333333334 }
-  ],
-  "NPRE 481": [
-    { "last": "Roy", "first": "William R", "gpa": 3.53 },
-    { "last": "Singer", "first": "Clifford E", "gpa": 3.5400000000000005 }
-  ],
-  "NPRE 483": [{ "last": "Singer", "first": "Clifford E", "gpa": 3.64 }],
-  "NPRE 498": [
-    { "last": "Ragheb", "first": "Magdi", "gpa": 3.58 },
-    { "last": "Mohaghegh", "first": "Zahra", "gpa": 3.7 }
-  ],
-  "NPRE 501": [{ "last": "Uddin", "first": "Rizwan", "gpa": 3.54 }],
-  "NPRE 521": [
-    { "last": "Axford", "first": "Roy A", "gpa": 3.94 },
-    { "last": "Xi", "first": "Jianqi", "gpa": 3.72 }
-  ],
-  "NPRE 555": [{ "last": "Axford", "first": "Roy A", "gpa": 3.9 }],
-  "NPRE 598": [{ "last": "Allain", "first": "Jean Paul", "gpa": 3.91 }]
+"NPRE 100":[{"last":"Huff","first":"Kathryn D","gpa":3.757,"students":111},{"last":"Kozlowski","first":"Tomasz","gpa":3.776,"students":49},{"last":"Novak","first":"April J","gpa":3.791,"students":51},{"last":"Stubbins","first":"James F","gpa":3.688,"students":300},{"last":"Uddin","first":"Rizwan","gpa":3.663,"students":166}],
+"NPRE 101":[{"last":"Andruczyk","first":"Daniel","gpa":2.96,"students":230},{"last":"Connolly","first":"Nicholas A","gpa":3.069,"students":48},{"last":"Mettler","first":"Jeremy J","gpa":3.207,"students":45},{"last":"Ruzic","first":"David N","gpa":3.043,"students":589},{"last":"Stubbins","first":"James F","gpa":3.163,"students":117}],
+"NPRE 199":[{"last":"Stubbins","first":"James F","gpa":3.765,"students":520},{"last":"Uddin","first":"Rizwan","gpa":3.881,"students":201}],
+"NPRE 200":[{"last":"Alam","first":"Syed Bahauddin","gpa":3.323,"students":155},{"last":"Kozlowski","first":"Tomasz","gpa":3.139,"students":31}],
+"NPRE 201":[{"last":"Allain","first":"Jean Paul","gpa":3.873,"students":267},{"last":"Andruczyk","first":"Daniel","gpa":3.397,"students":422},{"last":"Singer","first":"Clifford E","gpa":3.545,"students":594},{"last":"Stubbins","first":"James F","gpa":3.534,"students":332},{"last":"Uddin","first":"Rizwan","gpa":3.474,"students":52}],
+"NPRE 247":[{"last":"Alam","first":"Syed Bahauddin","gpa":3.287,"students":101},{"last":"Brooks","first":"Caleb","gpa":2.866,"students":25},{"last":"Heuser","first":"Brent J","gpa":2.964,"students":195},{"last":"Kozlowski","first":"Tomasz","gpa":2.804,"students":352},{"last":"Munk","first":"Madicken","gpa":2.855,"students":23}],
+"NPRE 321":[{"last":"Andruczyk","first":"Daniel","gpa":3.491,"students":157}],
+"NPRE 330":[{"last":"Heuser","first":"Brent J","gpa":3.072,"students":69},{"last":"Vergari","first":"Lorenzo","gpa":3.229,"students":70}],
+"NPRE 349":[{"last":"Brooks","first":"Caleb","gpa":3.104,"students":100},{"last":"Uddin","first":"Rizwan","gpa":2.722,"students":24}],
+"NPRE 402":[{"last":"Ragheb","first":"Magdi","gpa":3.52,"students":3808}],
+"NPRE 412":[{"last":"Huff","first":"Kathryn D","gpa":3.256,"students":47},{"last":"Stubbins","first":"James F","gpa":3.277,"students":59}],
+"NPRE 421":[{"last":"Allain","first":"Jean Paul","gpa":3.528,"students":79},{"last":"Curreli","first":"Davide","gpa":3.019,"students":244},{"last":"Dolan","first":"Thomas J","gpa":2.586,"students":168},{"last":"Miley","first":"George H","gpa":3.516,"students":51},{"last":"Sankaran","first":"Ramanathan","gpa":2.887,"students":62}],
+"NPRE 423":[{"last":"Sankaran","first":"Ramanathan","gpa":3.32,"students":25}],
+"NPRE 429":[{"last":"Liu","first":"Andrew H","gpa":3.429,"students":21},{"last":"Ruzic","first":"David N","gpa":3.448,"students":73},{"last":"Sankaran","first":"Ramanathan","gpa":3.392,"students":34}],
+"NPRE 431":[{"last":"Heuser","first":"Brent J","gpa":3.02,"students":356},{"last":"Stubbins","first":"James F","gpa":3.172,"students":141}],
+"NPRE 432":[{"last":"Heuser","first":"Brent J","gpa":3.607,"students":194}],
+"NPRE 441":[{"last":"Meng","first":"Ling J","gpa":3.566,"students":582}],
+"NPRE 442":[{"last":"Roy","first":"William R","gpa":3.324,"students":289}],
+"NPRE 445":[{"last":"Bezryadin","first":"Alexey","gpa":3.743,"students":61},{"last":"Xi","first":"Jianqi","gpa":3.887,"students":85}],
+"NPRE 446":[{"last":"Axford","first":"Roy A","gpa":3.618,"students":327},{"last":"Huff","first":"Kathryn D","gpa":2.9,"students":23},{"last":"Zhang","first":"Yang","gpa":3.588,"students":190}],
+"NPRE 447":[{"last":"Axford","first":"Roy A","gpa":3.544,"students":318},{"last":"Zhang","first":"Yang","gpa":3.426,"students":162}],
+"NPRE 448":[{"last":"Brooks","first":"Caleb","gpa":2.722,"students":243},{"last":"Jones","first":"Barclay G","gpa":3.353,"students":85},{"last":"Uddin","first":"Rizwan","gpa":2.318,"students":144}],
+"NPRE 449":[{"last":"Brooks","first":"Caleb","gpa":3.076,"students":62}],
+"NPRE 451":[{"last":"Di Fulvio","first":"Angela","gpa":3.215,"students":82},{"last":"Fang","first":"Ming","gpa":3.126,"students":24},{"last":"Heuser","first":"Brent J","gpa":3.522,"students":96},{"last":"Sullivan","first":"Clair J","gpa":2.987,"students":101}],
+"NPRE 455":[{"last":"Kozlowski","first":"Tomasz","gpa":2.803,"students":98},{"last":"Novak","first":"April J","gpa":2.928,"students":144},{"last":"Uddin","first":"Rizwan","gpa":2.613,"students":463}],
+"NPRE 457":[{"last":"Ragheb","first":"Magdi","gpa":3.72,"students":344}],
+"NPRE 458":[{"last":"Kozlowski","first":"Tomasz","gpa":3.699,"students":31},{"last":"Stubbins","first":"James F","gpa":3.667,"students":363}],
+"NPRE 470":[{"last":"Kim","first":"Kyu Jung","gpa":3.631,"students":679},{"last":"Miley","first":"George H","gpa":3.508,"students":21}],
+"NPRE 475":[{"last":"Ragheb","first":"Magdi","gpa":3.77,"students":983},{"last":"Reihani","first":"Seyed","gpa":3.161,"students":112}],
+"NPRE 480":[{"last":"Buckley","first":"Bryan D","gpa":3.807,"students":43},{"last":"Liebenberg","first":"Leon","gpa":3.645,"students":164},{"last":"Singer","first":"Clifford E","gpa":3.489,"students":155},{"last":"Uddin","first":"Rizwan","gpa":3.614,"students":57}],
+"NPRE 481":[{"last":"Roy","first":"William R","gpa":3.531,"students":287},{"last":"Singer","first":"Clifford E","gpa":3.536,"students":163}],
+"NPRE 483":[{"last":"Singer","first":"Clifford E","gpa":3.648,"students":66},{"last":"Stubbins","first":"James F","gpa":3.937,"students":21},{"last":"Uddin","first":"Rizwan","gpa":3.556,"students":21}],
+"NPRE 498":[{"last":"Andruczyk","first":"Daniel","gpa":3.898,"students":26},{"last":"Mohaghegh","first":"Zahra","gpa":3.683,"students":21},{"last":"Ragheb","first":"Magdi","gpa":3.506,"students":27}],
+"NPRE 501":[{"last":"Uddin","first":"Rizwan","gpa":3.364,"students":121}],
+"NPRE 521":[{"last":"Axford","first":"Roy A","gpa":3.937,"students":21},{"last":"Bezryadin","first":"Alexey","gpa":3.91,"students":22},{"last":"Xi","first":"Jianqi","gpa":3.718,"students":26},{"last":"Zhang","first":"Yang","gpa":3.654,"students":51}],
+"NPRE 526":[{"last":"Curreli","first":"Davide","gpa":3.841,"students":21}],
+"NPRE 555":[{"last":"Axford","first":"Roy A","gpa":3.905,"students":21}],
+"NPRE 598":[{"last":"Allain","first":"Jean Paul","gpa":3.913,"students":23},{"last":"Sankaran","first":"Ramanathan","gpa":3.53,"students":22}]
 }

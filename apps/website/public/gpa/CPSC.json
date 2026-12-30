@@ -1,109 +1,51 @@
 {
-  "CPSC 102": [{ "last": "Schroeder", "first": "Nathan E", "gpa": 3.57 }],
-  "CPSC 112": [
-    { "last": "Arbelaez", "first": "Juan D", "gpa": 3.81 },
-    { "last": "Pittelkow", "first": "Cameron M", "gpa": 3.26 },
-    { "last": "Simmons", "first": "F W", "gpa": 3.31 },
-    { "last": "Stoller", "first": "Patricia A", "gpa": 2.679 }
-  ],
-  "CPSC 113": [
-    { "last": "Lee", "first": "DoKyoung", "gpa": 3.67 },
-    { "last": "Rayburn", "first": "A L", "gpa": 3.375 }
-  ],
-  "CPSC 116": [{ "last": "Bohn", "first": "Martin O", "gpa": 3.82375 }],
-  "CPSC 117": [{ "last": "Margenot", "first": "Andrew J", "gpa": 2.97 }],
-  "CPSC 131": [
-    { "last": "Lambert", "first": "Kris N", "gpa": 3.94 },
-    { "last": "Rayburn", "first": "A L", "gpa": 3.3699999999999997 }
-  ],
-  "CPSC 180": [{ "last": "Riggins", "first": "Chance", "gpa": 3.67 }],
-  "CPSC 212": [{ "last": "Schroeder", "first": "Nathan E", "gpa": 2.87 }],
-  "CPSC 213": [{ "last": "Rayburn", "first": "A L", "gpa": 3.06 }],
-  "CPSC 215": [{ "last": "Voigt", "first": "Thomas B", "gpa": 2.785 }],
-  "CPSC 226": [
-    { "last": "Tranel", "first": "Patrick J", "gpa": 2.9642857142857144 }
-  ],
-  "CPSC 241": [
-    { "last": "Bohn", "first": "Martin O", "gpa": 2.77 },
-    { "last": "Bullock", "first": "Donald G", "gpa": 2.658 }
-  ],
-  "CPSC 261": [
-    { "last": "Moose", "first": "Stephen P", "gpa": 3.3016666666666663 }
-  ],
-  "CPSC 265": [{ "last": "Hudson", "first": "Matthew", "gpa": 3.87 }],
-  "CPSC 270": [
-    { "last": "Seiter", "first": "Nicholas J", "gpa": 3.26 },
-    { "last": "Weinzierl", "first": "Richard A", "gpa": 3.066 }
-  ],
-  "CPSC 336": [
-    { "last": "Lee", "first": "DoKyoung", "gpa": 3.54 },
-    { "last": "Rayburn", "first": "A L", "gpa": 3.258 }
-  ],
-  "CPSC 352": [
-    { "last": "Diers", "first": "Brian W", "gpa": 3.2199999999999998 },
-    { "last": "Diers", "first": "Brian W", "gpa": 3.085 }
-  ],
-  "CPSC 370": [{ "last": "Seiter", "first": "Nicholas J", "gpa": 3.37 }],
-  "CPSC 412": [
-    { "last": "Gray", "first": "Michael E", "gpa": 3.23 },
-    { "last": "Nafziger", "first": "Emerson D", "gpa": 3.5650000000000004 }
-  ],
-  "CPSC 414": [
-    { "last": "Villamil", "first": "Maria B", "gpa": 3.7266666666666666 }
-  ],
-  "CPSC 415": [{ "last": "Lee", "first": "DoKyoung", "gpa": 3.79 }],
-  "CPSC 418": [{ "last": "Villamil", "first": "Maria B", "gpa": 3.7425 }],
-  "CPSC 419": [{ "last": "Juvik", "first": "John A", "gpa": 3.895 }],
-  "CPSC 426": [{ "last": "Riechers", "first": "Dean E", "gpa": 3.47 }],
-  "CPSC 431": [{ "last": "Leakey", "first": "Andrew", "gpa": 3.33 }],
-  "CPSC 437": [
-    { "last": "Davis", "first": "Adam", "gpa": 3.7199999999999998 },
-    { "last": "Villamil", "first": "Maria B", "gpa": 3.77 }
-  ],
-  "CPSC 440": [
-    { "last": "Armstrong", "first": "Kevin L", "gpa": 3.935 },
-    { "last": "Bollero", "first": "German A", "gpa": 3.6950000000000003 },
-    { "last": "Bullock", "first": "Donald G", "gpa": 3.074 },
-    { "last": "Klimasmith", "first": "Isaac M", "gpa": 3.65 },
-    { "last": "Lipka", "first": "Alexander E", "gpa": 3.2475 }
-  ],
-  "CPSC 452": [
-    { "last": "Hanzawa", "first": "Yoshie", "gpa": 3.8 },
-    { "last": "Hanzawa", "first": "Yoshie", "gpa": 3.91 }
-  ],
-  "CPSC 453": [{ "last": "Kolb", "first": "Frederic L", "gpa": 3.525 }],
-  "CPSC 454": [{ "last": "Diers", "first": "Brian W", "gpa": 3.92 }],
-  "CPSC 466": [{ "last": "Moose", "first": "Stephen P", "gpa": 3.7075 }],
-  "CPSC 481": [
-    { "last": "Behnke", "first": "Gevan D", "gpa": 3.23 },
-    { "last": "Lee", "first": "DoKyoung", "gpa": 3.04 }
-  ],
-  "CPSC 484": [{ "last": "Briskin", "first": "Donald P", "gpa": 3.52 }],
-  "CPSC 498": [
-    { "last": "Juvik", "first": "John A", "gpa": 3.81 },
-    { "last": "Kolb", "first": "Frederic L", "gpa": 3.9333333333333336 },
-    { "last": "Lovell", "first": "Sarah T", "gpa": 3.78 },
-    { "last": "Kolb", "first": "Frederic L", "gpa": 3.975 }
-  ],
-  "CPSC 499": [
-    { "last": "Bollero", "first": "German A", "gpa": 3.95 },
-    { "last": "Rai", "first": "Amit", "gpa": 3.75 },
-    { "last": "Heaton", "first": "Emily A", "gpa": 3.425 }
-  ],
-  "CPSC 518": [{ "last": "Haegele", "first": "Jason W", "gpa": 3.67 }],
-  "CPSC 540": [
-    { "last": "Klimasmith", "first": "Isaac M", "gpa": 3.58 },
-    { "last": "Lipka", "first": "Alexander E", "gpa": 3.84 }
-  ],
-  "CPSC 541": [
-    { "last": "Bullock", "first": "Donald G", "gpa": 3.5100000000000002 },
-    { "last": "Butts-Wilmsmeye", "first": "Carolyn", "gpa": 3.79 }
-  ],
-  "CPSC 542": [{ "last": "Bullock", "first": "Donald G", "gpa": 3.306 }],
-  "CPSC 543": [{ "last": "Bollero", "first": "German A", "gpa": 3.88 }],
-  "CPSC 563": [{ "last": "Rayburn", "first": "A L", "gpa": 3.91 }],
-  "CPSC 564": [{ "last": "Brown", "first": "Patrick J", "gpa": 3.66 }],
-  "CPSC 565": [{ "last": "Hudson", "first": "Matthew", "gpa": 3.83 }],
-  "CPSC 588": [{ "last": "Briskin", "first": "Donald P", "gpa": 3.71 }],
-  "CPSC 593": [{ "last": "Brown", "first": "Howard M", "gpa": 3.81 }]
+"CPSC 102":[{"last":"Bohn","first":"Martin O","gpa":3.812,"students":30},{"last":"Schroeder","first":"Nathan E","gpa":3.737,"students":114},{"last":"Zilles","first":"Julie","gpa":3.812,"students":23}],
+"CPSC 112":[{"last":"Arbelaez","first":"Juan D","gpa":3.51,"students":553},{"last":"Christianson","first":"Reid D","gpa":3.351,"students":98},{"last":"Pittelkow","first":"Cameron M","gpa":3.242,"students":478},{"last":"Simmons","first":"F W","gpa":3.368,"students":439},{"last":"Stoller","first":"Patricia A","gpa":2.759,"students":580}],
+"CPSC 113":[{"last":"Christianson","first":"Reid D","gpa":3.681,"students":160},{"last":"Lee","first":"DoKyoung","gpa":3.782,"students":176},{"last":"Rayburn","first":"A L","gpa":3.42,"students":846}],
+"CPSC 116":[{"last":"Bohn","first":"Martin O","gpa":3.812,"students":2707},{"last":"Sacks","first":"Erik J","gpa":3.888,"students":179}],
+"CPSC 117":[{"last":"Briskin","first":"Donald P","gpa":3.845,"students":252},{"last":"Margenot","first":"Andrew J","gpa":3.227,"students":122}],
+"CPSC 131":[{"last":"Lambert","first":"Kris N","gpa":3.872,"students":1822},{"last":"Rayburn","first":"A L","gpa":3.596,"students":3005}],
+"CPSC 180":[{"last":"Riggins","first":"Chance","gpa":3.785,"students":192}],
+"CPSC 199":[{"last":"Czapar","first":"George F","gpa":3.937,"students":21}],
+"CPSC 212":[{"last":"Schroeder","first":"Nathan E","gpa":2.671,"students":160}],
+"CPSC 213":[{"last":"Rayburn","first":"A L","gpa":3.133,"students":1806}],
+"CPSC 215":[{"last":"Lee","first":"DoKyoung","gpa":2.635,"students":32},{"last":"Voigt","first":"Thomas B","gpa":2.873,"students":104}],
+"CPSC 226":[{"last":"Tranel","first":"Patrick J","gpa":2.95,"students":592}],
+"CPSC 241":[{"last":"Bohn","first":"Martin O","gpa":2.772,"students":38},{"last":"Bullock","first":"Donald G","gpa":2.658,"students":217},{"last":"Butts-Wilmsmeye","first":"Carolyn","gpa":2.902,"students":51},{"last":"Klimasmith","first":"Isaac M","gpa":3.495,"students":31},{"last":"Martin","first":"Nicolas F","gpa":3.118,"students":48}],
+"CPSC 261":[{"last":"Moose","first":"Stephen P","gpa":3.216,"students":332}],
+"CPSC 265":[{"last":"Hudson","first":"Matthew","gpa":3.868,"students":43},{"last":"Lambert","first":"Kris N","gpa":3.863,"students":44}],
+"CPSC 270":[{"last":"Deem","first":"Lesley S","gpa":3.418,"students":28},{"last":"Seiter","first":"Nicholas J","gpa":3.025,"students":149},{"last":"Weinzierl","first":"Richard A","gpa":3.087,"students":274}],
+"CPSC 304":[{"last":"Schroeder","first":"Nathan E","gpa":3.515,"students":24}],
+"CPSC 336":[{"last":"Lee","first":"DoKyoung","gpa":3.64,"students":88},{"last":"Rayburn","first":"A L","gpa":3.219,"students":306}],
+"CPSC 352":[{"last":"Diers","first":"Brian W","gpa":3.173,"students":372},{"last":"Studer","first":"Anthony J","gpa":2.515,"students":57}],
+"CPSC 370":[{"last":"Seiter","first":"Nicholas J","gpa":3.289,"students":60}],
+"CPSC 412":[{"last":"Gray","first":"Michael E","gpa":3.231,"students":23},{"last":"Nafziger","first":"Emerson D","gpa":3.611,"students":155}],
+"CPSC 414":[{"last":"Villamil","first":"Maria B","gpa":3.745,"students":261}],
+"CPSC 415":[{"last":"Lee","first":"DoKyoung","gpa":3.82,"students":78}],
+"CPSC 418":[{"last":"Nafziger","first":"Emerson D","gpa":3.592,"students":45},{"last":"Simmons","first":"F W","gpa":3.833,"students":72},{"last":"Villamil","first":"Maria B","gpa":3.731,"students":930}],
+"CPSC 419":[{"last":"Juvik","first":"John A","gpa":3.807,"students":140}],
+"CPSC 426":[{"last":"Riechers","first":"Dean E","gpa":3.473,"students":184}],
+"CPSC 431":[{"last":"Leakey","first":"Andrew","gpa":3.336,"students":377}],
+"CPSC 437":[{"last":"Davis","first":"Adam","gpa":3.792,"students":77},{"last":"Villamil","first":"Maria B","gpa":3.683,"students":58}],
+"CPSC 440":[{"last":"Armstrong","first":"Kevin L","gpa":3.938,"students":70},{"last":"Bollero","first":"German A","gpa":3.807,"students":182},{"last":"Bullock","first":"Donald G","gpa":3.057,"students":1191},{"last":"Klimasmith","first":"Isaac M","gpa":3.728,"students":77},{"last":"Lipka","first":"Alexander E","gpa":3.384,"students":1493}],
+"CPSC 441":[{"last":"Bonfim Fernande","first":"Samuel","gpa":3.754,"students":27},{"last":"Labonte","first":"Nicholas R","gpa":3.607,"students":28}],
+"CPSC 452":[{"last":"Hanzawa","first":"Yoshie","gpa":3.809,"students":173},{"last":"Jamann","first":"Tiffany M","gpa":3.605,"students":93}],
+"CPSC 453":[{"last":"Diers","first":"Brian W","gpa":3.786,"students":25},{"last":"Kolb","first":"Frederic L","gpa":3.529,"students":99}],
+"CPSC 454":[{"last":"Diers","first":"Brian W","gpa":3.923,"students":26}],
+"CPSC 466":[{"last":"Moose","first":"Stephen P","gpa":3.706,"students":119}],
+"CPSC 480":[{"last":"Lee","first":"DoKyoung","gpa":3.169,"students":59}],
+"CPSC 481":[{"last":"Behnke","first":"Gevan D","gpa":3.243,"students":74},{"last":"Lee","first":"DoKyoung","gpa":3.042,"students":40}],
+"CPSC 484":[{"last":"Briskin","first":"Donald P","gpa":3.523,"students":30}],
+"CPSC 498":[{"last":"Jamann","first":"Tiffany M","gpa":3.614,"students":63},{"last":"Juvik","first":"John A","gpa":3.722,"students":183},{"last":"Kolb","first":"Frederic L","gpa":3.954,"students":277},{"last":"Lovell","first":"Sarah T","gpa":3.78,"students":44}],
+"CPSC 499":[{"last":"Bollero","first":"German A","gpa":3.949,"students":33},{"last":"Heaton","first":"Emily A","gpa":3.375,"students":81},{"last":"Lee","first":"DoKyoung","gpa":2.814,"students":52},{"last":"Rai","first":"Amit","gpa":3.745,"students":55},{"last":"Riechers","first":"Dean E","gpa":3.651,"students":22}],
+"CPSC 518":[{"last":"Haegele","first":"Jason W","gpa":3.667,"students":32},{"last":"Lee","first":"DoKyoung","gpa":3.944,"students":24}],
+"CPSC 540":[{"last":"Klimasmith","first":"Isaac M","gpa":3.584,"students":24},{"last":"Lipka","first":"Alexander E","gpa":3.847,"students":109}],
+"CPSC 541":[{"last":"Bullock","first":"Donald G","gpa":3.488,"students":119},{"last":"Butts-Wilmsmeye","first":"Carolyn","gpa":3.728,"students":49},{"last":"Dokoohaki","first":"Hamze","gpa":3.795,"students":21}],
+"CPSC 542":[{"last":"Bullock","first":"Donald G","gpa":3.322,"students":249},{"last":"Butts-Wilmsmeye","first":"Carolyn","gpa":3.646,"students":81}],
+"CPSC 543":[{"last":"Bollero","first":"German A","gpa":3.863,"students":164}],
+"CPSC 563":[{"last":"Rayburn","first":"A L","gpa":3.909,"students":22}],
+"CPSC 564":[{"last":"Brown","first":"Patrick J","gpa":3.661,"students":52}],
+"CPSC 565":[{"last":"Hudson","first":"Matthew","gpa":3.834,"students":22}],
+"CPSC 588":[{"last":"Briskin","first":"Donald P","gpa":3.651,"students":44}],
+"CPSC 593":[{"last":"Brown","first":"Howard M","gpa":3.81,"students":63}]
 }

@@ -1,15 +1,18 @@
 {
-  "HRD 400": [{ "last": "Li", "first": "Jie", "gpa": 3.76 }],
-  "HRD 402": [{ "last": "Jacobs", "first": "Ronald L", "gpa": 3.87 }],
-  "HRD 411": [{ "last": "Oh", "first": "Eunjung", "gpa": 3.6900000000000004 }],
-  "HRD 415": [{ "last": "Pak", "first": "Yoon K", "gpa": 3.69 }],
-  "HRD 470": [{ "last": "Huang", "first": "Wen-Hao", "gpa": 3.76 }],
-  "HRD 472": [{ "last": "Oh", "first": "Eunjung", "gpa": 3.91 }],
-  "HRD 530": [
-    { "last": "Kuchinke", "first": "K P", "gpa": 3.59 },
-    { "last": "Li", "first": "Jie", "gpa": 3.9 }
-  ],
-  "HRD 532": [{ "last": "Jacobs", "first": "Ronald L", "gpa": 3.87 }],
-  "HRD 540": [{ "last": "Jacobs", "first": "Ronald L", "gpa": 3.76 }],
-  "HRD 550": [{ "last": "Oh", "first": "Eunjung", "gpa": 3.95 }]
+"HRD 400":[{"last":"Jacobs","first":"Ronald L","gpa":3.581,"students":23},{"last":"Kuchinke","first":"K P","gpa":3.96,"students":67},{"last":"Li","first":"Jie","gpa":3.758,"students":22}],
+"HRD 402":[{"last":"Jacobs","first":"Ronald L","gpa":3.861,"students":31}],
+"HRD 411":[{"last":"Hrubec","first":"Deborah A","gpa":3.364,"students":33},{"last":"Li","first":"Jie","gpa":3.637,"students":33},{"last":"Oh","first":"Eunjung","gpa":3.514,"students":481}],
+"HRD 414":[{"last":"Hrubec","first":"Deborah A","gpa":3.492,"students":21},{"last":"Huang","first":"Wen-Hao","gpa":3.955,"students":22}],
+"HRD 415":[{"last":"Pak","first":"Yoon K","gpa":3.722,"students":79}],
+"HRD 440":[{"last":"Jacobs","first":"Ronald L","gpa":3.613,"students":55}],
+"HRD 470":[{"last":"Huang","first":"Wen-Hao","gpa":3.762,"students":28}],
+"HRD 472":[{"last":"Best","first":"Kelly J","gpa":3.917,"students":24},{"last":"Huang","first":"Wen-Hao","gpa":3.608,"students":262},{"last":"Oh","first":"Eunjung","gpa":3.909,"students":33},{"last":"Scagnoli","first":"Norma I","gpa":3.158,"students":49}],
+"HRD 530":[{"last":"Kuchinke","first":"K P","gpa":3.827,"students":123},{"last":"Li","first":"Jie","gpa":3.904,"students":52}],
+"HRD 532":[{"last":"Jacobs","first":"Ronald L","gpa":3.837,"students":65}],
+"HRD 534":[{"last":"Forsythe","first":"Elizabeth C","gpa":3.601,"students":35}],
+"HRD 535":[{"last":"Jacobs","first":"Ronald L","gpa":3.788,"students":25}],
+"HRD 540":[{"last":"Jacobs","first":"Ronald L","gpa":3.726,"students":56}],
+"HRD 550":[{"last":"Jacobs","first":"Ronald L","gpa":3.887,"students":41},{"last":"Oh","first":"Eunjung","gpa":3.875,"students":88}],
+"HRD 572":[{"last":"Cope","first":"William","gpa":3.928,"students":116}],
+"HRD 585":[{"last":"Hood","first":"Denice W","gpa":3.692,"students":39},{"last":"Huang","first":"Wen-Hao","gpa":3.93,"students":62},{"last":"Oh","first":"Eunjung","gpa":3.855,"students":46}]
 }

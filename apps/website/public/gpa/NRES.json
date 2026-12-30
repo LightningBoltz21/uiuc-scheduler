@@ -1,134 +1,49 @@
 {
-  "NRES 100": [
-    { "last": "Coon", "first": "Jaime J", "gpa": 3.67 },
-    { "last": "Ellsworth", "first": "Timothy R", "gpa": 3.5083333333333333 },
-    { "last": "Glowinski", "first": "Sheri L", "gpa": 3.56 },
-    { "last": "Kelly", "first": "Janice K", "gpa": 3.44 },
-    { "last": "Kent", "first": "Angela D", "gpa": 3.1333333333333333 },
-    { "last": "Ugarte Diaz", "first": "Carmen M", "gpa": 3.4450000000000003 }
-  ],
-  "NRES 101": [
-    { "last": "Ward", "first": "Michael P", "gpa": 3.4299999999999997 },
-    { "last": "Stickley", "first": "Samuel F", "gpa": 3.695 }
-  ],
-  "NRES 102": [
-    { "last": "David", "first": "Mark B", "gpa": 3.3635294117647057 },
-    { "last": "Kent", "first": "Angela D", "gpa": 3.436666666666667 },
-    { "last": "Marty", "first": "Timothy D", "gpa": 3.1 },
-    { "last": "Ugarte", "first": "Carmen M", "gpa": 3.1 }
-  ],
-  "NRES 103": [{ "last": "Miller", "first": "James R", "gpa": 3.14 }],
-  "NRES 105": [{ "last": "Fraterrigo", "first": "Jennifer M", "gpa": 3.355 }],
-  "NRES 199": [
-    { "last": "Leiter", "first": "Pamela D", "gpa": 3.6475 },
-    { "last": "Brazee", "first": "Richard J", "gpa": 3.375 },
-    { "last": "Ward", "first": "Michael P", "gpa": 3.5 }
-  ],
-  "NRES 201": [
-    { "last": "Arai", "first": "Yuji", "gpa": 2.7 },
-    { "last": "Darmody", "first": "Robert G", "gpa": 3.3466666666666662 },
-    { "last": "Mulvaney", "first": "Richard L", "gpa": 2.8733333333333335 },
-    { "last": "Olson", "first": "Kenneth R", "gpa": 2.91 }
-  ],
-  "NRES 219": [
-    { "last": "Yannarell", "first": "Anthony", "gpa": 3.67 },
-    { "last": "Dawson", "first": "Jeffrey O", "gpa": 3.48 },
-    { "last": "Yannarell", "first": "Anthony", "gpa": 3.0785714285714287 }
-  ],
-  "NRES 224": [{ "last": "Johnson", "first": "McKenzie F", "gpa": 3.78 }],
-  "NRES 287": [
-    { "last": "Cutts", "first": "Bethany B", "gpa": 3.29 },
-    { "last": "Flint", "first": "Courtney G", "gpa": 3.283333333333333 },
-    { "last": "Montanari", "first": "Bernadette", "gpa": 3.55 },
-    { "last": "Van Riper", "first": "Carena J", "gpa": 3.35 },
-    { "last": "Warland", "first": "Soren M", "gpa": 3.42 }
-  ],
-  "NRES 302": [
-    { "last": "Edgington", "first": "John M", "gpa": 2.86 },
-    { "last": "Hayek", "first": "Jay C", "gpa": 3.37 },
-    { "last": "Vozzo", "first": "Justin T", "gpa": 3.14 }
-  ],
-  "NRES 325": [
-    { "last": "Marty", "first": "Timothy D", "gpa": 3.64 },
-    { "last": "Wardropper", "first": "Chloe B", "gpa": 3.745 }
-  ],
-  "NRES 340": [
-    { "last": "Cutts", "first": "Bethany B", "gpa": 3.625 },
-    { "last": "Wardropper", "first": "Chloe B", "gpa": 3.755 }
-  ],
-  "NRES 348": [{ "last": "Ward", "first": "Michael P", "gpa": 3.37 }],
-  "NRES 351": [{ "last": "Arai", "first": "Yuji", "gpa": 2.81 }],
-  "NRES 362": [{ "last": "Larson", "first": "Eric R", "gpa": 3.675 }],
-  "NRES 401": [{ "last": "Sivapalan", "first": "Murugesu", "gpa": 2.63 }],
-  "NRES 407": [
-    { "last": "Schooley", "first": "Robert L", "gpa": 2.996 },
-    { "last": "Van Doren", "first": "Benjamin M", "gpa": 3.315 }
-  ],
-  "NRES 409": [
-    { "last": "Stein", "first": "Jeffrey A", "gpa": 3.14 },
-    { "last": "Suski", "first": "Cory D", "gpa": 3.27 }
-  ],
-  "NRES 415": [{ "last": "Taft", "first": "John B", "gpa": 3.06 }],
-  "NRES 416": [{ "last": "Dawson", "first": "Jeffrey O", "gpa": 3.91 }],
-  "NRES 418": [{ "last": "Matthews", "first": "Jeffrey W", "gpa": 3.635 }],
-  "NRES 419": [
-    { "last": "Endress", "first": "Anton G", "gpa": 3.4 },
-    { "last": "Matthews", "first": "Jeffrey W", "gpa": 3.2359999999999998 }
-  ],
-  "NRES 420": [
-    { "last": "Endress", "first": "Anton G", "gpa": 3.59 },
-    { "last": "Miller", "first": "James R", "gpa": 3.28 }
-  ],
-  "NRES 421": [
-    { "last": "Gertner", "first": "George Z", "gpa": 2.51 },
-    { "last": "Yannarell", "first": "Anthony", "gpa": 3.358571428571429 }
-  ],
-  "NRES 425": [{ "last": "Endres", "first": "Jody M", "gpa": 3.61 }],
-  "NRES 426": [{ "last": "Endres", "first": "Jody M", "gpa": 3.585 }],
-  "NRES 429": [
-    { "last": "Suski", "first": "Cory D", "gpa": 3.2019999999999995 }
-  ],
-  "NRES 439": [{ "last": "Endress", "first": "Anton G", "gpa": 3.66 }],
-  "NRES 454": [
-    { "last": "Allan", "first": "Kingsley M", "gpa": 3.41 },
-    { "last": "Fraterrigo", "first": "Jennifer M", "gpa": 3.1142857142857143 },
-    { "last": "Stickley", "first": "Samuel F", "gpa": 3.74 }
-  ],
-  "NRES 455": [{ "last": "Stickley", "first": "Samuel F", "gpa": 3.43 }],
-  "NRES 456": [
-    { "last": "Larson", "first": "Eric R", "gpa": 2.99 },
-    { "last": "Miller", "first": "James R", "gpa": 3.0944444444444446 }
-  ],
-  "NRES 465": [
-    { "last": "Fraterrigo", "first": "Jennifer M", "gpa": 3.3899999999999997 }
-  ],
-  "NRES 472": [
-    { "last": "Kuo", "first": "Frances E", "gpa": 3.44 },
-    { "last": "Van Riper", "first": "Carena J", "gpa": 3.95 },
-    { "last": "Vining", "first": "Joanne", "gpa": 3.515 }
-  ],
-  "NRES 474": [
-    { "last": "Olson", "first": "Kenneth R", "gpa": 2.9939999999999998 },
-    { "last": "Wander", "first": "Michelle M", "gpa": 3.29 },
-    { "last": "Yu", "first": "Zhongjie", "gpa": 3.685 }
-  ],
-  "NRES 475": [{ "last": "Kent", "first": "Angela D", "gpa": 3.38 }],
-  "NRES 480": [{ "last": "O'Keefe", "first": "Joy M", "gpa": 3.8 }],
-  "NRES 485": [{ "last": "Larson", "first": "Eric R", "gpa": 3.56 }],
-  "NRES 488": [
-    { "last": "Mulvaney", "first": "Richard L", "gpa": 2.9299999999999997 }
-  ],
-  "NRES 499": [{ "last": "Ward", "first": "Michael P", "gpa": 3.81 }],
-  "NRES 502": [
-    { "last": "Ellsworth", "first": "Timothy R", "gpa": 3.86 },
-    { "last": "Hodson", "first": "Piper", "gpa": 3.565 }
-  ],
-  "NRES 511": [{ "last": "Stodola", "first": "Kirk", "gpa": 3.45 }],
-  "NRES 593": [{ "last": "Benson", "first": "Thomas J", "gpa": 3.755 }],
-  "NRES 598": [
-    { "last": "Taylor", "first": "Christopher A", "gpa": 3.08 },
-    { "last": "Zaya", "first": "David N", "gpa": 3.92 },
-    { "last": "Endres", "first": "Jody M", "gpa": 3.48 },
-    { "last": "Ward", "first": "Michael P", "gpa": 3.82 }
-  ]
+"NRES 100":[{"last":"Bloomer","first":"Caitlin C","gpa":3.41,"students":143},{"last":"Coon","first":"Jaime J","gpa":3.656,"students":157},{"last":"Ellsworth","first":"Timothy R","gpa":3.532,"students":675},{"last":"Glowinski","first":"Sheri L","gpa":3.557,"students":182},{"last":"Kelly","first":"Janice K","gpa":3.386,"students":177},{"last":"Kent","first":"Angela D","gpa":3.121,"students":217},{"last":"Lynch","first":"Lauren R","gpa":3.636,"students":87},{"last":"Ugarte Diaz","first":"Carmen M","gpa":3.381,"students":849},{"last":"Ugarte","first":"Carmen M","gpa":3.122,"students":1137}],
+"NRES 101":[{"last":"Stickley","first":"Samuel F","gpa":3.732,"students":519},{"last":"Ward","first":"Michael P","gpa":3.183,"students":2204}],
+"NRES 102":[{"last":"David","first":"Mark B","gpa":3.333,"students":6139},{"last":"Kent","first":"Angela D","gpa":3.423,"students":765},{"last":"Marty","first":"Timothy D","gpa":3.098,"students":58},{"last":"Ugarte","first":"Carmen M","gpa":2.912,"students":2773}],
+"NRES 103":[{"last":"Miller","first":"James R","gpa":2.944,"students":1301}],
+"NRES 105":[{"last":"Fraterrigo","first":"Jennifer M","gpa":2.977,"students":1558}],
+"NRES 199":[{"last":"Brazee","first":"Richard J","gpa":3.434,"students":116},{"last":"Leiter","first":"Pamela D","gpa":3.693,"students":139},{"last":"Ward","first":"Michael P","gpa":3.595,"students":148}],
+"NRES 201":[{"last":"Arai","first":"Yuji","gpa":2.721,"students":922},{"last":"Darmody","first":"Robert G","gpa":3.314,"students":354},{"last":"Mulvaney","first":"Richard L","gpa":2.783,"students":1065},{"last":"Olson","first":"Kenneth R","gpa":2.909,"students":172}],
+"NRES 219":[{"last":"Dawson","first":"Jeffrey O","gpa":3.475,"students":54},{"last":"Yannarell","first":"Anthony","gpa":3.289,"students":1583}],
+"NRES 224":[{"last":"Johnson","first":"McKenzie F","gpa":3.674,"students":245}],
+"NRES 285":[{"last":"Brawn","first":"Jeffrey D","gpa":2.916,"students":28},{"last":"Fraterrigo","first":"Jennifer M","gpa":3.894,"students":22},{"last":"Ugarte","first":"Carmen M","gpa":3.783,"students":60}],
+"NRES 287":[{"last":"Cutts","first":"Bethany B","gpa":3.288,"students":278},{"last":"Flint","first":"Courtney G","gpa":3.286,"students":530},{"last":"Garcia Otero","first":"Maria A","gpa":3.226,"students":142},{"last":"Golebie","first":"Elizabeth J","gpa":3.242,"students":131},{"last":"Montanari","first":"Bernadette","gpa":3.55,"students":122},{"last":"Van Riper","first":"Carena J","gpa":3.224,"students":849},{"last":"Warland","first":"Soren M","gpa":3.425,"students":143}],
+"NRES 302":[{"last":"Edgington","first":"John M","gpa":2.856,"students":30},{"last":"Hayek","first":"Jay C","gpa":3.381,"students":78},{"last":"Vozzo","first":"Justin T","gpa":3.142,"students":26}],
+"NRES 325":[{"last":"Castle","first":"Sarah E","gpa":3.291,"students":78},{"last":"Marty","first":"Timothy D","gpa":3.639,"students":72},{"last":"Miller","first":"Daniel C","gpa":3.474,"students":231},{"last":"Wardropper","first":"Chloe B","gpa":3.575,"students":315}],
+"NRES 340":[{"last":"Cutts","first":"Bethany B","gpa":3.625,"students":48},{"last":"Landon","first":"Adam C","gpa":3.381,"students":28},{"last":"Wardropper","first":"Chloe B","gpa":3.738,"students":75}],
+"NRES 348":[{"last":"Ward","first":"Michael P","gpa":3.382,"students":1641}],
+"NRES 351":[{"last":"Arai","first":"Yuji","gpa":3.073,"students":82}],
+"NRES 362":[{"last":"Larson","first":"Eric R","gpa":3.646,"students":185}],
+"NRES 401":[{"last":"Guan","first":"Kaiyu","gpa":3.434,"students":156},{"last":"Leroy","first":"Jessica Z","gpa":3.333,"students":24},{"last":"Sivapalan","first":"Murugesu","gpa":2.876,"students":51}],
+"NRES 407":[{"last":"Enos","first":"Janice K","gpa":3.145,"students":30},{"last":"Hasler","first":"Caleb","gpa":2.878,"students":27},{"last":"Pollock","first":"Henry S","gpa":3.427,"students":125},{"last":"Schooley","first":"Robert L","gpa":3.024,"students":210},{"last":"Van Doren","first":"Benjamin M","gpa":3.326,"students":136}],
+"NRES 409":[{"last":"Dennis","first":"Clark E","gpa":3.224,"students":73},{"last":"Stein","first":"Jeffrey A","gpa":3.137,"students":27},{"last":"Suski","first":"Cory D","gpa":3.087,"students":184}],
+"NRES 415":[{"last":"Matthews","first":"Jeffrey W","gpa":3.212,"students":140},{"last":"Taft","first":"John B","gpa":3.064,"students":21}],
+"NRES 416":[{"last":"Dawson","first":"Jeffrey O","gpa":3.909,"students":22}],
+"NRES 418":[{"last":"Matthews","first":"Jeffrey W","gpa":3.607,"students":111}],
+"NRES 419":[{"last":"Endress","first":"Anton G","gpa":3.398,"students":88},{"last":"Matthews","first":"Jeffrey W","gpa":3.177,"students":448}],
+"NRES 420":[{"last":"Endress","first":"Anton G","gpa":3.633,"students":49},{"last":"Miller","first":"James R","gpa":3.266,"students":358}],
+"NRES 421":[{"last":"Gertner","first":"George Z","gpa":2.507,"students":46},{"last":"Yannarell","first":"Anthony","gpa":3.468,"students":1279}],
+"NRES 424":[{"last":"Johnson","first":"McKenzie F","gpa":3.508,"students":44}],
+"NRES 425":[{"last":"Endres","first":"Jody M","gpa":3.612,"students":30}],
+"NRES 426":[{"last":"Endres","first":"Jody M","gpa":3.558,"students":86}],
+"NRES 429":[{"last":"Dennis","first":"Clark E","gpa":3.282,"students":33},{"last":"Suski","first":"Cory D","gpa":3.127,"students":208}],
+"NRES 439":[{"last":"Endress","first":"Anton G","gpa":3.656,"students":61},{"last":"Hodson","first":"Piper","gpa":3.74,"students":23}],
+"NRES 454":[{"last":"Allan","first":"Kingsley M","gpa":3.494,"students":73},{"last":"Fraterrigo","first":"Jennifer M","gpa":3.076,"students":855},{"last":"Mendoza","first":"Guillermo A","gpa":3.572,"students":35},{"last":"Stickley","first":"Samuel F","gpa":3.626,"students":561}],
+"NRES 455":[{"last":"Stickley","first":"Samuel F","gpa":3.66,"students":181}],
+"NRES 456":[{"last":"Larson","first":"Eric R","gpa":2.995,"students":52},{"last":"Miller","first":"James R","gpa":3.246,"students":1006}],
+"NRES 465":[{"last":"Fraterrigo","first":"Jennifer M","gpa":3.294,"students":151}],
+"NRES 471":[{"last":"McSweeney","first":"Kevin","gpa":3.837,"students":47}],
+"NRES 472":[{"last":"Browning","first":"Matthew","gpa":3.827,"students":52},{"last":"Golebie","first":"Elizabeth J","gpa":3.73,"students":37},{"last":"Kuo","first":"Frances E","gpa":3.423,"students":134},{"last":"Kuo","first":"Ming","gpa":2.67,"students":109},{"last":"Van Riper","first":"Carena J","gpa":3.949,"students":26},{"last":"Vining","first":"Joanne","gpa":3.563,"students":48}],
+"NRES 474":[{"last":"Olson","first":"Kenneth R","gpa":2.995,"students":227},{"last":"Wander","first":"Michelle M","gpa":3.356,"students":243},{"last":"Yu","first":"Zhongjie","gpa":3.673,"students":56}],
+"NRES 475":[{"last":"Kent","first":"Angela D","gpa":3.323,"students":161}],
+"NRES 480":[{"last":"O'Keefe","first":"Joy M","gpa":3.789,"students":49}],
+"NRES 485":[{"last":"Larson","first":"Eric R","gpa":3.569,"students":71}],
+"NRES 488":[{"last":"Mulvaney","first":"Richard L","gpa":2.875,"students":719}],
+"NRES 499":[{"last":"Miller","first":"James R","gpa":3.36,"students":173},{"last":"Ward","first":"Michael P","gpa":3.809,"students":73}],
+"NRES 502":[{"last":"Ellsworth","first":"Timothy R","gpa":3.861,"students":43},{"last":"Hodson","first":"Piper","gpa":3.575,"students":54}],
+"NRES 511":[{"last":"Stodola","first":"Kirk","gpa":3.482,"students":47}],
+"NRES 593":[{"last":"Benson","first":"Thomas J","gpa":3.773,"students":126}],
+"NRES 598":[{"last":"Endres","first":"Jody M","gpa":3.479,"students":23},{"last":"Taylor","first":"Christopher A","gpa":3.081,"students":25},{"last":"Ward","first":"Michael P","gpa":3.825,"students":36},{"last":"Zaya","first":"David N","gpa":3.921,"students":21}]
 }

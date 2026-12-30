@@ -1,51 +1,18 @@
 {
-  "VM 602": [
-    { "last": "Mahoney", "first": "Megan M", "gpa": 2.6685714285714286 },
-    { "last": "Pijanowski", "first": "Gerald J", "gpa": 2.68 }
-  ],
-  "VM 603": [
-    { "last": "Allender", "first": "Matthew C", "gpa": 2.763333333333333 },
-    { "last": "Ferguson", "first": "Duncan C", "gpa": 2.8449999999999998 },
-    { "last": "Foreman", "first": "Jonathan H", "gpa": 3.085 },
-    { "last": "Yao", "first": "Hung-Chang H", "gpa": 2.86 }
-  ],
-  "VM 604": [
-    { "last": "Coleman", "first": "David A", "gpa": 2.7075 },
-    { "last": "Foreman", "first": "Jonathan H", "gpa": 2.75 },
-    { "last": "Iwamoto", "first": "Gary A", "gpa": 3.08 },
-    { "last": "Pijanowski", "first": "Gerald J", "gpa": 2.81 },
-    { "last": "Sprandel", "first": "Ian T", "gpa": 3.06 }
-  ],
-  "VM 605": [{ "last": "Zuckermann", "first": "Federico A", "gpa": 2.80625 }],
-  "VM 607": [
-    { "last": "Fadl-Alla", "first": "Bahaa A", "gpa": 3.15 },
-    { "last": "Kuhlenschmidt", "first": "Mark S", "gpa": 2.915 },
-    { "last": "Maddox", "first": "Carol W", "gpa": 2.9175 }
-  ],
-  "VM 608": [
-    { "last": "Laegreid", "first": "William", "gpa": 3.04 },
-    { "last": "Solter", "first": "Philip F", "gpa": 2.68 },
-    { "last": "Vieson", "first": "Miranda", "gpa": 3.105 }
-  ],
-  "VM 609": [
-    { "last": "Hamor", "first": "Ralph E", "gpa": 2.88 },
-    { "last": "Herrmann", "first": "John A", "gpa": 3.06 }
-  ],
-  "VM 610": [
-    { "last": "Graves", "first": "Thomas K", "gpa": 2.92 },
-    { "last": "Ridgway", "first": "Marcella D", "gpa": 2.49 },
-    { "last": "Selmic", "first": "Laura", "gpa": 2.505 }
-  ],
-  "VM 611": [
-    { "last": "Fan", "first": "Timothy M", "gpa": 2.9050000000000002 }
-  ],
-  "VM 620": [
-    { "last": "Ballantyne", "first": "Kelly C", "gpa": 3.8366666666666664 }
-  ],
-  "VM 651": [{ "last": "Ridgway", "first": "Marcella D", "gpa": 2.64 }],
-  "VM 652": [{ "last": "Aldridge", "first": "Brian M", "gpa": 2.55 }],
-  "VM 653": [{ "last": "Ridgway", "first": "Marcella D", "gpa": 2.72 }],
-  "VM 654": [{ "last": "Aldridge", "first": "Brian M", "gpa": 2.6 }],
-  "VM 655": [{ "last": "Ridgway", "first": "Marcella D", "gpa": 2.76 }],
-  "VM 656": [{ "last": "Garrett", "first": "Edgar F", "gpa": 2.875 }]
+"VM 602":[{"last":"Mahoney","first":"Megan M","gpa":2.79,"students":2073},{"last":"Pijanowski","first":"Gerald J","gpa":2.683,"students":120}],
+"VM 603":[{"last":"Allender","first":"Matthew C","gpa":2.765,"students":375},{"last":"Ferguson","first":"Duncan C","gpa":2.845,"students":238},{"last":"Foreman","first":"Jonathan H","gpa":3.088,"students":466},{"last":"Ko","first":"CheMyong","gpa":2.989,"students":971},{"last":"Pijanowski","first":"Gerald J","gpa":2.659,"students":126},{"last":"Yao","first":"Hung-Chang H","gpa":2.864,"students":118}],
+"VM 604":[{"last":"Coleman","first":"David A","gpa":2.666,"students":787},{"last":"Ferguson","first":"Duncan C","gpa":2.73,"students":126},{"last":"Foreman","first":"Jonathan H","gpa":2.901,"students":670},{"last":"Iwamoto","first":"Gary A","gpa":3.077,"students":117},{"last":"Mahoney","first":"Megan M","gpa":2.902,"students":133},{"last":"Pijanowski","first":"Gerald J","gpa":2.814,"students":118},{"last":"Sprandel","first":"Ian T","gpa":2.971,"students":309}],
+"VM 605":[{"last":"Zuckermann","first":"Federico A","gpa":2.86,"students":2128}],
+"VM 607":[{"last":"Fadl-Alla","first":"Bahaa A","gpa":3.155,"students":155},{"last":"Kuhlenschmidt","first":"Mark S","gpa":2.925,"students":362},{"last":"Maddox","first":"Carol W","gpa":2.956,"students":1449},{"last":"Vieson","first":"Miranda","gpa":3.197,"students":157}],
+"VM 608":[{"last":"Barger","first":"Anne M","gpa":2.967,"students":391},{"last":"Laegreid","first":"William","gpa":3.042,"students":119},{"last":"Solter","first":"Philip F","gpa":2.701,"students":884},{"last":"Vieson","first":"Miranda","gpa":3.048,"students":731}],
+"VM 609":[{"last":"Hamor","first":"Ralph E","gpa":2.814,"students":883},{"last":"Herrmann","first":"John A","gpa":3.059,"students":118},{"last":"Ridgway","first":"Marcella D","gpa":2.643,"students":263}],
+"VM 610":[{"last":"Aldridge","first":"Brian M","gpa":2.584,"students":262},{"last":"Graves","first":"Thomas K","gpa":2.921,"students":239},{"last":"Ridgway","first":"Marcella D","gpa":2.496,"students":238},{"last":"Selmic","first":"Laura","gpa":2.545,"students":519}],
+"VM 611":[{"last":"Fan","first":"Timothy M","gpa":2.753,"students":1143},{"last":"O'Brien","first":"Robert T","gpa":2.771,"students":118}],
+"VM 620":[{"last":"Ballantyne","first":"Kelly C","gpa":3.824,"students":272}],
+"VM 651":[{"last":"Ridgway","first":"Marcella D","gpa":2.682,"students":569}],
+"VM 652":[{"last":"Aldridge","first":"Brian M","gpa":2.59,"students":442},{"last":"Ridgway","first":"Marcella D","gpa":2.586,"students":256}],
+"VM 653":[{"last":"Ridgway","first":"Marcella D","gpa":2.586,"students":694}],
+"VM 654":[{"last":"Aldridge","first":"Brian M","gpa":2.84,"students":693}],
+"VM 655":[{"last":"Cappa","first":"Anthony A","gpa":2.747,"students":158},{"last":"Ridgway","first":"Marcella D","gpa":2.843,"students":532}],
+"VM 656":[{"last":"Garrett","first":"Edgar F","gpa":2.868,"students":532},{"last":"Lowe","first":"James F","gpa":2.357,"students":158}]
 }

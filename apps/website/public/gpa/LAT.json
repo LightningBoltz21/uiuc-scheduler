@@ -1,10 +1,6 @@
 {
-  "LAT 101": [{ "last": "Kozak", "first": "Adam A", "gpa": 3.09 }],
-  "LAT 102": [
-    { "last": "Dee", "first": "Nicholas M", "gpa": 3.39 },
-    { "last": "Foulk", "first": "John M", "gpa": 2.85 },
-    { "last": "Norman", "first": "Jenny M", "gpa": 2.91 }
-  ],
-  "LAT 103": [{ "last": "Yona", "first": "Sergio", "gpa": 2.7 }],
-  "LAT 411": [{ "last": "Williams", "first": "Craig A", "gpa": 3.67 }]
+"LAT 101":[{"last":"Kozak","first":"Adam A","gpa":3.091,"students":22}],
+"LAT 102":[{"last":"Dee","first":"Nicholas M","gpa":3.394,"students":22},{"last":"Foulk","first":"John M","gpa":2.855,"students":23},{"last":"Norman","first":"Jenny M","gpa":2.913,"students":23}],
+"LAT 103":[{"last":"Yona","first":"Sergio","gpa":2.698,"students":21}],
+"LAT 411":[{"last":"Williams","first":"Craig A","gpa":3.668,"students":23}]
 }

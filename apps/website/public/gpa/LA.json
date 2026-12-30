@@ -1,87 +1,32 @@
 {
-  "LA 101": [{ "last": "Hays", "first": "David L", "gpa": 3.31 }],
-  "LA 212": [{ "last": "Ruggles", "first": "D F", "gpa": 3.17 }],
-  "LA 215": [{ "last": "Ginsburg", "first": "Rebecca", "gpa": 3.62 }],
-  "LA 218": [{ "last": "Sinha", "first": "Amita", "gpa": 3.245 }],
-  "LA 221": [
-    { "last": "Ginsburg", "first": "Rebecca", "gpa": 3.4433333333333334 }
-  ],
-  "LA 222": [{ "last": "Ruggles", "first": "D F", "gpa": 3.0966666666666662 }],
-  "LA 233": [{ "last": "Inoue", "first": "Misa", "gpa": 3.09 }],
-  "LA 234": [{ "last": "Hindle", "first": "Richard L", "gpa": 2.73 }],
-  "LA 241": [
-    {
-      "last": "Emmerling-Dinov",
-      "first": "Carol A",
-      "gpa": 3.1133333333333333
-    },
-    { "last": "Lemon", "first": "Kelley D", "gpa": 3.32 }
-  ],
-  "LA 250": [
-    { "last": "Bartlett", "first": "Timothy A", "gpa": 3.53 },
-    { "last": "Kovacic", "first": "David A", "gpa": 3.44 },
-    { "last": "McGuire", "first": "Mary P", "gpa": 2.8 },
-    { "last": "Scott", "first": "Elizabeth", "gpa": 3.5549999999999997 }
-  ],
-  "LA 270": [{ "last": "Sullivan", "first": "William C", "gpa": 3.16 }],
-  "LA 280": [
-    { "last": "Clark", "first": "John S", "gpa": 3.46 },
-    { "last": "Cooper", "first": "Danika F", "gpa": 3.16 },
-    { "last": "Hamlin", "first": "Lawrence J", "gpa": 3.36 },
-    { "last": "Hlimi", "first": "Tawab", "gpa": 3.29 }
-  ],
-  "LA 281": [
-    { "last": "Fulton", "first": "Gale", "gpa": 3.2733333333333334 },
-    { "last": "Valderrama", "first": "Ana Maria", "gpa": 3.62 }
-  ],
-  "LA 314": [
-    { "last": "Deming", "first": "Margaret E", "gpa": 2.65 },
-    { "last": "Harris", "first": "Dianne S", "gpa": 2.83 },
-    { "last": "Kraszewska", "first": "Katherine T", "gpa": 3.71 },
-    { "last": "Rhee", "first": "Pollyanna", "gpa": 3.31 }
-  ],
-  "LA 335": [
-    { "last": "Bartlett", "first": "Timothy A", "gpa": 3.39 },
-    { "last": "Sullivan", "first": "William C", "gpa": 3.45 }
-  ],
-  "LA 342": [
-    { "last": "Kesler", "first": "Gary B", "gpa": 3.59 },
-    { "last": "Kim", "first": "Eujin Julia", "gpa": 2.88 },
-    { "last": "Kim", "first": "Jinki", "gpa": 2.9166666666666665 },
-    { "last": "Urban", "first": "James P", "gpa": 3.35 }
-  ],
-  "LA 343": [
-    { "last": "Kim", "first": "Jinki", "gpa": 3.05 },
-    { "last": "Littleton", "first": "Paul C", "gpa": 3.865 },
-    { "last": "Osler", "first": "Peter", "gpa": 3.2 },
-    { "last": "Urban", "first": "James P", "gpa": 3.28 }
-  ],
-  "LA 346": [
-    {
-      "last": "Emmerling-Dinov",
-      "first": "Carol A",
-      "gpa": 3.3659999999999997
-    },
-    { "last": "McGuire", "first": "Mary P", "gpa": 3.53 },
-    { "last": "Watkins", "first": "Alan C", "gpa": 3.8 }
-  ],
-  "LA 352": [{ "last": "Lewis", "first": "Brent C", "gpa": 2.92 }],
-  "LA 370": [
-    { "last": "Sullivan", "first": "William C", "gpa": 3.3333333333333335 }
-  ],
-  "LA 427": [{ "last": "Sears", "first": "Stephen M", "gpa": 3.14 }],
-  "LA 437": [{ "last": "Emmerling-Dinov", "first": "Carol A", "gpa": 3.34 }],
-  "LA 452": [
-    { "last": "Hindle", "first": "Richard L", "gpa": 3.37 },
-    { "last": "Kim", "first": "Eujin Julia", "gpa": 3.38 },
-    { "last": "Schleicher", "first": "Barbara A", "gpa": 3.16 }
-  ],
-  "LA 470": [{ "last": "Sinha", "first": "Amita", "gpa": 3.53 }],
-  "LA 480": [{ "last": "Deal", "first": "Brian M", "gpa": 3.5 }],
-  "LA 501": [
-    { "last": "Deming", "first": "Margaret E", "gpa": 3.27 },
-    { "last": "Hays", "first": "David L", "gpa": 3.665 }
-  ],
-  "LA 590": [{ "last": "Sullivan", "first": "William C", "gpa": 3.61 }],
-  "LA 597": [{ "last": "Deming", "first": "Margaret E", "gpa": 3.49 }]
+"LA 101":[{"last":"Hays","first":"David L","gpa":3.344,"students":1049}],
+"LA 212":[{"last":"Ruggles","first":"D F","gpa":3.17,"students":49}],
+"LA 215":[{"last":"Ginsburg","first":"Rebecca","gpa":3.616,"students":39}],
+"LA 218":[{"last":"Sinha","first":"Amita","gpa":3.262,"students":182}],
+"LA 221":[{"last":"Ginsburg","first":"Rebecca","gpa":3.175,"students":661}],
+"LA 222":[{"last":"Grossman","first":"Heather E","gpa":3.12,"students":36},{"last":"Ruggles","first":"D F","gpa":2.91,"students":592}],
+"LA 233":[{"last":"Inoue","first":"Misa","gpa":3.086,"students":23},{"last":"Sears","first":"Stephen M","gpa":3.627,"students":49}],
+"LA 234":[{"last":"Hindle","first":"Richard L","gpa":2.731,"students":21},{"last":"O'Shea","first":"Conor E","gpa":3.87,"students":23}],
+"LA 241":[{"last":"Deal","first":"Brian M","gpa":3.394,"students":39},{"last":"Emmerling-Dinov","first":"Carol A","gpa":3.105,"students":128},{"last":"Kesler","first":"Gary B","gpa":3.244,"students":26},{"last":"Lemon","first":"Kelley D","gpa":3.546,"students":118}],
+"LA 250":[{"last":"Bartlett","first":"Timothy A","gpa":3.534,"students":25},{"last":"Champagne","first":"Alexandre H","gpa":3.218,"students":26},{"last":"Hu","first":"Jie","gpa":3.686,"students":68},{"last":"Kovacic","first":"David A","gpa":3.44,"students":22},{"last":"McGuire","first":"Mary P","gpa":2.797,"students":28},{"last":"Scott","first":"Elizabeth","gpa":3.544,"students":49},{"last":"Scott","first":"Elizabeth A","gpa":3.692,"students":40}],
+"LA 270":[{"last":"Sullivan","first":"William C","gpa":3.252,"students":73}],
+"LA 280":[{"last":"Clark","first":"John S","gpa":3.101,"students":86},{"last":"Cooper","first":"Danika F","gpa":3.16,"students":23},{"last":"Dharwadker","first":"Aneesha","gpa":3.47,"students":93},{"last":"Hamlin","first":"Lawrence J","gpa":3.363,"students":23},{"last":"Hlimi","first":"Tawab","gpa":3.285,"students":21},{"last":"Reschke","first":"Craig M","gpa":3.36,"students":24}],
+"LA 281":[{"last":"Clark","first":"John S","gpa":2.955,"students":44},{"last":"Fulton","first":"Gale","gpa":3.282,"students":77},{"last":"Reschke","first":"Craig M","gpa":3.178,"students":47},{"last":"Valderrama","first":"Ana Maria","gpa":3.619,"students":28}],
+"LA 314":[{"last":"Crank","first":"Katlyn","gpa":3.417,"students":32},{"last":"Deming","first":"Margaret E","gpa":2.697,"students":230},{"last":"Harris","first":"Dianne S","gpa":2.807,"students":95},{"last":"Kraszewska","first":"Katherine T","gpa":3.67,"students":198},{"last":"Lee","first":"Kyungkeun","gpa":3.218,"students":26},{"last":"Leibowitz","first":"Rachel","gpa":2.505,"students":76},{"last":"Matkovszki","first":"Ilona","gpa":3.646,"students":47},{"last":"Rhee","first":"Pollyanna","gpa":3.396,"students":843}],
+"LA 335":[{"last":"Bartlett","first":"Timothy A","gpa":3.387,"students":25},{"last":"Sullivan","first":"William C","gpa":3.454,"students":25}],
+"LA 342":[{"last":"Franks","first":"Carmen A","gpa":2.233,"students":23},{"last":"Kesler","first":"Gary B","gpa":3.455,"students":58},{"last":"Kim","first":"Eujin Julia","gpa":2.883,"students":23},{"last":"Kim","first":"Jinki","gpa":2.914,"students":77},{"last":"Scott","first":"Elizabeth","gpa":3.614,"students":25},{"last":"Tao","first":"Zhihan","gpa":3.526,"students":26},{"last":"Urban","first":"James P","gpa":3.348,"students":47}],
+"LA 343":[{"last":"Dharwadker","first":"Aneesha","gpa":3.042,"students":24},{"last":"Hindle","first":"Richard L","gpa":2.793,"students":21},{"last":"Kim","first":"Jinki","gpa":3.054,"students":31},{"last":"Littleton","first":"Paul C","gpa":3.769,"students":134},{"last":"Osler","first":"Peter","gpa":3.2,"students":25},{"last":"Urban","first":"James P","gpa":3.284,"students":27}],
+"LA 346":[{"last":"Emmerling-Dinov","first":"Carol A","gpa":3.384,"students":167},{"last":"McGuire","first":"Mary P","gpa":3.531,"students":32},{"last":"Watkins","first":"Alan C","gpa":3.72,"students":169}],
+"LA 352":[{"last":"Lewis","first":"Brent C","gpa":2.921,"students":21},{"last":"Moen","first":"Bridgette N","gpa":3.647,"students":32}],
+"LA 370":[{"last":"Sullivan","first":"William C","gpa":3.301,"students":474}],
+"LA 390":[{"last":"Lewis","first":"Brent C","gpa":2.494,"students":77}],
+"LA 427":[{"last":"Sears","first":"Stephen M","gpa":3.139,"students":24}],
+"LA 437":[{"last":"Emmerling-Dinov","first":"Carol A","gpa":3.344,"students":27},{"last":"McGuire","first":"Mary P","gpa":3.683,"students":21}],
+"LA 446":[{"last":"Deal","first":"Brian M","gpa":3.798,"students":79}],
+"LA 452":[{"last":"Hindle","first":"Richard L","gpa":3.371,"students":26},{"last":"Kim","first":"Eujin Julia","gpa":3.38,"students":21},{"last":"Kraszewska","first":"Katherine T","gpa":3.681,"students":50},{"last":"Moen","first":"Bridgette N","gpa":3.482,"students":72},{"last":"Schleicher","first":"Barbara A","gpa":3.161,"students":29}],
+"LA 470":[{"last":"Sinha","first":"Amita","gpa":3.411,"students":47}],
+"LA 480":[{"last":"Deal","first":"Brian M","gpa":3.44,"students":571}],
+"LA 501":[{"last":"Deming","first":"Margaret E","gpa":3.271,"students":27},{"last":"Hays","first":"David L","gpa":3.664,"students":66},{"last":"Sears","first":"Stephen M","gpa":3.4,"students":30}],
+"LA 590":[{"last":"Sullivan","first":"William C","gpa":3.606,"students":22}],
+"LA 597":[{"last":"Deming","first":"Margaret E","gpa":3.488,"students":28}]
 }

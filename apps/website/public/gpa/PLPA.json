@@ -1,16 +1,5 @@
 {
-  "PLPA 200": [
-    { "last": "Eastburn", "first": "Darin M", "gpa": 3.347272727272727 },
-    { "last": "Lambert", "first": "Kris N", "gpa": 3.7439999999999998 }
-  ],
-  "PLPA 204": [
-    { "last": "Colgrove", "first": "Alison", "gpa": 3.54 },
-    { "last": "Niblack", "first": "Terry L", "gpa": 3.61 },
-    { "last": "Schroeder", "first": "Nathan E", "gpa": 3.216666666666667 }
-  ],
-  "PLPA 407": [
-    { "last": "Bradley", "first": "Carl A", "gpa": 2.96 },
-    { "last": "Eastburn", "first": "Darin M", "gpa": 3.07 },
-    { "last": "Pataky", "first": "Jerald K", "gpa": 3.425 }
-  ]
+"PLPA 200":[{"last":"Eastburn","first":"Darin M","gpa":3.307,"students":1151},{"last":"Lambert","first":"Kris N","gpa":3.808,"students":3190}],
+"PLPA 204":[{"last":"Colgrove","first":"Alison","gpa":3.528,"students":98},{"last":"Niblack","first":"Terry L","gpa":3.608,"students":120},{"last":"Schroeder","first":"Nathan E","gpa":3.174,"students":350}],
+"PLPA 407":[{"last":"Bradley","first":"Carl A","gpa":2.927,"students":110},{"last":"Eastburn","first":"Darin M","gpa":3.071,"students":28},{"last":"Mideros Mora","first":"Santiago X","gpa":3.263,"students":52},{"last":"Pataky","first":"Jerald K","gpa":3.384,"students":73}]
 }

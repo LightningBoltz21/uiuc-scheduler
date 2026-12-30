@@ -1,300 +1,70 @@
 {
-  "ACE 100": [
-    { "last": "Bullock", "first": "David S", "gpa": 2.91 },
-    { "last": "Goldsmith", "first": "Peter D", "gpa": 2.779375 },
-    { "last": "Gundersen", "first": "Lisa C", "gpa": 2.77046875 },
-    { "last": "Hanig", "first": "Ross A", "gpa": 2.725 },
-    { "last": "Kim", "first": "Hyun", "gpa": 3.255 },
-    { "last": "Rodriguez", "first": "Divina Gracia", "gpa": 2.89 },
-    { "last": "Turi", "first": "Kedir N", "gpa": 2.8600000000000003 },
-    { "last": "Gundersen", "first": "Lisa C", "gpa": 3.0841666666666665 }
-  ],
-  "ACE 161": [
-    { "last": "Burnett", "first": "Meghan L", "gpa": 3.7 },
-    { "last": "Fernandes Tomon", "first": "Andre", "gpa": 3.615 },
-    { "last": "Li", "first": "Liqing", "gpa": 3.775 },
-    { "last": "Lo", "first": "Alexander C", "gpa": 3.6872289156626508 },
-    { "last": "Naughton", "first": "Conner J", "gpa": 3.64 },
-    { "last": "Parthum", "first": "Bryan M", "gpa": 3.796666666666667 },
-    { "last": "Rogalla", "first": "Valerie", "gpa": 3.29765625 },
-    { "last": "Shah", "first": "Payal S", "gpa": 3.92 }
-  ],
-  "ACE 199": [
-    { "last": "Goodrich", "first": "Ryan J", "gpa": 3.6966666666666668 },
-    { "last": "Warfield", "first": "Ronald R", "gpa": 3.8 },
-    { "last": "Box-Couillard", "first": "Sebastien", "gpa": 3.91 },
-    { "last": "Valdebenito Ram", "first": "Rocio I", "gpa": 3.87 },
-    { "last": "Box-Couillard", "first": "Sebastien", "gpa": 3.79 },
-    { "last": "Coppess", "first": "Jonathan", "gpa": 3.585 },
-    { "last": "Scholl", "first": "Jon H", "gpa": 3.97 },
-    { "last": "Irani", "first": "Kaizad R", "gpa": 3.89 },
-    { "last": "Barnard", "first": "Jessa M", "gpa": 3.856666666666667 },
-    { "last": "Elmore", "first": "Ailie C", "gpa": 3.8 },
-    { "last": "Fee", "first": "Presley S", "gpa": 3.45 }
-  ],
-  "ACE 203": [{ "last": "Coppess", "first": "Jonathan W", "gpa": 3.67 }],
-  "ACE 210": [
-    { "last": "Ando", "first": "Amy W", "gpa": 3.2375 },
-    { "last": "Christensen", "first": "Peter", "gpa": 3.17 },
-    { "last": "Crost", "first": "Benjamin", "gpa": 3.24 },
-    { "last": "Damon", "first": "Lisa A", "gpa": 3.2099999999999995 }
-  ],
-  "ACE 220": [{ "last": "Elmore", "first": "Ailie C", "gpa": 3.66 }],
-  "ACE 221": [
-    { "last": "Stoddard", "first": "Paul B", "gpa": 3.783333333333333 }
-  ],
-  "ACE 222": [{ "last": "Stoddard", "first": "Paul B", "gpa": 3.2125 }],
-  "ACE 231": [
-    { "last": "Micheels", "first": "Eric T", "gpa": 3.46 },
-    { "last": "Stoddard", "first": "Paul B", "gpa": 3.3966666666666665 }
-  ],
-  "ACE 232": [
-    { "last": "Elmore", "first": "Ailie C", "gpa": 3.1950000000000003 },
-    { "last": "Stoddard", "first": "Paul B", "gpa": 3.0216666666666665 }
-  ],
-  "ACE 240": [
-    { "last": "Braden", "first": "John B", "gpa": 2.825 },
-    { "last": "Lemoine", "first": "Craig", "gpa": 3.7375 },
-    { "last": "Micetich", "first": "John", "gpa": 2.49 },
-    { "last": "Sanchez", "first": "Donovan", "gpa": 3.5233333333333334 },
-    { "last": "Stoddard", "first": "Paul B", "gpa": 3.2777777777777777 },
-    { "last": "Xu", "first": "Yilan", "gpa": 3.1525 }
-  ],
-  "ACE 242": [{ "last": "Fee", "first": "Presley S", "gpa": 3.55 }],
-  "ACE 243": [{ "last": "Sanchez", "first": "Donovan", "gpa": 3.58 }],
-  "ACE 251": [
-    { "last": "Baylis", "first": "Katherine R", "gpa": 3.1550000000000002 },
-    { "last": "Michelson", "first": "Hope C", "gpa": 3.4166666666666665 },
-    { "last": "Nepal", "first": "Atul", "gpa": 3.07 },
-    { "last": "Songsermsawas", "first": "Tisorn", "gpa": 3.54 },
-    { "last": "Winter-Nelson", "first": "Alex E", "gpa": 3.203333333333333 }
-  ],
-  "ACE 254": [
-    { "last": "Allen-Smith", "first": "Joyce E", "gpa": 2.936666666666667 },
-    { "last": "Herrera Almanza", "first": "Catalina", "gpa": 3.58 }
-  ],
-  "ACE 255": [
-    { "last": "Skidmore", "first": "Marin E", "gpa": 3.83 },
-    { "last": "Allen-Smith", "first": "Joyce E", "gpa": 3.67 },
-    { "last": "Allen-Smith", "first": "Joyce E", "gpa": 3.1566666666666663 }
-  ],
-  "ACE 261": [
-    { "last": "Busdieker", "first": "Nichole L", "gpa": 2.86 },
-    { "last": "Gundersen", "first": "Lisa C", "gpa": 3.49 },
-    { "last": "Hornbaker", "first": "Robert H", "gpa": 2.92 },
-    { "last": "Kirwan", "first": "Barrett E", "gpa": 2.74 },
-    { "last": "Nasr", "first": "Raoul E", "gpa": 2.96 },
-    { "last": "Rokicki", "first": "Bartlomiej", "gpa": 1.92 },
-    { "last": "Rouhi Rad", "first": "Mani", "gpa": 2.82 },
-    { "last": "Serra Devesa", "first": "Maria Teres", "gpa": 2.21 }
-  ],
-  "ACE 262": [
-    { "last": "Gundersen", "first": "Lisa C", "gpa": 3.263333333333333 }
-  ],
-  "ACE 264": [
-    { "last": "Dall'Erba", "first": "Sandy", "gpa": 3.17 },
-    { "last": "Hultgren", "first": "Andrew B", "gpa": 3.425 }
-  ],
-  "ACE 270": [
-    { "last": "Gundersen", "first": "Craig", "gpa": 2.796666666666667 },
-    { "last": "Gundersen", "first": "Lisa C", "gpa": 3.49 },
-    { "last": "Taylor", "first": "Rebecca L", "gpa": 3.06 }
-  ],
-  "ACE 300": [
-    { "last": "Endres", "first": "Renata", "gpa": 3.266666666666667 }
-  ],
-  "ACE 306": [
-    { "last": "Endres", "first": "A B", "gpa": 3.3685714285714288 },
-    { "last": "Schlessinger", "first": "Lisa R", "gpa": 3.63 }
-  ],
-  "ACE 310": [
-    { "last": "Brazee", "first": "Richard J", "gpa": 3.41 },
-    { "last": "Dissanayake", "first": "Sahan T", "gpa": 3.43 },
-    { "last": "Endres", "first": "Renata", "gpa": 3.2800000000000002 }
-  ],
-  "ACE 332": [{ "last": "Hornbaker", "first": "Robert H", "gpa": 3.45 }],
-  "ACE 335": [
-    { "last": "Ellison", "first": "Brenna", "gpa": 3.66 },
-    { "last": "Kalaitzandonake", "first": "Maria H", "gpa": 3.82 }
-  ],
-  "ACE 341": [
-    { "last": "Allen", "first": "Sharon C", "gpa": 3.46 },
-    { "last": "Elam", "first": "Seth S", "gpa": 3.59 },
-    { "last": "Miller", "first": "Theresa S", "gpa": 3.94 },
-    { "last": "Finnegan", "first": "Ann B", "gpa": 3.6 },
-    { "last": "Slack", "first": "Aaron D", "gpa": 3.87 },
-    { "last": "Finnegan", "first": "Ann B", "gpa": 3.7 },
-    { "last": "Helton", "first": "Caroline A", "gpa": 3.84 },
-    { "last": "Barnard", "first": "Jessa M", "gpa": 3.82 },
-    { "last": "Blumthal", "first": "Meredith", "gpa": 3.87 },
-    { "last": "Sandler", "first": "Chaya S", "gpa": 3.82 }
-  ],
-  "ACE 344": [{ "last": "Sigauke", "first": "Tapiwa", "gpa": 3.7 }],
-  "ACE 345": [
-    { "last": "Elmore", "first": "Ailie C", "gpa": 3.25 },
-    { "last": "Paulson", "first": "Nicholas D", "gpa": 3.56 }
-  ],
-  "ACE 346": [
-    { "last": "Ahearn", "first": "Deanna C", "gpa": 2.92 },
-    { "last": "Breen", "first": "John", "gpa": 3.572 },
-    { "last": "Endres", "first": "A B", "gpa": 3.11 },
-    { "last": "Owens", "first": "Doug", "gpa": 3.27 }
-  ],
-  "ACE 349": [{ "last": "Sanchez", "first": "Donovan", "gpa": 3.41 }],
-  "ACE 360": [
-    { "last": "Burnett", "first": "Meghan L", "gpa": 3.7133333333333334 },
-    { "last": "Campbell", "first": "William D", "gpa": 3.52 },
-    { "last": "Doehring", "first": "Todd A", "gpa": 3.388333333333333 },
-    { "last": "Mashange", "first": "Gerald", "gpa": 3.465 }
-  ],
-  "ACE 398": [
-    { "last": "Paulson", "first": "Nicholas D", "gpa": 3.88 },
-    { "last": "Miller", "first": "Theresa S", "gpa": 3.83 },
-    { "last": "Braden", "first": "John B", "gpa": 3.81 },
-    { "last": "Finnegan", "first": "Ann B", "gpa": 3.89 },
-    { "last": "Allen", "first": "Sharon C", "gpa": 3.5 },
-    { "last": "Ellison", "first": "Brenna", "gpa": 3.754 },
-    { "last": "Barnard", "first": "Jessa M", "gpa": 3.8 },
-    { "last": "Endres", "first": "Renata", "gpa": 3.87 },
-    { "last": "Lemoine", "first": "Craig", "gpa": 3.96 }
-  ],
-  "ACE 403": [
-    { "last": "Coppess", "first": "Jonathan", "gpa": 3.42 },
-    { "last": "Coppess", "first": "Jonathan W", "gpa": 3.66 },
-    { "last": "Grossman", "first": "Margaret R", "gpa": 2.635 }
-  ],
-  "ACE 406": [
-    { "last": "Endres", "first": "A B", "gpa": 3.2066666666666666 },
-    { "last": "Grossman", "first": "Margaret R", "gpa": 2.4875 }
-  ],
-  "ACE 410": [
-    { "last": "Cardoso", "first": "Diego S", "gpa": 3.54 },
-    { "last": "Gerveni", "first": "Maria", "gpa": 3.71 }
-  ],
-  "ACE 411": [
-    { "last": "Baylis", "first": "Katherine R", "gpa": 3.3433333333333337 },
-    { "last": "Janzen", "first": "Sarah A", "gpa": 3.21 },
-    { "last": "Khanna", "first": "Madhu", "gpa": 3.16 }
-  ],
-  "ACE 427": [
-    { "last": "Irwin", "first": "Scott H", "gpa": 3.007142857142857 },
-    { "last": "Janzen", "first": "Joseph P", "gpa": 3.35 },
-    { "last": "Mallory", "first": "Mindy L", "gpa": 3.2899999999999996 }
-  ],
-  "ACE 428": [
-    { "last": "Mallory", "first": "Mindy L", "gpa": 3.36 },
-    { "last": "Peterson", "first": "Paul E", "gpa": 3.1585714285714284 },
-    { "last": "Robe", "first": "Michel A", "gpa": 3.32 },
-    { "last": "Stoddard", "first": "Paul B", "gpa": 3.016666666666667 }
-  ],
-  "ACE 430": [
-    { "last": "Goldsmith", "first": "Peter D", "gpa": 3.0485714285714285 },
-    { "last": "Kalaitzandonake", "first": "Maria H", "gpa": 3.63 }
-  ],
-  "ACE 431": [
-    { "last": "Blumthal", "first": "Meredith", "gpa": 3.43 },
-    { "last": "Ellison", "first": "Brenna", "gpa": 3.2975 },
-    { "last": "Micheels", "first": "Eric T", "gpa": 3.18 }
-  ],
-  "ACE 432": [
-    { "last": "Raab", "first": "Dwight D", "gpa": 3.52 },
-    { "last": "Kuethe", "first": "Todd H", "gpa": 3.815 }
-  ],
-  "ACE 435": [
-    { "last": "Colussi", "first": "Joana", "gpa": 3.77 },
-    { "last": "Michelson", "first": "Hope C", "gpa": 3.32 },
-    { "last": "Nogueira", "first": "Lia", "gpa": 3.14 },
-    { "last": "Richmond", "first": "Christine", "gpa": 3.4 },
-    { "last": "Schnitkey", "first": "Gary D", "gpa": 3.3425 },
-    { "last": "Scholl", "first": "Jon H", "gpa": 3.35 }
-  ],
-  "ACE 440": [
-    { "last": "Allen", "first": "Sharon C", "gpa": 3.1260000000000003 },
-    { "last": "Lemoine", "first": "Craig", "gpa": 3.95 }
-  ],
-  "ACE 444": [
-    { "last": "Elmore", "first": "Ailie C", "gpa": 3.33 },
-    { "last": "Schnitkey", "first": "Gary D", "gpa": 3.4054545454545457 },
-    { "last": "Sherrick", "first": "Bruce J", "gpa": 3.0414285714285714 },
-    { "last": "Schnitkey", "first": "Gary D", "gpa": 3.145 }
-  ],
-  "ACE 445": [
-    { "last": "Allen", "first": "Sharon C", "gpa": 3.7 },
-    { "last": "Lemoine", "first": "Craig", "gpa": 3.88 },
-    { "last": "Lyons", "first": "Angela C", "gpa": 2.9450000000000003 },
-    { "last": "Neelakantan", "first": "Urvi", "gpa": 3.28 }
-  ],
-  "ACE 446": [
-    { "last": "Sherrick", "first": "Bruce J", "gpa": 2.9714285714285715 }
-  ],
-  "ACE 447": [
-    { "last": "Ellinger", "first": "Paul N", "gpa": 3.6300000000000003 }
-  ],
-  "ACE 448": [
-    { "last": "Hornbaker", "first": "Robert H", "gpa": 3.1566666666666663 },
-    { "last": "Moss", "first": "LeeAnn E", "gpa": 3.283333333333333 }
-  ],
-  "ACE 449": [
-    { "last": "McNamara", "first": "Paul E", "gpa": 3 },
-    { "last": "Sanchez", "first": "Donovan", "gpa": 3.395 },
-    { "last": "Xu", "first": "Yilan", "gpa": 2.9450000000000003 }
-  ],
-  "ACE 451": [
-    { "last": "McNamara", "first": "Paul E", "gpa": 3.0700000000000003 },
-    { "last": "Thompson", "first": "Robert L", "gpa": 3.17 },
-    { "last": "Winter-Nelson", "first": "Alex E", "gpa": 2.97 }
-  ],
-  "ACE 454": [
-    { "last": "Allen-Smith", "first": "Joyce E", "gpa": 2.8833333333333333 }
-  ],
-  "ACE 455": [
-    { "last": "Ando", "first": "Amy W", "gpa": 3.05 },
-    { "last": "Baylis", "first": "Katherine R", "gpa": 3.525 },
-    { "last": "Nogueira", "first": "Lia", "gpa": 2.966666666666667 },
-    { "last": "Richmond", "first": "Christine", "gpa": 3.48 },
-    { "last": "Ridley", "first": "William C", "gpa": 3.33 },
-    { "last": "Rong", "first": "Jian", "gpa": 3.43 }
-  ],
-  "ACE 456": [
-    { "last": "Kirwan", "first": "Barrett E", "gpa": 3.4775 },
-    { "last": "Thompson", "first": "Robert L", "gpa": 3.06 },
-    { "last": "Hutchins", "first": "Jared P", "gpa": 3.355 }
-  ],
-  "ACE 471": [
-    { "last": "Arends-Kuenning", "first": "Mary P", "gpa": 3.91 },
-    { "last": "Gundersen", "first": "Lisa C", "gpa": 3.07 }
-  ],
-  "ACE 474": [
-    { "last": "Boerngen", "first": "Maria A", "gpa": 3.15 },
-    { "last": "Lyons", "first": "Angela C", "gpa": 2.73 },
-    { "last": "Lyons", "first": "Angela C", "gpa": 2.62 },
-    { "last": "Xu", "first": "Yilan", "gpa": 3.44 }
-  ],
-  "ACE 476": [
-    {
-      "last": "Herrera Almanza",
-      "first": "Catalina",
-      "gpa": 3.3049999999999997
-    },
-    { "last": "Lyons", "first": "Angela C", "gpa": 3 },
-    { "last": "Beller", "first": "Andrea H", "gpa": 3.2225 },
-    { "last": "Lyons", "first": "Angela C", "gpa": 2.79 }
-  ],
-  "ACE 499": [{ "last": "Martin", "first": "Denise", "gpa": 3.3 }],
-  "ACE 544": [{ "last": "Schnitkey", "first": "Gary D", "gpa": 3.96 }],
-  "ACE 545": [{ "last": "Paulson", "first": "Nicholas D", "gpa": 3.95 }],
-  "ACE 546": [{ "last": "Sherrick", "first": "Bruce J", "gpa": 3.76 }],
-  "ACE 562": [
-    { "last": "Crost", "first": "Benjamin", "gpa": 3.6933333333333334 },
-    { "last": "Paulson", "first": "Nicholas D", "gpa": 3.87 }
-  ],
-  "ACE 563": [{ "last": "Onal", "first": "Hayri", "gpa": 3.73 }],
-  "ACE 564": [
-    { "last": "Crost", "first": "Benjamin", "gpa": 3.6733333333333333 },
-    { "last": "Paulson", "first": "Nicholas D", "gpa": 3.8049999999999997 }
-  ],
-  "ACE 592": [
-    { "last": "Kesan", "first": "Jay P", "gpa": 3.55 },
-    { "last": "Dall'Erba", "first": "Sandy", "gpa": 3.7 }
-  ]
+"ACE 100":[{"last":"Bullock","first":"David S","gpa":2.91,"students":22},{"last":"Cai","first":"Chang","gpa":3.248,"students":97},{"last":"Goldsmith","first":"Peter D","gpa":2.781,"students":390},{"last":"Gundersen","first":"Lisa C","gpa":2.847,"students":3044},{"last":"Hadunka","first":"Protensia","gpa":3.271,"students":234},{"last":"Hanig","first":"Ross A","gpa":2.727,"students":50},{"last":"Kalaitzandonake","first":"Maria H","gpa":3.346,"students":26},{"last":"Kim","first":"Hyun","gpa":3.234,"students":47},{"last":"Reed","first":"Caleb N","gpa":3.108,"students":65},{"last":"Rodriguez","first":"Divina Gracia","gpa":2.889,"students":51},{"last":"Turi","first":"Kedir N","gpa":2.86,"students":50},{"last":"Wei","first":"Min-Fang","gpa":2.651,"students":22},{"last":"Yu","first":"Chengzheng","gpa":2.894,"students":47}],
+"ACE 123":[{"last":"Elmore","first":"Ailie","gpa":3.841,"students":195}],
+"ACE 161":[{"last":"Batts","first":"Ryan M","gpa":3.319,"students":47},{"last":"Burak","first":"Steven","gpa":3.545,"students":55},{"last":"Burnett","first":"Meghan L","gpa":3.53,"students":1218},{"last":"Fernandes Tomon","first":"Andre","gpa":3.558,"students":107},{"last":"Forrest","first":"Samantha S","gpa":3.334,"students":23},{"last":"Ghorbani Vaghee","first":"Khashaya","gpa":3.75,"students":24},{"last":"Li","first":"Liqing","gpa":3.696,"students":101},{"last":"Lo","first":"Alexander C","gpa":3.616,"students":3666},{"last":"Naughton","first":"Conner J","gpa":3.638,"students":24},{"last":"Parthum","first":"Bryan M","gpa":3.754,"students":160},{"last":"Rogalla","first":"Valerie","gpa":3.396,"students":2385},{"last":"Shah","first":"Payal S","gpa":3.918,"students":49}],
+"ACE 199":[{"last":"Barnard","first":"Jessa M","gpa":3.858,"students":68},{"last":"Box-Couillard","first":"Sebastien","gpa":3.816,"students":76},{"last":"Coppess","first":"Jonathan","gpa":3.582,"students":47},{"last":"Du","first":"Qianqian","gpa":3.597,"students":24},{"last":"Elmore","first":"Ailie C","gpa":3.796,"students":186},{"last":"Fee","first":"Presley S","gpa":3.455,"students":44},{"last":"Goodrich","first":"Ryan J","gpa":3.703,"students":93},{"last":"Irani","first":"Kaizad R","gpa":3.902,"students":163},{"last":"Lemoine","first":"Craig","gpa":3.745,"students":106},{"last":"Lo","first":"Alexander C","gpa":3.582,"students":388},{"last":"Scholl","first":"Jon H","gpa":3.968,"students":21},{"last":"Stoddard","first":"Paul B","gpa":3.751,"students":591},{"last":"Valdebenito Ram","first":"Rocio I","gpa":3.873,"students":21},{"last":"Warfield","first":"Ronald R","gpa":3.799,"students":43},{"last":"Yim","first":"Hyungsun","gpa":3.902,"students":99}],
+"ACE 203":[{"last":"Coppess","first":"Jonathan W","gpa":3.655,"students":191}],
+"ACE 210":[{"last":"Ando","first":"Amy W","gpa":3.319,"students":828},{"last":"Christensen","first":"Peter","gpa":3.22,"students":1127},{"last":"Crost","first":"Benjamin","gpa":3.237,"students":166},{"last":"Damon","first":"Lisa A","gpa":3.139,"students":580},{"last":"Gramig","first":"Benjamin","gpa":3.026,"students":222},{"last":"Hochman","first":"Gal","gpa":3.254,"students":101},{"last":"Loduca","first":"Natalie R","gpa":3.227,"students":97},{"last":"Ordonez Morales","first":"Pablo J","gpa":3.177,"students":113}],
+"ACE 220":[{"last":"Elmore","first":"Ailie","gpa":3.333,"students":57},{"last":"Elmore","first":"Ailie C","gpa":3.583,"students":79}],
+"ACE 221":[{"last":"Stoddard","first":"Paul B","gpa":3.787,"students":589}],
+"ACE 222":[{"last":"Stoddard","first":"Paul B","gpa":3.239,"students":2469}],
+"ACE 231":[{"last":"Micheels","first":"Eric T","gpa":3.473,"students":174},{"last":"Stoddard","first":"Paul B","gpa":3.405,"students":2246}],
+"ACE 232":[{"last":"Elmore","first":"Ailie","gpa":3.355,"students":32},{"last":"Elmore","first":"Ailie C","gpa":3.124,"students":132},{"last":"Hubbs","first":"Joseph T","gpa":3.635,"students":52},{"last":"Stoddard","first":"Paul B","gpa":3.058,"students":1019}],
+"ACE 240":[{"last":"Braden","first":"John B","gpa":2.745,"students":478},{"last":"Lemoine","first":"Craig","gpa":3.713,"students":8937},{"last":"Micetich","first":"John","gpa":2.486,"students":61},{"last":"Sanchez","first":"Donovan","gpa":3.554,"students":683},{"last":"Stoddard","first":"Paul B","gpa":3.302,"students":2486},{"last":"Xu","first":"Yilan","gpa":3.166,"students":512}],
+"ACE 241":[{"last":"Sigauke","first":"Tapiwa","gpa":3.667,"students":24}],
+"ACE 242":[{"last":"Fee","first":"Presley S","gpa":3.676,"students":210}],
+"ACE 243":[{"last":"Sanchez","first":"Donovan","gpa":3.596,"students":65}],
+"ACE 251":[{"last":"Baylis","first":"Katherine R","gpa":3.158,"students":526},{"last":"Goldsmith","first":"Peter D","gpa":2.98,"students":111},{"last":"Gundersen","first":"Craig","gpa":3.048,"students":344},{"last":"Michelson","first":"Hope C","gpa":3.469,"students":2715},{"last":"Nepal","first":"Atul","gpa":3.069,"students":93},{"last":"Rios-Neto","first":"Eduardo L","gpa":3.26,"students":163},{"last":"Songsermsawas","first":"Tisorn","gpa":3.541,"students":90},{"last":"Winter-Nelson","first":"Alex E","gpa":3.238,"students":996}],
+"ACE 254":[{"last":"Allen-Smith","first":"Joyce E","gpa":2.868,"students":370},{"last":"Amadu","first":"Festus O","gpa":3.578,"students":60},{"last":"Herrera Almanza","first":"Catalina","gpa":3.456,"students":131}],
+"ACE 255":[{"last":"Allen-Smith","first":"Joyce E","gpa":3.286,"students":92},{"last":"Ando","first":"Amy W","gpa":3.786,"students":709},{"last":"Skidmore","first":"Marin E","gpa":3.812,"students":455}],
+"ACE 261":[{"last":"Busdieker","first":"Nichole L","gpa":2.863,"students":78},{"last":"Gundersen","first":"Lisa C","gpa":3.269,"students":458},{"last":"Hornbaker","first":"Robert H","gpa":2.938,"students":155},{"last":"Kirwan","first":"Barrett E","gpa":2.744,"students":69},{"last":"Nasr","first":"Raoul E","gpa":2.956,"students":129},{"last":"Rokicki","first":"Bartlomiej","gpa":1.923,"students":56},{"last":"Rouhi Rad","first":"Mani","gpa":2.817,"students":69},{"last":"Rubin","first":"Ofir","gpa":2.879,"students":66},{"last":"Serra Devesa","first":"Maria Teres","gpa":2.778,"students":155}],
+"ACE 262":[{"last":"Crost","first":"Benjamin","gpa":2.722,"students":48},{"last":"Ellison","first":"Brenna","gpa":3.23,"students":77},{"last":"Gundersen","first":"Lisa C","gpa":3.137,"students":856},{"last":"Sellars","first":"Sarah C","gpa":3.017,"students":261}],
+"ACE 264":[{"last":"Dall'Erba","first":"Sandy","gpa":3.047,"students":558},{"last":"Gong","first":"Aolin","gpa":2.716,"students":47},{"last":"Hultgren","first":"Andrew B","gpa":3.409,"students":384},{"last":"Janzen","first":"Joseph P","gpa":2.966,"students":68},{"last":"Skidmore","first":"Marin E","gpa":2.956,"students":76}],
+"ACE 270":[{"last":"Gundersen","first":"Craig","gpa":2.872,"students":765},{"last":"Gundersen","first":"Lisa C","gpa":3.376,"students":358},{"last":"Taylor","first":"Rebecca L","gpa":3.466,"students":141}],
+"ACE 300":[{"last":"Anderson","first":"Patrese N","gpa":3.463,"students":276},{"last":"Endres","first":"Renata","gpa":3.109,"students":913},{"last":"Goodrich","first":"Ryan J","gpa":2.855,"students":170},{"last":"Xu","first":"Yilan","gpa":2.977,"students":113}],
+"ACE 306":[{"last":"Endres","first":"A B","gpa":3.271,"students":561},{"last":"Schlessinger","first":"Lisa R","gpa":3.634,"students":71}],
+"ACE 310":[{"last":"Atallah","first":"Shady S","gpa":3.11,"students":79},{"last":"Brazee","first":"Richard J","gpa":3.389,"students":956},{"last":"Dissanayake","first":"Sahan T","gpa":3.426,"students":119},{"last":"Endres","first":"Renata","gpa":3.114,"students":278}],
+"ACE 332":[{"last":"Hornbaker","first":"Robert H","gpa":3.453,"students":28}],
+"ACE 335":[{"last":"Ellison","first":"Brenna","gpa":3.653,"students":146},{"last":"Irani","first":"Kaizad R","gpa":3.701,"students":98},{"last":"Kalaitzandonake","first":"Maria H","gpa":3.524,"students":140}],
+"ACE 341":[{"last":"Allen","first":"Sharon C","gpa":3.444,"students":185},{"last":"Barnard","first":"Jessa M","gpa":3.778,"students":63},{"last":"Blumthal","first":"Meredith","gpa":3.868,"students":43},{"last":"Elam","first":"Seth S","gpa":3.719,"students":192},{"last":"Fee","first":"Presley S","gpa":3.756,"students":71},{"last":"Finnegan","first":"Ann B","gpa":3.66,"students":416},{"last":"Fox","first":"John A","gpa":3.931,"students":34},{"last":"Graber","first":"Kelsey L","gpa":3.817,"students":118},{"last":"Helton","first":"Caroline A","gpa":3.751,"students":337},{"last":"Karplus","first":"Lauren E","gpa":3.583,"students":298},{"last":"Kuebler","first":"Jacob D","gpa":3.962,"students":52},{"last":"March","first":"Lindsay B","gpa":3.616,"students":39},{"last":"Miller","first":"Theresa S","gpa":3.94,"students":22},{"last":"Sandler","first":"Chaya S","gpa":3.855,"students":147},{"last":"Slack","first":"Aaron D","gpa":3.872,"students":34},{"last":"Stoddard","first":"Paul B","gpa":3.851,"students":29}],
+"ACE 344":[{"last":"Lemoine","first":"Craig","gpa":3.914,"students":35},{"last":"Sigauke","first":"Tapiwa","gpa":3.525,"students":87}],
+"ACE 345":[{"last":"Elmore","first":"Ailie","gpa":3.121,"students":168},{"last":"Elmore","first":"Ailie C","gpa":3.202,"students":330},{"last":"Paulson","first":"Nicholas D","gpa":3.556,"students":1552}],
+"ACE 346":[{"last":"Ahearn","first":"Deanna C","gpa":2.92,"students":25},{"last":"Breen","first":"John","gpa":3.524,"students":1009},{"last":"Endres","first":"A B","gpa":3.114,"students":38},{"last":"Owens","first":"Doug","gpa":3.327,"students":94}],
+"ACE 349":[{"last":"Sanchez","first":"Donovan","gpa":3.421,"students":100}],
+"ACE 360":[{"last":"Burnett","first":"Meghan L","gpa":3.773,"students":150},{"last":"Campbell","first":"William D","gpa":3.502,"students":277},{"last":"Doehring","first":"Todd A","gpa":3.415,"students":856},{"last":"Funes Leal","first":"Victor E","gpa":3.622,"students":22},{"last":"Gatti","first":"Nicolas","gpa":3.652,"students":22},{"last":"Lin","first":"Zhiling","gpa":3.527,"students":57},{"last":"Mashange","first":"Gerald","gpa":3.354,"students":113},{"last":"Naughton","first":"Conner J","gpa":3.501,"students":52}],
+"ACE 398":[{"last":"Allen","first":"Sharon C","gpa":3.501,"students":26},{"last":"Ando","first":"Amy W","gpa":3.359,"students":38},{"last":"Barnard","first":"Jessa M","gpa":3.804,"students":56},{"last":"Braden","first":"John B","gpa":3.806,"students":24},{"last":"Ellison","first":"Brenna","gpa":3.709,"students":189},{"last":"Endres","first":"Renata","gpa":3.873,"students":21},{"last":"Finnegan","first":"Ann B","gpa":3.894,"students":44},{"last":"Lemoine","first":"Craig","gpa":3.843,"students":295},{"last":"Mallory","first":"Mindy L","gpa":3.461,"students":21},{"last":"Miller","first":"Theresa S","gpa":3.834,"students":24},{"last":"Parthum","first":"Bryan M","gpa":3.603,"students":63},{"last":"Paulson","first":"Nicholas D","gpa":3.881,"students":25},{"last":"Sanchez","first":"Donovan","gpa":2.789,"students":98}],
+"ACE 403":[{"last":"Coppess","first":"Jonathan","gpa":3.396,"students":134},{"last":"Coppess","first":"Jonathan W","gpa":3.624,"students":154},{"last":"Grossman","first":"Margaret R","gpa":2.552,"students":84}],
+"ACE 406":[{"last":"Endres","first":"A B","gpa":3.14,"students":529},{"last":"Grossman","first":"Margaret R","gpa":2.443,"students":165}],
+"ACE 410":[{"last":"Cardoso","first":"Diego S","gpa":3.515,"students":55},{"last":"Gerveni","first":"Maria","gpa":3.696,"students":34},{"last":"Larson","first":"Eric","gpa":3.545,"students":22},{"last":"Myers","first":"Erica","gpa":3.056,"students":24}],
+"ACE 411":[{"last":"Baylis","first":"Katherine R","gpa":3.445,"students":292},{"last":"Janzen","first":"Sarah A","gpa":3.424,"students":241},{"last":"Khanna","first":"Madhu","gpa":3.132,"students":155},{"last":"Yang","first":"Xi","gpa":3.377,"students":38}],
+"ACE 427":[{"last":"Hu","first":"Zhepeng","gpa":3.674,"students":43},{"last":"Irwin","first":"Scott H","gpa":2.998,"students":822},{"last":"Janzen","first":"Joseph P","gpa":3.344,"students":332},{"last":"Mallory","first":"Mindy L","gpa":3.22,"students":299},{"last":"Tremacoldi Ross","first":"Pedro","gpa":3.716,"students":55}],
+"ACE 428":[{"last":"Cruz","first":"Jose C","gpa":2.641,"students":111},{"last":"Mallory","first":"Mindy L","gpa":3.342,"students":291},{"last":"Peterson","first":"Paul E","gpa":3.168,"students":739},{"last":"Robe","first":"Michel A","gpa":3.073,"students":187},{"last":"Stoddard","first":"Paul B","gpa":2.982,"students":296},{"last":"Tremacoldi Ross","first":"Pedro","gpa":3.596,"students":122},{"last":"Yan","first":"Lei","gpa":3.285,"students":28}],
+"ACE 430":[{"last":"Goldsmith","first":"Peter D","gpa":3.022,"students":638},{"last":"Kalaitzandonake","first":"Maria H","gpa":3.607,"students":67}],
+"ACE 431":[{"last":"Blumthal","first":"Meredith","gpa":3.463,"students":54},{"last":"Ellison","first":"Brenna","gpa":3.254,"students":251},{"last":"Micheels","first":"Eric T","gpa":3.176,"students":36},{"last":"Moss","first":"LeeAnn E","gpa":3.439,"students":202}],
+"ACE 432":[{"last":"Kuethe","first":"Todd H","gpa":3.847,"students":111},{"last":"Raab","first":"Dwight D","gpa":3.138,"students":46}],
+"ACE 435":[{"last":"Colussi","first":"Joana","gpa":3.737,"students":234},{"last":"Irani","first":"Kaizad R","gpa":3.864,"students":370},{"last":"Michelson","first":"Hope C","gpa":3.423,"students":184},{"last":"Nogueira","first":"Lia","gpa":3.133,"students":178},{"last":"Richmond","first":"Christine","gpa":3.395,"students":70},{"last":"Schnitkey","first":"Gary D","gpa":3.354,"students":913},{"last":"Scholl","first":"Jon H","gpa":3.382,"students":220}],
+"ACE 440":[{"last":"Allen","first":"Sharon C","gpa":3.392,"students":444},{"last":"Lemoine","first":"Craig","gpa":3.943,"students":116}],
+"ACE 441":[{"last":"Lemoine","first":"Craig","gpa":3.85,"students":40}],
+"ACE 444":[{"last":"Elmore","first":"Ailie","gpa":3.18,"students":78},{"last":"Elmore","first":"Ailie C","gpa":3.37,"students":202},{"last":"Lemoine","first":"Craig","gpa":3.094,"students":53},{"last":"Schnitkey","first":"Gary D","gpa":3.41,"students":810},{"last":"Sherrick","first":"Bruce J","gpa":3.023,"students":712}],
+"ACE 445":[{"last":"Allen","first":"Sharon C","gpa":3.797,"students":128},{"last":"Lemoine","first":"Craig","gpa":3.582,"students":402},{"last":"Lyons","first":"Angela C","gpa":2.995,"students":133},{"last":"Neelakantan","first":"Urvi","gpa":3.28,"students":25},{"last":"Sigauke","first":"Tapiwa","gpa":3.051,"students":79}],
+"ACE 446":[{"last":"Sherrick","first":"Bruce J","gpa":3.066,"students":637}],
+"ACE 447":[{"last":"Ellinger","first":"Paul N","gpa":3.635,"students":213}],
+"ACE 448":[{"last":"Hornbaker","first":"Robert H","gpa":3.247,"students":92},{"last":"Moss","first":"LeeAnn E","gpa":3.267,"students":125}],
+"ACE 449":[{"last":"McNamara","first":"Paul E","gpa":3,"students":23},{"last":"Micetich","first":"John","gpa":3.155,"students":30},{"last":"Sanchez","first":"Donovan","gpa":3.377,"students":312},{"last":"Xu","first":"Yilan","gpa":3.215,"students":538},{"last":"Zeedyk","first":"Betty J","gpa":2.769,"students":39}],
+"ACE 451":[{"last":"McNamara","first":"Paul E","gpa":3.224,"students":337},{"last":"Thompson","first":"Robert L","gpa":3.166,"students":36},{"last":"Winter-Nelson","first":"Alex E","gpa":2.956,"students":30}],
+"ACE 454":[{"last":"Allen-Smith","first":"Joyce E","gpa":2.837,"students":224}],
+"ACE 455":[{"last":"Ando","first":"Amy W","gpa":3.048,"students":56},{"last":"Baylis","first":"Katherine R","gpa":3.59,"students":247},{"last":"Nogueira","first":"Lia","gpa":3.019,"students":122},{"last":"Richmond","first":"Christine","gpa":3.484,"students":62},{"last":"Ridley","first":"William C","gpa":3.251,"students":372},{"last":"Rong","first":"Jian","gpa":3.428,"students":32}],
+"ACE 456":[{"last":"Gramig","first":"Benjamin","gpa":3.153,"students":37},{"last":"Hutchins","first":"Jared P","gpa":3.124,"students":134},{"last":"Kirwan","first":"Barrett E","gpa":3.513,"students":175},{"last":"Thompson","first":"Robert L","gpa":3.054,"students":31}],
+"ACE 471":[{"last":"Arends-Kuenning","first":"Mary P","gpa":3.911,"students":26},{"last":"Gundersen","first":"Lisa C","gpa":3.054,"students":49}],
+"ACE 474":[{"last":"Boerngen","first":"Maria A","gpa":3.151,"students":155},{"last":"Fonseca Travass","first":"Guilherm","gpa":2.878,"students":38},{"last":"Lyons","first":"Angela C","gpa":2.744,"students":341},{"last":"Xu","first":"Yilan","gpa":3.335,"students":250}],
+"ACE 476":[{"last":"Beller","first":"Andrea H","gpa":3.209,"students":161},{"last":"Herrera Almanza","first":"Catalina","gpa":3.204,"students":251},{"last":"Lyons","first":"Angela C","gpa":2.985,"students":458},{"last":"Valencia Rivamo","first":"Christia","gpa":3.36,"students":25}],
+"ACE 499":[{"last":"Martin","first":"Denise","gpa":3.297,"students":27}],
+"ACE 544":[{"last":"Schnitkey","first":"Gary D","gpa":3.96,"students":25}],
+"ACE 545":[{"last":"Paulson","first":"Nicholas D","gpa":3.954,"students":65}],
+"ACE 546":[{"last":"Sherrick","first":"Bruce J","gpa":3.867,"students":45}],
+"ACE 547":[{"last":"Paulson","first":"Nicholas D","gpa":3.701,"students":29}],
+"ACE 562":[{"last":"Crost","first":"Benjamin","gpa":3.693,"students":140},{"last":"Paulson","first":"Nicholas D","gpa":3.868,"students":48}],
+"ACE 563":[{"last":"Onal","first":"Hayri","gpa":3.728,"students":44}],
+"ACE 564":[{"last":"Crost","first":"Benjamin","gpa":3.703,"students":131},{"last":"Paulson","first":"Nicholas D","gpa":3.808,"students":45}],
+"ACE 592":[{"last":"Dall'Erba","first":"Sandy","gpa":3.696,"students":23},{"last":"Endres","first":"A B","gpa":3.288,"students":22},{"last":"Hutchins","first":"Jared P","gpa":3.327,"students":52},{"last":"Kesan","first":"Jay P","gpa":3.478,"students":46}]
 }

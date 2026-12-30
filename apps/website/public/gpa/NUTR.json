@@ -1,13 +1,6 @@
 {
-  "NUTR 510": [
-    { "last": "Dilger", "first": "Ryan N", "gpa": 3.89 },
-    { "last": "Nakamura", "first": "Manabu T", "gpa": 3.72 },
-    { "last": "Nakamura", "first": "Manabu T", "gpa": 3.66 },
-    { "last": "Swanson", "first": "Kelly S", "gpa": 3.06 },
-    { "last": "Berg", "first": "Brian M", "gpa": 3.6 },
-    { "last": "Cattai de Godoy", "first": "Maria Re", "gpa": 3.96 },
-    { "last": "Johnson", "first": "Rodney W", "gpa": 3.82 },
-    { "last": "Kim", "first": "Juhee", "gpa": 3.86 }
-  ],
-  "NUTR 561": [{ "last": "Tappenden", "first": "Kelly A", "gpa": 3.62 }]
+"NUTR 510":[{"last":"Berg","first":"Brian M","gpa":3.6,"students":30},{"last":"Cattai de Godoy","first":"Maria Re","gpa":3.96,"students":25},{"last":"Chapman-Novakof","first":"Karen M","gpa":3.92,"students":25},{"last":"Dilger","first":"Ryan N","gpa":3.894,"students":22},{"last":"Johnson","first":"Rodney W","gpa":3.816,"students":27},{"last":"Kim","first":"Juhee","gpa":3.857,"students":21},{"last":"Loman","first":"Brett R","gpa":3.6,"students":30},{"last":"Nakamura","first":"Manabu T","gpa":3.689,"students":74},{"last":"Stein","first":"Hans-Henrik","gpa":3.827,"students":27},{"last":"Swanson","first":"Kelly S","gpa":3.514,"students":155}],
+"NUTR 511":[{"last":"Nakamura","first":"Manabu T","gpa":3.667,"students":44}],
+"NUTR 561":[{"last":"Holscher","first":"Hannah D","gpa":3.92,"students":21},{"last":"Nakamura","first":"Manabu T","gpa":3.884,"students":43},{"last":"Tappenden","first":"Kelly A","gpa":3.623,"students":30}],
+"NUTR 581":[{"last":"Hartke","first":"Jessica L","gpa":3.764,"students":24}]
 }

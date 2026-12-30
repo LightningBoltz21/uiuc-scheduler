@@ -1,24 +1,8 @@
 {
-  "ARAB 150": [
-    { "last": "Albirini", "first": "Abdulkafi", "gpa": 3.81 },
-    { "last": "Benmamoun", "first": "Elabbas", "gpa": 3.57 },
-    { "last": "Hoffman", "first": "Valerie J", "gpa": 2.83 },
-    { "last": "Kammourieh", "first": "Tala", "gpa": 3.63 },
-    { "last": "Saadah", "first": "Eman", "gpa": 3.5799999999999996 }
-  ],
-  "ARAB 201": [
-    { "last": "El-Aasar", "first": "Mohamed A", "gpa": 3.9 },
-    { "last": "Moshref", "first": "Ola A", "gpa": 3.39 },
-    { "last": "Yaseen", "first": "Nabeel M", "gpa": 3.03 }
-  ],
-  "ARAB 202": [
-    { "last": "Bidaoui", "first": "Abdelaadim", "gpa": 3.84 },
-    { "last": "El-Aasar", "first": "Mohamed A", "gpa": 3.2 }
-  ],
-  "ARAB 403": [
-    { "last": "Alshabeeb", "first": "Fahimah J", "gpa": 3.7 },
-    { "last": "Saadah", "first": "Eman", "gpa": 3.69 }
-  ],
-  "ARAB 404": [{ "last": "Hermes", "first": "Zainab A", "gpa": 3.84 }],
-  "ARAB 405": [{ "last": "Saadah", "first": "Eman", "gpa": 3.44 }]
+"ARAB 150":[{"last":"Albirini","first":"Abdulkafi","gpa":3.815,"students":27},{"last":"Benmamoun","first":"Elabbas","gpa":3.57,"students":72},{"last":"Hoffman","first":"Valerie J","gpa":2.838,"students":138},{"last":"Kammourieh","first":"Tala","gpa":3.627,"students":59},{"last":"Saadah","first":"Eman","gpa":3.289,"students":502}],
+"ARAB 201":[{"last":"El-Aasar","first":"Mohamed A","gpa":3.903,"students":24},{"last":"Moshref","first":"Ola A","gpa":3.39,"students":24},{"last":"Yaseen","first":"Nabeel M","gpa":3.034,"students":38}],
+"ARAB 202":[{"last":"Bidaoui","first":"Abdelaadim","gpa":3.841,"students":21},{"last":"El-Aasar","first":"Mohamed A","gpa":3.198,"students":22}],
+"ARAB 403":[{"last":"Alshabeeb","first":"Fahimah J","gpa":3.697,"students":22},{"last":"Saadah","first":"Eman","gpa":3.692,"students":26}],
+"ARAB 404":[{"last":"Abdulla","first":"Wafa S","gpa":3.889,"students":21},{"last":"Hermes","first":"Zainab A","gpa":3.841,"students":21},{"last":"Sawwan","first":"Rana J","gpa":3.43,"students":21}],
+"ARAB 405":[{"last":"Saadah","first":"Eman","gpa":3.445,"students":21}]
 }

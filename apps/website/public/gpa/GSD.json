@@ -1,17 +1,9 @@
 {
-  "GSD 101": [
-    { "last": "Dixon", "first": "Mario A", "gpa": 3.76 },
-    { "last": "Starks", "first": "Katrina M", "gpa": 3.825 }
-  ],
-  "GSD 102": [{ "last": "Bregermann", "first": "Jeremy A", "gpa": 3.96 }],
-  "GSD 103": [{ "last": "Butt", "first": "Emilie N", "gpa": 2.665 }],
-  "GSD 202": [{ "last": "Wolf", "first": "Ava R", "gpa": 3.765 }],
-  "GSD 390": [
-    { "last": "Baird", "first": "Duncan R", "gpa": 3.63 },
-    { "last": "Clark", "first": "Michael", "gpa": 3.81 }
-  ],
-  "GSD 403": [{ "last": "Cermak", "first": "Daniel", "gpa": 3.75 }],
-  "GSD 405": [
-    { "last": "Cermak", "first": "Daniel", "gpa": 3.8499999999999996 }
-  ]
+"GSD 101":[{"last":"Dixon","first":"Mario A","gpa":3.697,"students":156},{"last":"Kim","first":"Alexis N","gpa":3.752,"students":125},{"last":"Starks","first":"Katrina M","gpa":3.76,"students":330}],
+"GSD 102":[{"last":"Bregermann","first":"Jeremy A","gpa":3.721,"students":92},{"last":"Cermak","first":"Daniel","gpa":3.519,"students":72},{"last":"Scott","first":"Jason J","gpa":3.703,"students":46}],
+"GSD 103":[{"last":"Butt","first":"Emilie N","gpa":3.009,"students":231}],
+"GSD 202":[{"last":"Wolf","first":"Ava R","gpa":3.763,"students":59}],
+"GSD 390":[{"last":"Baird","first":"Duncan R","gpa":3.628,"students":43},{"last":"Clark","first":"Michael","gpa":3.81,"students":21},{"last":"Starks","first":"Katrina M","gpa":3.429,"students":21},{"last":"Velazquez","first":"Jiovannie","gpa":3.698,"students":21}],
+"GSD 403":[{"last":"Cermak","first":"Daniel","gpa":3.767,"students":67}],
+"GSD 405":[{"last":"Cermak","first":"Daniel","gpa":3.834,"students":114}]
 }

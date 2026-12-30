@@ -1,63 +1,15 @@
 {
-  "ART 100": [{ "last": "Burns", "first": "Jennifer", "gpa": 3.38 }],
-  "ART 102": [
-    { "last": "Diddie", "first": "Megan R", "gpa": 3.545 },
-    { "last": "Harper", "first": "Krystal L", "gpa": 3.84 },
-    { "last": "McCarrick", "first": "Carolyn J", "gpa": 3.75 },
-    { "last": "Stabler", "first": "Albert", "gpa": 3.78 },
-    { "last": "Wennstrom", "first": "Laura F", "gpa": 3.84 }
-  ],
-  "ART 103": [
-    { "last": "Diddie", "first": "Megan R", "gpa": 3.94 },
-    { "last": "Harper", "first": "Krystal L", "gpa": 3.865 }
-  ],
-  "ART 105": [
-    { "last": "Cilingiroglu", "first": "Idil", "gpa": 3.7466666666666666 },
-    { "last": "Goggin", "first": "Nan E", "gpa": 3.71 },
-    { "last": "Salehi Vishkaie", "first": "Rojin", "gpa": 3.79 },
-    { "last": "Sethi", "first": "Simrun S", "gpa": 3.86 },
-    { "last": "Squier", "first": "Joseph C", "gpa": 3.8200000000000003 }
-  ],
-  "ART 140": [
-    { "last": "Bergmark", "first": "Jennifer L", "gpa": 2.89 },
-    { "last": "Savina", "first": "Grace A", "gpa": 3.38 },
-    { "last": "Wang", "first": "Luo", "gpa": 3.68 },
-    { "last": "Wu", "first": "Hong-An", "gpa": 3.95 }
-  ],
-  "ART 160": [{ "last": "Ward", "first": "Kendra A", "gpa": 3.41 }],
-  "ART 201": [{ "last": "Abel", "first": "Timothy R", "gpa": 3.95 }],
-  "ART 202": [
-    { "last": "Bennett", "first": "Roberta S", "gpa": 3.86 },
-    { "last": "Han", "first": "Sumi", "gpa": 3.88 },
-    { "last": "Kilps", "first": "Nathan D", "gpa": 3.95 },
-    { "last": "Lee", "first": "Ji Yeon", "gpa": 3.88 },
-    { "last": "Rees", "first": "Joanna R", "gpa": 3.88 },
-    { "last": "Sriprachya-Anun", "first": "Wasana", "gpa": 3.92 },
-    { "last": "Stabler", "first": "Albert", "gpa": 3.9133333333333336 },
-    { "last": "Sullivan", "first": "Nikki P", "gpa": 3.91 }
-  ],
-  "ART 205": [
-    { "last": "Peterson", "first": "Matthew", "gpa": 3.495 },
-    { "last": "Thomas", "first": "Nekita S", "gpa": 3.95 }
-  ],
-  "ART 250": [
-    { "last": "Andrews", "first": "Kimber J", "gpa": 3.65 },
-    { "last": "Collins", "first": "Lauren A", "gpa": 2.84 }
-  ],
-  "ART 299": [
-    { "last": "Harper", "first": "Krystal L", "gpa": 3.81 },
-    { "last": "Hogin", "first": "Lauretta J", "gpa": 3.7133333333333334 },
-    { "last": "Vanidestine", "first": "Scott J", "gpa": 3.5 },
-    { "last": "Becker", "first": "Susan E", "gpa": 3.94 },
-    { "last": "Gratz", "first": "Daniel", "gpa": 3.73 },
-    { "last": "Linn", "first": "Hali R", "gpa": 3.7 },
-    { "last": "Hogin", "first": "Lauretta J", "gpa": 3.82 },
-    { "last": "Luu", "first": "Jimmy V", "gpa": 3.41 },
-    { "last": "Cilingiroglu", "first": "Idil", "gpa": 3.4 }
-  ],
-  "ART 310": [
-    { "last": "Briggs", "first": "Molly C", "gpa": 3.71 },
-    { "last": "Goggin", "first": "Nan E", "gpa": 3.36 },
-    { "last": "McCluske", "first": "Marit", "gpa": 3.645 }
-  ]
+"ART 100":[{"last":"Burns","first":"Jennifer","gpa":3.399,"students":1197},{"last":"Hetrick","first":"Laura","gpa":3.533,"students":127}],
+"ART 102":[{"last":"Diddie","first":"Megan R","gpa":3.543,"students":51},{"last":"Foster","first":"Jacob W","gpa":3.794,"students":21},{"last":"Harper","first":"Krystal L","gpa":3.841,"students":23},{"last":"McCarrick","first":"Carolyn J","gpa":3.75,"students":24},{"last":"Stabler","first":"Albert","gpa":3.782,"students":23},{"last":"Wennstrom","first":"Laura F","gpa":3.84,"students":23}],
+"ART 103":[{"last":"Diddie","first":"Megan R","gpa":3.936,"students":26},{"last":"Harper","first":"Krystal L","gpa":3.864,"students":49},{"last":"Stokes","first":"Elliott R","gpa":3.804,"students":22}],
+"ART 104":[{"last":"Brunel","first":"Nicole S","gpa":3.937,"students":21}],
+"ART 105":[{"last":"Bai","first":"Qiuailin","gpa":3.83,"students":90},{"last":"Carpenter","first":"Joseph A","gpa":3.804,"students":39},{"last":"Cilingiroglu","first":"Idil","gpa":3.749,"students":115},{"last":"Goggin","first":"Nan E","gpa":3.708,"students":106},{"last":"Salehi Vishkaie","first":"Rojin","gpa":3.788,"students":33},{"last":"Sethi Suresh","first":"Simrun","gpa":3.755,"students":76},{"last":"Sethi","first":"Simrun S","gpa":3.861,"students":24},{"last":"Squier","first":"Joseph C","gpa":3.816,"students":67},{"last":"Travis","first":"Sarah","gpa":3.857,"students":56}],
+"ART 140":[{"last":"Bergmark","first":"Jennifer L","gpa":2.515,"students":46},{"last":"Savina","first":"Grace A","gpa":3.381,"students":21},{"last":"Travis","first":"Sarah T","gpa":3.611,"students":24},{"last":"Wang","first":"Luo","gpa":3.682,"students":22},{"last":"Wu","first":"Hong-An","gpa":3.952,"students":21}],
+"ART 160":[{"last":"Ward","first":"Kendra A","gpa":3.413,"students":21}],
+"ART 201":[{"last":"Abel","first":"Timothy R","gpa":3.952,"students":21}],
+"ART 202":[{"last":"Bennett","first":"Roberta S","gpa":3.858,"students":21},{"last":"Han","first":"Sumi","gpa":3.879,"students":22},{"last":"Kilps","first":"Nathan D","gpa":3.949,"students":26},{"last":"Lee","first":"Ji Yeon","gpa":3.879,"students":22},{"last":"Rees","first":"Joanna R","gpa":3.88,"students":22},{"last":"Sriprachya-Anun","first":"Wasana","gpa":3.918,"students":45},{"last":"Stabler","first":"Albert","gpa":3.912,"students":68},{"last":"Sullivan","first":"Nikki P","gpa":3.913,"students":23}],
+"ART 205":[{"last":"Peterson","first":"Matthew","gpa":3.494,"students":85},{"last":"Thomas","first":"Nekita S","gpa":3.601,"students":66}],
+"ART 250":[{"last":"Andrews","first":"Kimber J","gpa":3.65,"students":21},{"last":"Collins","first":"Lauren A","gpa":2.841,"students":21}],
+"ART 299":[{"last":"Becker","first":"Susan E","gpa":3.937,"students":21},{"last":"Cilingiroglu","first":"Idil","gpa":3.401,"students":30},{"last":"Gratz","first":"Daniel","gpa":3.726,"students":23},{"last":"Harper","first":"Krystal L","gpa":3.813,"students":23},{"last":"Hogin","first":"Lauretta J","gpa":3.704,"students":134},{"last":"Linn","first":"Hali R","gpa":3.697,"students":23},{"last":"Luu","first":"Jimmy V","gpa":3.408,"students":36},{"last":"Lux","first":"Maria C","gpa":3.572,"students":21},{"last":"Vanidestine","first":"Scott J","gpa":3.501,"students":24}],
+"ART 310":[{"last":"Anderson","first":"Noel","gpa":3.776,"students":83},{"last":"Briggs","first":"Molly C","gpa":3.782,"students":186},{"last":"Goggin","first":"Nan E","gpa":3.608,"students":162},{"last":"McCluske","first":"Marit","gpa":3.646,"students":80}]
 }

@@ -1,50 +1,38 @@
 {
-  "VCM 504": [{ "last": "Rutherford", "first": "Katherine M", "gpa": 3.72 }],
-  "VCM 507": [{ "last": "Aldridge", "first": "Russhawn J", "gpa": 3.62 }],
-  "VCM 509": [
-    { "last": "Aldridge", "first": "Russhawn J", "gpa": 3.4699999999999998 }
-  ],
-  "VCM 513": [
-    { "last": "Aldridge", "first": "Brian M", "gpa": 3.9 },
-    { "last": "Aldridge", "first": "Russhawn J", "gpa": 3.75 }
-  ],
-  "VCM 514": [
-    { "last": "Aldridge", "first": "Brian M", "gpa": 3.81 },
-    { "last": "Aldridge", "first": "Russhawn J", "gpa": 3.335 }
-  ],
-  "VCM 540": [
-    { "last": "Sander", "first": "William E", "gpa": 3.9699999999999998 }
-  ],
-  "VCM 547": [{ "last": "Sander", "first": "William E", "gpa": 3.76 }],
-  "VCM 560": [{ "last": "Lowe", "first": "James F", "gpa": 3.57 }],
-  "VCM 565": [{ "last": "Blair", "first": "Benjamin W", "gpa": 3.82 }],
-  "VCM 630": [{ "last": "Hamor", "first": "Ralph E", "gpa": 3.42 }],
-  "VCM 631": [{ "last": "Campbell", "first": "Karen L", "gpa": 2.78 }],
-  "VCM 632": [{ "last": "Ridgway", "first": "Marcella D", "gpa": 2.84 }],
-  "VCM 633": [{ "last": "Foreman", "first": "Jonathan H", "gpa": 3.16 }],
-  "VCM 636": [{ "last": "McMichael", "first": "Maureen", "gpa": 3.975 }],
-  "VCM 637": [{ "last": "Garrett", "first": "Edgar F", "gpa": 3.02 }],
-  "VCM 638": [
-    { "last": "Garrett", "first": "Edgar F", "gpa": 3.07 },
-    { "last": "Troutt", "first": "Harry F", "gpa": 2.91 }
-  ],
-  "VCM 639": [{ "last": "Shipley", "first": "Clifford F", "gpa": 3.955 }],
-  "VCM 649": [{ "last": "Welle", "first": "Kenneth R", "gpa": 3.91 }],
-  "VCM 651": [{ "last": "Griffon", "first": "Dominique", "gpa": 3.44 }],
-  "VCM 652": [{ "last": "Greenfield", "first": "Cathy L", "gpa": 3.11 }],
-  "VCM 653": [{ "last": "Stewart", "first": "Matthew C", "gpa": 3.14 }],
-  "VCM 654": [
-    { "last": "Greenfield", "first": "Cathy L", "gpa": 3.39 },
-    { "last": "Griffon", "first": "Dominique", "gpa": 3.35 }
-  ],
-  "VCM 655": [{ "last": "Stewart", "first": "Allison A", "gpa": 2.79 }],
-  "VCM 660": [{ "last": "Stewart", "first": "Matthew C", "gpa": 3.3625 }],
-  "VCM 667": [
-    { "last": "Matheson", "first": "Jodi S", "gpa": 3.18 },
-    { "last": "O'Brien", "first": "Robert T", "gpa": 2.98 }
-  ],
-  "VCM 673": [{ "last": "Knap", "first": "Kimberly E", "gpa": 3.972 }],
-  "VCM 675": [{ "last": "Clark-Deener", "first": "Sherrie G", "gpa": 3.79 }],
-  "VCM 676": [{ "last": "Clark-Price", "first": "Stuart C", "gpa": 3.13 }],
-  "VCM 685": [{ "last": "O'Brien", "first": "Robert T", "gpa": 3.94 }]
+"VCM 504":[{"last":"Rutherford","first":"Katherine M","gpa":3.852,"students":61}],
+"VCM 505":[{"last":"Lowe","first":"James F","gpa":3.396,"students":48}],
+"VCM 507":[{"last":"Aldridge","first":"Brian M","gpa":3.75,"students":108},{"last":"Aldridge","first":"Russhawn J","gpa":3.638,"students":58},{"last":"Storms","first":"Suzanna M","gpa":3.294,"students":34}],
+"VCM 509":[{"last":"Aldridge","first":"Brian M","gpa":3.766,"students":107},{"last":"Aldridge","first":"Russhawn J","gpa":3.483,"students":58},{"last":"Storms","first":"Suzanna M","gpa":3.364,"students":33}],
+"VCM 513":[{"last":"Aldridge","first":"Brian M","gpa":3.899,"students":126},{"last":"Aldridge","first":"Russhawn J","gpa":3.75,"students":52}],
+"VCM 514":[{"last":"Aldridge","first":"Brian M","gpa":3.878,"students":52},{"last":"Aldridge","first":"Russhawn J","gpa":3.524,"students":108}],
+"VCM 515":[{"last":"Chase","first":"Christopher C","gpa":3.933,"students":30}],
+"VCM 517":[{"last":"Aldridge","first":"Brian M","gpa":3.97,"students":22}],
+"VCM 540":[{"last":"Sander","first":"William E","gpa":3.959,"students":194}],
+"VCM 547":[{"last":"Sander","first":"William E","gpa":3.759,"students":29}],
+"VCM 560":[{"last":"Blair","first":"Benjamin W","gpa":3.958,"students":24},{"last":"Lowe","first":"James F","gpa":3.571,"students":28}],
+"VCM 561":[{"last":"Lowe","first":"James F","gpa":3.762,"students":21}],
+"VCM 565":[{"last":"Blair","first":"Benjamin W","gpa":3.727,"students":187}],
+"VCM 625":[{"last":"Whittington","first":"Julia K","gpa":3.915,"students":59}],
+"VCM 630":[{"last":"Hamor","first":"Ralph E","gpa":3.415,"students":118}],
+"VCM 631":[{"last":"Campbell","first":"Karen L","gpa":2.782,"students":119}],
+"VCM 632":[{"last":"Ridgway","first":"Marcella D","gpa":2.837,"students":123}],
+"VCM 633":[{"last":"Foreman","first":"Jonathan H","gpa":3.163,"students":123}],
+"VCM 636":[{"last":"McMichael","first":"Maureen","gpa":3.975,"students":239}],
+"VCM 637":[{"last":"Garrett","first":"Edgar F","gpa":3.024,"students":124}],
+"VCM 638":[{"last":"Garrett","first":"Edgar F","gpa":3.073,"students":124},{"last":"Troutt","first":"Harry F","gpa":2.907,"students":115}],
+"VCM 639":[{"last":"Shipley","first":"Clifford F","gpa":3.954,"students":239}],
+"VCM 649":[{"last":"Welle","first":"Kenneth R","gpa":3.913,"students":23}],
+"VCM 651":[{"last":"Griffon","first":"Dominique","gpa":3.439,"students":123}],
+"VCM 652":[{"last":"Greenfield","first":"Cathy L","gpa":3.114,"students":123}],
+"VCM 653":[{"last":"Stewart","first":"Matthew C","gpa":3.138,"students":123}],
+"VCM 654":[{"last":"Greenfield","first":"Cathy L","gpa":3.387,"students":124},{"last":"Griffon","first":"Dominique","gpa":3.354,"students":99}],
+"VCM 655":[{"last":"Stewart","first":"Allison A","gpa":2.789,"students":171}],
+"VCM 660":[{"last":"Stewart","first":"Matthew C","gpa":3.448,"students":163}],
+"VCM 667":[{"last":"Matheson","first":"Jodi S","gpa":3.177,"students":124},{"last":"O'Brien","first":"Robert T","gpa":2.983,"students":115}],
+"VCM 672":[{"last":"Storms","first":"Suzanna M","gpa":3.947,"students":131}],
+"VCM 673":[{"last":"Knap","first":"Kimberly E","gpa":3.973,"students":562}],
+"VCM 675":[{"last":"Clark-Deener","first":"Sherrie G","gpa":3.793,"students":123}],
+"VCM 676":[{"last":"Clark-Price","first":"Stuart C","gpa":3.13,"students":123}],
+"VCM 685":[{"last":"O'Brien","first":"Robert T","gpa":3.941,"students":51}],
+"VCM 694":[{"last":"Aldridge","first":"Brian M","gpa":3.797,"students":23}]
 }

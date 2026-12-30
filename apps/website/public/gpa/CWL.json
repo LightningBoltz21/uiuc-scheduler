@@ -1,47 +1,14 @@
 {
-  "CWL 114": [
-    { "last": "Calderwood", "first": "Eric S", "gpa": 3.61 },
-    { "last": "Hamrick", "first": "Anna L", "gpa": 3.335 },
-    { "last": "Hassan", "first": "Wail S", "gpa": 3.36 },
-    { "last": "Lai", "first": "Pin-Chieh", "gpa": 3.36 },
-    { "last": "Madarieta", "first": "Ethan", "gpa": 3.86 }
-  ],
-  "CWL 151": [
-    { "last": "Mehta", "first": "Rini B", "gpa": 3.88 },
-    { "last": "Ezkerra Vegas", "first": "Estibalitz", "gpa": 3.8 },
-    { "last": "Mehta", "first": "Rini B", "gpa": 3.54 }
-  ],
-  "CWL 189": [
-    { "last": "Hwang", "first": "Ji Hyea", "gpa": 3.87 },
-    { "last": "Nelson", "first": "Matthew E", "gpa": 3.42 },
-    { "last": "Turkkan", "first": "Sevinc", "gpa": 3.59 }
-  ],
-  "CWL 190": [{ "last": "Stein", "first": "Faith", "gpa": 3.14 }],
-  "CWL 207": [
-    { "last": "Jiao", "first": "Yang", "gpa": 3.725 },
-    { "last": "Madarieta", "first": "Ethan", "gpa": 3.875 },
-    { "last": "Mehta", "first": "Rini B", "gpa": 3.9066666666666667 },
-    { "last": "van Doren", "first": "Alexandra B", "gpa": 3.856666666666667 }
-  ],
-  "CWL 208": [{ "last": "Mehta", "first": "Rini B", "gpa": 3.85 }],
-  "CWL 241": [
-    { "last": "De Paula Cardos", "first": "Carolina", "gpa": 3.605 },
-    { "last": "Meshkani", "first": "Zahra", "gpa": 3.7 },
-    { "last": "Raimondi", "first": "Leah R", "gpa": 3.42 },
-    { "last": "Tedoradze", "first": "Megi", "gpa": 3.3150000000000004 },
-    { "last": "Bliss", "first": "Jennifer M", "gpa": 3.48 },
-    { "last": "Chinchilla", "first": "Laura E", "gpa": 3.39 },
-    { "last": "Efremova", "first": "Tatiana V", "gpa": 3.56 },
-    { "last": "Elliott", "first": "Jeffrey O", "gpa": 3.85 },
-    { "last": "Elliott", "first": "Jeffrey P", "gpa": 3.71 },
-    { "last": "Lai", "first": "Pin-Chieh", "gpa": 3.81 }
-  ],
-  "CWL 242": [
-    { "last": "Carr", "first": "Brandon J", "gpa": 3.1550000000000002 },
-    { "last": "DiGregorio", "first": "Ashley A", "gpa": 3.59 },
-    { "last": "Gasyna", "first": "George Z", "gpa": 3.5 },
-    { "last": "Grossman", "first": "Rachelle T", "gpa": 3.6 }
-  ],
-  "CWL 320": [{ "last": "Grossman", "first": "Rachelle T", "gpa": 3.42 }],
-  "CWL 450": [{ "last": "Hilger", "first": "Stephanie M", "gpa": 3.71 }]
+"CWL 114":[{"last":"Calderwood","first":"Eric S","gpa":3.372,"students":253},{"last":"Dimock","first":"Chase F","gpa":3.639,"students":71},{"last":"Hamrick","first":"Anna L","gpa":3.326,"students":45},{"last":"Hassan","first":"Wail S","gpa":3.365,"students":719},{"last":"Lai","first":"Pin-Chieh","gpa":3.361,"students":24},{"last":"Madarieta","first":"Ethan","gpa":3.858,"students":21},{"last":"Tierney","first":"Robert","gpa":3.533,"students":238}],
+"CWL 151":[{"last":"Anderson Bliss","first":"Jennifer","gpa":3.576,"students":22},{"last":"Bliss","first":"Jennifer M","gpa":3.446,"students":24},{"last":"Ezkerra Vegas","first":"Estibalitz","gpa":3.795,"students":26},{"last":"Mehta","first":"Rini B","gpa":3.776,"students":89},{"last":"Smith","first":"Meagan K","gpa":3.747,"students":25}],
+"CWL 189":[{"last":"Calderwood","first":"Eric S","gpa":3.705,"students":53},{"last":"Chakraborty","first":"Ragini","gpa":2.955,"students":22},{"last":"Hwang","first":"Ji Hyea","gpa":3.869,"students":28},{"last":"Kuras","first":"Ewa M","gpa":3.244,"students":30},{"last":"Nelson","first":"Matthew E","gpa":3.425,"students":22},{"last":"Turkkan","first":"Sevinc","gpa":3.59,"students":22}],
+"CWL 190":[{"last":"Stein","first":"Faith","gpa":3.139,"students":24}],
+"CWL 204":[{"last":"Casey","first":"Mary S","gpa":2.641,"students":25}],
+"CWL 207":[{"last":"Jiao","first":"Yang","gpa":3.727,"students":44},{"last":"Madarieta","first":"Ethan","gpa":3.874,"students":45},{"last":"Mehta","first":"Rini B","gpa":3.915,"students":2715},{"last":"van Doren","first":"Alexandra B","gpa":3.859,"students":66}],
+"CWL 208":[{"last":"Mehta","first":"Rini B","gpa":3.845,"students":30}],
+"CWL 211":[{"last":"Maggid Alon","first":"Liat","gpa":3.202,"students":76}],
+"CWL 241":[{"last":"Bliss","first":"Jennifer M","gpa":3.477,"students":21},{"last":"Casey","first":"Mary S","gpa":3.79,"students":92},{"last":"Chinchilla","first":"Laura E","gpa":3.391,"students":23},{"last":"De Paula Cardos","first":"Carolina","gpa":3.6,"students":45},{"last":"Efremova","first":"Tatiana V","gpa":3.556,"students":21},{"last":"Elliott","first":"Jeffrey O","gpa":3.847,"students":24},{"last":"Elliott","first":"Jeffrey P","gpa":3.715,"students":21},{"last":"Fam","first":"Matthew Shu Yon","gpa":3.606,"students":71},{"last":"Francisco","first":"Meredith","gpa":3.463,"students":44},{"last":"Ghosh","first":"Sambhabi","gpa":3.579,"students":49},{"last":"Isik","first":"Elif S","gpa":3.32,"students":71},{"last":"Lai","first":"Pin-Chieh","gpa":3.81,"students":21},{"last":"McDowell","first":"Sasha C","gpa":3.168,"students":24},{"last":"Meshkani","first":"Zahra","gpa":3.662,"students":70},{"last":"Ozgul","first":"Zeynep","gpa":3.653,"students":47},{"last":"Raimondi","first":"Leah R","gpa":3.424,"students":22},{"last":"Stoeckl","first":"Stephanie J","gpa":3.247,"students":23},{"last":"Taavon","first":"Modje","gpa":3.819,"students":22},{"last":"Tedoradze","first":"Megi","gpa":3.434,"students":70}],
+"CWL 242":[{"last":"Anderson Bliss","first":"Jennifer","gpa":3.137,"students":27},{"last":"Barnard","first":"John L","gpa":3.29,"students":182},{"last":"Carr","first":"Brandon J","gpa":3.328,"students":66},{"last":"Chitwood","first":"Sarah E","gpa":3.32,"students":47},{"last":"DiGregorio","first":"Ashley A","gpa":3.592,"students":22},{"last":"Francisco","first":"Meredith","gpa":3.206,"students":21},{"last":"Gasyna","first":"George Z","gpa":3.495,"students":87},{"last":"Grossman","first":"Rachelle T","gpa":3.601,"students":91},{"last":"Kaganovsky","first":"Lilya","gpa":3.855,"students":57},{"last":"Kaplan","first":"Brett A","gpa":3.43,"students":76},{"last":"Nelson","first":"Matthew E","gpa":3.694,"students":25}],
+"CWL 320":[{"last":"Grossman","first":"Rachelle T","gpa":3.419,"students":31},{"last":"Harris","first":"Rachel S","gpa":2.675,"students":124}],
+"CWL 450":[{"last":"Hilger","first":"Stephanie M","gpa":3.711,"students":22}]
 }

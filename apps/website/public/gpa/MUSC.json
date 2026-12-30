@@ -1,30 +1,21 @@
 {
-  "MUSC 460": [{ "last": "Solya", "first": "Andrea", "gpa": 3.97 }],
-  "MUSC 462": [
-    { "last": "Kwon", "first": "Seung Ah", "gpa": 3.93 },
-    { "last": "Pierle", "first": "Nicholas A", "gpa": 3.94 },
-    { "last": "Solya", "first": "Andrea", "gpa": 3.87 },
-    { "last": "Mattiace", "first": "Jessica R", "gpa": 3.96 }
-  ],
-  "MUSC 463": [{ "last": "Davis", "first": "Ollie W", "gpa": 3.96 }],
-  "MUSC 464": [
-    { "last": "Solya", "first": "Andrea", "gpa": 3.9466666666666668 }
-  ],
-  "MUSC 465": [
-    { "last": "Coleman", "first": "Barrington L", "gpa": 3.99 },
-    { "last": "Major", "first": "Andrew J", "gpa": 3.85 }
-  ],
-  "MUSC 468": [{ "last": "Tilley", "first": "Michael P", "gpa": 3.87 }],
-  "MUSC 469": [{ "last": "Gunn", "first": "Julie J", "gpa": 3.94 }],
-  "MUSC 476": [{ "last": "MacLeod", "first": "Rebecca B", "gpa": 3.94 }],
-  "MUSC 478": [{ "last": "MacLeod", "first": "Rebecca B", "gpa": 3.98 }],
-  "MUSC 484": [
-    { "last": "Bell", "first": "Michelle C", "gpa": 3.98 },
-    { "last": "Mondragon", "first": "Alex A", "gpa": 3.96 },
-    { "last": "Rudy", "first": "Hannah L", "gpa": 3.9450000000000003 },
-    { "last": "Rudy", "first": "Hannah L", "gpa": 3.9 }
-  ],
-  "MUSC 488": [
-    { "last": "Houser", "first": "Barry L", "gpa": 3.9050000000000002 }
-  ]
+"MUSC 460":[{"last":"Solya","first":"Andrea","gpa":3.932,"students":73}],
+"MUSC 462":[{"last":"Bruhn","first":"Andrew K","gpa":3.896,"students":209},{"last":"Kwon","first":"Seung Ah","gpa":3.932,"students":34},{"last":"Mattiace","first":"Jessica R","gpa":3.964,"students":28},{"last":"Megill","first":"Andrew D","gpa":3.68,"students":25},{"last":"Pierle","first":"Nicholas A","gpa":3.938,"students":32},{"last":"Solya","first":"Andrea","gpa":3.743,"students":74}],
+"MUSC 463":[{"last":"Davis","first":"Ollie W","gpa":3.945,"students":146}],
+"MUSC 464":[{"last":"Solya","first":"Andrea","gpa":3.921,"students":966}],
+"MUSC 465":[{"last":"Coleman","first":"Barrington L","gpa":3.841,"students":379},{"last":"Major","first":"Andrew J","gpa":3.817,"students":109}],
+"MUSC 466":[{"last":"Major","first":"Andrew J","gpa":3.862,"students":29}],
+"MUSC 468":[{"last":"Tilley","first":"Michael P","gpa":3.839,"students":68}],
+"MUSC 469":[{"last":"Gunn","first":"Julie J","gpa":3.943,"students":35},{"last":"Harris","first":"Dawn M","gpa":3.97,"students":22},{"last":"Wigley","first":"Sarah F","gpa":3.955,"students":22}],
+"MUSC 474":[{"last":"Finkelman","first":"Jason","gpa":3.81,"students":21}],
+"MUSC 475":[{"last":"Watson","first":"Carolyn N","gpa":3.934,"students":81}],
+"MUSC 476":[{"last":"Fairbanks","first":"Stephen T","gpa":3.982,"students":76},{"last":"MacLeod","first":"Rebecca B","gpa":3.942,"students":69},{"last":"Watson","first":"Carolyn N","gpa":3.98,"students":66}],
+"MUSC 478":[{"last":"MacLeod","first":"Rebecca B","gpa":3.968,"students":177},{"last":"Reitz","first":"Hannah E","gpa":3.955,"students":81}],
+"MUSC 480":[{"last":"Geraldi","first":"Kevin M","gpa":3.977,"students":102},{"last":"Peterson","first":"Stephen","gpa":3.987,"students":52}],
+"MUSC 481":[{"last":"Houser","first":"Barry L","gpa":3.979,"students":48},{"last":"Messina","first":"Anthony","gpa":3.667,"students":54},{"last":"Peterson","first":"Elizabeth B","gpa":3.877,"students":54}],
+"MUSC 482":[{"last":"Fleming","first":"Kimberly J","gpa":3.953,"students":100},{"last":"Messina","first":"Anthony","gpa":3.931,"students":58}],
+"MUSC 484":[{"last":"Bell","first":"Michelle C","gpa":3.98,"students":66},{"last":"Brinberg","first":"Isaac H","gpa":3.985,"students":65},{"last":"Mondragon","first":"Alex A","gpa":3.955,"students":89},{"last":"Rudy","first":"Hannah L","gpa":3.935,"students":787}],
+"MUSC 487":[{"last":"Houser","first":"Barry L","gpa":3.979,"students":731}],
+"MUSC 488":[{"last":"Houser","first":"Barry L","gpa":3.904,"students":136}],
+"MUSC 489":[{"last":"Rudy","first":"Hannah L","gpa":3.914,"students":81}]
 }

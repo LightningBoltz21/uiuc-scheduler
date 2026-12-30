@@ -1,44 +1,15 @@
 {
-  "ITAL 101": [
-    { "last": "Derhemi", "first": "Eda", "gpa": 3.3 },
-    { "last": "Fiore", "first": "Giovanni", "gpa": 2.8699999999999997 },
-    { "last": "Flack", "first": "Corey J", "gpa": 3.21 },
-    { "last": "Longiotti", "first": "Elysse B", "gpa": 3.09 },
-    { "last": "Prigiotti", "first": "Giuseppe", "gpa": 3.57 },
-    { "last": "Quesito", "first": "Claudia", "gpa": 2.825 },
-    { "last": "Schouten", "first": "Jillian L", "gpa": 3.67 },
-    { "last": "Welling", "first": "Brooke E", "gpa": 2.85 },
-    { "last": "Zulato", "first": "Alessia", "gpa": 2.55 }
-  ],
-  "ITAL 102": [
-    { "last": "Derhemi", "first": "Eda", "gpa": 3.115 },
-    { "last": "Flack", "first": "Corey J", "gpa": 2.8899999999999997 },
-    { "last": "Hill", "first": "Laura C", "gpa": 2.08 },
-    { "last": "Prigiotti", "first": "Giuseppe", "gpa": 3 },
-    { "last": "Schouten", "first": "Jillian L", "gpa": 3.68 },
-    { "last": "Zulato", "first": "Alessia", "gpa": 3 }
-  ],
-  "ITAL 103": [
-    { "last": "Derhemi", "first": "Eda", "gpa": 3.04 },
-    { "last": "Hill", "first": "Laura C", "gpa": 3.3839999999999995 },
-    { "last": "Kunitz", "first": "Silvia", "gpa": 3.03 }
-  ],
-  "ITAL 104": [{ "last": "Derhemi", "first": "Eda", "gpa": 3.19 }],
-  "ITAL 156": [
-    { "last": "Incoronato", "first": "Ciro", "gpa": 3.97 },
-    { "last": "Rushing", "first": "Robert A", "gpa": 3.38 }
-  ],
-  "ITAL 200": [{ "last": "Stoppino", "first": "Eleonora", "gpa": 3.11 }],
-  "ITAL 210": [
-    { "last": "Kunitz", "first": "Silvia", "gpa": 3.6849999999999996 }
-  ],
-  "ITAL 240": [
-    { "last": "Rota", "first": "Emanuel", "gpa": 3.54 },
-    { "last": "Stoppino", "first": "Eleonora", "gpa": 3.42 }
-  ],
-  "ITAL 413": [
-    { "last": "Stoppino", "first": "Eleonora", "gpa": 3.4699999999999998 }
-  ],
-  "ITAL 420": [{ "last": "Stoppino", "first": "Eleonora", "gpa": 3.33 }],
-  "ITAL 470": [{ "last": "Rushing", "first": "Robert A", "gpa": 3.48 }]
+"ITAL 101":[{"last":"Derhemi","first":"Eda","gpa":3.303,"students":89},{"last":"Fiore","first":"Giovanni","gpa":2.861,"students":72},{"last":"Flack","first":"Corey J","gpa":3.204,"students":49},{"last":"Longiotti","first":"Elysse B","gpa":3.087,"students":23},{"last":"Prigiotti","first":"Giuseppe","gpa":3.565,"students":23},{"last":"Quesito","first":"Claudia","gpa":2.835,"students":91},{"last":"Schouten","first":"Jillian L","gpa":3.667,"students":24},{"last":"Welling","first":"Brooke E","gpa":2.846,"students":26},{"last":"Zulato","first":"Alessia","gpa":2.545,"students":22}],
+"ITAL 102":[{"last":"Derhemi","first":"Eda","gpa":3.119,"students":67},{"last":"Flack","first":"Corey J","gpa":2.889,"students":45},{"last":"Hill","first":"Laura C","gpa":2.083,"students":24},{"last":"Prigiotti","first":"Giuseppe","gpa":3,"students":24},{"last":"Quesito","first":"Claudia","gpa":2.917,"students":24},{"last":"Schouten","first":"Jillian L","gpa":3.68,"students":25},{"last":"Zulato","first":"Alessia","gpa":3,"students":23}],
+"ITAL 103":[{"last":"Derhemi","first":"Eda","gpa":3.041,"students":49},{"last":"Hill","first":"Laura C","gpa":3.329,"students":155},{"last":"Kunitz","first":"Silvia","gpa":3.027,"students":73},{"last":"Spagnolo","first":"Pierpaolo","gpa":3.365,"students":22}],
+"ITAL 104":[{"last":"Derhemi","first":"Eda","gpa":3.19,"students":21},{"last":"Hill","first":"Laura C","gpa":3.23,"students":45}],
+"ITAL 156":[{"last":"Incoronato","first":"Ciro","gpa":3.97,"students":77},{"last":"Rota","first":"Emanuel","gpa":3.234,"students":304},{"last":"Rushing","first":"Robert A","gpa":3.381,"students":42}],
+"ITAL 200":[{"last":"Stoppino","first":"Eleonora","gpa":3.111,"students":27}],
+"ITAL 210":[{"last":"Kunitz","first":"Silvia","gpa":3.667,"students":51}],
+"ITAL 240":[{"last":"Rota","first":"Emanuel","gpa":3.558,"students":55},{"last":"Stoppino","first":"Eleonora","gpa":3.581,"students":155}],
+"ITAL 270":[{"last":"Rushing","first":"Robert A","gpa":2.974,"students":25}],
+"ITAL 310":[{"last":"Kunitz","first":"Silvia","gpa":3.909,"students":22}],
+"ITAL 413":[{"last":"Stoppino","first":"Eleonora","gpa":3.493,"students":50}],
+"ITAL 420":[{"last":"Stoppino","first":"Eleonora","gpa":3.333,"students":21}],
+"ITAL 470":[{"last":"Rushing","first":"Robert A","gpa":3.59,"students":52}]
 }

@@ -1,46 +1,24 @@
 {
-  "ASRM 199": [
-    { "last": "Buysse", "first": "Klara T", "gpa": 3.33 },
-    { "last": "Proksa", "first": "Corrie L", "gpa": 3.75 }
-  ],
-  "ASRM 210": [
-    { "last": "Abdikerimova", "first": "Samal", "gpa": 2.78 },
-    { "last": "Icaza", "first": "Eric S", "gpa": 2.93 },
-    { "last": "Liu", "first": "Peixin", "gpa": 3.81 }
-  ],
-  "ASRM 406": [
-    { "last": "Caithamer", "first": "Peter M", "gpa": 2.88 },
-    { "last": "Icaza", "first": "Eric S", "gpa": 3.46 },
-    { "last": "Sowers", "first": "Richard B", "gpa": 3.45 }
-  ],
-  "ASRM 409": [
-    { "last": "Caithamer", "first": "Peter M", "gpa": 2.24 },
-    { "last": "Fadina", "first": "Tolulope R", "gpa": 2.74 }
-  ],
-  "ASRM 410": [
-    { "last": "Caithamer", "first": "Peter M", "gpa": 2.7 },
-    { "last": "Chong", "first": "Wing Fung", "gpa": 3.31 }
-  ],
-  "ASRM 441": [{ "last": "Icaza", "first": "Eric S", "gpa": 3.25 }],
-  "ASRM 442": [{ "last": "Freiji", "first": "Claudia G", "gpa": 2.42 }],
-  "ASRM 454": [{ "last": "Jia", "first": "Weijia", "gpa": 3.26 }],
-  "ASRM 455": [{ "last": "Quan", "first": "Zhiyu", "gpa": 3.68 }],
-  "ASRM 461": [
-    { "last": "Freiji", "first": "Claudia G", "gpa": 2.02 },
-    { "last": "Icaza", "first": "Eric S", "gpa": 3.11 }
-  ],
-  "ASRM 469": [
-    { "last": "Buysse", "first": "Klara T", "gpa": 2.94 },
-    { "last": "Freiji", "first": "Claudia G", "gpa": 2.39 },
-    { "last": "Liu", "first": "Peixin", "gpa": 3.78 }
-  ],
-  "ASRM 471": [
-    { "last": "Cole", "first": "Paa Kow", "gpa": 3.06 },
-    { "last": "Wei", "first": "Wei", "gpa": 2.1 }
-  ],
-  "ASRM 510": [{ "last": "Chong", "first": "Wing Fung", "gpa": 3.62 }],
-  "ASRM 539": [
-    { "last": "Jing", "first": "Xiaochen", "gpa": 3.45 },
-    { "last": "Quan", "first": "Zhiyu", "gpa": 3.87 }
-  ]
+"ASRM 101":[{"last":"Serafini","first":"Paul","gpa":3.644,"students":45}],
+"ASRM 195":[{"last":"Icaza","first":"Eric S","gpa":3.176,"students":36},{"last":"Zhang","first":"Linfeng","gpa":3.915,"students":47}],
+"ASRM 199":[{"last":"Buysse","first":"Klara T","gpa":3.519,"students":72},{"last":"Proksa","first":"Corrie L","gpa":3.74,"students":73}],
+"ASRM 210":[{"last":"Abdikerimova","first":"Samal","gpa":2.635,"students":138},{"last":"Cardinal","first":"Timothy C","gpa":3.494,"students":168},{"last":"Cole","first":"Paa Kow","gpa":3.591,"students":162},{"last":"Icaza","first":"Eric S","gpa":3.095,"students":151},{"last":"Liu","first":"Peixin","gpa":3.808,"students":40},{"last":"Mohamed Khalid","first":"Yassir","gpa":2.895,"students":57},{"last":"Mortensen","first":"Karen P","gpa":2.979,"students":76},{"last":"Zhang","first":"Youxi","gpa":2.709,"students":56}],
+"ASRM 401":[{"last":"Kim","first":"Byeongjip","gpa":2.874,"students":50},{"last":"Wei","first":"Wei","gpa":2.188,"students":39}],
+"ASRM 406":[{"last":"Caithamer","first":"Peter M","gpa":2.884,"students":52},{"last":"Chuang","first":"Jer-Chin","gpa":3.32,"students":47},{"last":"Cole","first":"Paa Kow","gpa":3.364,"students":66},{"last":"Icaza","first":"Eric S","gpa":3.311,"students":117},{"last":"Nawaz","first":"Tayyab","gpa":3.574,"students":25},{"last":"Rosenblatt","first":"Joseph M","gpa":3.658,"students":150},{"last":"Sowers","first":"Richard B","gpa":3.447,"students":44}],
+"ASRM 409":[{"last":"Caithamer","first":"Peter M","gpa":2.225,"students":37},{"last":"Chong","first":"Wing Fung","gpa":3.509,"students":40},{"last":"Cole","first":"Paa Kow","gpa":3.691,"students":55},{"last":"Fadina","first":"Tolulope R","gpa":2.889,"students":54},{"last":"Freiji","first":"Claudia G","gpa":3.35,"students":80},{"last":"Liu","first":"Peixin","gpa":3.569,"students":48},{"last":"Mohamed Khalid","first":"Yassir","gpa":3.148,"students":27},{"last":"Song","first":"Renming","gpa":3.532,"students":67}],
+"ASRM 410":[{"last":"Caithamer","first":"Peter M","gpa":2.667,"students":47},{"last":"Cardinal","first":"Timothy C","gpa":3.395,"students":38},{"last":"Chen","first":"Xiaowei","gpa":3.397,"students":58},{"last":"Chong","first":"Wing Fung","gpa":3.413,"students":131},{"last":"Hinkkanen","first":"Aimo H","gpa":3.436,"students":271},{"last":"Icaza","first":"Eric S","gpa":3.232,"students":33},{"last":"Mohamed Khalid","first":"Yassir","gpa":3.231,"students":39},{"last":"Wei","first":"Wei","gpa":2.618,"students":55}],
+"ASRM 441":[{"last":"Icaza","first":"Eric S","gpa":3.121,"students":94},{"last":"Medina Landeros","first":"Andres A","gpa":3.259,"students":40}],
+"ASRM 442":[{"last":"Freiji","first":"Claudia G","gpa":2.436,"students":52}],
+"ASRM 450":[{"last":"Unger","first":"David","gpa":3.243,"students":22}],
+"ASRM 451":[{"last":"Jia","first":"Weijia","gpa":3.63,"students":45}],
+"ASRM 454":[{"last":"Jia","first":"Weijia","gpa":3.254,"students":21}],
+"ASRM 455":[{"last":"Jing","first":"Xiaochen","gpa":3.568,"students":146},{"last":"Quan","first":"Zhiyu","gpa":3.653,"students":48}],
+"ASRM 461":[{"last":"Cole","first":"Paa Kow","gpa":3.459,"students":251},{"last":"Freiji","first":"Claudia G","gpa":2.585,"students":171},{"last":"Icaza","first":"Eric S","gpa":3.2,"students":149},{"last":"Wei","first":"Wei","gpa":2.357,"students":30}],
+"ASRM 469":[{"last":"Buysse","first":"Klara T","gpa":2.941,"students":23},{"last":"Cole","first":"Paa Kow","gpa":3.75,"students":24},{"last":"Freiji","first":"Claudia G","gpa":2.589,"students":43},{"last":"Liu","first":"Peixin","gpa":3.782,"students":35}],
+"ASRM 471":[{"last":"Cardinal","first":"Timothy C","gpa":3.711,"students":91},{"last":"Cole","first":"Paa Kow","gpa":3.461,"students":332},{"last":"Mohamed Khalid","first":"Yassir","gpa":3.069,"students":63},{"last":"Wei","first":"Wei","gpa":2.086,"students":86}],
+"ASRM 472":[{"last":"Buysse","first":"Klara T","gpa":3.201,"students":101},{"last":"Cardinal","first":"Timothy C","gpa":3.873,"students":21},{"last":"Cole","first":"Paa Kow","gpa":3.362,"students":35}],
+"ASRM 510":[{"last":"Chong","first":"Wing Fung","gpa":3.616,"students":26}],
+"ASRM 533":[{"last":"Icaza","first":"Eric S","gpa":3.595,"students":23}],
+"ASRM 539":[{"last":"Jing","first":"Xiaochen","gpa":3.45,"students":23},{"last":"Quan","first":"Zhiyu","gpa":3.874,"students":21}],
+"ASRM 552":[{"last":"Linders","first":"Daniel H","gpa":3.461,"students":26}]
 }

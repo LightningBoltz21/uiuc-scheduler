@@ -1,141 +1,45 @@
 {
-  "BIOE 100": [{ "last": "Smith", "first": "Andrew M", "gpa": 3.93 }],
-  "BIOE 120": [
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.815 },
-    { "last": "Ansari", "first": "Ali", "gpa": 3.9400000000000004 },
-    { "last": "Cvetkovic", "first": "Caroline E", "gpa": 3.94 },
-    { "last": "Jensen", "first": "Karin J", "gpa": 3.7 },
-    { "last": "Vozenilek", "first": "John A", "gpa": 3.89 }
-  ],
-  "BIOE 199": [{ "last": "Green", "first": "Kerri A", "gpa": 3.86 }],
-  "BIOE 201": [
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.6300000000000003 },
-    { "last": "Bhargava", "first": "Rohit", "gpa": 3.81 },
-    { "last": "Imoukhuede", "first": "Princess U", "gpa": 3.6 },
-    { "last": "Pan", "first": "Dipanjan", "gpa": 3.725 }
-  ],
-  "BIOE 202": [
-    { "last": "Bailey", "first": "Jennifer L", "gpa": 3.6833333333333336 },
-    { "last": "Corbin", "first": "Elise A", "gpa": 3.27 },
-    { "last": "Griebel", "first": "Megan E", "gpa": 3.24 },
-    { "last": "Jensen", "first": "Karin J", "gpa": 3.293333333333333 },
-    { "last": "Perez Pinera", "first": "Pablo", "gpa": 2.245 },
-    { "last": "Poellmann", "first": "Michael J", "gpa": 3.63 }
-  ],
-  "BIOE 205": [
-    { "last": "Gentry", "first": "Kenneth", "gpa": 2.76 },
-    { "last": "Ansari", "first": "Ali", "gpa": 3.83 },
-    { "last": "Pool", "first": "Marcia A", "gpa": 3.1733333333333333 }
-  ],
-  "BIOE 206": [
-    { "last": "Bellini", "first": "Michel", "gpa": 3.79 },
-    { "last": "Dar", "first": "Roy D", "gpa": 3.24 },
-    { "last": "Leggett", "first": "Susan E", "gpa": 3.35 },
-    { "last": "Myong", "first": "Su-A", "gpa": 3.1233333333333335 }
-  ],
-  "BIOE 210": [
-    { "last": "Insana", "first": "Michael", "gpa": 2.99 },
-    { "last": "Yang", "first": "Yuan", "gpa": 3.33 }
-  ],
-  "BIOE 220": [
-    { "last": "Smith", "first": "Andrew M", "gpa": 3.543333333333333 }
-  ],
-  "BIOE 298": [
-    { "last": "Insana", "first": "Michael", "gpa": 3.4 },
-    { "last": "Smith", "first": "Andrew M", "gpa": 3.55 },
-    { "last": "Myong", "first": "Su-A", "gpa": 3.22 },
-    { "last": "Gentry", "first": "Kenneth", "gpa": 2.96 }
-  ],
-  "BIOE 301": [
-    { "last": "Bailey", "first": "Jennifer L", "gpa": 3.3800000000000003 },
-    { "last": "Georgiadis", "first": "John G", "gpa": 3.74 },
-    { "last": "Wang", "first": "Yingxiao", "gpa": 3.54 }
-  ],
-  "BIOE 302": [
-    { "last": "Sutton", "first": "Brad", "gpa": 3.5042857142857144 }
-  ],
-  "BIOE 303": [
-    { "last": "Bailey", "first": "Jennifer L", "gpa": 3.55 },
-    { "last": "Cvetkovic", "first": "Caroline E", "gpa": 3.89 },
-    { "last": "Marjanovic", "first": "Marina", "gpa": 3.7875 }
-  ],
-  "BIOE 310": [
-    { "last": "Ma", "first": "Jian", "gpa": 3.5549999999999997 },
-    { "last": "Maslov", "first": "Sergei", "gpa": 3.635 },
-    { "last": "Maslov", "first": "Sergei S", "gpa": 3.34 }
-  ],
-  "BIOE 360": [
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.68 },
-    { "last": "Bhargava", "first": "Rohit", "gpa": 3.74 },
-    { "last": "Cvetkovic", "first": "Caroline E", "gpa": 3.425 }
-  ],
-  "BIOE 398": [
-    { "last": "Ma", "first": "Jian", "gpa": 3.89 },
-    { "last": "Sutton", "first": "Brad", "gpa": 3.86 },
-    { "last": "Ma", "first": "Jian", "gpa": 3.81 }
-  ],
-  "BIOE 400": [
-    { "last": "Golecki", "first": "Holly M", "gpa": 3.6300000000000003 }
-  ],
-  "BIOE 414": [
-    { "last": "Ansari", "first": "Ali", "gpa": 3.83 },
-    { "last": "Dobrucki", "first": "Wawrzyniec", "gpa": 3.3466666666666662 },
-    { "last": "Gentry", "first": "Kenneth", "gpa": 2.832 },
-    { "last": "Irudayaraj", "first": "Joseph M", "gpa": 3.425 },
-    { "last": "Poellmann", "first": "Michael J", "gpa": 3.6 },
-    { "last": "Pool", "first": "Marcia A", "gpa": 3.5 }
-  ],
-  "BIOE 415": [
-    { "last": "Gentry", "first": "Kenneth", "gpa": 3.4899999999999998 },
-    { "last": "Pool", "first": "Marcia A", "gpa": 3.7299999999999995 },
-    { "last": "Reck", "first": "Rebecca M", "gpa": 3.885 }
-  ],
-  "BIOE 420": [{ "last": "Sutton", "first": "Brad", "gpa": 3.73 }],
-  "BIOE 434": [{ "last": "Wang", "first": "Xing", "gpa": 3.93 }],
-  "BIOE 435": [{ "last": "Amos", "first": "Jennifer", "gpa": 3.77 }],
-  "BIOE 436": [{ "last": "Amos", "first": "Jennifer", "gpa": 3.9 }],
-  "BIOE 450": [{ "last": "Smith", "first": "Andrew M", "gpa": 3.77 }],
-  "BIOE 476": [
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.7199999999999998 },
-    { "last": "Underhill", "first": "Gregory H", "gpa": 3.6166666666666667 }
-  ],
-  "BIOE 479": [
-    { "last": "Nie", "first": "Shuming", "gpa": 3.9450000000000003 }
-  ],
-  "BIOE 484": [{ "last": "Li", "first": "Yudu", "gpa": 3.79 }],
-  "BIOE 485": [{ "last": "Li", "first": "Yudu", "gpa": 3.69 }],
-  "BIOE 486": [{ "last": "Lam", "first": "Fan", "gpa": 3.91 }],
-  "BIOE 487": [{ "last": "Underhill", "first": "Gregory H", "gpa": 3.84 }],
-  "BIOE 498": [
-    { "last": "Bashir", "first": "Rashid", "gpa": 3.89 },
-    { "last": "Pan", "first": "Dipanjan", "gpa": 3.78 },
-    { "last": "Sirk", "first": "Shannon", "gpa": 3.81 },
-    { "last": "Sutton", "first": "Brad", "gpa": 3.72 },
-    { "last": "Lu", "first": "Ting", "gpa": 3.4 },
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.89 },
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.97 },
-    { "last": "Amos", "first": "Jennifer", "gpa": 3.92 },
-    { "last": "Golecki", "first": "Holly M", "gpa": 3.79 },
-    { "last": "Underhill", "first": "Gregory H", "gpa": 3.755 },
-    { "last": "Nie", "first": "Shuming", "gpa": 3.9 }
-  ],
-  "BIOE 502": [
-    { "last": "Cunningham", "first": "Brian T", "gpa": 3.8099999999999996 },
-    { "last": "Leckband", "first": "Deborah E", "gpa": 3.87 }
-  ],
-  "BIOE 504": [
-    { "last": "Insana", "first": "Michael", "gpa": 3.6833333333333336 },
-    { "last": "Lam", "first": "Fan", "gpa": 3.79 }
-  ],
-  "BIOE 505": [
-    { "last": "Bhalerao", "first": "Kaustubh", "gpa": 3.96 },
-    { "last": "Maslov", "first": "Sergei", "gpa": 3.645 },
-    { "last": "Song", "first": "Jun", "gpa": 3.43 }
-  ],
-  "BIOE 507": [{ "last": "Lu", "first": "Ting", "gpa": 3.91 }],
-  "BIOE 573": [{ "last": "Chhajed", "first": "Dilip", "gpa": 3.31 }],
-  "BIOE 574": [{ "last": "Bradley", "first": "Joe A", "gpa": 3.94 }],
-  "BIOE 575": [{ "last": "Amos", "first": "Jennifer", "gpa": 3.915 }],
-  "BIOE 580": [{ "last": "Park", "first": "Seonyeong", "gpa": 3.73 }],
-  "BIOE 598": [{ "last": "Myong", "first": "Su-A", "gpa": 3.48 }]
+"BIOE 100":[{"last":"Ansari","first":"Ali","gpa":3.946,"students":199},{"last":"Golecki","first":"Holly M","gpa":3.954,"students":266},{"last":"Reck","first":"Rebecca M","gpa":3.935,"students":118},{"last":"Smith","first":"Andrew M","gpa":3.934,"students":76}],
+"BIOE 120":[{"last":"Amos","first":"Jennifer","gpa":3.795,"students":353},{"last":"Ansari","first":"Ali","gpa":3.894,"students":429},{"last":"Best","first":"Catherine","gpa":3.944,"students":135},{"last":"Best-Popescu","first":"Catherine A","gpa":3.929,"students":112},{"last":"Cvetkovic","first":"Caroline E","gpa":3.881,"students":123},{"last":"Golecki","first":"Holly M","gpa":3.964,"students":178},{"last":"Jensen","first":"Karin J","gpa":3.717,"students":112},{"last":"Pool","first":"Marcia A","gpa":3.732,"students":112},{"last":"Vozenilek","first":"John A","gpa":3.885,"students":26}],
+"BIOE 198":[{"last":"Insana","first":"Michael","gpa":2.959,"students":24}],
+"BIOE 199":[{"last":"Green","first":"Kerri A","gpa":3.848,"students":94},{"last":"Pool","first":"Marcia A","gpa":3.92,"students":21}],
+"BIOE 201":[{"last":"Amos","first":"Jennifer","gpa":3.551,"students":799},{"last":"Bhargava","first":"Rohit","gpa":3.814,"students":48},{"last":"Imoukhuede","first":"Princess U","gpa":3.65,"students":281},{"last":"Pan","first":"Dipanjan","gpa":3.759,"students":101}],
+"BIOE 202":[{"last":"Bailey","first":"Jennifer L","gpa":3.683,"students":81},{"last":"Corbin","first":"Elise A","gpa":3.263,"students":57},{"last":"Griebel","first":"Megan E","gpa":3.236,"students":68},{"last":"Jensen","first":"Karin J","gpa":3.251,"students":526},{"last":"Perez Pinera","first":"Pablo","gpa":2.579,"students":350},{"last":"Poellmann","first":"Michael J","gpa":3.63,"students":27}],
+"BIOE 205":[{"last":"Abraham","first":"Ivan T","gpa":2.951,"students":88},{"last":"Ansari","first":"Ali","gpa":3.833,"students":408},{"last":"Gentry","first":"Kenneth","gpa":2.796,"students":75},{"last":"Lam","first":"Fan","gpa":3.355,"students":173},{"last":"Pool","first":"Marcia A","gpa":3.065,"students":350},{"last":"Reck","first":"Rebecca M","gpa":3.467,"students":85}],
+"BIOE 206":[{"last":"Bellini","first":"Michel","gpa":3.786,"students":64},{"last":"Dar","first":"Roy D","gpa":3.093,"students":215},{"last":"Gaj","first":"Thomas","gpa":3.048,"students":110},{"last":"Leggett","first":"Susan E","gpa":3.236,"students":254},{"last":"Myong","first":"Su-A","gpa":3.121,"students":164},{"last":"Sirk","first":"Shannon","gpa":3.334,"students":369}],
+"BIOE 210":[{"last":"Insana","first":"Michael","gpa":3.122,"students":205},{"last":"Jensen","first":"Paul A","gpa":3.362,"students":339},{"last":"Newman","first":"Will R","gpa":3.543,"students":180},{"last":"Yang","first":"Yuan","gpa":3.345,"students":114}],
+"BIOE 220":[{"last":"Smith","first":"Andrew M","gpa":3.587,"students":276}],
+"BIOE 298":[{"last":"Gentry","first":"Kenneth","gpa":2.955,"students":44},{"last":"Insana","first":"Michael","gpa":3.397,"students":68},{"last":"Jensen","first":"Paul","gpa":3.529,"students":65},{"last":"Myong","first":"Su-A","gpa":3.223,"students":27},{"last":"Smith","first":"Andrew M","gpa":3.549,"students":48},{"last":"Underhill","first":"Gregory H","gpa":3.503,"students":51}],
+"BIOE 301":[{"last":"Bailey","first":"Jennifer L","gpa":3.446,"students":122},{"last":"Georgiadis","first":"John G","gpa":3.742,"students":53},{"last":"Wang","first":"Yingxiao","gpa":3.539,"students":42}],
+"BIOE 302":[{"last":"Griebel","first":"Megan E","gpa":3.625,"students":169},{"last":"Sutton","first":"Brad","gpa":3.461,"students":782}],
+"BIOE 303":[{"last":"Amos","first":"Jennifer","gpa":3.92,"students":54},{"last":"Bailey","first":"Jennifer L","gpa":3.552,"students":49},{"last":"Cvetkovic","first":"Caroline E","gpa":3.893,"students":62},{"last":"Marjanovic","first":"Marina","gpa":3.834,"students":283}],
+"BIOE 310":[{"last":"Dar","first":"Roy D","gpa":3.755,"students":72},{"last":"Ma","first":"Jian","gpa":3.565,"students":98},{"last":"Maslov","first":"Sergei","gpa":3.642,"students":711},{"last":"Maslov","first":"Sergei S","gpa":3.376,"students":109}],
+"BIOE 360":[{"last":"Amos","first":"Jennifer","gpa":3.802,"students":134},{"last":"Bhargava","first":"Rohit","gpa":3.742,"students":98},{"last":"Cvetkovic","first":"Caroline E","gpa":3.414,"students":374},{"last":"Jensen","first":"Karin J","gpa":3.189,"students":265}],
+"BIOE 398":[{"last":"Bailey","first":"Jennifer L","gpa":3.61,"students":23},{"last":"Ma","first":"Jian","gpa":3.801,"students":102},{"last":"Sutton","first":"Brad","gpa":3.862,"students":41}],
+"BIOE 400":[{"last":"Golecki","first":"Holly M","gpa":3.646,"students":277}],
+"BIOE 414":[{"last":"Ansari","first":"Ali","gpa":3.829,"students":86},{"last":"Cole","first":"John A","gpa":3.895,"students":54},{"last":"Dobrucki","first":"Wawrzyniec","gpa":3.512,"students":371},{"last":"Gentry","first":"Kenneth","gpa":2.9,"students":219},{"last":"Irudayaraj","first":"Joseph M","gpa":3.341,"students":504},{"last":"Poellmann","first":"Michael J","gpa":3.604,"students":69},{"last":"Pool","first":"Marcia A","gpa":3.438,"students":269},{"last":"Reck","first":"Rebecca M","gpa":3.789,"students":104}],
+"BIOE 415":[{"last":"Choi","first":"Dong San","gpa":3.975,"students":53},{"last":"Gentry","first":"Kenneth","gpa":3.521,"students":107},{"last":"Pool","first":"Marcia A","gpa":3.768,"students":379},{"last":"Reck","first":"Rebecca M","gpa":3.8,"students":386}],
+"BIOE 420":[{"last":"Monroy","first":"Guillermo L","gpa":3.81,"students":93},{"last":"Sutton","first":"Brad","gpa":3.699,"students":734}],
+"BIOE 430":[{"last":"Lu","first":"Ting","gpa":3.729,"students":54}],
+"BIOE 432":[{"last":"Lu","first":"Ting","gpa":3.478,"students":23}],
+"BIOE 434":[{"last":"Sirk","first":"Shannon","gpa":3.41,"students":22},{"last":"Wang","first":"Xing","gpa":3.928,"students":60}],
+"BIOE 435":[{"last":"Amos","first":"Jennifer","gpa":3.824,"students":136},{"last":"Golecki","first":"Holly M","gpa":3.834,"students":230}],
+"BIOE 436":[{"last":"Amos","first":"Jennifer","gpa":3.946,"students":192},{"last":"Golecki","first":"Holly M","gpa":3.838,"students":154}],
+"BIOE 450":[{"last":"Smith","first":"Andrew M","gpa":3.767,"students":60}],
+"BIOE 476":[{"last":"Amos","first":"Jennifer","gpa":3.725,"students":75},{"last":"Underhill","first":"Gregory H","gpa":3.644,"students":1196}],
+"BIOE 479":[{"last":"Nie","first":"Shuming","gpa":3.898,"students":219}],
+"BIOE 484":[{"last":"Li","first":"Yudu","gpa":3.837,"students":47}],
+"BIOE 485":[{"last":"Li","first":"Yudu","gpa":3.8,"students":60},{"last":"Varatharajah","first":"Yogatheesan","gpa":3.746,"students":21}],
+"BIOE 486":[{"last":"Lam","first":"Fan","gpa":3.909,"students":29}],
+"BIOE 487":[{"last":"Underhill","first":"Gregory H","gpa":3.839,"students":128}],
+"BIOE 498":[{"last":"Amos","first":"Jennifer","gpa":3.906,"students":287},{"last":"Bashir","first":"Rashid","gpa":3.885,"students":26},{"last":"Dobrucki","first":"Wawrzyniec","gpa":3.873,"students":136},{"last":"Golecki","first":"Holly M","gpa":3.801,"students":90},{"last":"Jensen","first":"Paul A","gpa":3.76,"students":25},{"last":"Leggett","first":"Susan E","gpa":3.954,"students":29},{"last":"Lu","first":"Ting","gpa":3.397,"students":21},{"last":"Nie","first":"Shuming","gpa":3.923,"students":217},{"last":"Pan","first":"Dipanjan","gpa":3.782,"students":26},{"last":"Sirk","first":"Shannon","gpa":3.891,"students":101},{"last":"Smith","first":"Andrew M","gpa":3.888,"students":77},{"last":"Sutton","first":"Brad","gpa":3.718,"students":26},{"last":"Underhill","first":"Gregory H","gpa":3.707,"students":83}],
+"BIOE 502":[{"last":"Cunningham","first":"Brian T","gpa":3.812,"students":46},{"last":"Gaj","first":"Thomas","gpa":3.966,"students":29},{"last":"Leckband","first":"Deborah E","gpa":3.87,"students":23}],
+"BIOE 504":[{"last":"Insana","first":"Michael","gpa":3.678,"students":163},{"last":"Lam","first":"Fan","gpa":3.813,"students":73}],
+"BIOE 505":[{"last":"Bhalerao","first":"Kaustubh","gpa":3.96,"students":25},{"last":"Maslov","first":"Sergei","gpa":3.686,"students":160},{"last":"Maslov","first":"Sergei S","gpa":3.507,"students":25},{"last":"Song","first":"Jun","gpa":3.427,"students":39}],
+"BIOE 507":[{"last":"Lu","first":"Ting","gpa":3.86,"students":43}],
+"BIOE 573":[{"last":"Anand","first":"Gopesh J","gpa":3.558,"students":46},{"last":"Chhajed","first":"Dilip","gpa":3.359,"students":78}],
+"BIOE 574":[{"last":"Bradley","first":"Joe A","gpa":3.933,"students":50},{"last":"Kannan","first":"Srinivasan","gpa":3.747,"students":50}],
+"BIOE 575":[{"last":"Amos","first":"Jennifer","gpa":3.914,"students":50},{"last":"Bradley","first":"Joe A","gpa":3.861,"students":24},{"last":"Dobrucki","first":"Wawrzyniec","gpa":3.719,"students":25},{"last":"Pan","first":"Dipanjan","gpa":3.833,"students":24}],
+"BIOE 580":[{"last":"Park","first":"Seonyeong","gpa":3.725,"students":23}],
+"BIOE 598":[{"last":"Amos","first":"Jennifer","gpa":3.909,"students":22},{"last":"Myong","first":"Su-A","gpa":3.497,"students":45},{"last":"Nie","first":"Shuming","gpa":3.915,"students":47}]
 }

@@ -1,319 +1,61 @@
 {
-  "PHYS 100": [
-    { "last": "Gladding", "first": "Gary E", "gpa": 3.2483333333333335 },
-    { "last": "Kuo", "first": "Eric P", "gpa": 3.245 },
-    { "last": "Lundsgaard", "first": "Morten", "gpa": 3.169166666666667 }
-  ],
-  "PHYS 101": [
-    { "last": "Aksimentiev", "first": "Oleksii", "gpa": 2.535 },
-    { "last": "Ansell", "first": "Katherine A", "gpa": 3.483333333333333 },
-    { "last": "Gammie", "first": "Charles F", "gpa": 2.7900000000000005 },
-    { "last": "Ha", "first": "Taekjip", "gpa": 2.63 },
-    { "last": "Halfpap", "first": "Bradford L", "gpa": 2.6725 },
-    { "last": "Kuhlman", "first": "Thomas E", "gpa": 2.7866666666666666 },
-    { "last": "Mestre", "first": "Jose", "gpa": 2.73 },
-    { "last": "Shoaf", "first": "Curtis M", "gpa": 2.935 },
-    { "last": "Willenbrock", "first": "Scott S", "gpa": 2.5125 }
-  ],
-  "PHYS 102": [
-    { "last": "Carrubba", "first": "James G", "gpa": 2.7871428571428574 },
-    { "last": "Chemla", "first": "Yann R", "gpa": 2.78375 },
-    { "last": "Demarco", "first": "Brian L", "gpa": 2.7249999999999996 },
-    { "last": "Holder", "first": "Gilbert", "gpa": 3.2266666666666666 },
-    { "last": "Mason", "first": "Nadya", "gpa": 2.785 },
-    { "last": "Stelzer", "first": "Timothy J", "gpa": 2.7649999999999997 },
-    { "last": "Willenbrock", "first": "Scott S", "gpa": 3 }
-  ],
-  "PHYS 123": [
-    { "last": "Hubler", "first": "Alfred W", "gpa": 3.8840000000000003 }
-  ],
-  "PHYS 140": [
-    { "last": "Budakian", "first": "Raffi", "gpa": 3.07 },
-    { "last": "El-Khadra", "first": "Aida X", "gpa": 2.93 },
-    { "last": "Greene", "first": "Laura H", "gpa": 3.035 },
-    { "last": "Halfpap", "first": "Bradford L", "gpa": 3.3449999999999998 },
-    { "last": "Willenbrock", "first": "Scott S", "gpa": 3.005 }
-  ],
-  "PHYS 150": [
-    { "last": "Willenbrock", "first": "Scott S", "gpa": 3.01 },
-    { "last": "Vishveshwara", "first": "Smitha", "gpa": 3.2125 },
-    { "last": "Willenbrock", "first": "Scott S", "gpa": 3.105 }
-  ],
-  "PHYS 199": [{ "last": "Pitts", "first": "Kevin T", "gpa": 3.67 }],
-  "PHYS 211": [
-    { "last": "Adshead", "first": "Peter J", "gpa": 2.92 },
-    { "last": "Cooper", "first": "S L", "gpa": 2.645 },
-    { "last": "Davis", "first": "A D", "gpa": 3.27 },
-    { "last": "Gollin", "first": "George D", "gpa": 2.96125 },
-    { "last": "Kim", "first": "Sangjin", "gpa": 3.08 },
-    { "last": "Mestre", "first": "Jose", "gpa": 2.9150000000000005 },
-    { "last": "Rosenblatt", "first": "Rebecca J", "gpa": 2.9899999999999998 },
-    { "last": "Selen", "first": "Mats A", "gpa": 3.029 },
-    { "last": "Sickles", "first": "Anne M", "gpa": 2.736666666666667 },
-    { "last": "Stelzer", "first": "Timothy J", "gpa": 2.9353333333333333 },
-    { "last": "Stone", "first": "Michael", "gpa": 2.875 },
-    { "last": "Tsokaros", "first": "Antonios", "gpa": 3.13 },
-    { "last": "Willenbrock", "first": "Scott S", "gpa": 2.9000000000000004 },
-    { "last": "Yang", "first": "Liang", "gpa": 2.71 }
-  ],
-  "PHYS 212": [
-    { "last": "Adshead", "first": "Peter J", "gpa": 2.85 },
-    { "last": "Beck", "first": "Douglas H", "gpa": 2.7087499999999998 },
-    { "last": "Budakian", "first": "Raffi", "gpa": 2.77 },
-    { "last": "Chamberlain", "first": "Robert T", "gpa": 2.8 },
-    { "last": "Davis", "first": "Alvie D", "gpa": 2.59 },
-    { "last": "DeMarco", "first": "Brian L", "gpa": 2.48 },
-    { "last": "Giannetta", "first": "Russell W", "gpa": 3.24 },
-    { "last": "Gladding", "first": "Gary E", "gpa": 2.715 },
-    { "last": "Hassani", "first": "Sadri D", "gpa": 2.775 },
-    { "last": "Holder", "first": "Gilbert", "gpa": 2.9050000000000002 },
-    { "last": "Kahn", "first": "Yonatan F", "gpa": 3.08 },
-    { "last": "Koptieva", "first": "Olena", "gpa": 2.93 },
-    { "last": "Kuehn", "first": "Seppe", "gpa": 2.59 },
-    { "last": "Kwiat", "first": "Paul G", "gpa": 3.0275 },
-    { "last": "Madhavan", "first": "Vidya", "gpa": 3 },
-    { "last": "Mason", "first": "Nadya", "gpa": 2.5766666666666667 },
-    { "last": "Mestre", "first": "Jose", "gpa": 2.8833333333333333 },
-    { "last": "Pakey", "first": "Donald D", "gpa": 2.55 },
-    { "last": "Stelzer", "first": "Timothy J", "gpa": 2.8353333333333333 },
-    { "last": "Tsokaros", "first": "Antonios", "gpa": 3.0949999999999998 }
-  ],
-  "PHYS 213": [
-    { "last": "Budakian", "first": "Raffi", "gpa": 2.588 },
-    { "last": "Clegg", "first": "Robert M", "gpa": 2.62 },
-    { "last": "Cohen", "first": "Offir", "gpa": 3.34 },
-    { "last": "Covey", "first": "Jacob P", "gpa": 3.47 },
-    { "last": "Eckstein", "first": "James N", "gpa": 2.9057142857142857 },
-    { "last": "Filippini", "first": "Jeffrey P", "gpa": 3.35 },
-    { "last": "Halfpap", "first": "Bradford L", "gpa": 2.99 },
-    { "last": "Hassani", "first": "Sadri D", "gpa": 2.7825 },
-    { "last": "Hughes", "first": "Taylor L", "gpa": 2.51 },
-    { "last": "Kwiat", "first": "Paul G", "gpa": 2.6766666666666667 },
-    { "last": "Schroeder", "first": "Noah", "gpa": 2.77 },
-    { "last": "Thaler", "first": "Jon J", "gpa": 2.615 },
-    { "last": "Wagner", "first": "Lucas K", "gpa": 3.14 }
-  ],
-  "PHYS 214": [
-    { "last": "Budakian", "first": "Raffi", "gpa": 2.684 },
-    { "last": "Clegg", "first": "Robert M", "gpa": 2.68 },
-    { "last": "Cohen", "first": "Offir", "gpa": 3.415 },
-    { "last": "Covey", "first": "Jacob P", "gpa": 3.5 },
-    { "last": "Eckstein", "first": "James N", "gpa": 2.901666666666667 },
-    { "last": "Filippini", "first": "Jeffrey P", "gpa": 3.51 },
-    { "last": "Giannetta", "first": "Russell W", "gpa": 2.77 },
-    { "last": "Halfpap", "first": "Bradford L", "gpa": 3 },
-    { "last": "Hassani", "first": "Sadri D", "gpa": 2.8175 },
-    { "last": "Hughes", "first": "Taylor L", "gpa": 2.59 },
-    { "last": "Kwiat", "first": "Paul G", "gpa": 2.749375 },
-    { "last": "Schroeder", "first": "Noah", "gpa": 2.88 },
-    { "last": "Thaler", "first": "Jon J", "gpa": 2.625 },
-    { "last": "Tsokaros", "first": "Antonios", "gpa": 3.52 },
-    { "last": "Wagner", "first": "Lucas K", "gpa": 3.04 }
-  ],
-  "PHYS 221": [{ "last": "Lee", "first": "Daeyoung", "gpa": 3.75 }],
-  "PHYS 225": [
-    { "last": "Dahmen", "first": "Karin A", "gpa": 3.06 },
-    { "last": "Kahn", "first": "Yonatan F", "gpa": 3.14 },
-    { "last": "Koptieva", "first": "Olena", "gpa": 3.4450000000000003 },
-    { "last": "Lamb", "first": "Susan A", "gpa": 2.89 },
-    { "last": "MacDougall", "first": "Gregory", "gpa": 2.8049999999999997 },
-    { "last": "Makins", "first": "Naomi C", "gpa": 3 }
-  ],
-  "PHYS 246": [
-    { "last": "Clark", "first": "Bryan K", "gpa": 3.84 },
-    { "last": "Wagner", "first": "Lucas K", "gpa": 3.82 }
-  ],
-  "PHYS 280": [
-    { "last": "Grosse Perdekam", "first": "Matthias", "gpa": 3.57 },
-    { "last": "Lamb", "first": "Frederick K", "gpa": 3.23 }
-  ],
-  "PHYS 325": [
-    { "last": "Adshead", "first": "Peter J", "gpa": 2.8949999999999996 },
-    { "last": "Gollin", "first": "George D", "gpa": 3.295 },
-    { "last": "Lamb", "first": "Susan A", "gpa": 2.71 },
-    { "last": "Makins", "first": "Naomi C", "gpa": 2.9333333333333336 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 2.69 },
-    { "last": "Weaver", "first": "Richard L", "gpa": 3.0966666666666662 },
-    { "last": "Witek", "first": "Helvi", "gpa": 3.35 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 2.72 }
-  ],
-  "PHYS 326": [
-    { "last": "Adshead", "first": "Peter J", "gpa": 3.15 },
-    { "last": "Golding", "first": "Ido", "gpa": 3.4633333333333334 },
-    { "last": "Gollin", "first": "George D", "gpa": 3.46 },
-    { "last": "Lamb", "first": "Susan A", "gpa": 2.87 },
-    { "last": "MacDougall", "first": "Gregory", "gpa": 3.18 },
-    { "last": "Makins", "first": "Naomi C", "gpa": 3.063333333333334 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 3.14 },
-    { "last": "Weaver", "first": "Richard L", "gpa": 3.013333333333333 },
-    { "last": "Bezryadin", "first": "Alexey", "gpa": 3.69 }
-  ],
-  "PHYS 370": [
-    { "last": "Beck", "first": "Douglas H", "gpa": 3.2300000000000004 },
-    { "last": "Covey", "first": "Jacob P", "gpa": 3.87 }
-  ],
-  "PHYS 401": [
-    { "last": "Colla", "first": "Eugene V", "gpa": 3.223 },
-    { "last": "Lev", "first": "Benjamin", "gpa": 3.1666666666666665 }
-  ],
-  "PHYS 402": [
-    { "last": "Abbamonte", "first": "Peter M", "gpa": 3.47 },
-    { "last": "Cohen", "first": "Offir", "gpa": 3.223333333333333 },
-    { "last": "Eckstein", "first": "James N", "gpa": 3.38 }
-  ],
-  "PHYS 403": [
-    { "last": "Colla", "first": "Eugene V", "gpa": 3.8879999999999995 }
-  ],
-  "PHYS 404": [{ "last": "Giannetta", "first": "Russell W", "gpa": 3.09 }],
-  "PHYS 406": [{ "last": "Errede", "first": "Steven M", "gpa": 3.885 }],
-  "PHYS 419": [
-    { "last": "Ceperley", "first": "David M", "gpa": 3.115 },
-    { "last": "Leggett", "first": "Anthony J", "gpa": 3.205 },
-    { "last": "Weaver", "first": "Christopher G", "gpa": 2.64 },
-    { "last": "Weissman", "first": "Michael B", "gpa": 3.2399999999999998 }
-  ],
-  "PHYS 427": [
-    { "last": "Chemla", "first": "Yann R", "gpa": 2.76 },
-    { "last": "Dahmen", "first": "Karin A", "gpa": 3.39 },
-    { "last": "Draper", "first": "Patrick I", "gpa": 3.34 },
-    { "last": "Flynn", "first": "Colin P", "gpa": 3.37 },
-    { "last": "Giannetta", "first": "Russell W", "gpa": 2.8075 },
-    { "last": "Greene", "first": "Laura H", "gpa": 3.3 },
-    { "last": "Oono", "first": "Yoshitsugu", "gpa": 3.3200000000000003 },
-    { "last": "Shelton", "first": "Julia F", "gpa": 3.33 }
-  ],
-  "PHYS 435": [
-    { "last": "Abbamonte", "first": "Peter M", "gpa": 3.13 },
-    { "last": "Eckstein", "first": "James N", "gpa": 3.71 },
-    { "last": "Hooberman", "first": "Benjamin", "gpa": 3.29 },
-    { "last": "Kuhlman", "first": "Thomas E", "gpa": 3.44 },
-    { "last": "Liss", "first": "Tony M", "gpa": 3.32 },
-    { "last": "Mason", "first": "Nadya", "gpa": 2.89 },
-    { "last": "Song", "first": "Jun", "gpa": 2.97 },
-    { "last": "Thaler", "first": "Jon J", "gpa": 3.0366666666666666 },
-    { "last": "Wiss", "first": "James E", "gpa": 3.205 }
-  ],
-  "PHYS 436": [
-    { "last": "Abbamonte", "first": "Peter M", "gpa": 3.34 },
-    { "last": "Eckstein", "first": "James N", "gpa": 3.66 },
-    { "last": "Errede", "first": "Steven M", "gpa": 3.5700000000000003 },
-    { "last": "Kou", "first": "Angela", "gpa": 3.21 },
-    { "last": "Mason", "first": "Nadya", "gpa": 2.945 },
-    { "last": "Nayfeh", "first": "Munir H", "gpa": 3.48 },
-    { "last": "Thaler", "first": "Jon J", "gpa": 3.1933333333333334 },
-    { "last": "Wiss", "first": "James E", "gpa": 3.24 }
-  ],
-  "PHYS 446": [
-    { "last": "Clark", "first": "Bryan K", "gpa": 3.82 },
-    { "last": "Wagner", "first": "Lucas K", "gpa": 3.46 }
-  ],
-  "PHYS 460": [
-    { "last": "Chiang", "first": "Tai-Chang", "gpa": 3.61 },
-    { "last": "Eckstein", "first": "James N", "gpa": 3.57 },
-    { "last": "Hughes", "first": "Taylor L", "gpa": 3.4539999999999997 },
-    { "last": "Lu", "first": "Yinchuan", "gpa": 3.42 },
-    { "last": "Mahmood", "first": "Fahad", "gpa": 3.75 }
-  ],
-  "PHYS 470": [
-    { "last": "El-Khadra", "first": "Aida X", "gpa": 3.495 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 3.0949999999999998 },
-    { "last": "Peng", "first": "Jen-Chieh", "gpa": 3.45 }
-  ],
-  "PHYS 475": [
-    { "last": "Selvin", "first": "Paul R", "gpa": 3.33 },
-    { "last": "Selvin", "first": "Paul R", "gpa": 3.4299999999999997 }
-  ],
-  "PHYS 485": [
-    { "last": "DeMarco", "first": "Brian L", "gpa": 3.23 },
-    { "last": "Filippini", "first": "Jeffrey P", "gpa": 2.96 },
-    { "last": "Grosse Perdekam", "first": "Matthias", "gpa": 3.42 },
-    { "last": "Madhavan", "first": "Vidya", "gpa": 2.56 },
-    { "last": "Wiss", "first": "James E", "gpa": 3.0766666666666667 }
-  ],
-  "PHYS 486": [
-    { "last": "Abbamonte", "first": "Peter M", "gpa": 2.88 },
-    { "last": "Beck", "first": "Douglas H", "gpa": 2.75 },
-    { "last": "Bezryadin", "first": "Alexey", "gpa": 3.29 },
-    { "last": "Clark", "first": "Bryan K", "gpa": 3.05 },
-    { "last": "Dahmen", "first": "Karin A", "gpa": 3.34 },
-    { "last": "El-Khadra", "first": "Aida X", "gpa": 3.3099999999999996 },
-    { "last": "Faulkner", "first": "Thomas", "gpa": 3.21 },
-    { "last": "Liss", "first": "Tony M", "gpa": 2.78 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 3.1 },
-    { "last": "Pfaff", "first": "Wolfgang", "gpa": 3.25 },
-    { "last": "Ryu", "first": "Shinsei", "gpa": 2.73 },
-    { "last": "Shelton", "first": "Julia F", "gpa": 3.23 },
-    { "last": "Wiss", "first": "James E", "gpa": 3.15 }
-  ],
-  "PHYS 487": [
-    { "last": "Abbamonte", "first": "Peter M", "gpa": 3.18 },
-    { "last": "Dahmen", "first": "Karin A", "gpa": 3.456666666666667 },
-    { "last": "El-Khadra", "first": "Aida X", "gpa": 3.13 },
-    { "last": "Faulkner", "first": "Thomas", "gpa": 3.19 },
-    { "last": "Liss", "first": "Tony M", "gpa": 3.245 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 3.313333333333334 },
-    { "last": "Pfaff", "first": "Wolfgang", "gpa": 3.215 },
-    { "last": "Phillips", "first": "Philip W", "gpa": 2.7 },
-    { "last": "Ryu", "first": "Shinsei", "gpa": 3.04 }
-  ],
-  "PHYS 496": [
-    { "last": "Elliott", "first": "Celia M", "gpa": 3.7750000000000004 },
-    { "last": "Beck", "first": "Douglas H", "gpa": 3.63 },
-    { "last": "Elliott", "first": "Celia M", "gpa": 3.88 },
-    { "last": "Gammie", "first": "Charles F", "gpa": 3.83 },
-    { "last": "Greene", "first": "Laura H", "gpa": 3.74 },
-    { "last": "Liss", "first": "Tony M", "gpa": 3.78 }
-  ],
-  "PHYS 498": [
-    { "last": "Kuehn", "first": "Seppe", "gpa": 3.28 },
-    { "last": "Neubauer", "first": "Mark", "gpa": 3.715 },
-    { "last": "Vishveshwara", "first": "Smitha", "gpa": 3.94 }
-  ],
-  "PHYS 499": [
-    { "last": "Cooper", "first": "S L", "gpa": 3.94 },
-    { "last": "Elliott", "first": "Celia M", "gpa": 3.76 }
-  ],
-  "PHYS 504": [
-    { "last": "Goldenfeld", "first": "Nigel D", "gpa": 3.5575 },
-    { "last": "Noronha", "first": "Jorge", "gpa": 3.61 }
-  ],
-  "PHYS 505": [
-    { "last": "Abbamonte", "first": "Peter M", "gpa": 3.97 },
-    { "last": "Eckstein", "first": "James N", "gpa": 3.75 }
-  ],
-  "PHYS 508": [
-    { "last": "Stone", "first": "Michael", "gpa": 3.3242857142857143 }
-  ],
-  "PHYS 513": [{ "last": "Kwiat", "first": "Paul G", "gpa": 3.67 }],
-  "PHYS 514": [{ "last": "DeMarco", "first": "Brian L", "gpa": 3.79 }],
-  "PHYS 515": [{ "last": "Shapiro", "first": "Stuart L", "gpa": 3.515 }],
-  "PHYS 516": [{ "last": "Okada Da Silva", "first": "Hector", "gpa": 3.83 }],
-  "PHYS 550": [{ "last": "Schulten", "first": "Klaus J", "gpa": 3.54 }],
-  "PHYS 560": [
-    { "last": "Chiang", "first": "Tai-Chang", "gpa": 3.66 },
-    { "last": "Hughes", "first": "Taylor L", "gpa": 3.8725 },
-    { "last": "Ryu", "first": "Shinsei", "gpa": 3.53 }
-  ],
-  "PHYS 563": [{ "last": "Goldenfeld", "first": "Nigel D", "gpa": 3.83 }],
-  "PHYS 569": [{ "last": "Goldenfeld", "first": "Nigel D", "gpa": 3.535 }],
-  "PHYS 570": [{ "last": "El-Khadra", "first": "Aida X", "gpa": 3.74 }],
-  "PHYS 580": [
-    { "last": "Faulkner", "first": "Thomas", "gpa": 3.65 },
-    { "last": "Goldbart", "first": "Paul M", "gpa": 3.52 },
-    { "last": "Ryu", "first": "Shinsei", "gpa": 3.14 },
-    { "last": "Song", "first": "Jun", "gpa": 3.4000000000000004 },
-    { "last": "Stack", "first": "John D", "gpa": 3.686666666666667 }
-  ],
-  "PHYS 581": [
-    { "last": "Faulkner", "first": "Thomas", "gpa": 3.57 },
-    { "last": "Goldbart", "first": "Paul M", "gpa": 3.78 },
-    { "last": "Leigh", "first": "Robert G", "gpa": 3.56 },
-    { "last": "Stack", "first": "John D", "gpa": 3.46 }
-  ],
-  "PHYS 582": [
-    { "last": "Fradkin", "first": "Eduardo H", "gpa": 3.6475 },
-    { "last": "Leigh", "first": "Robert G", "gpa": 3.63 }
-  ],
-  "PHYS 596": [{ "last": "Cooper", "first": "S L", "gpa": 3.932 }],
-  "PHYS 598": [{ "last": "Fradkin", "first": "Eduardo H", "gpa": 3.85 }]
+"PHYS 100":[{"last":"Gladding","first":"Gary E","gpa":3.256,"students":1314},{"last":"Kuo","first":"Eric P","gpa":3.331,"students":2081},{"last":"Lundsgaard","first":"Morten","gpa":3.248,"students":3176}],
+"PHYS 101":[{"last":"Aksimentiev","first":"Oleksii","gpa":2.517,"students":474},{"last":"Ansell","first":"Katherine A","gpa":3.398,"students":2213},{"last":"Gammie","first":"Charles F","gpa":2.882,"students":2518},{"last":"Ha","first":"Taekjip","gpa":2.675,"students":729},{"last":"Halfpap","first":"Bradford L","gpa":2.656,"students":827},{"last":"Honeycutt","first":"Anna G","gpa":2.8,"students":40},{"last":"Kim","first":"Sangjin","gpa":2.918,"students":424},{"last":"Kircher","first":"Keiko I","gpa":2.968,"students":31},{"last":"Kuhlman","first":"Thomas E","gpa":2.789,"students":1325},{"last":"Mestre","first":"Jose","gpa":2.767,"students":1623},{"last":"Rosenblatt","first":"Rebecca J","gpa":3.065,"students":41},{"last":"Shoaf","first":"Curtis M","gpa":2.961,"students":658},{"last":"Willenbrock","first":"Scott S","gpa":2.802,"students":1348},{"last":"Witek","first":"Helvi","gpa":2.629,"students":336},{"last":"Yunes","first":"Nicolas","gpa":2.673,"students":286},{"last":"Zich","first":"Raymond L","gpa":3.152,"students":88}],
+"PHYS 102":[{"last":"Ansell","first":"Katherine A","gpa":3.267,"students":928},{"last":"Carrubba","first":"James G","gpa":2.742,"students":429},{"last":"Chemla","first":"Yann R","gpa":2.797,"students":2314},{"last":"Demarco","first":"Brian L","gpa":2.732,"students":845},{"last":"Holder","first":"Gilbert","gpa":3.107,"students":2335},{"last":"Kuehn","first":"Seppe","gpa":2.813,"students":525},{"last":"Kuhlman","first":"Thomas E","gpa":2.847,"students":538},{"last":"Mason","first":"Nadya","gpa":2.791,"students":327},{"last":"Schulte","first":"Elaine C","gpa":3.067,"students":759},{"last":"Stelzer","first":"Timothy J","gpa":2.765,"students":372},{"last":"Willenbrock","first":"Scott S","gpa":2.898,"students":557}],
+"PHYS 123":[{"last":"El-Khadra","first":"Aida X","gpa":3.746,"students":206},{"last":"Hubler","first":"Alfred W","gpa":3.88,"students":566}],
+"PHYS 140":[{"last":"Budakian","first":"Raffi","gpa":3.074,"students":172},{"last":"El-Khadra","first":"Aida X","gpa":3.04,"students":149},{"last":"Greene","first":"Laura H","gpa":3.104,"students":321},{"last":"Halfpap","first":"Bradford L","gpa":3.342,"students":315},{"last":"Willenbrock","first":"Scott S","gpa":3.021,"students":462}],
+"PHYS 150":[{"last":"Filippini","first":"Jeffrey P","gpa":2.994,"students":51},{"last":"Vishveshwara","first":"Smitha","gpa":3.216,"students":130},{"last":"Willenbrock","first":"Scott S","gpa":3.048,"students":243}],
+"PHYS 199":[{"last":"Gollin","first":"George D","gpa":3.741,"students":36},{"last":"Pitts","first":"Kevin T","gpa":3.672,"students":58}],
+"PHYS 211":[{"last":"Adshead","first":"Peter J","gpa":2.915,"students":286},{"last":"Cooper","first":"S L","gpa":2.728,"students":614},{"last":"Covey","first":"Jacob P","gpa":3.026,"students":503},{"last":"Davis","first":"A D","gpa":3.27,"students":21},{"last":"Draper","first":"Patrick I","gpa":2.933,"students":577},{"last":"Farina","first":"Christian","gpa":3.231,"students":790},{"last":"Fernandes","first":"Rafael M","gpa":3.285,"students":552},{"last":"Gadway","first":"Bryce","gpa":3.206,"students":1002},{"last":"Goldschmidt","first":"Elizabeth A","gpa":3.187,"students":1057},{"last":"Gollin","first":"George D","gpa":2.96,"students":2285},{"last":"Holder","first":"Gilbert","gpa":2.676,"students":797},{"last":"Kim","first":"Sangjin","gpa":3.079,"students":546},{"last":"Kuo","first":"Eric P","gpa":3.119,"students":1126},{"last":"Leite Noronha","first":"Jorge Jose","gpa":2.985,"students":512},{"last":"MacDougall","first":"Gregory","gpa":3.083,"students":218},{"last":"Madhavan","first":"Vidya","gpa":2.644,"students":561},{"last":"Mestre","first":"Jose","gpa":2.924,"students":1344},{"last":"Noronha-Hostler","first":"Jacquely","gpa":3.383,"students":664},{"last":"Pakey","first":"Donald D","gpa":2.391,"students":23},{"last":"Rosenblatt","first":"Rebecca J","gpa":3.007,"students":191},{"last":"Selen","first":"Mats A","gpa":2.985,"students":5558},{"last":"Shoaf","first":"Curtis M","gpa":3.197,"students":110},{"last":"Sickles","first":"Anne M","gpa":2.735,"students":808},{"last":"Stelzer","first":"Timothy J","gpa":3.066,"students":8342},{"last":"Stone","first":"Michael","gpa":2.965,"students":955},{"last":"Tsokaros","first":"Antonios","gpa":3.021,"students":1524},{"last":"Willenbrock","first":"Scott S","gpa":2.902,"students":553},{"last":"Yang","first":"Liang","gpa":2.71,"students":562}],
+"PHYS 212":[{"last":"Adshead","first":"Peter J","gpa":2.854,"students":267},{"last":"Beck","first":"Douglas H","gpa":2.7,"students":2231},{"last":"Budakian","first":"Raffi","gpa":2.771,"students":1137},{"last":"Chamberlain","first":"Robert T","gpa":2.851,"students":297},{"last":"Davis","first":"Alvie D","gpa":2.595,"students":102},{"last":"DeMarco","first":"Brian L","gpa":2.482,"students":254},{"last":"Farina","first":"Christian","gpa":3.293,"students":50},{"last":"Faulkner","first":"Thomas","gpa":2.835,"students":696},{"last":"Giannetta","first":"Russell W","gpa":3.045,"students":140},{"last":"Gladding","first":"Gary E","gpa":2.697,"students":1344},{"last":"Grosse Perdekam","first":"Matthias","gpa":2.853,"students":583},{"last":"Hassani","first":"Sadri D","gpa":2.727,"students":122},{"last":"Holder","first":"Gilbert","gpa":2.757,"students":576},{"last":"Hooberman","first":"Benjamin","gpa":2.893,"students":1588},{"last":"Kahn","first":"Yonatan F","gpa":3.082,"students":94},{"last":"Koptieva","first":"Olena","gpa":2.93,"students":137},{"last":"Kou","first":"Angela","gpa":2.922,"students":1143},{"last":"Kuehn","first":"Seppe","gpa":2.579,"students":1036},{"last":"Kwiat","first":"Paul G","gpa":2.99,"students":2558},{"last":"Madhavan","first":"Vidya","gpa":2.995,"students":136},{"last":"Mahmood","first":"Fahad","gpa":3.096,"students":778},{"last":"Makins","first":"Naomi C","gpa":2.781,"students":509},{"last":"Mason","first":"Nadya","gpa":2.606,"students":1053},{"last":"Mestre","first":"Jose","gpa":2.877,"students":634},{"last":"Pakey","first":"Donald D","gpa":2.551,"students":72},{"last":"Potter","first":"Eric R","gpa":3.046,"students":51},{"last":"Sickles","first":"Anne M","gpa":2.886,"students":1027},{"last":"Stelzer","first":"Timothy J","gpa":2.873,"students":6678},{"last":"Tsokaros","first":"Antonios","gpa":3.047,"students":541},{"last":"Vieira","first":"Joaquin D","gpa":3,"students":141},{"last":"Willenbrock","first":"Scott S","gpa":3.147,"students":579},{"last":"Yang","first":"Liang","gpa":3.256,"students":419}],
+"PHYS 213":[{"last":"Abboud","first":"Nicholas K","gpa":3.033,"students":30},{"last":"Bradlyn","first":"Barry J","gpa":2.979,"students":1524},{"last":"Budakian","first":"Raffi","gpa":2.593,"students":1163},{"last":"Clegg","first":"Robert M","gpa":2.621,"students":269},{"last":"Cohen","first":"Offir","gpa":3.284,"students":700},{"last":"Covey","first":"Jacob P","gpa":3.242,"students":1775},{"last":"Eckstein","first":"James N","gpa":2.948,"students":1334},{"last":"Filippini","first":"Jeffrey P","gpa":3.348,"students":190},{"last":"Gadway","first":"Bryce","gpa":2.906,"students":485},{"last":"Halfpap","first":"Bradford L","gpa":2.99,"students":62},{"last":"Hassani","first":"Sadri D","gpa":2.819,"students":500},{"last":"Hughes","first":"Taylor L","gpa":2.524,"students":541},{"last":"Kwiat","first":"Paul G","gpa":2.661,"students":5335},{"last":"Mahmood","first":"Fahad","gpa":3.298,"students":426},{"last":"Makins","first":"Naomi C","gpa":3.081,"students":70},{"last":"Schroeder","first":"Noah","gpa":2.768,"students":56},{"last":"Thaler","first":"Jon J","gpa":2.628,"students":457},{"last":"Trickle","first":"Tanner D","gpa":3.256,"students":757},{"last":"Vishveshwara","first":"Smitha","gpa":2.897,"students":159},{"last":"Wagner","first":"Lucas","gpa":2.66,"students":406},{"last":"Wagner","first":"Lucas K","gpa":3.12,"students":3421}],
+"PHYS 214":[{"last":"Abboud","first":"Nicholas K","gpa":3.195,"students":24},{"last":"Bradlyn","first":"Barry J","gpa":3.027,"students":1438},{"last":"Budakian","first":"Raffi","gpa":2.68,"students":1286},{"last":"Clegg","first":"Robert M","gpa":2.677,"students":207},{"last":"Cohen","first":"Offir","gpa":3.382,"students":889},{"last":"Covey","first":"Jacob P","gpa":3.344,"students":1693},{"last":"Eckstein","first":"James N","gpa":2.941,"students":1265},{"last":"Filippini","first":"Jeffrey P","gpa":3.508,"students":174},{"last":"Gadway","first":"Bryce","gpa":2.991,"students":485},{"last":"Giannetta","first":"Russell W","gpa":2.771,"students":38},{"last":"Halfpap","first":"Bradford L","gpa":3.001,"students":57},{"last":"Hassani","first":"Sadri D","gpa":2.658,"students":440},{"last":"Hughes","first":"Taylor L","gpa":2.59,"students":264},{"last":"Kwiat","first":"Paul G","gpa":2.742,"students":6146},{"last":"Mahmood","first":"Fahad","gpa":3.406,"students":419},{"last":"Makins","first":"Naomi C","gpa":3.231,"students":52},{"last":"Schroeder","first":"Noah","gpa":2.883,"students":54},{"last":"Thaler","first":"Jon J","gpa":2.613,"students":486},{"last":"Trickle","first":"Tanner D","gpa":3.238,"students":476},{"last":"Tsokaros","first":"Antonios","gpa":3.517,"students":180},{"last":"Vishveshwara","first":"Smitha","gpa":3.088,"students":129},{"last":"Wagner","first":"Lucas K","gpa":3.004,"students":3145}],
+"PHYS 221":[{"last":"Gao","first":"Andrew K","gpa":3.778,"students":21},{"last":"Lee","first":"Daeyoung","gpa":3.754,"students":23}],
+"PHYS 225":[{"last":"Dahmen","first":"Karin A","gpa":3.055,"students":128},{"last":"Gollin","first":"George D","gpa":3.451,"students":575},{"last":"Hooberman","first":"Benjamin","gpa":3.116,"students":821},{"last":"Kahn","first":"Yonatan F","gpa":3.14,"students":246},{"last":"Koptieva","first":"Olena","gpa":3.5,"students":732},{"last":"Lamb","first":"Susan A","gpa":2.894,"students":44},{"last":"MacDougall","first":"Gregory","gpa":2.798,"students":831},{"last":"Makins","first":"Naomi C","gpa":3.004,"students":179},{"last":"Schulte","first":"Elaine C","gpa":3.723,"students":119},{"last":"Wiss","first":"James E","gpa":2.896,"students":115}],
+"PHYS 246":[{"last":"Clark","first":"Bryan K","gpa":3.73,"students":84},{"last":"Noronha-Hostler","first":"Jacquely","gpa":3.788,"students":33},{"last":"Wagner","first":"Lucas K","gpa":3.824,"students":83}],
+"PHYS 280":[{"last":"Grosse Perdekam","first":"Matthias","gpa":3.617,"students":693},{"last":"Lamb","first":"Frederick K","gpa":3.227,"students":154}],
+"PHYS 298":[{"last":"Gollin","first":"George D","gpa":3.737,"students":95}],
+"PHYS 325":[{"last":"Adshead","first":"Peter J","gpa":3.026,"students":521},{"last":"Gollin","first":"George D","gpa":3.307,"students":186},{"last":"Holder","first":"Gilbert","gpa":3.331,"students":379},{"last":"Hooberman","first":"Benjamin","gpa":2.713,"students":122},{"last":"Kuo","first":"Eric P","gpa":3.395,"students":109},{"last":"Lamb","first":"Susan A","gpa":2.714,"students":70},{"last":"MacDougall","first":"Gregory","gpa":2.886,"students":204},{"last":"Makins","first":"Naomi C","gpa":2.972,"students":467},{"last":"Neubauer","first":"Mark","gpa":2.7,"students":109},{"last":"Okada Da Silva","first":"Hector","gpa":3.565,"students":144},{"last":"Weaver","first":"Richard L","gpa":3.01,"students":484},{"last":"Witek","first":"Helvi","gpa":3.273,"students":481}],
+"PHYS 326":[{"last":"Adshead","first":"Peter J","gpa":2.92,"students":231},{"last":"Bezryadin","first":"Alexey","gpa":3.695,"students":24},{"last":"Golding","first":"Ido","gpa":3.176,"students":640},{"last":"Gollin","first":"George D","gpa":3.462,"students":138},{"last":"Hooberman","first":"Benjamin","gpa":2.525,"students":82},{"last":"Lamb","first":"Susan A","gpa":2.867,"students":40},{"last":"MacDougall","first":"Gregory","gpa":3.184,"students":49},{"last":"Makins","first":"Naomi C","gpa":3.045,"students":301},{"last":"Neubauer","first":"Mark","gpa":3.138,"students":41},{"last":"Weaver","first":"Richard L","gpa":3.019,"students":163}],
+"PHYS 370":[{"last":"Beck","first":"Douglas H","gpa":3.236,"students":133},{"last":"Covey","first":"Jacob P","gpa":3.631,"students":158}],
+"PHYS 371":[{"last":"Longo","first":"Riccardo","gpa":3.775,"students":34}],
+"PHYS 398":[{"last":"Beck","first":"Douglas H","gpa":3.419,"students":47},{"last":"Gollin","first":"George D","gpa":3.672,"students":75}],
+"PHYS 401":[{"last":"Colla","first":"Eugene V","gpa":3.147,"students":566},{"last":"Filippini","first":"Jeffrey P","gpa":3.088,"students":203},{"last":"Lev","first":"Benjamin","gpa":3.177,"students":83}],
+"PHYS 402":[{"last":"Abbamonte","first":"Peter M","gpa":3.368,"students":194},{"last":"Bezryadin","first":"Alexey","gpa":3.543,"students":148},{"last":"Cohen","first":"Offir","gpa":3.217,"students":246},{"last":"Eckstein","first":"James N","gpa":3.413,"students":21}],
+"PHYS 403":[{"last":"Colla","first":"Eugene V","gpa":3.865,"students":276}],
+"PHYS 404":[{"last":"Giannetta","first":"Russell W","gpa":3.082,"students":89}],
+"PHYS 406":[{"last":"Errede","first":"Steven M","gpa":3.884,"students":49}],
+"PHYS 419":[{"last":"Ceperley","first":"David M","gpa":3.118,"students":59},{"last":"Leggett","first":"Anthony J","gpa":3.016,"students":84},{"last":"Phillips","first":"Philip W","gpa":2.724,"students":47},{"last":"Weaver","first":"Christopher G","gpa":2.456,"students":90},{"last":"Weissman","first":"Michael B","gpa":3.229,"students":108}],
+"PHYS 427":[{"last":"Chemla","first":"Yann R","gpa":3.007,"students":188},{"last":"Dahmen","first":"Karin A","gpa":3.307,"students":443},{"last":"Draper","first":"Patrick I","gpa":3.302,"students":169},{"last":"Flynn","first":"Colin P","gpa":3.366,"students":73},{"last":"Giannetta","first":"Russell W","gpa":2.822,"students":295},{"last":"Greene","first":"Laura H","gpa":3.299,"students":77},{"last":"Oono","first":"Yoshitsugu","gpa":3.358,"students":219},{"last":"Shelton","first":"Julia F","gpa":3.251,"students":213}],
+"PHYS 435":[{"last":"Abbamonte","first":"Peter M","gpa":3.164,"students":533},{"last":"Eckstein","first":"James N","gpa":3.576,"students":550},{"last":"Hooberman","first":"Benjamin","gpa":3.287,"students":160},{"last":"Kou","first":"Angela","gpa":2.963,"students":81},{"last":"Kuhlman","first":"Thomas E","gpa":3.444,"students":88},{"last":"Liss","first":"Tony M","gpa":3.322,"students":60},{"last":"Mason","first":"Nadya","gpa":2.889,"students":42},{"last":"Sickles","first":"Anne M","gpa":2.962,"students":177},{"last":"Song","first":"Jun","gpa":2.973,"students":86},{"last":"Thaler","first":"Jon J","gpa":3.037,"students":265},{"last":"Tsokaros","first":"Antonios","gpa":3.161,"students":120},{"last":"Willenbrock","first":"Scott S","gpa":2.96,"students":110},{"last":"Wiss","first":"James E","gpa":3.218,"students":307}],
+"PHYS 436":[{"last":"Abbamonte","first":"Peter M","gpa":3.29,"students":325},{"last":"Barragan Diaz","first":"Angela M","gpa":3.238,"students":59},{"last":"Chung","first":"Suk Bum","gpa":3.198,"students":32},{"last":"Eckstein","first":"James N","gpa":3.643,"students":303},{"last":"Errede","first":"Steven M","gpa":3.536,"students":99},{"last":"Kou","first":"Angela","gpa":3.14,"students":124},{"last":"Kuhlman","first":"Thomas E","gpa":3.661,"students":56},{"last":"Liss","first":"Tony M","gpa":2.917,"students":40},{"last":"Mason","first":"Nadya","gpa":2.925,"students":67},{"last":"Nayfeh","first":"Munir H","gpa":3.482,"students":29},{"last":"Neubauer","first":"Mark","gpa":3.245,"students":113},{"last":"Thaler","first":"Jon J","gpa":3.19,"students":137},{"last":"Wiss","first":"James E","gpa":3.308,"students":181}],
+"PHYS 446":[{"last":"Clark","first":"Bryan K","gpa":3.78,"students":56},{"last":"Wagner","first":"Lucas K","gpa":3.456,"students":30}],
+"PHYS 450":[{"last":"Neubauer","first":"Mark","gpa":3.656,"students":32}],
+"PHYS 460":[{"last":"Amir","first":"Henry M","gpa":3.688,"students":32},{"last":"Ceperley","first":"David M","gpa":3.212,"students":22},{"last":"Chiang","first":"Tai-Chang","gpa":3.607,"students":45},{"last":"Eckstein","first":"James N","gpa":3.572,"students":35},{"last":"Hughes","first":"Taylor L","gpa":3.44,"students":285},{"last":"Lu","first":"Yinchuan","gpa":3.423,"students":30},{"last":"MacDougall","first":"Gregory","gpa":2.537,"students":36},{"last":"Mahmood","first":"Fahad","gpa":3.525,"students":108},{"last":"Wagner","first":"Lucas K","gpa":3.571,"students":28}],
+"PHYS 470":[{"last":"El-Khadra","first":"Aida X","gpa":3.561,"students":113},{"last":"Neubauer","first":"Mark","gpa":3.118,"students":110},{"last":"Peng","first":"Jen-Chieh","gpa":3.381,"students":178},{"last":"Sickles","first":"Anne M","gpa":3.525,"students":26}],
+"PHYS 475":[{"last":"Selvin","first":"Paul R","gpa":3.33,"students":187}],
+"PHYS 485":[{"last":"DeMarco","first":"Brian L","gpa":3.228,"students":38},{"last":"Filippini","first":"Jeffrey P","gpa":3.111,"students":54},{"last":"Grosse Perdekam","first":"Matthias","gpa":3.422,"students":34},{"last":"Madhavan","first":"Vidya","gpa":2.859,"students":78},{"last":"Martinez Outsch","first":"Verena I","gpa":3.023,"students":44},{"last":"Vishveshwara","first":"Smitha","gpa":3.24,"students":210},{"last":"Wiss","first":"James E","gpa":3.092,"students":87}],
+"PHYS 486":[{"last":"Abbamonte","first":"Peter M","gpa":2.88,"students":47},{"last":"Beck","first":"Douglas H","gpa":2.902,"students":478},{"last":"Bezryadin","first":"Alexey","gpa":3.288,"students":101},{"last":"Clark","first":"Bryan K","gpa":3.054,"students":86},{"last":"Dahmen","first":"Karin A","gpa":2.98,"students":83},{"last":"El-Khadra","first":"Aida X","gpa":3.316,"students":151},{"last":"Faulkner","first":"Thomas","gpa":3.216,"students":127},{"last":"Liss","first":"Tony M","gpa":2.775,"students":49},{"last":"Madhavan","first":"Vidya","gpa":2.984,"students":62},{"last":"Makins","first":"Naomi C","gpa":3.072,"students":226},{"last":"Neubauer","first":"Mark","gpa":3.1,"students":70},{"last":"Pfaff","first":"Wolfgang","gpa":3.227,"students":234},{"last":"Ryu","first":"Shinsei","gpa":2.727,"students":39},{"last":"Shelton","first":"Julia F","gpa":3.215,"students":214},{"last":"Wiss","first":"James E","gpa":3.128,"students":172}],
+"PHYS 487":[{"last":"Abbamonte","first":"Peter M","gpa":3.18,"students":39},{"last":"Beck","first":"Douglas H","gpa":3.207,"students":190},{"last":"Bradlyn","first":"Barry J","gpa":3.268,"students":36},{"last":"Dahmen","first":"Karin A","gpa":3.491,"students":140},{"last":"El-Khadra","first":"Aida X","gpa":3.174,"students":94},{"last":"Faulkner","first":"Thomas","gpa":3.177,"students":94},{"last":"Liss","first":"Tony M","gpa":3.226,"students":65},{"last":"Madhavan","first":"Vidya","gpa":3.093,"students":97},{"last":"Makins","first":"Naomi C","gpa":3.192,"students":104},{"last":"Neubauer","first":"Mark","gpa":3.327,"students":133},{"last":"Pfaff","first":"Wolfgang","gpa":3.125,"students":152},{"last":"Phillips","first":"Philip W","gpa":2.705,"students":53},{"last":"Ryu","first":"Shinsei","gpa":3.036,"students":28},{"last":"Shelton","first":"Julia F","gpa":3.233,"students":66},{"last":"Wiss","first":"James E","gpa":3.451,"students":74}],
+"PHYS 496":[{"last":"Beck","first":"Douglas H","gpa":3.625,"students":24},{"last":"Elliott","first":"Celia M","gpa":3.83,"students":88},{"last":"Gammie","first":"Charles F","gpa":3.834,"students":24},{"last":"Greene","first":"Laura H","gpa":3.688,"students":48},{"last":"Liss","first":"Tony M","gpa":3.779,"students":24}],
+"PHYS 498":[{"last":"Clark","first":"Bryan K","gpa":3.27,"students":74},{"last":"Kuehn","first":"Seppe","gpa":3.278,"students":24},{"last":"Neubauer","first":"Mark","gpa":3.713,"students":51},{"last":"Vishveshwara","first":"Smitha","gpa":3.937,"students":21},{"last":"Wang","first":"Pengjie","gpa":3.783,"students":46}],
+"PHYS 499":[{"last":"Cooper","first":"S L","gpa":3.94,"students":22},{"last":"Elliott","first":"Celia M","gpa":3.763,"students":21}],
+"PHYS 504":[{"last":"Goldenfeld","first":"Nigel D","gpa":3.585,"students":208},{"last":"Leite Noronha","first":"Jorge Jose","gpa":3.819,"students":55},{"last":"Noronha","first":"Jorge","gpa":3.605,"students":32}],
+"PHYS 505":[{"last":"Abbamonte","first":"Peter M","gpa":3.899,"students":69},{"last":"Eckstein","first":"James N","gpa":3.753,"students":31}],
+"PHYS 508":[{"last":"Draper","first":"Patrick I","gpa":3.514,"students":24},{"last":"Stone","first":"Michael","gpa":3.382,"students":294}],
+"PHYS 513":[{"last":"Kwiat","first":"Paul G","gpa":3.67,"students":181}],
+"PHYS 514":[{"last":"DeMarco","first":"Brian L","gpa":3.794,"students":37},{"last":"Goldschmidt","first":"Elizabeth A","gpa":3.848,"students":44}],
+"PHYS 515":[{"last":"Noronha","first":"Jorge","gpa":3.63,"students":27},{"last":"Shapiro","first":"Stuart L","gpa":3.59,"students":94},{"last":"Witek","first":"Helvi","gpa":3.667,"students":23},{"last":"Yunes","first":"Nicolas","gpa":3.244,"students":26}],
+"PHYS 516":[{"last":"Okada Da Silva","first":"Hector","gpa":3.827,"students":23}],
+"PHYS 550":[{"last":"Schulten","first":"Klaus J","gpa":3.543,"students":27}],
+"PHYS 560":[{"last":"Chiang","first":"Tai-Chang","gpa":3.655,"students":29},{"last":"Hughes","first":"Taylor L","gpa":3.896,"students":273},{"last":"MacDougall","first":"Gregory","gpa":3.367,"students":30},{"last":"Madhavan","first":"Vidya","gpa":3.855,"students":39},{"last":"Phillips","first":"Philip W","gpa":2.919,"students":29},{"last":"Ryu","first":"Shinsei","gpa":3.53,"students":41}],
+"PHYS 561":[{"last":"Phillips","first":"Philip W","gpa":3.856,"students":23}],
+"PHYS 563":[{"last":"Goldenfeld","first":"Nigel D","gpa":3.737,"students":48}],
+"PHYS 569":[{"last":"Goldenfeld","first":"Nigel D","gpa":3.635,"students":94}],
+"PHYS 570":[{"last":"El-Khadra","first":"Aida X","gpa":3.744,"students":26}],
+"PHYS 580":[{"last":"Clark","first":"Bryan K","gpa":3.369,"students":37},{"last":"Faulkner","first":"Thomas","gpa":3.652,"students":47},{"last":"Fradkin","first":"Eduardo H","gpa":3.842,"students":40},{"last":"Goldbart","first":"Paul M","gpa":3.518,"students":47},{"last":"Leigh","first":"Robert G","gpa":3.201,"students":116},{"last":"Leite Noronha","first":"Jorge Jose","gpa":3.853,"students":77},{"last":"Ryu","first":"Shinsei","gpa":3.141,"students":38},{"last":"Song","first":"Jun","gpa":3.484,"students":113},{"last":"Stack","first":"John D","gpa":3.689,"students":135}],
+"PHYS 581":[{"last":"Faulkner","first":"Thomas","gpa":3.573,"students":39},{"last":"Fradkin","first":"Eduardo H","gpa":3.54,"students":29},{"last":"Goldbart","first":"Paul M","gpa":3.783,"students":23},{"last":"Leigh","first":"Robert G","gpa":3.561,"students":57},{"last":"Stack","first":"John D","gpa":3.518,"students":87}],
+"PHYS 582":[{"last":"Fradkin","first":"Eduardo H","gpa":3.583,"students":198},{"last":"Leigh","first":"Robert G","gpa":3.564,"students":84}],
+"PHYS 596":[{"last":"Cooper","first":"S L","gpa":3.946,"students":308}],
+"PHYS 598":[{"last":"Fradkin","first":"Eduardo H","gpa":3.849,"students":22},{"last":"Leigh","first":"Robert G","gpa":3.971,"students":23},{"last":"Madhavan","first":"Vidya","gpa":3.913,"students":23},{"last":"Song","first":"Jun","gpa":3.711,"students":53}]
 }

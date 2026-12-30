@@ -1,8 +1,6 @@
 {
-  "TRST 201": [{ "last": "Phillips", "first": "Patricia M", "gpa": 3.37 }],
-  "TRST 407": [{ "last": "Giannossa", "first": "Leonardo", "gpa": 3.595 }],
-  "TRST 410": [
-    { "last": "Cooper", "first": "David", "gpa": 3.78 },
-    { "last": "Giannossa", "first": "Leonardo", "gpa": 3.75 }
-  ]
+"TRST 201":[{"last":"Phillips","first":"Patricia M","gpa":3.372,"students":26}],
+"TRST 407":[{"last":"Giannossa","first":"Leonardo","gpa":3.569,"students":51}],
+"TRST 410":[{"last":"Cooper","first":"David","gpa":3.762,"students":21},{"last":"Giannossa","first":"Leonardo","gpa":3.73,"students":21}],
+"TRST 415":[{"last":"Schwartz","first":"Lane O","gpa":3.464,"students":79}]
 }

@@ -1,109 +1,26 @@
 {
-  "LING 100": [
-    { "last": "Adams", "first": "Chase M", "gpa": 3.63 },
-    { "last": "Beckwith", "first": "Joseph F", "gpa": 3.53 },
-    { "last": "Chen", "first": "Chung-Yu", "gpa": 3.5 },
-    { "last": "Cole", "first": "Jennifer S", "gpa": 3.5471428571428567 },
-    { "last": "Drackley", "first": "Patrick J", "gpa": 3.22 },
-    { "last": "Fang", "first": "Shaohua", "gpa": 3.52 },
-    { "last": "Hayes", "first": "Mikhael E", "gpa": 3.6100000000000003 },
-    { "last": "Hinderliter", "first": "Andrew C", "gpa": 3.61 },
-    { "last": "Kennedy", "first": "Megan E", "gpa": 3.6016666666666666 },
-    { "last": "Kimball", "first": "Amelia E", "gpa": 3.4699999999999998 },
-    { "last": "Lichtman", "first": "Karen M", "gpa": 3.58 },
-    { "last": "Luchkina", "first": "Tatiana V", "gpa": 3.5 },
-    { "last": "Park", "first": "Seong Eun", "gpa": 3.5766666666666667 },
-    { "last": "Rusaw", "first": "Erin C", "gpa": 3.53 },
-    { "last": "Sun", "first": "Yan", "gpa": 3.48 }
-  ],
-  "LING 105": [
-    { "last": "Bokamba", "first": "Eyamba G", "gpa": 3.47 },
-    { "last": "Watkins", "first": "Ruth V", "gpa": 3.46 }
-  ],
-  "LING 111": [
-    { "last": "Bhatt", "first": "Rakesh M", "gpa": 3.6719999999999997 },
-    { "last": "Britt", "first": "Erica R", "gpa": 3.74 },
-    { "last": "Cramer", "first": "Jennifer S", "gpa": 3.73 },
-    { "last": "Greenfield", "first": "Anita K", "gpa": 3.34 },
-    { "last": "Lyons", "first": "Kate A", "gpa": 3.57 },
-    { "last": "Stillwell", "first": "Kevin L", "gpa": 3.5233333333333334 }
-  ],
-  "LING 115": [{ "last": "Mishra", "first": "Mithilesh", "gpa": 3.68125 }],
-  "LING 210": [
-    { "last": "Hermes", "first": "Zainab A", "gpa": 3.925 },
-    { "last": "Hualde", "first": "Jose I", "gpa": 3.555 },
-    { "last": "Mahrt", "first": "Timothy J", "gpa": 3.425 },
-    { "last": "Molina Munoz", "first": "Adriana", "gpa": 3.6225 },
-    { "last": "Ross", "first": "Daniel J", "gpa": 3.365 },
-    { "last": "Stelzer", "first": "Daniel M", "gpa": 3.16 }
-  ],
-  "LING 222": [{ "last": "King", "first": "Elizabeth", "gpa": 3.6 }],
-  "LING 225": [
-    { "last": "Baek", "first": "Soondo", "gpa": 3.4133333333333336 },
-    { "last": "Ionin", "first": "Tania", "gpa": 3.16 },
-    { "last": "Park", "first": "Seong Eun", "gpa": 2.966666666666667 },
-    { "last": "Tanner", "first": "Darren S", "gpa": 3.225 },
-    { "last": "Bulkes", "first": "Nyssa Z", "gpa": 3.08 },
-    { "last": "Ionin", "first": "Tania", "gpa": 3.15 },
-    { "last": "Tachihara", "first": "Karina", "gpa": 2.795 }
-  ],
-  "LING 250": [
-    { "last": "Britt", "first": "Erica R", "gpa": 3.41 },
-    { "last": "Garley", "first": "Matthew E", "gpa": 3.57 },
-    { "last": "Terkourafi", "first": "Marina", "gpa": 3.3825 },
-    { "last": "Vergis", "first": "Nikolaos", "gpa": 3.085 },
-    { "last": "Casar", "first": "Allison T", "gpa": 3.56 },
-    { "last": "Clark", "first": "Sarah A", "gpa": 3.86 },
-    { "last": "Smalls", "first": "Krystal A", "gpa": 3.95 }
-  ],
-  "LING 270": [
-    { "last": "Garley", "first": "Matthew E", "gpa": 3.22 },
-    { "last": "Girju", "first": "Corina R", "gpa": 3.8866666666666667 },
-    { "last": "Hall", "first": "John W", "gpa": 3.92 },
-    { "last": "Stelzer", "first": "Daniel M", "gpa": 3.26 },
-    { "last": "Tighe", "first": "Amelia M", "gpa": 3.495 }
-  ],
-  "LING 301": [
-    { "last": "Buesa Garcia", "first": "Carlos", "gpa": 3.21 },
-    { "last": "Dees", "first": "Joshua Alex", "gpa": 3.53 },
-    { "last": "Green", "first": "Jeffrey J", "gpa": 2.78 },
-    { "last": "MacDonald", "first": "Jonathan E", "gpa": 3.1799999999999997 },
-    { "last": "Schreiner", "first": "Sylvia L", "gpa": 3.33 },
-    { "last": "Talic", "first": "Aida", "gpa": 3.705 },
-    { "last": "Yoon", "first": "Hye Suk J", "gpa": 3.25 }
-  ],
-  "LING 302": [
-    { "last": "Cole", "first": "Jennifer S", "gpa": 3.4166666666666665 },
-    { "last": "Kim", "first": "Heejin", "gpa": 3.33 },
-    { "last": "Pierce", "first": "Lisa R", "gpa": 3.15 },
-    { "last": "Shosted", "first": "Ryan K", "gpa": 3.2600000000000002 }
-  ],
-  "LING 307": [
-    { "last": "Bu", "first": "Xiaomeng", "gpa": 2.77 },
-    { "last": "Girju", "first": "Corina R", "gpa": 3.33 },
-    { "last": "Lasersohn", "first": "Peter N", "gpa": 2.9866666666666664 },
-    { "last": "Schreiner", "first": "Sylvia L", "gpa": 3.14 }
-  ],
-  "LING 357": [
-    { "last": "Koshik", "first": "Irene A", "gpa": 3.43 },
-    { "last": "Markee", "first": "Numa P", "gpa": 3.44 }
-  ],
-  "LING 401": [
-    { "last": "Nelson", "first": "Scott J", "gpa": 3.13 },
-    { "last": "Shih", "first": "Chilin", "gpa": 3.08 },
-    { "last": "Shosted", "first": "Ryan K", "gpa": 3.2449999999999997 }
-  ],
-  "LING 402": [{ "last": "Schwartz", "first": "Lane O", "gpa": 3.57 }],
-  "LING 406": [
-    { "last": "Girju", "first": "Corina R", "gpa": 3.38 },
-    { "last": "Maskharashvili", "first": "Aleksandr", "gpa": 3.783333333333333 }
-  ],
-  "LING 413": [{ "last": "Dunn", "first": "Jonathan E", "gpa": 3.625 }],
-  "LING 425": [{ "last": "Ionin", "first": "Tania", "gpa": 3.39 }],
-  "LING 450": [{ "last": "Bhatt", "first": "Rakesh M", "gpa": 3.7 }],
-  "LING 489": [
-    { "last": "Bishop", "first": "Hugh", "gpa": 3.9 },
-    { "last": "Sadler", "first": "Randall W", "gpa": 3.36 }
-  ],
-  "LING 490": [{ "last": "Girju", "first": "Corina R", "gpa": 3.84 }]
+"LING 100":[{"last":"Adams","first":"Chase M","gpa":3.628,"students":51},{"last":"Armstrong","first":"Tai N","gpa":3.382,"students":21},{"last":"Beckwith","first":"Joseph F","gpa":3.527,"students":126},{"last":"Bhatt","first":"Rakesh M","gpa":3.493,"students":23},{"last":"Bu","first":"Xiaomeng","gpa":3.532,"students":72},{"last":"Chen","first":"Chung-Yu","gpa":3.5,"students":24},{"last":"Chuang","first":"Ping-Lin","gpa":3.512,"students":86},{"last":"Cole","first":"Jennifer S","gpa":3.499,"students":453},{"last":"Dell","first":"Brennan M","gpa":3.514,"students":48},{"last":"Drackley","first":"Patrick J","gpa":3.223,"students":27},{"last":"Fang","first":"Shaohua","gpa":3.518,"students":47},{"last":"Goldshtein","first":"Maria","gpa":3.104,"students":80},{"last":"Graham","first":"Lindsey R","gpa":3.515,"students":57},{"last":"Green","first":"Jeffrey J","gpa":3.355,"students":237},{"last":"Hayes","first":"Mikhael E","gpa":3.61,"students":52},{"last":"Hinderliter","first":"Andrew C","gpa":3.608,"students":23},{"last":"Kennedy","first":"Megan E","gpa":3.595,"students":148},{"last":"Kim","first":"Andrew J","gpa":3.422,"students":49},{"last":"Kimball","first":"Amelia E","gpa":3.372,"students":115},{"last":"Le","first":"Giang H","gpa":3.367,"students":88},{"last":"Lichtman","first":"Karen M","gpa":3.576,"students":164},{"last":"Luchkina","first":"Tatiana V","gpa":3.499,"students":75},{"last":"Moore","first":"Britni","gpa":3.394,"students":22},{"last":"Newkirk","first":"Lydia M","gpa":3.448,"students":129},{"last":"Park","first":"Seong Eun","gpa":3.572,"students":70},{"last":"Pilarski","first":"Claudia J","gpa":3.517,"students":29},{"last":"Rusaw","first":"Erin C","gpa":3.53,"students":22},{"last":"Shi","first":"Shuju","gpa":3.358,"students":28},{"last":"Shosted","first":"Ryan K","gpa":3.386,"students":109},{"last":"Stelzer","first":"Daniel M","gpa":3.694,"students":50},{"last":"Styrina","first":"Sofya","gpa":3.796,"students":49},{"last":"Sun","first":"Yan","gpa":3.477,"students":51},{"last":"Ulloa","first":"Abraham E","gpa":3.519,"students":27},{"last":"Weissman","first":"Benjamin P","gpa":3.334,"students":228}],
+"LING 105":[{"last":"Bokamba","first":"Eyamba G","gpa":3.465,"students":38},{"last":"Watkins","first":"Ruth V","gpa":3.465,"students":71}],
+"LING 111":[{"last":"Bhatt","first":"Rakesh M","gpa":3.596,"students":1108},{"last":"Britt","first":"Erica R","gpa":3.751,"students":167},{"last":"Catedral","first":"Lydia H","gpa":3.572,"students":130},{"last":"Cramer","first":"Jennifer S","gpa":3.727,"students":55},{"last":"Greenfield","first":"Anita K","gpa":3.321,"students":180},{"last":"Lyons","first":"Kate A","gpa":3.567,"students":140},{"last":"Sanei","first":"Taraneh","gpa":3.186,"students":27},{"last":"Stillwell","first":"Kevin L","gpa":3.51,"students":393}],
+"LING 115":[{"last":"Mishra","first":"Mithilesh","gpa":3.531,"students":1397}],
+"LING 210":[{"last":"Beckwith","first":"Joseph F","gpa":3.036,"students":28},{"last":"Casar","first":"Allison T","gpa":3.033,"students":41},{"last":"Gent","first":"Helen M","gpa":3.269,"students":21},{"last":"Hermes","first":"Zainab A","gpa":3.924,"students":57},{"last":"Hualde","first":"Jose I","gpa":3.492,"students":242},{"last":"Im","first":"Suyeon","gpa":3.327,"students":49},{"last":"Mahrt","first":"Timothy J","gpa":3.421,"students":61},{"last":"Molina Munoz","first":"Adriana","gpa":3.581,"students":177},{"last":"Ross","first":"Daniel J","gpa":3.379,"students":131},{"last":"Stelzer","first":"Daniel M","gpa":3.045,"students":45},{"last":"Zhang","first":"Jennifer","gpa":3.621,"students":29}],
+"LING 222":[{"last":"Abdulla","first":"Wafa S","gpa":3.449,"students":63},{"last":"Bhatt","first":"Rakesh M","gpa":3.228,"students":22},{"last":"Jamshidi","first":"Saman","gpa":3.604,"students":84},{"last":"King","first":"Elizabeth","gpa":3.545,"students":169},{"last":"Sanei","first":"Taraneh","gpa":3.213,"students":80}],
+"LING 225":[{"last":"Atiles","first":"Amy Y","gpa":2.795,"students":26},{"last":"Baek","first":"Soondo","gpa":3.433,"students":154},{"last":"Bulkes","first":"Nyssa Z","gpa":3.081,"students":29},{"last":"Choi","first":"Sea Hee","gpa":2.738,"students":33},{"last":"Goldshtein","first":"Maria","gpa":3.404,"students":57},{"last":"Green","first":"Jeffrey J","gpa":3.329,"students":83},{"last":"Huensch","first":"Amanda R","gpa":3.288,"students":44},{"last":"Ionin","first":"Tania","gpa":2.992,"students":176},{"last":"Muller","first":"Hanna","gpa":3.144,"students":67},{"last":"Park","first":"Seong Eun","gpa":2.968,"students":93},{"last":"Shantz","first":"Kailen T","gpa":3.12,"students":36},{"last":"Tachihara","first":"Karina","gpa":2.894,"students":150},{"last":"Tanner","first":"Darren S","gpa":3.102,"students":167},{"last":"Tsiola","first":"Anna","gpa":3.143,"students":35}],
+"LING 250":[{"last":"Arikoglu","first":"Sibel","gpa":3.868,"students":63},{"last":"Britt","first":"Erica R","gpa":3.409,"students":31},{"last":"Casar","first":"Allison T","gpa":3.47,"students":93},{"last":"Clark","first":"Sarah A","gpa":3.864,"students":44},{"last":"Garley","first":"Matthew E","gpa":3.57,"students":24},{"last":"Smalls","first":"Krystal A","gpa":3.643,"students":537},{"last":"Terkourafi","first":"Marina","gpa":3.399,"students":133},{"last":"Vergis","first":"Nikolaos","gpa":3.097,"students":52},{"last":"Wawire","first":"Gorrety N","gpa":3.638,"students":58},{"last":"Weissman","first":"Benjamin P","gpa":3.545,"students":22}],
+"LING 270":[{"last":"Adams","first":"Chase M","gpa":3.501,"students":96},{"last":"Dell","first":"Brennan M","gpa":3.673,"students":103},{"last":"Garley","first":"Matthew E","gpa":3.215,"students":31},{"last":"Girju","first":"Corina R","gpa":3.88,"students":75},{"last":"Hall","first":"John W","gpa":3.789,"students":60},{"last":"Schwartz","first":"Lane O","gpa":3.574,"students":54},{"last":"Stelzer","first":"Daniel M","gpa":3.438,"students":159},{"last":"Tang","first":"Yan","gpa":3.61,"students":35},{"last":"Tighe","first":"Amelia M","gpa":3.537,"students":59}],
+"LING 301":[{"last":"Buesa Garcia","first":"Carlos","gpa":3.213,"students":25},{"last":"Dees","first":"Joshua Alex","gpa":3.532,"students":42},{"last":"Gallardo","first":"Martine W","gpa":2.654,"students":27},{"last":"Green","first":"Jeffrey J","gpa":2.525,"students":80},{"last":"MacDonald","first":"Jonathan E","gpa":3.026,"students":245},{"last":"Schreiner","first":"Sylvia L","gpa":3.234,"students":63},{"last":"Sun","first":"Yan","gpa":2.667,"students":25},{"last":"Talic","first":"Aida","gpa":3.237,"students":274},{"last":"Yoon","first":"Hye Suk J","gpa":3.266,"students":49}],
+"LING 302":[{"last":"Cole","first":"Jennifer S","gpa":3.415,"students":99},{"last":"Kim","first":"Heejin","gpa":3.333,"students":35},{"last":"Pierce","first":"Lisa R","gpa":3.152,"students":22},{"last":"Shosted","first":"Ryan K","gpa":3.177,"students":322},{"last":"Silva Fonseca","first":"Marco Aure","gpa":3.262,"students":28},{"last":"Sun","first":"Yinglun","gpa":3.098,"students":27}],
+"LING 307":[{"last":"Bu","first":"Xiaomeng","gpa":2.772,"students":41},{"last":"Choi","first":"Sea Hee","gpa":2.973,"students":36},{"last":"Del Pinal","first":"Guillermo","gpa":3.339,"students":62},{"last":"Girju","first":"Corina R","gpa":3.334,"students":52},{"last":"Ionin","first":"Tania","gpa":2.849,"students":75},{"last":"Lasersohn","first":"Peter N","gpa":3.074,"students":441},{"last":"Newkirk","first":"Lydia M","gpa":3.368,"students":67},{"last":"Schreiner","first":"Sylvia L","gpa":3.277,"students":76},{"last":"Talic","first":"Aida","gpa":2.774,"students":77}],
+"LING 357":[{"last":"Koshik","first":"Irene A","gpa":3.429,"students":21},{"last":"Markee","first":"Numa P","gpa":3.44,"students":25}],
+"LING 400":[{"last":"Bu","first":"Xiaomeng","gpa":3.605,"students":27},{"last":"De Nijs","first":"Paul","gpa":3.835,"students":24},{"last":"Green","first":"Jeffrey J","gpa":3.643,"students":43},{"last":"Talic","first":"Aida","gpa":3.372,"students":26}],
+"LING 401":[{"last":"Nelson","first":"Scott J","gpa":3.125,"students":24},{"last":"Shih","first":"Chilin","gpa":3.108,"students":25},{"last":"Shosted","first":"Ryan K","gpa":3.119,"students":376}],
+"LING 402":[{"last":"Bryce","first":"William A","gpa":2.966,"students":29},{"last":"Schwartz","first":"Lane O","gpa":3.534,"students":65},{"last":"Tang","first":"Yan","gpa":3.213,"students":22}],
+"LING 406":[{"last":"Girju","first":"Corina R","gpa":3.609,"students":387},{"last":"Maskharashvili","first":"Aleksandr","gpa":3.796,"students":98}],
+"LING 413":[{"last":"Dunn","first":"Jonathan E","gpa":3.577,"students":81},{"last":"Girju","first":"Corina R","gpa":3.82,"students":87}],
+"LING 425":[{"last":"Green","first":"Jeffrey J","gpa":3.333,"students":23},{"last":"Ionin","first":"Tania","gpa":3.3,"students":60}],
+"LING 426":[{"last":"Ionin","first":"Tania","gpa":3.045,"students":44}],
+"LING 446":[{"last":"Tang","first":"Yan","gpa":3.233,"students":46}],
+"LING 450":[{"last":"Bhatt","first":"Rakesh M","gpa":3.713,"students":203}],
+"LING 489":[{"last":"Bishop","first":"Hugh","gpa":3.889,"students":24},{"last":"Kang","first":"Hyun-Sook","gpa":3.708,"students":24},{"last":"Pierce","first":"Lisa R","gpa":3.29,"students":23},{"last":"Sadler","first":"Randall W","gpa":3.374,"students":25},{"last":"Zhang","first":"Qiusi","gpa":3.642,"students":26}],
+"LING 490":[{"last":"Girju","first":"Corina R","gpa":3.874,"students":58},{"last":"Ma","first":"Wenyue","gpa":3.572,"students":21},{"last":"Schwartz","first":"Lane O","gpa":3.552,"students":32}]
 }
