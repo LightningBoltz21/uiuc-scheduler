@@ -11,7 +11,7 @@ import { Immutable, castDraft } from 'immer';
 import Button from '../Button';
 import { classes, getRandomColor, timeToString } from '../../utils/misc';
 import { CLOSE, DAYS, OPEN } from '../../constants';
-import { ScheduleContext } from '../../contexts';
+import { IsViewOnlyContext, ScheduleContext } from '../../contexts';
 import { Event as EventData } from '../../types';
 
 import './stylesheet.scss';
@@ -59,6 +59,7 @@ export default function EventAdd({
   setFormShown,
 }: EventAddProps): React.ReactElement {
   const [{ events, colorMap }, { patchSchedule }] = useContext(ScheduleContext);
+  const isViewOnly = useContext(IsViewOnlyContext);
   const [eventName, setEventName] = useState(event?.name || '');
   const [selectedTags, setSelectedTags] = useState(
     event?.days ? [...event.days] : []
@@ -78,6 +79,9 @@ export default function EventAdd({
     error !== '';
 
   const onSubmit = useCallback((): void => {
+    // Keeps the text, since nothing can be saved until it's connected
+    if (isViewOnly) return;
+
     const parsedStart = parseTime(start);
     const parsedEnd = parseTime(end);
 
@@ -129,6 +133,7 @@ export default function EventAdd({
       setEnd('');
     }
   }, [
+    isViewOnly,
     event,
     eventName,
     start,
