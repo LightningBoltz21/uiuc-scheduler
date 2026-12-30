@@ -245,6 +245,65 @@ describe('findBestCombinations', () => {
     expect(getCrns('TEST 0', 'TEST 2')).toEqual([]);
   });
 
+  it('ignores the days of classes with an arranged time', () => {
+    const meet = (period: string, days: string): CrawlerSection[1][number] => [
+      PERIODS.indexOf(period),
+      days,
+      '',
+      -1,
+      [],
+      0,
+      -1,
+      -1,
+    ];
+    const oscar = makeOscar({
+      'CHIN 202': [
+        'Elementary Chinese II',
+        { C: ['1', [meet('ARRANGED', 'M')], 3, LECTURE, 0, [], 0] },
+        undefined,
+        null,
+      ],
+      'CS 225': [
+        'Data Structures',
+        {
+          // Starts and ends early, with a long break
+          A: [
+            '2',
+            [meet('800 - 850', 'M'), meet('1100 - 1220', 'M')],
+            3,
+            LECTURE,
+            0,
+            [],
+            0,
+          ],
+          B: [
+            '3',
+            [meet('1300 - 1350', 'M'), meet('1400 - 1550', 'M')],
+            3,
+            LECTURE,
+            0,
+            [],
+            0,
+          ],
+        },
+        undefined,
+        null,
+      ],
+    });
+    const getBest = (ranking: 'totalSpan' | 'averageStart'): unknown =>
+      findBestCombinations({
+        oscar,
+        desiredCourses: ['CHIN 202', 'CS 225'],
+        pinnedCrns: [],
+        excludedCrns: [],
+        events: [],
+        ranking,
+        limit: 1,
+      }).crnsList[0];
+    expect(getBest('totalSpan')).toEqual(['1', '3']);
+    expect(getBest('averageStart')).toEqual(['1', '3']);
+  });
+
   it('puts combinations without any class times last', () => {
     const oscar = makeRandomOscar(makeRandom(1), 1, 1);
     const { id, sections } = oscar.courses[0] as Oscar['courses'][number];
