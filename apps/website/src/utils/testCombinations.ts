@@ -26,7 +26,10 @@ export function getAllCombinations(
     const courseId = desiredCourses[courseIndex];
     if (courseId === undefined) return;
     const course = oscar.findCourse(courseId);
-    if (course === undefined) return;
+    if (course === undefined) {
+      dfs(courseIndex + 1, crns);
+      return;
+    }
     const isIncluded = (section: Section): boolean =>
       !excludedCrns.includes(section.crn);
     const isPinned = (section: Section): boolean =>

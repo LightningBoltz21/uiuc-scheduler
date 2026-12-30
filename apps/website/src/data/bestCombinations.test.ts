@@ -303,10 +303,15 @@ describe('findBestCombinations', () => {
     });
   });
 
-  it('returns nothing for an unknown course', () => {
-    const oscar = makeRandomOscar(makeRandom(1), 1, 3);
+  it('leaves out a course that was cancelled', () => {
+    const oscar = makeRandomOscar(makeRandom(1), 2, 3);
+    const getCrns = (...courses: string[]): string[][] =>
+      oscar.getBestCombinations(courses, [], [], [], 0, 10).crnsList;
+    const others = getCrns('TEST 0', 'TEST 1');
+    expect(others.length).toBeGreaterThan(0);
+    expect(getCrns('TEST 0', 'TEST 99', 'TEST 1')).toEqual(others);
     expect(
-      oscar.getBestCombinations(['TEST 0', 'TEST 99'], [], [], [], 0, 10)
-    ).toEqual({ crnsList: [], hasMore: false });
+      getAllCombinations(oscar, ['TEST 99', 'TEST 0'], [], [], [])
+    ).toEqual(getAllCombinations(oscar, ['TEST 0'], [], [], []));
   });
 });
