@@ -80,11 +80,18 @@ describe('Scheduler', () => {
     ['a phone', false],
   ])('shows the result of an invite link on %s', async (_, isDesktop) => {
     mockIsDesktop = isDesktop;
-    renderAt('/?inviteId=1&status=not-logged-in&email=none');
-    await screen.findByText('Not Logged In');
+    renderAt('/?inviteId=1&status=success&email=alma@example.com');
+    await screen.findByText(/You have successfully added a new schedule/);
 
     // Closing it opens the comparison, but there is none on phones
-    fireEvent.click(screen.getByText('Login'));
+    fireEvent.click(screen.getByLabelText('Close'));
     expect(localStorage.getItem(COMPARE_STORAGE_KEY)).toBe(String(isDesktop));
+  });
+
+  it("doesn't start comparing when an invite failed", async () => {
+    renderAt('/?inviteId=1&status=invite-expired&email=none');
+    await screen.findByText('Invite Expired');
+    fireEvent.click(screen.getByLabelText('Close'));
+    expect(localStorage.getItem(COMPARE_STORAGE_KEY)).toBe('false');
   });
 });

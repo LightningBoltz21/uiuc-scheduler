@@ -21,7 +21,8 @@ import useScreenWidth from '../../hooks/useScreenWidth';
 import './stylesheet.scss';
 
 export type InvitationAcceptModalProps = {
-  onClose: () => void;
+  /** Called with the friend's schedules to show, but not if it failed */
+  onClose: (friendSchedules: string[]) => void;
   setShareBackRemount: React.Dispatch<React.SetStateAction<number>>;
 };
 
@@ -132,7 +133,10 @@ export default function InvitationAcceptModal({
   const onHide = (): void => {
     setModalOpen(!modalOpen);
     navigate('/');
-    onClose();
+    const status = searchParams.get('status') ?? '';
+    if (['success', 'already-accepted-all'].includes(status)) {
+      onClose(Object.keys(friends[friendID ?? '']?.versions ?? {}));
+    }
   };
 
   return (
@@ -168,7 +172,6 @@ export default function InvitationAcceptModal({
                   onClick: (): void => {
                     // Unlike `onHide`, this keeps the link in the address
                     setModalOpen(false);
-                    onClose();
                     setLoginModalOpen(true);
                   },
                 },

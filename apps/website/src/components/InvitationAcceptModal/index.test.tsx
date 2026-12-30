@@ -1,6 +1,6 @@
 import React from 'react';
 import { MemoryRouter } from 'react-router-dom';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 
 import InvitationAcceptModal from './InvitationAcceptModal';
 import {
@@ -33,6 +33,7 @@ const ONE_FRIEND = [
   setters,
 ] as unknown as FriendContextValue;
 
+const handleClose = jest.fn();
 const popup = (
   status: FriendsStatus,
   friends: FriendContextValue
@@ -43,7 +44,7 @@ const popup = (
     <FriendsStatusContext.Provider value={status}>
       <FriendContext.Provider value={friends}>
         <InvitationAcceptModal
-          onClose={(): void => undefined}
+          onClose={handleClose}
           setShareBackRemount={(): void => undefined}
         />
       </FriendContext.Provider>
@@ -62,6 +63,9 @@ describe('InvitationAcceptModal', () => {
     await screen.findByText(TITLE);
     screen.getByText(/Schedules Alma has shared with you/);
     screen.getByText('Their plan');
+
+    fireEvent.click(screen.getByLabelText('Close'));
+    expect(handleClose.mock.calls).toEqual([[['theirs']]]);
   });
 
   it('still opens when the friends could not be loaded', async () => {

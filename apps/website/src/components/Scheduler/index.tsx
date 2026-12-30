@@ -116,13 +116,19 @@ export default function Scheduler(): React.ReactElement {
   const invitationAcceptModal = useMemo(
     () => (
       <InvitationAcceptModal
-        onClose={(): void => {
-          if (!mobile) setCompareState(true, undefined, undefined, true);
+        onClose={(friendSchedules): void => {
+          if (mobile) return;
+          const shown = new Set([
+            ...pinned,
+            currentVersion,
+            ...friendSchedules,
+          ]);
+          setCompareState(true, Array.from(shown), undefined, true);
         }}
         setShareBackRemount={setShareBackRemount}
       />
     ),
-    [mobile, setCompareState]
+    [mobile, setCompareState, pinned, currentVersion]
   );
 
   return (
