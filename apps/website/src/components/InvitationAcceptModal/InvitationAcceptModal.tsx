@@ -4,8 +4,10 @@ import React, { useContext, useEffect, useState, useMemo } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 import {
+  AccountContext,
   FriendContext,
   FriendsStatusContext,
+  IsViewOnlyContext,
   ScheduleContext,
 } from '../../contexts';
 import Button from '../Button';
@@ -113,6 +115,20 @@ export default function InvitationAcceptModal({
     }
   }, [searchParams, friends, friendsStatus, setTerm]);
 
+  // Someone who had to sign in first has done that now. The link is still in
+  // the address, so accept it instead of asking them to open it again.
+  const isSignedIn = useContext(AccountContext).type === 'signedIn';
+  // Then the account is a saved copy, and could be signed out by now
+  const isViewOnly = useContext(IsViewOnlyContext);
+  const inviteId = searchParams.get('inviteId');
+  const canAcceptNow =
+    searchParams.get('status') === 'not-logged-in' && isSignedIn && !isViewOnly;
+  useEffect(() => {
+    if (canAcceptNow && inviteId) {
+      navigate(`/invite/${encodeURIComponent(inviteId)}`, { replace: true });
+    }
+  }, [canAcceptNow, inviteId, navigate]);
+
   const onHide = (): void => {
     setModalOpen(!modalOpen);
     navigate('/');
@@ -150,7 +166,9 @@ export default function InvitationAcceptModal({
                 {
                   label: 'Login',
                   onClick: (): void => {
-                    onHide();
+                    // Unlike `onHide`, this keeps the link in the address
+                    setModalOpen(false);
+                    onClose();
                     setLoginModalOpen(true);
                   },
                 },
@@ -314,10 +332,7 @@ function FailureContent({ error }: FailureContentProps): React.ReactElement {
             invite.
           </span>
         ) : error === 'not-logged-in' ? (
-          <span>
-            Login and click on the invite link again to add your friend&apos;s
-            schedule to your view.
-          </span>
+          <span>Login to add your friend&apos;s schedule to your view.</span>
         ) : error === 'already-accepted-all' ? (
           <span>You have already accepted these schedules from the user!</span>
         ) : (
