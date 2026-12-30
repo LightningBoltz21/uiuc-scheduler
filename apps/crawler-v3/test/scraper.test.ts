@@ -70,7 +70,7 @@ test('reads a course and a normal section', () => {
             endTime: 830,
             room: 'AUD Foellinger Auditorium',
             instructors: ['Fowler, M'],
-            isOnline: false
+            building: 'Foellinger Auditorium'
           }
         ]
       }
@@ -92,13 +92,13 @@ test('marks arranged times, online sections and unassigned rooms', () => {
   );
   const summary = sections.map(({ sectionId, meetings }) => [
     sectionId,
-    meetings.map(m => [m.days, m.startTime, m.room, m.isOnline, m.instructors[0]])
+    meetings.map(m => [m.days, m.startTime, m.room, m.building, m.instructors[0]])
   ]);
   assert.deepEqual(summary, [
     // No section number, so it goes by its CRN
-    ['1', [['', -1, 'ONLINE', true, 'Unassigned Instructor']]],
-    ['B', [['F', 540, 'TBA', true, 'Unassigned Instructor']]],
-    ['C', [['', -2, 'TBA', true, 'Unassigned Instructor']]]
+    ['1', [['', -1, 'ONLINE', null, 'Unassigned Instructor']]],
+    ['B', [['F', 540, 'TBA', null, 'Unassigned Instructor']]],
+    ['C', [['', -2, 'TBA', null, 'Unassigned Instructor']]]
   ]);
 });
 

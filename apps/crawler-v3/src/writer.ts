@@ -33,10 +33,12 @@ function getPeriod(startTime: number, endTime: number): string {
 }
 
 /**
- * Returns the index of a room's coordinates, which are null if they're unknown
+ * Returns the index of a building's coordinates, which are null if they're
+ * unknown or if there is no building
  */
-function getLocationIndex(locations: CacheLocation[], room: string): number {
-  const { lat, long } = findBuildingLocation(room) ?? { lat: null, long: null };
+function getLocationIndex(locations: CacheLocation[], building: string | null): number {
+  const { lat, long } =
+    (building && findBuildingLocation(building)) || { lat: null, long: null };
   const index = locations.findIndex(loc => loc.lat === lat && loc.long === long);
   return index === -1 ? locations.push({ lat, long }) - 1 : index;
 }
@@ -58,7 +60,7 @@ function convertCourse(scraped: ScrapedCourse, caches: Caches): Course {
         indexIn(caches.periods, getPeriod(meeting.startTime, meeting.endTime)),
         meeting.days,
         meeting.room,
-        getLocationIndex(caches.locations, meeting.isOnline ? '' : meeting.room),
+        getLocationIndex(caches.locations, meeting.building),
         meeting.instructors,
         dateRangeIndex,
         -1, // finalDateIndex (not implemented)
