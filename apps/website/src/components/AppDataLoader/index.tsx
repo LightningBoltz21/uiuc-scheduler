@@ -333,7 +333,9 @@ function ScheduleDataLoader({
 
   return accountState.type === 'signedIn' ? (
     <Stage
-      key="cloud"
+      // Starts over for another account. Otherwise it would show, and save,
+      // the previous account's schedules as theirs until the new ones arrive.
+      key={`cloud-${accountState.id}`}
       use={useLoadFirestore}
       args={[]}
       renderPending={showSkeleton(
