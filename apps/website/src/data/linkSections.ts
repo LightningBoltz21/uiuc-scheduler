@@ -1,4 +1,5 @@
 import type { Section } from './beans';
+import { CHICAGO_IDS } from './programSections';
 
 /**
  * Finds out which sections of a course have to be taken together.
@@ -10,12 +11,9 @@ import type { Section } from './beans';
 
 type Part = 'lab' | 'discussion' | 'both';
 
-// These are listed as discussions, but they are complete classes for programs
-// in Chicago (City Scholars and the Master of Computer Science)
-const CHICAGO_IDS = /^(CSP|MC[S34])$/;
-
 /** What a section is that can't be taken without a lecture, or else `null` */
 function getPart({ id, scheduleType }: Section): Part | null {
+  // Many of the ones in Chicago are listed as discussions, but they aren't
   if (scheduleType.includes('Lecture') || CHICAGO_IDS.test(id)) return null;
   const isLab = /Lab|Studio/.test(scheduleType);
   const isDiscussion = /Discussion|Recitation|Quiz/.test(scheduleType);
