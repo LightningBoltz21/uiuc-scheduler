@@ -318,7 +318,9 @@ function FailureContent({ error }: FailureContentProps): React.ReactElement {
           ? 'Not Logged In'
           : error === 'already-accepted-all'
           ? 'Schedules Already Accepted'
-          : "Something's wrong here.."}
+          : error === 'accepting-self-schedule'
+          ? 'Your Own Invite'
+          : 'Something Went Wrong'}
       </div>
       <div className="error-message">
         {error === 'invalid-invite' ? (
@@ -335,10 +337,15 @@ function FailureContent({ error }: FailureContentProps): React.ReactElement {
           <span>Login to add your friend&apos;s schedule to your view.</span>
         ) : error === 'already-accepted-all' ? (
           <span>You have already accepted these schedules from the user!</span>
+        ) : error === 'accepting-self-schedule' ? (
+          <span>
+            This link is for your friends. Send it to them, and they can see
+            your schedule.
+          </span>
         ) : (
           <span>
-            An unknown error occurred on our end, please ask the user for a new
-            invite!
+            Please check your internet connection and open the invite link
+            again. If that doesn&apos;t help, ask the user for a new invite.
           </span>
         )}
       </div>
