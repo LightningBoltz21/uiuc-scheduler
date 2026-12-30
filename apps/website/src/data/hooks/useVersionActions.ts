@@ -2,6 +2,7 @@ import { castDraft, Draft, Immutable } from 'immer';
 import { useCallback } from 'react';
 
 import { softError, ErrorWithFields } from '../../log';
+import { lexicographicCompare } from '../../utils/misc';
 import {
   defaultSchedule,
   generateScheduleVersionId,
@@ -100,21 +101,14 @@ export default function useVersionActions({
             return;
           }
 
-          // Select the previous version if we can
-          // by sorting all versions by their createdAt date.
+          // Select the previous version in the menu, which lists them by their
+          // createdAt date. For the first one, select the next.
           const sorted = entries.sort(([, a], [, b]) =>
-            a.createdAt > b.createdAt ? 0 : 1
+            lexicographicCompare(a.createdAt, b.createdAt)
           );
-          const indexOfDeleting = sorted.findIndex(
-            ([versionId]) => versionId === id
-          );
-          if (indexOfDeleting === -1) return;
-
-          const newIndex = Math.max(indexOfDeleting - 1, 0);
-
-          // If the remaining versions isn't empty,
-          // then this index must be valid
-          setVersion(sorted[newIndex]?.[0] ?? '');
+          const index = sorted.findIndex(([versionId]) => versionId === id);
+          const next = sorted[index - 1] ?? sorted[index + 1];
+          setVersion(next?.[0] ?? '');
         } else {
           // Just delete the version
           delete draft.versions[id];
