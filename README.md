@@ -125,7 +125,7 @@ Schedules themselves are read and written directly from the browser to Firestore
 
 ### Website Deployment
 
-The website automatically deploys to GitHub Pages when changes under `apps/website/` are pushed to the `main` branch. The workflow also downloads the crawler's JSON output from the `gh-pages` branch into the build, so the term data served with the site is refreshed on each deploy, and purges the Cloudflare cache afterward.
+The website automatically deploys to GitHub Pages when changes under `apps/website/` are pushed to the `main` branch. The workflow also downloads the crawler's JSON output from the `gh-pages` branch into the build, so the term data served with the site is refreshed on each deploy, and purges the Cloudflare cache afterward. It only goes live if the tests pass and the finished site shows a schedule in Chrome (`node scripts/openSite.js build`). Otherwise the live site stays as it is.
 
 Browsers keep a copy of the page, its scripts and its styles, so that the site opens quickly on slow connections. New versions still show up right away, unless the connection takes longer than 0.3 seconds to answer; then they show up on the next visit. [service-worker.js](apps/website/public/service-worker.js) does this, and explains how to turn it off.
 
