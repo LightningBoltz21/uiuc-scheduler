@@ -70,12 +70,14 @@ export default function Section({
 
   const excludeSection = useCallback(
     (sect: SectionBean) => {
+      // This removes the section from the list, so `onMouseLeave` never runs
+      setOverlayCrns([]);
       patchSchedule({
         excludedCrns: [...excludedCrns, sect.crn],
         pinnedCrns: pinnedCrns.filter((crn) => crn !== sect.crn),
       });
     },
-    [pinnedCrns, excludedCrns, patchSchedule]
+    [pinnedCrns, excludedCrns, patchSchedule, setOverlayCrns]
   );
 
   const pinSection = useCallback(
