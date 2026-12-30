@@ -13,6 +13,12 @@
       flex: 1;
       display: flex;
       cursor: pointer;
+
+      input {
+        flex: 1;
+        margin: 0;
+        cursor: pointer;
+      }
     }
   }
 }
