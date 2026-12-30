@@ -75,23 +75,33 @@ export default function linkSections(sections: Section[]): LinkedSections {
     return { lectures: [], labs: [], others: sections };
   }
 
-  // Labs without a lecture of their own letter go with any lecture
-  // (in PHYS 211, the lectures start with A and the discussions with D)
   const letters = new Set(lectures.map(getLetter));
-  const sharedLabs = labs.filter((lab) => !letters.has(getLetter(lab)));
-  lectures.forEach((lecture) => {
+  const getOwnLabs = (lecture: Section): Section[] => {
     const letter = getLetter(lecture);
-    const ownLabs = labs.filter(
-      (lab) => letter !== null && getLetter(lab) === letter
-    );
+    return labs.filter((lab) => letter !== null && getLetter(lab) === letter);
+  };
+  // Some labs have the letter of no lecture. They go with the lectures that
+  // have no labs of their own (in PHYS 211, lectures start with A, discussions
+  // with D), or else they are another choice (like an online discussion).
+  const otherLabs = labs.filter((lab) => !letters.has(getLetter(lab)));
+  const isAnyWithoutLabs = lectures.some(
+    (lecture) => getOwnLabs(lecture).length === 0
+  );
+  lectures.forEach((lecture) => {
+    const ownLabs = getOwnLabs(lecture);
+    if (ownLabs.length === 0) {
+      lecture.labGroups = groupByPart(otherLabs);
+      return;
+    }
     const ownParts = new Set(ownLabs.map(getPart));
-    const candidates = labs.filter(
-      (lab) =>
-        ownLabs.includes(lab) ||
-        (sharedLabs.includes(lab) &&
-          (ownParts.size < 2 || ownParts.has(getPart(lab))))
+    const alternatives = isAnyWithoutLabs
+      ? []
+      : otherLabs.filter(
+          (lab) => ownParts.size === 1 || ownParts.has(getPart(lab))
+        );
+    lecture.labGroups = groupByPart(
+      labs.filter((lab) => ownLabs.includes(lab) || alternatives.includes(lab))
     );
-    lecture.labGroups = groupByPart(candidates);
   });
 
   return {

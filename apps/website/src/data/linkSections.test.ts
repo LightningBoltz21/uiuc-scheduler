@@ -80,6 +80,18 @@ describe('linkSections', () => {
     ).toEqual(['AL1 AD1', 'AL1 OD1']);
   });
 
+  it('gives labs that no lecture has claimed to the lectures without any', () => {
+    // FIN 221
+    expect(
+      getSuggestions({
+        AL1: 'Lecture',
+        RL4: 'Lecture',
+        D02: 'Discussion/Recitation',
+        R01: 'Discussion/Recitation',
+      })
+    ).toEqual(['AL1 D02', 'RL4 R01']);
+  });
+
   it.each([
     // TAM 211, CHEM 232 and PHIL 103
     [{ AE1: 'Lecture-Discussion', AD1: 'Discussion/Recitation' }, 'AE1 AD1'],
