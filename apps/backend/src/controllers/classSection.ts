@@ -25,6 +25,14 @@ const DOWNLOAD_TIMEOUT_MS = 10 * 1000;
 /** Most course pages kept at once; the oldest is dropped first */
 const MAX_CACHED_PAGES = 200;
 
+/** The first three are used in the address of the course page */
+const PARAMETER_FORMATS: Record<string, RegExp> = {
+  term: /^\d{6}$/,
+  subject: /^[A-Z]{2,5}$/i,
+  courseNumber: /^\d{3}$/,
+  crn: /^\d{5}$/,
+};
+
 interface CoursePage {
   fetchedAt: number;
   /** A promise, so that lookups arriving together share one download */
@@ -186,20 +194,21 @@ const reply = (status: number, message: string): HttpResponseInit => ({
 export const ClassSectionProxy = async (
   query: Record<string, string>
 ): Promise<HttpResponseInit> => {
-  const { term, subject, courseNumber, crn } = query;
-
-  if (!term || !subject || !courseNumber || !crn) {
+  const invalid = Object.keys(PARAMETER_FORMATS).filter(
+    (name) => !PARAMETER_FORMATS[name].test(query[name] ?? "")
+  );
+  if (invalid.length > 0) {
     return reply(
       400,
-      "Missing required query parameters: term, subject, courseNumber, crn"
+      `Missing or invalid query parameters: ${invalid.join(", ")}`
     );
   }
+  const { term, subject, courseNumber, crn } = query;
 
   try {
     // Convert term format: 202602 -> 2026/spring
-    const termStr = String(term);
-    const year = termStr.substring(0, 4);
-    const monthCode = termStr.substring(4, 6);
+    const year = term.substring(0, 4);
+    const monthCode = term.substring(4, 6);
 
     const semesterMap: Record<string, string> = {
       "01": "spring",
@@ -213,7 +222,7 @@ export const ClassSectionProxy = async (
 
     const semester = semesterMap[monthCode];
 
-    if (!year || !semester) {
+    if (!semester) {
       return reply(
         400,
         "Invalid term format. Expected: YYYYMM (e.g., 202602 for Spring 2026)"
@@ -223,7 +232,7 @@ export const ClassSectionProxy = async (
     const url = `${UIUC_BASE_URL}/schedule/${year}/${semester}/${subject}/${courseNumber}`;
 
     const { fetchedAt, sections } = getCoursePage(url);
-    const section = (await sections).get(String(crn));
+    const section = (await sections).get(crn);
 
     if (!section) {
       return reply(404, `Section with CRN ${crn} not found`);
