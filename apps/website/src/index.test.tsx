@@ -149,6 +149,9 @@ describe('the website', () => {
     expect(getTexts('.course-list .course-title')).toEqual(['About LAW 794']);
     // "Download image" takes a picture of this one, which nobody sees
     expect(getTexts('.capture-container .course-id')).toEqual(['LAW 794']);
+    // Safari would scroll to it when it finds text there
+    const capture = document.querySelector('.capture-container');
+    expect(capture?.hasAttribute('inert')).toBe(true);
     expect(screen.queryByText(SAMPLE_BANNER)).toBeNull();
   });
 
