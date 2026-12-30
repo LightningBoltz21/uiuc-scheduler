@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    name: ${{ matrix.folder }}
+    name: ${{ matrix.name || matrix.folder }}
     runs-on: ubuntu-latest
     strategy:
       # One failing app shouldn't hide the results of the others
@@ -23,6 +23,12 @@ jobs:
             node: 18
             lockfile: yarn.lock
             test: yarn lint && yarn tsc --noEmit && yarn test
+          - folder: apps/website
+            name: apps/website in Chrome
+            node: 18
+            lockfile: yarn.lock
+            # Without course data in `build`, this makes up some
+            test: CI=false yarn build && node scripts/openSite.js build
           - folder: apps/backend
             node: 24
             lockfile: package-lock.json
