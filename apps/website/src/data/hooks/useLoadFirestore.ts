@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { LoadingState } from '../../types';
 import { exponentialBackoff } from '../../utils/misc';
+import { isOutdated, openNewVersion } from '../../utils/newVersion';
 import { loadFirestore } from '../firebase';
 
 /**
@@ -23,6 +24,11 @@ export default function useLoadFirestore(): LoadingState<null> {
           return;
         } catch (err) {
           if (isCancelled) return;
+          // The file is gone if the website was updated since this page opened
+          if (await isOutdated()) {
+            await openNewVersion();
+            return;
+          }
           setState({
             type: 'error',
             error: err instanceof Error ? err : new Error(String(err)),
