@@ -84,7 +84,9 @@ export const createFriendInvitationLink = functions
 
         const sortedVersions = versions.sort();
 
-        // find and delete existing links for the same sender, term, and version
+        // Use the same link as last time if it still works. A new one would mean
+        // deleting the link that the sender may have sent to someone already.
+        const now = new Date();
         const existingInvites = await invitesCollection
           .where("sender", "==", senderId)
           .where("term", "==", term)
@@ -92,34 +94,31 @@ export const createFriendInvitationLink = functions
           .where("link", "==", true)
           .where("validFor", "==", validFor)
           .get();
-        const batch = firestore.batch();
-        existingInvites.forEach((doc) => {
-          batch.delete(doc.ref);
-        });
-        await batch.commit();
+        const isExpired = (
+          doc: (typeof existingInvites.docs)[number]
+        ): boolean =>
+          now.getTime() - doc.data().created.toMillis() >= validFor * 1000;
+        const reusable = existingInvites.docs.find((doc) => !isExpired(doc));
 
-        // create new invite record in db
+        const batch = firestore.batch();
+        existingInvites.docs
+          .filter(isExpired)
+          .forEach((doc) => batch.delete(doc.ref));
+        const inviteRef = reusable?.ref ?? invitesCollection.doc();
         const record: FriendInviteData = {
           sender: senderId,
           term,
           versions: sortedVersions,
-          created: admin.firestore.Timestamp.fromDate(new Date()),
+          created: admin.firestore.Timestamp.fromDate(now),
           link: true,
           validFor,
         };
-        let inviteId;
-        try {
-          // Add the invite data to the schedule of the sender
-          const addRes = await invitesCollection.add(record);
-          inviteId = addRes.id;
-        } catch {
-          return response
-            .status(400)
-            .json(apiError("Error saving new invite record"));
-        }
+        batch.set(inviteRef, record);
+        await batch.commit();
+
         return response
           .status(200)
-          .json({ link: redirectURL + `#/invite/${inviteId}` });
+          .json({ link: redirectURL + `#/invite/${inviteRef.id}` });
       } catch (err) {
         console.error(err);
         return response.status(400).json(apiError("Error creating invite"));
