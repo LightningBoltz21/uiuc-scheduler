@@ -4,6 +4,7 @@ export { default as Button } from './Button';
 export { default as Calendar } from './Calendar';
 export { default as CombinationContainer } from './CombinationContainer';
 export { default as Course } from './Course';
+export { default as Unlisted } from './Unlisted';
 export { default as CourseAdd } from './CourseAdd';
 export { default as CourseContainer } from './CourseContainer';
 export { default as EventAdd } from './EventAdd';

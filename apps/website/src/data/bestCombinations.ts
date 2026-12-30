@@ -300,7 +300,8 @@ function getBranches(
 }
 
 /**
- * Finds the `limit` best schedules that take all of the desired courses.
+ * Finds the `limit` best schedules that take all of the desired courses,
+ * except for those that aren't in Course Explorer any more.
  */
 export default function findBestCombinations({
   oscar,
@@ -346,9 +347,12 @@ export default function findBestCombinations({
 
   const courses: CourseOptions[] = [];
   let slotCount = 0;
-  for (const courseId of desiredCourses) {
-    const course = oscar.findCourse(courseId);
-    if (course === undefined) return { crnsList: [], hasMore: false };
+  // There is nothing to choose for courses that were cancelled.
+  // The course list says so.
+  const offeredCourses = desiredCourses.flatMap(
+    (courseId) => oscar.findCourse(courseId) ?? []
+  );
+  for (const course of offeredCourses) {
     const branches = getBranches(
       course,
       (section) => pinnedSet.has(section.crn),
