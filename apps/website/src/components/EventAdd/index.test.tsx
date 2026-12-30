@@ -90,6 +90,13 @@ describe('EventAdd', () => {
     expect(thursday.getAttribute('aria-pressed')).toBe('false');
   });
 
+  it('marks the times that are still empty', () => {
+    const { start, end } = renderForm();
+    fill(start, '10:00');
+    expect(start.className).toBe('');
+    expect(end.className).toBe('empty');
+  });
+
   it('has a name for every field', () => {
     const { start, end } = renderForm();
     expect(screen.getByLabelText('Start')).toBe(start);

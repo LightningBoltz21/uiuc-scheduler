@@ -59,6 +59,11 @@
           input[type="time"] {
             min-height: 2.5rem;
 
+            // Safari shows "12:30 PM" in here, as if it was filled in
+            &.empty:not(:focus) {
+              opacity: $opacity-inactive;
+            }
+
             &::-webkit-calendar-picker-indicator {
               display: none;
             }
