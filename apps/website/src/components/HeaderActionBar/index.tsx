@@ -4,9 +4,10 @@ import {
   faPaste,
   faCaretDown,
   faMugHot,
+  faCircleCheck,
 } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 
 import { Button } from '..';
 import {
@@ -24,13 +25,17 @@ import './stylesheet.scss';
 
 export type HeaderActionBarProps = {
   accountState: AccountContextValue | { type: 'loading' };
-  onCopyCrns?: () => void;
+  /** Returns whether they were copied */
+  onCopyCrns?: () => boolean;
   enableCopyCrns?: boolean;
   onExportCalendar?: () => void;
   enableExportCalendar?: boolean;
   onDownloadCalendar?: () => void;
   enableDownloadCalendar?: boolean;
 };
+
+// How long the "Export" button says "Copied!"
+const COPIED_MS = 3000;
 
 /**
  * Displays the icon buttons (with optional text)
@@ -41,13 +46,21 @@ export type HeaderActionBarProps = {
  */
 export default function HeaderActionBar({
   accountState,
-  onCopyCrns = (): void => undefined,
+  onCopyCrns = (): boolean => false,
   enableCopyCrns = false,
   onExportCalendar = (): void => undefined,
   enableExportCalendar = false,
   onDownloadCalendar = (): void => undefined,
   enableDownloadCalendar = false,
 }: HeaderActionBarProps): React.ReactElement {
+  // The number of times that the CRNs were copied while the message is shown
+  const [copies, setCopies] = useState(0);
+  useEffect(() => {
+    if (copies === 0) return undefined;
+    const timeout = setTimeout(() => setCopies(0), COPIED_MS);
+    return (): void => clearTimeout(timeout);
+  }, [copies]);
+
   // Coalesce the export options into the props for a single <DropdownMenu>
   const enableExport =
     enableCopyCrns || enableDownloadCalendar || enableExportCalendar;
@@ -72,7 +85,9 @@ export default function HeaderActionBar({
     exportActions.push({
       label: 'Copy CRNs to clipboard',
       icon: faPaste,
-      onClick: onCopyCrns,
+      onClick: (): void => {
+        if (onCopyCrns()) setCopies(copies + 1);
+      },
       id: 'export-copy-crn',
     });
   }
@@ -103,15 +118,28 @@ export default function HeaderActionBar({
       </Button>
 
       <DropdownMenu
-        label="Export"
+        label={copies > 0 ? 'Copied!' : 'Export'}
         disabled={!enableExport}
         items={exportActions}
         menuAnchor={shouldRightAnchorExportDropdown ? 'right' : 'left'}
         className="header-action-bar__button"
       >
         <div className="header-action-bar__export-dropdown-content">
-          <ShareIcon className="header-action-bar__button-icon" />
-          <div className="header-action-bar__button-text">Export</div>
+          {copies > 0 ? (
+            <>
+              <FontAwesomeIcon
+                className="header-action-bar__button-icon"
+                fixedWidth
+                icon={faCircleCheck}
+              />
+              <div>Copied!</div>
+            </>
+          ) : (
+            <>
+              <ShareIcon className="header-action-bar__button-icon" />
+              <div className="header-action-bar__button-text">Export</div>
+            </>
+          )}
           <FontAwesomeIcon fixedWidth icon={faCaretDown} />
         </div>
       </DropdownMenu>

@@ -109,7 +109,7 @@ export function AppMobileNav({
 }
 
 type AppMobileNavDisplayProps = {
-  onCopyCrns?: () => void;
+  onCopyCrns?: () => boolean;
   enableCopyCrns?: boolean;
   onExportCalendar?: () => void;
   enableExportCalendar?: boolean;

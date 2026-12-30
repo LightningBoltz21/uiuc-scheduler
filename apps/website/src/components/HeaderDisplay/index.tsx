@@ -48,7 +48,7 @@ export type HeaderDisplayProps = {
   onChangeTab: (newTab: number) => void;
   onToggleMenu: () => void;
   tabs: string[];
-  onCopyCrns?: () => void;
+  onCopyCrns?: () => boolean;
   enableCopyCrns?: boolean;
   onExportCalendar?: () => void;
   enableExportCalendar?: boolean;
