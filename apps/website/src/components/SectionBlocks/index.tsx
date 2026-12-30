@@ -1,6 +1,6 @@
 import React, { useContext } from 'react';
 
-import { periodToString } from '../../utils/misc';
+import { periodToString, unique } from '../../utils/misc';
 import { ScheduleContext } from '../../contexts';
 import { Period } from '../../types';
 import { TimeBlocks } from '..';
@@ -60,6 +60,17 @@ export default function SectionBlocks({
         const { period } = meeting;
         if (period == null) return;
 
+        // Some classes have two rooms at the same time. Their blocks would
+        // cover each other, so show one block with both rooms.
+        const sameTime = section.meetings.filter(
+          (other) =>
+            other.period?.start === period.start &&
+            other.period.end === period.end &&
+            other.days.join('') === meeting.days.join('')
+        );
+        if (sameTime[0] !== meeting) return;
+        const rooms = unique(sameTime.map(({ where }) => where)).join(' & ');
+
         return (
           <TimeBlocks
             key={`${section.course.id}-${section.id}-${i}`}
@@ -84,7 +95,7 @@ export default function SectionBlocks({
               },
               {
                 className: 'where',
-                content: meeting.where,
+                content: rooms,
               },
               {
                 className: 'instructors',
@@ -105,7 +116,7 @@ export default function SectionBlocks({
               },
               {
                 name: 'Location',
-                content: meeting.where,
+                content: rooms,
               },
               {
                 name: 'CRN',
