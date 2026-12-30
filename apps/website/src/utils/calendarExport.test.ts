@@ -65,8 +65,14 @@ function exportMeeting(
   return [...mockExported];
 }
 
-const day = (date: Date | string | undefined): string =>
-  new Date(date ?? '').toDateString();
+const day = (date: Date | undefined): string => date?.toDateString() ?? '';
+
+/** The day in Chicago, wherever this test runs */
+const lastDay = (exported: Exported | undefined): string =>
+  new Date(exported?.rule.until ?? '').toLocaleDateString('en-US', {
+    timeZone: 'America/Chicago',
+    dateStyle: 'full',
+  });
 
 describe('exportCoursesToCalendar', () => {
   it('starts and ends a class with the term when its dates are unknown', () => {
@@ -74,20 +80,20 @@ describe('exportCoursesToCalendar', () => {
     expect(day(exported?.begin)).toBe('Wed Jan 06 2027');
     expect(exported?.begin.getHours()).toBe(10);
     expect(exported?.end.getMinutes()).toBe(50);
-    expect(day(exported?.rule.until)).toBe('Mon May 10 2027');
+    expect(lastDay(exported)).toBe('Monday, May 10, 2027');
     expect(exported?.rule.byday).toEqual(['MO', 'WE', 'FR']);
   });
 
   it('uses the dates of the class when they are known', () => {
     const [exported] = exportMeeting({ days: 'TR', dates: FIRST_HALF });
     expect(day(exported?.begin)).toBe('Tue Jan 19 2027');
-    expect(day(exported?.rule.until)).toBe('Fri Mar 12 2027');
+    expect(lastDay(exported)).toBe('Friday, March 12, 2027');
   });
 
   it('keeps winter classes in the winter', () => {
     const [exported] = exportMeeting({ days: 'M' }, '202712');
     expect(day(exported?.begin)).toBe('Mon Dec 21 2026');
-    expect(day(exported?.rule.until)).toBe('Wed Jan 20 2027');
+    expect(lastDay(exported)).toBe('Wednesday, January 20, 2027');
   });
 
   it('exports classes that only meet on a weekend', () => {
@@ -110,6 +116,6 @@ describe('exportCoursesToCalendar', () => {
     const [, exported] = exportMeeting({ days: 'M' }, '202702', [event]);
     expect(exported?.subject).toBe('Work');
     expect(day(exported?.begin)).toBe('Fri Jan 08 2027');
-    expect(day(exported?.rule.until)).toBe('Mon May 10 2027');
+    expect(lastDay(exported)).toBe('Monday, May 10, 2027');
   });
 });
