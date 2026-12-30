@@ -22,6 +22,14 @@ export type EventAddProps = {
   setFormShown?: (next: boolean) => void;
 };
 
+const DAY_NAMES: Record<string, string> = {
+  M: 'Monday',
+  T: 'Tuesday',
+  W: 'Wednesday',
+  R: 'Thursday',
+  F: 'Friday',
+};
+
 /** Gets the minutes since midnight, or -1 if there is no time yet */
 function parseTime(time: string): number {
   const split = time.split(':').map((str) => Number(str));
@@ -130,7 +138,7 @@ export default function EventAdd({
   ]);
 
   const handleKeyDown = useCallback(
-    (e: KeyboardEvent<HTMLInputElement>): void => {
+    (e: KeyboardEvent<HTMLElement>): void => {
       if (e.key === 'Enter') {
         if (!submitDisabled) {
           onSubmit();
@@ -184,12 +192,16 @@ export default function EventAdd({
               </td>
               <td className="tag-container">
                 {DAYS.map((tag) => (
-                  <div
+                  <button
+                    type="button"
                     key={tag}
                     className={classes(
                       'tag',
                       selectedTags.includes(tag) && 'active'
                     )}
+                    title={DAY_NAMES[tag]}
+                    aria-label={DAY_NAMES[tag]}
+                    aria-pressed={selectedTags.includes(tag)}
                     onClick={(): void => {
                       if (selectedTags.includes(tag)) {
                         setSelectedTags(selectedTags.filter((x) => x !== tag));
@@ -197,10 +209,13 @@ export default function EventAdd({
                         setSelectedTags([...selectedTags, tag]);
                       }
                     }}
-                    onKeyDown={handleKeyDown}
+                    onKeyDown={(e): void => {
+                      // Here, Enter chooses the day
+                      if (e.key !== 'Enter') handleKeyDown(e);
+                    }}
                   >
                     {tag}
-                  </div>
+                  </button>
                 ))}
               </td>
             </tr>
@@ -213,6 +228,7 @@ export default function EventAdd({
               <td className="input">
                 <input
                   type="time"
+                  aria-label="Start"
                   value={start}
                   onChange={(e): void => setStart(e.target.value)}
                   onKeyDown={handleKeyDown}
@@ -228,6 +244,7 @@ export default function EventAdd({
               <td className="input">
                 <input
                   type="time"
+                  aria-label="End"
                   value={end}
                   onChange={(e): void => setEnd(e.target.value)}
                   onKeyDown={handleKeyDown}
