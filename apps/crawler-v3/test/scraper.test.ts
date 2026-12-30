@@ -63,6 +63,7 @@ test('reads a course and a normal section', () => {
         scheduleType: 'Lecture',
         creditHours: null,
         attributes: [],
+        title: null,
         dateRange: 'Jan 19, 2027 - May 5, 2027',
         meetings: [
           {
@@ -101,6 +102,19 @@ test('marks arranged times, online sections and unassigned rooms', () => {
     ['B', [['F', 540, 'TBA', null, 'Unassigned Instructor']]],
     ['C', [['', -2, 'TBA', null, 'Unassigned Instructor']]]
   ]);
+});
+
+test('keeps the title of a section that has its own', () => {
+  const { courses } = buildTermData([
+    parseSections(
+      `<detailedSection id="1">
+        <sectionTitle>Applied Large Language Models</sectionTitle>
+      </detailedSection>
+      <detailedSection id="2"></detailedSection>`
+    )
+  ]);
+  const titles = Object.values(courses['CS 101']![1]).map(section => section[7]);
+  assert.deepEqual(titles, ['Applied Large Language Models', undefined]);
 });
 
 test('lists all of a section\'s instructors once on every meeting', () => {

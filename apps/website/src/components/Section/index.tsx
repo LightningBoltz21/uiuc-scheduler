@@ -101,6 +101,9 @@ export default function Section({
       label={
         <div className="section-label">
           <span className="section-id">{section.id}</span>
+          {section.title && (
+            <span className="section-title">{section.title}</span>
+          )}
           <span className="schedule-type">{section.scheduleType}</span>
         </div>
       }

@@ -170,6 +170,7 @@ function parseSection(
     scheduleType: childText(meetingEls[0], 'type') || 'Lecture',
     creditHours: parseCredits(childText(sectionEl, 'creditHours')),
     attributes: [],
+    title: childText(sectionEl, 'sectionTitle') || null,
     dateRange: parseDateRange(
       childText(sectionEl, 'startDate'),
       childText(sectionEl, 'endDate')

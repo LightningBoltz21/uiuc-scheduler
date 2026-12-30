@@ -179,7 +179,11 @@ export type CrawlerSection = [
    * integer index into caches.gradeBases,
    * specifying the grading scheme of the class
    */
-  gradeBaseIndex: number
+  gradeBaseIndex: number,
+  /**
+   * title of this section, if it has its own (like the topics of CS 498)
+   */
+  title?: string
 ];
 
 // Caches type (imported as `CrawlerCaches`):

@@ -37,7 +37,7 @@ export type Course = [
 
 /**
  * Section tuple structure (matches frontend SectionConstructionData):
- * [crn, meetings, credits, scheduleTypeIndex, campusIndex, attributeIndices, gradeBasisIndex]
+ * [crn, meetings, credits, scheduleTypeIndex, campusIndex, attributeIndices, gradeBasisIndex, title]
  */
 export type Section = [
   string,                           // 0: CRN (Course Reference Number)
@@ -46,7 +46,8 @@ export type Section = [
   number,                           // 3: Schedule type index (into caches.scheduleTypes)
   number,                           // 4: Campus index (into caches.campuses)
   number[],                         // 5: Attribute indices (into caches.attributes)
-  number                            // 6: Grade basis index (into caches.gradeBases)
+  number,                           // 6: Grade basis index (into caches.gradeBases)
+  string?                           // 7: Title, if it has its own (e.g., a topic of CS 498)
 ];
 
 /**
@@ -105,6 +106,7 @@ export interface ScrapedSection {
   scheduleType: string;           // e.g., "Lecture", "Lab"
   creditHours: number | null;     // null if it only says how many the course has
   attributes: string[];
+  title: string | null;           // e.g., "Applied Large Language Models" in CS 498
   dateRange: string | null;       // e.g., "Jan 19, 2027 - May 5, 2027"
   meetings: ScrapedMeeting[];
 }

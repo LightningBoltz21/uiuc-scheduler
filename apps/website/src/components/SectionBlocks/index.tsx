@@ -98,6 +98,7 @@ export default function SectionBlocks({
                 name: 'Course Name',
                 content: section.course.title,
               },
+              { name: 'Section Title', content: section.title },
               {
                 name: 'Instructors',
                 content: meeting.instructors.join(', ') || 'TBA',

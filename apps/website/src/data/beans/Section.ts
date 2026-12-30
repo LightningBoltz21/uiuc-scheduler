@@ -28,13 +28,17 @@ type SectionConstructionData = [
   scheduleTypeIndex: number,
   campusIndex: number,
   attributeIndices: number[],
-  gradeBasisIndex: number
+  gradeBasisIndex: number,
+  title?: string
 ];
 
 export default class Section {
   course: Course;
 
   id: string;
+
+  /** Only set if it has its own, like the topics of CS 498 */
+  title: string | undefined;
 
   crn: string;
 
@@ -63,10 +67,11 @@ export default class Section {
     data: SectionConstructionData
   ) {
     this.term = oscar.term;
-    const [crn, meetings, credits, scheduleTypeIndex] = data;
+    const [crn, meetings, credits, scheduleTypeIndex, , , , title] = data;
 
     this.course = course;
     this.id = sectionId;
+    this.title = title;
     this.crn = crn;
     this.seating = [[], 0];
     this.credits = credits;

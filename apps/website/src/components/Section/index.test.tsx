@@ -6,6 +6,7 @@ import '../../data/beans/Oscar';
 import Section from '.';
 import { Section as SectionBean } from '../../data/beans';
 import { Seating } from '../../data/beans/Section';
+import { makeCourse, makeOscar, makeSection } from '../../utils/testOscar';
 
 // Stands in for the availability tooltip, so that the test can open & close it
 type TooltipProps = { afterShow?: () => void; afterHide?: () => void };
@@ -20,10 +21,17 @@ jest.mock('../Tooltip', () => ({
 // Importing every component would include the map library
 jest.mock('..', () => ({
   ActionRow: ({
+    label,
     children,
   }: {
+    label: React.ReactNode;
     children: React.ReactNode;
-  }): React.ReactElement => <div>{children}</div>,
+  }): React.ReactElement => (
+    <div>
+      {label}
+      {children}
+    </div>
+  ),
 }));
 
 const fetchSeating = jest.fn<Promise<Seating>, [string]>();
@@ -88,4 +96,27 @@ describe('Section availability', () => {
     await wait(1000);
     expect(fetchSeating).toHaveBeenCalledTimes(0);
   });
+});
+
+it('shows the title of a topics class', () => {
+  const topicsSection = makeSection('10001', []);
+  topicsSection[7] = 'Applied Large Language Models';
+  const oscar = makeOscar({
+    'CS 498': makeCourse('Special Topics', {
+      ALL: topicsSection,
+      OTH: makeSection('10002', []),
+    }),
+  });
+  const getLabel = (crn: string): string | null => {
+    const { container } = render(
+      <Section
+        section={oscar.findSection(crn) as SectionBean}
+        pinned={false}
+        color={undefined}
+      />
+    );
+    return container.querySelector('.section-label')?.textContent ?? null;
+  };
+  expect(getLabel('10001')).toBe('ALLApplied Large Language ModelsLecture');
+  expect(getLabel('10002')).toBe('OTHLecture');
 });
