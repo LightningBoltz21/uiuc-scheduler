@@ -2,7 +2,7 @@ import React, { useContext } from 'react';
 import { faAngleDown, faAngleUp } from '@fortawesome/free-solid-svg-icons';
 
 import { ActionRow } from '..';
-import { classes, getContentClassName } from '../../utils/misc';
+import { classes, getContentClassName, periodToString } from '../../utils/misc';
 import { Period } from '../../types';
 import { ThemeContext } from '../../contexts';
 
@@ -10,7 +10,7 @@ import './stylesheet.scss';
 
 export type Day = 'ALL' | 'M' | 'T' | 'W' | 'R' | 'F';
 
-export function isDay(rawDay: string): rawDay is Day {
+function isDay(rawDay: string): rawDay is Day {
   switch (rawDay) {
     case 'ALL':
     case 'M':
@@ -73,19 +73,6 @@ export default function DaySelection({
   const colorPalette =
     theme === 'dark' ? DARK_COLOR_PALETTE : LIGHT_COLOR_PALETTE;
 
-  const formatTime = (time: number): string => {
-    if (Math.floor(time / 60) >= 12) {
-      const adjustedHour = Math.floor(time / 60) % 12;
-      const hour = adjustedHour === 0 ? '12' : adjustedHour;
-      const minute = String(time % 60).padStart(2, '0');
-      return `${hour}:${minute}pm`;
-    }
-
-    const hour = Math.floor(time / 60);
-    const minute = String(time % 60).padStart(2, '0');
-    return `${hour}:${minute}am`;
-  };
-
   return (
     <div className="date-container">
       {Object.keys(courseDateMap).map((date, i) => {
@@ -121,24 +108,15 @@ export default function DaySelection({
                       : 'No classes this day!'}
                   </div>
                 ) : (
-                  courses.map((course) => {
-                    let timeLabel = 'TBA';
-                    const { times } = course;
-                    if (times != null) {
-                      const { start, end } = times;
-                      timeLabel = `${formatTime(start)} - ${formatTime(end)}`;
-                    }
-
-                    return (
-                      <div className="course-content" key={course.id}>
-                        <div className="course-id">{course.id}</div>
-                        <span className="course-row">{course.title}</span>
-                        <span className="course-row">
-                          {course.daysOfWeek} {timeLabel}
-                        </span>
-                      </div>
-                    );
-                  })
+                  courses.map((course, courseIndex) => (
+                    <div className="course-content" key={courseIndex}>
+                      <div className="course-id">{course.id}</div>
+                      <span className="course-row">{course.title}</span>
+                      <span className="course-row">
+                        {course.daysOfWeek} {periodToString(course.times)}
+                      </span>
+                    </div>
+                  ))
                 )}
               </div>
             )}

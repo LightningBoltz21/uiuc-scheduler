@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 
 import Oscar from '../../data/beans/Oscar';
 import { ScheduleContext, ScheduleContextValue } from '../../contexts';
@@ -51,14 +51,29 @@ const makeSection = (crn: string, location: number): CrawlerSection => [
   0,
 ];
 
+// The lab is somewhere else than the lecture, and has no set time
+const SECTION_WITH_TWO_PLACES: CrawlerSection = [
+  '10003',
+  [
+    [1, 'W', 'Lab', 2, [], 0, -1, -1],
+    [0, 'MW', 'Lecture', 1, [], 0, -1, -1],
+  ],
+  3,
+  0,
+  0,
+  [],
+  0,
+];
+
 const oscar = new Oscar(
   {
     courses: {
       'CS 225': ['Known', { AL1: makeSection('10001', 1) }, undefined, null],
       'CS 233': ['Unknown', { AL2: makeSection('10002', 0) }, undefined, null],
+      'ABE 128': ['Two', { LB1: SECTION_WITH_TWO_PLACES }, undefined, null],
     },
     caches: {
-      periods: ['900 - 950'],
+      periods: ['900 - 950', 'ARRANGED'],
       dateRanges: ['Jan 19, 2027 - May 5, 2027'],
       scheduleTypes: ['Lecture'],
       campuses: [],
@@ -68,6 +83,7 @@ const oscar = new Oscar(
       locations: [
         { lat: null, long: null },
         { lat: 40.1138, long: -88.2249 },
+        { lat: 40.1028, long: -88.2243 },
       ],
       finalDates: [],
       finalTimes: [],
@@ -96,5 +112,33 @@ describe('Map', () => {
     expect(
       screen.getByText('Undetermined').parentElement?.textContent
     ).toContain('CS 233 AL2');
+  });
+
+  it('shows every meeting of a class, on the right day', () => {
+    const value = [
+      { oscar, pinnedCrns: ['10001', '10003'] },
+    ] as unknown as ScheduleContextValue;
+    const { container } = render(
+      <ScheduleContext.Provider value={value}>
+        <Map />
+      </ScheduleContext.Provider>
+    );
+    const getPins = (): string[] =>
+      Array.from(container.querySelectorAll('.pin-text')).map(
+        (pin) => pin.textContent ?? ''
+      );
+    const open = (label: string): void => {
+      const row = screen.getByText(label).closest('.day-select');
+      fireEvent.click(row?.querySelector('.action') as Element);
+    };
+    expect(getPins()).toEqual(['CS 225 AL1ABE 128 LB1', 'ABE 128 LB1']);
+
+    open('Monday');
+    expect(getPins()).toEqual(['CS 225 AL1ABE 128 LB1']);
+    open('Wednesday');
+    expect(getPins()).toEqual(['ABE 128 LB1', 'CS 225 AL1ABE 128 LB1']);
+    screen.getByText('W ARRANGED');
+    open('Tuesday');
+    expect(getPins()).toEqual([]);
   });
 });
