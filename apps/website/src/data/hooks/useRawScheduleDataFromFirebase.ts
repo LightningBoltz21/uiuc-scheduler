@@ -5,7 +5,8 @@ import { SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
 import addGuestSchedules from '../addGuestSchedules';
-import { schedulesCollection } from '../firebase';
+import { db, schedulesCollection } from '../firebase';
+import { unmarkGuest } from '../guestMark';
 import migrateScheduleData from '../migrations';
 import {
   asSeededSampleSchedule,
@@ -81,6 +82,8 @@ export default function useRawScheduleDataFromFirebase(
     );
     finishedSignIns.add(account);
     setIsAddingGuest(false);
+    // Until the cloud has them, the next visit has to try again
+    db.waitForPendingWrites().then(unmarkGuest, () => undefined);
   }, [account, isAddingGuest, isLoaded, setCleanData]);
 
   if (state.type !== 'loaded') return state;

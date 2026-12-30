@@ -5,6 +5,7 @@ import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
 import { sleep } from '../../utils/misc';
 import { db, firebase, isAuthEnabled } from '../firebase';
+import { isMarkedAsGuest, markGuest } from '../guestMark';
 
 // How long signing out waits for the last edits. That's enough on slow
 // connections, and without one, there is no point in waiting longer.
@@ -52,6 +53,7 @@ export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
       .onAuthStateChanged((user) => {
         if (user === null) {
           wasSignedOut.current = true;
+          markGuest();
           setAccountState({ type: 'signedOut' });
         } else {
           let provider: string | null = null;
@@ -66,7 +68,7 @@ export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
             name: user.displayName,
             email: user.email,
             id: user.uid,
-            hasJustSignedIn: wasSignedOut.current,
+            hasJustSignedIn: wasSignedOut.current || isMarkedAsGuest(),
             getToken: (): Promise<string> => {
               const { currentUser } = firebase.auth();
               if (!currentUser) {
