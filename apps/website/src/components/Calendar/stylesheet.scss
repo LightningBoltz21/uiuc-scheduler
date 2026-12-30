@@ -104,6 +104,6 @@
   }
 }
 
-.mobile .Calendar:not(.capture) {
+.mobile .Calendar:not(.capture):not(.preview) {
   @include calendar-margin(0, 0);
 }
