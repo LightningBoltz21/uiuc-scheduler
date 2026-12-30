@@ -18,3 +18,9 @@ export type AccountContextValue = SignedOut | SignedIn;
 export const AccountContext = React.createContext<AccountContextValue>({
   type: 'signedOut',
 });
+
+/**
+ * Whether the app shows a copy of the account's schedules that can't be edited,
+ * because it's still connecting to the cloud
+ */
+export const IsViewOnlyContext = React.createContext(false);
