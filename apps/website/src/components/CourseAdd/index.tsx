@@ -3,6 +3,7 @@ import React, {
   KeyboardEvent,
   useCallback,
   useContext,
+  useEffect,
   useMemo,
   useRef,
   useState,
@@ -65,6 +66,22 @@ export default function CourseAdd({
       .filter((course) => !desiredCourses.includes(course.id))
       .sort((a, b) => a.number.localeCompare(b.number));
   }, [oscar, keyword, desiredCourses]);
+
+  // On phones, the keyboard hides most of the page. So move the text box to the
+  // top of the list, to make room for the courses below it.
+  const hasResults = courses.length > 0;
+  useEffect(() => {
+    if (!hasResults || !window.matchMedia('(hover: none)').matches) return;
+    const box = inputRef.current?.closest('.CourseAdd');
+    const list = box?.closest('.scroller');
+    if (!box || !list) return;
+    // The keyboard can push the top of the list out of the screen. Not
+    // `offsetTop`, which is wrong on iPhones then, and not `scrollIntoView`,
+    // which moves the page away as well.
+    const screenTop = (window.visualViewport?.pageTop ?? 0) - window.scrollY;
+    const top = Math.max(list.getBoundingClientRect().top, screenTop);
+    list.scrollTop += Math.max(0, box.getBoundingClientRect().top - top);
+  }, [hasResults]);
 
   const handleAddCourse = useCallback(
     (course: CourseBean) => {
