@@ -3,7 +3,7 @@ import * as firestore from "@google-cloud/firestore";
 
 // Add collection IDs here to include them in backups.
 // Leave empty to export all collections.
-const backedUpCollections = ["schedules"];
+const backedUpCollections = ["schedules", "friends", "friend-invites"];
 const bucket = "gs://uiuc-scheduler-d3c8c-firestore-backup";
 
 /**
