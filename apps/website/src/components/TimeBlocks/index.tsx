@@ -64,6 +64,9 @@ export type TimeBlocksProps = {
   ) => void;
 };
 
+/** The least height of a block, in minutes */
+const MIN_HEIGHT = 15;
+
 export function makeSizeInfoKey(period: Period): string {
   return [period.start, period.end].join('-');
 }
@@ -195,6 +198,12 @@ function MeetingDayBlock({
     disabled: !isSelected,
   });
   const duration = period.end - period.start;
+  // Some classes start before the first hour of the calendar
+  const top = Math.min(
+    Math.max(tempStart ?? period.start, OPEN),
+    CLOSE - MIN_HEIGHT
+  );
+  const bottom = Math.min((tempStart ?? period.start) + duration, CLOSE);
   const isDraft = color === undefined;
   const [isHovered, setIsHovered] = React.useState(false);
   const BlockElement = canBeTabFocused ? 'button' : 'div';
@@ -209,14 +218,12 @@ function MeetingDayBlock({
           isSelected && 'meeting--selected'
         )}
         style={{
-          top: `${
-            (((tempStart ?? period.start) - OPEN) / (CLOSE - OPEN)) * 100
-          }%`,
+          top: `${((top - OPEN) / (CLOSE - OPEN)) * 100}%`,
           left: `${
             DAYS.indexOf(day) * 20 + sizeInfo.rowIndex * (20 / sizeInfo.rowSize)
           }%`,
           height: `${
-            (Math.max(15, period.end - period.start) / (CLOSE - OPEN)) * 100
+            (Math.max(MIN_HEIGHT, bottom - top) / (CLOSE - OPEN)) * 100
           }%`,
           width: `${20 / sizeInfo.rowSize}%`,
           ...({

@@ -11,7 +11,7 @@ import { makeSizeInfoKey } from '../TimeBlocks';
 import { EventBlockPosition } from '../EventBlocks';
 import { SectionBlockPosition } from '../SectionBlocks';
 import EventDrag from '../EventDrag';
-import { Period, Event } from '../../types';
+import { Period, Event, Meeting } from '../../types';
 import useMedia from '../../hooks/useMedia';
 
 import './stylesheet.scss';
@@ -27,6 +27,13 @@ export type CalendarProps = {
   overlayFriendSchedules?: string[];
   isAutosized?: boolean;
 };
+
+/**
+ * Whether the calendar can show a class. It can't if the time is unknown,
+ * arranged (which is stored as -1), or completely before 8 am or after 10 pm.
+ */
+const isInView = ({ period }: Meeting): boolean =>
+  period !== undefined && period.end > OPEN && period.start < CLOSE;
 
 // Object for storing Event object and Meeting object in the same array.
 type CommonMeetingObject = {
@@ -123,16 +130,14 @@ export default function Calendar({
     .flatMap((crn) => {
       const section = oscar.findSection(crn);
       if (section == null) return null;
-      const temp = section.meetings
-        .filter((m) => m.period)
-        .map((meeting) => {
-          return {
-            id: crn,
-            days: meeting.days,
-            period: meeting.period,
-            event: false,
-          } as CommonMeetingObject;
-        });
+      const temp = section.meetings.filter(isInView).map((meeting) => {
+        return {
+          id: crn,
+          days: meeting.days,
+          period: meeting.period,
+          event: false,
+        } as CommonMeetingObject;
+      });
 
       return temp;
     })
@@ -197,16 +202,14 @@ export default function Calendar({
 
             const section = oscar.findSection(crn);
             if (section == null) return;
-            section.meetings
-              .filter((m) => m.period)
-              .forEach((meeting) => {
-                friendMeetings.push({
-                  id: `${schedule[0]}-${crn}`,
-                  days: meeting.days,
-                  period: meeting.period,
-                  event: false,
-                } as CommonMeetingObject);
-              });
+            section.meetings.filter(isInView).forEach((meeting) => {
+              friendMeetings.push({
+                id: `${schedule[0]}-${crn}`,
+                days: meeting.days,
+                period: meeting.period,
+                event: false,
+              } as CommonMeetingObject);
+            });
           });
           schedule[1].schedule.events.forEach((event) => {
             userEvents.push({
@@ -340,7 +343,8 @@ export default function Calendar({
     }
   });
 
-  // Filter for hidden sections (i.e., TBA and weekend sections)
+  // Filter for hidden sections (i.e., TBA, arranged, weekend and very early
+  // sections)
   const hiddenSections: Section[] = crns
     .map((crn) => oscar.findSection(crn))
     .filter(
@@ -348,7 +352,7 @@ export default function Calendar({
         section !== undefined &&
         section.meetings.some(
           (meeting) =>
-            meeting.period === undefined ||
+            !isInView(meeting) ||
             meeting.days.includes('S') ||
             meeting.days.includes('U')
         )
