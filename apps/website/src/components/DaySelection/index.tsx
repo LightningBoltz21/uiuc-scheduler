@@ -35,6 +35,8 @@ export type DaySelectionProps = {
   courseDateMap: Record<Day, CourseDateItem[]>;
   activeDay: Day | '';
   setActiveDay: (next: Day | '') => void;
+  /** Whether any section is selected, even if it has no set days */
+  hasSections: boolean;
 };
 
 const LIGHT_COLOR_PALETTE = [
@@ -58,6 +60,7 @@ export default function DaySelection({
   courseDateMap,
   activeDay,
   setActiveDay,
+  hasSections,
 }: DaySelectionProps): React.ReactElement {
   const daysOfTheWeek = [
     'All Days',
@@ -106,7 +109,9 @@ export default function DaySelection({
               <div className="dropdown-content">
                 {courses == null || courses.length === 0 ? (
                   <div className="course-content" style={{ padding: 8 }}>
-                    {activeDay === 'ALL'
+                    {!hasSections
+                      ? 'Select sections in the Scheduler tab to see them here.'
+                      : activeDay === 'ALL'
                       ? 'No classes this week!'
                       : 'No classes this day!'}
                   </div>
