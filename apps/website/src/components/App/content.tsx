@@ -81,8 +81,15 @@ function AppContentBase(): React.ReactElement {
             <Map />
           </Suspense>
         )}
-        {/* Fake calendar used to capture screenshots */}
-        <div className="capture-container" ref={captureRef}>
+        {/* Fake calendar used to capture screenshots. It's next to the page,
+        where nobody can see it. Without `inert`, finding text in the page in
+        Safari scrolls there, and there is no way to scroll back. */}
+        <div
+          className="capture-container"
+          ref={captureRef}
+          // React's types don't know this yet
+          {...{ inert: '' }}
+        >
           <Calendar className="fake-calendar" capture overlayCrns={[]} />
         </div>
       </ErrorBoundary>
