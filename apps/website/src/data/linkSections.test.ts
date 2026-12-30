@@ -11,14 +11,17 @@ import {
 function getSuggestions(
   sectionTypes: Record<string, string>,
   selected: string[] = [],
-  excluded: string[] = []
+  excluded: string[] = [],
+  titles: Record<string, string> = {}
 ): string[] {
   // The section IDs are also the CRNs here
   const sections = Object.fromEntries(
     Object.entries(sectionTypes).map(([id, type]) => {
       const typeIndex = SCHEDULE_TYPES.indexOf(type);
       expect(typeIndex).toBeGreaterThan(-1);
-      return [id, makeSection(id, [makeMeeting(TBA, 'M')], typeIndex)];
+      const section = makeSection(id, [makeMeeting(TBA, 'M')], typeIndex);
+      section[7] = titles[id];
+      return [id, section];
     })
   );
   const { crnsList } = makeOscar({
@@ -128,6 +131,33 @@ describe('linkSections', () => {
     expect(
       getSuggestions({ A: 'Online Lecture Discussion', B2: 'Laboratory' })
     ).toEqual(['A']);
+  });
+
+  it("doesn't pair the topics of a course with each other", () => {
+    // Like CS 199 and PSYC 496, where each topic can be taken alone
+    const types = {
+      ST1: 'Lecture',
+      SL1: 'Laboratory',
+      AL1: 'Lecture',
+      ADA: 'Discussion/Recitation',
+      ADB: 'Discussion/Recitation',
+    };
+    const [stars, assistants, java] = ['CS Stars', 'Assistants', 'Java'];
+    expect(getSuggestions(types)).toEqual(['ST1 SL1', 'AL1 ADA', 'AL1 ADB']);
+    expect(
+      getSuggestions(types, [], [], {
+        ST1: stars,
+        SL1: assistants,
+        AL1: java,
+        ADA: java,
+        ADB: java,
+      })
+    ).toEqual(['AL1 ADA', 'AL1 ADB', 'ST1', 'SL1']);
+  });
+
+  it('pairs sections if only some of them have the title', () => {
+    const types = { AL1: 'Lecture', ADA: 'Discussion/Recitation' };
+    expect(getSuggestions(types, [], [], { AL1: 'Java' })).toEqual(['AL1 ADA']);
   });
 
   describe('with selected sections', () => {
