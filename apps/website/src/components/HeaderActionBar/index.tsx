@@ -99,6 +99,7 @@ export default function HeaderActionBar({
       </Button>
 
       <DropdownMenu
+        label="Export"
         disabled={!enableExport}
         items={exportActions}
         menuAnchor={shouldRightAnchorExportDropdown ? 'right' : 'left'}

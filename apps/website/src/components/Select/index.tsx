@@ -12,6 +12,7 @@ import {
 import { classes } from '../../utils/misc';
 import { Button } from '..';
 import Spinner from '../Spinner';
+import useMenuKeys from './useMenuKeys';
 
 import './stylesheet.scss';
 
@@ -144,11 +145,13 @@ export default function Select<Id extends string | number>({
     if (e.key === 'Enter') {
       if (tryCommit()) {
         setOpened(false);
+        triggerProps.ref.current?.focus();
       }
     }
     if (e.key === 'Escape') {
       abandonEdit();
       setOpened(false);
+      triggerProps.ref.current?.focus();
     }
   };
 
@@ -162,13 +165,18 @@ export default function Select<Id extends string | number>({
     setOpened(newOpened);
   };
 
+  const { containerProps, triggerProps } = useMenuKeys(opened, trySetOpened);
+
   return (
     <div
       className={classes('Button', 'Select', className, 'anchor-left')}
       onClick={(): void => trySetOpened(!opened)}
       id={id}
+      {...containerProps}
     >
-      <div className="text">{label}</div>
+      <div className="text" {...triggerProps}>
+        {label}
+      </div>
       <FontAwesomeIcon fixedWidth icon={faCaretDown} />
       {opened && (
         <div className="intercept" onClick={(): void => trySetOpened(false)} />
@@ -325,6 +333,8 @@ export type DropdownMenuProps = {
   className?: string;
   menuAnchor?: 'left' | 'right';
   children: React.ReactNode;
+  // What the menu is for, since `children` can be only an icon
+  label: string;
   items: DropdownMenuAction[];
   disabled?: boolean;
 };
@@ -345,10 +355,13 @@ export function DropdownMenu({
   className,
   menuAnchor = 'left',
   children,
+  label,
   items,
   disabled = false,
 }: DropdownMenuProps): React.ReactElement {
   const [opened, setOpened] = useState(false);
+  const { containerProps, triggerProps } = useMenuKeys(opened, setOpened);
+
   return (
     <div
       className={classes(
@@ -362,14 +375,21 @@ export function DropdownMenu({
         if (!disabled) setOpened(!opened);
       }}
       id="export-button"
+      {...(!disabled && containerProps)}
     >
-      {children}
+      <div
+        aria-label={label}
+        {...triggerProps}
+        {...(disabled && { tabIndex: -1, 'aria-disabled': true })}
+      >
+        {children}
+      </div>
       {opened && (
         <div className="intercept" onClick={(): void => setOpened(false)} />
       )}
       {opened && (
         <div className="option-container">
-          {items.map(({ label, icon, onClick, id }, i) => (
+          {items.map(({ label: itemLabel, icon, onClick, id }, i) => (
             <div
               className={classes('option', onClick == null && 'option--text')}
               key={i}
@@ -384,7 +404,7 @@ export function DropdownMenu({
                       style={{ marginRight: 8 }}
                     />
                   )}
-                  {label}
+                  {itemLabel}
                 </Button>
               ) : (
                 <div
@@ -402,7 +422,7 @@ export function DropdownMenu({
                       style={{ marginRight: 8 }}
                     />
                   )}
-                  {label}
+                  {itemLabel}
                 </div>
               )}
             </div>

@@ -55,8 +55,11 @@ export default function Button({
       onClick={onClick}
       tabIndex={0}
       onKeyDown={(event): void => {
-        // Intercept enter presses
-        if (event.key === 'Enter' && onClick != null) onClick(event);
+        // The same keys as for a real button
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        if (onClick == null) return;
+        event.preventDefault();
+        onClick(event);
       }}
       role="button"
       id={id}
