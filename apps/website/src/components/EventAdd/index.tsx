@@ -1,5 +1,4 @@
 import React, {
-  ChangeEvent,
   KeyboardEvent,
   useCallback,
   useContext,
@@ -11,7 +10,7 @@ import { Immutable, castDraft } from 'immer';
 
 import Button from '../Button';
 import { classes, getRandomColor, timeToString } from '../../utils/misc';
-import { DAYS } from '../../constants';
+import { CLOSE, DAYS, OPEN } from '../../constants';
 import { ScheduleContext } from '../../contexts';
 import { Event as EventData } from '../../types';
 
@@ -22,6 +21,29 @@ export type EventAddProps = {
   event?: Immutable<EventData>;
   setFormShown?: (next: boolean) => void;
 };
+
+/** Gets the minutes since midnight, or -1 if there is no time yet */
+function parseTime(time: string): number {
+  const split = time.split(':').map((str) => Number(str));
+
+  if (typeof split[0] !== 'undefined' && typeof split[1] !== 'undefined') {
+    return split[0] * 60 + split[1];
+  }
+  return -1; // invalid time string
+}
+
+/** Says what is wrong with the times that are filled in so far */
+function getTimeError(start: string, end: string): string {
+  const times = [start, end].map(parseTime).filter((time) => time !== -1);
+  const [first, second] = times;
+  if (first !== undefined && second !== undefined && second <= first) {
+    return 'Start time must be before end time.';
+  }
+  if (times.some((time) => time < OPEN || time > CLOSE)) {
+    return 'Event must be between 08:00 AM and 10:00 PM.';
+  }
+  return '';
+}
 
 export default function EventAdd({
   className,
@@ -39,67 +61,13 @@ export default function EventAdd({
   const [end, setEnd] = useState(
     event?.period.end ? timeToString(event.period.end, false, true) : ''
   );
-  const [submitDisabled, setSubmitDisabled] = useState(true);
-  const [error, setError] = useState('');
-
-  useEffect(() => {
-    if (
-      eventName.length > 0 &&
-      selectedTags.length > 0 &&
-      start !== '' &&
-      end !== '' &&
-      !error
-    ) {
-      setSubmitDisabled(false);
-    } else {
-      setSubmitDisabled(true);
-    }
-  }, [eventName, selectedTags, start, end, error]);
-
-  const parseTime = useCallback((time: string): number => {
-    const split = time.split(':').map((str) => Number(str));
-
-    if (typeof split[0] !== 'undefined' && typeof split[1] !== 'undefined') {
-      return split[0] * 60 + split[1];
-    }
-    return -1; // invalid time string
-  }, []);
-
-  const handleStartChange = useCallback(
-    (e: ChangeEvent<HTMLInputElement>): void => {
-      const newStart = e.target.value;
-
-      setError('');
-      setStart(newStart);
-
-      const parsedStart = parseTime(newStart);
-      const parsedEnd = parseTime(end);
-      if (parsedEnd !== -1 && parsedEnd <= parsedStart) {
-        setError('Start time must be before end time.');
-      } else if (parsedStart < 480 || parsedEnd > 1320) {
-        setError('Event must be between 08:00 AM and 10:00 PM.');
-      }
-    },
-    [end, parseTime]
-  );
-
-  const handleEndChange = useCallback(
-    (e: ChangeEvent<HTMLInputElement>): void => {
-      const newEnd = e.target.value;
-
-      setError('');
-      setEnd(newEnd);
-
-      const parsedStart = parseTime(start);
-      const parsedEnd = parseTime(newEnd);
-      if (parsedStart !== -1 && parsedEnd <= parsedStart) {
-        setError('Start time must be before end time.');
-      } else if (parsedStart < 480 || parsedEnd > 1320) {
-        setError('Event must be between 08:00 AM and 10:00 PM.');
-      }
-    },
-    [start, parseTime]
-  );
+  const error = getTimeError(start, end);
+  const submitDisabled =
+    eventName === '' ||
+    selectedTags.length === 0 ||
+    start === '' ||
+    end === '' ||
+    error !== '';
 
   const onSubmit = useCallback((): void => {
     const parsedStart = parseTime(start);
@@ -158,7 +126,6 @@ export default function EventAdd({
     events,
     colorMap,
     patchSchedule,
-    parseTime,
     setFormShown,
   ]);
 
@@ -246,7 +213,7 @@ export default function EventAdd({
                 <input
                   type="time"
                   value={start}
-                  onChange={handleStartChange}
+                  onChange={(e): void => setStart(e.target.value)}
                   onKeyDown={handleKeyDown}
                 />
               </td>
@@ -261,7 +228,7 @@ export default function EventAdd({
                 <input
                   type="time"
                   value={end}
-                  onChange={handleEndChange}
+                  onChange={(e): void => setEnd(e.target.value)}
                   onKeyDown={handleKeyDown}
                 />
               </td>
@@ -276,7 +243,11 @@ export default function EventAdd({
                 >
                   {event?.id ? 'Save' : 'Add'}
                 </Button>
-                {error && <div className="error">{error}</div>}
+                {error && (
+                  <div className="error" role="alert">
+                    {error}
+                  </div>
+                )}
               </td>
             </tr>
           </tbody>
