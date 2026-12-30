@@ -247,6 +247,9 @@ export default function Calendar({
     if (period == null) return;
 
     meeting.days.forEach((day) => {
+      // Classes with two rooms at the same time only have one block for both
+      if (meetingSizeInfo[meeting.id]?.[day]?.[makeSizeInfoKey(period)]) return;
+
       const dayPeriodInfos = Object.values(meetingSizeInfo)
         .flatMap<SectionBlockPosition | EventBlockPosition | undefined>(
           (days) => (days != null ? Object.values(days[day] ?? {}) : [])
