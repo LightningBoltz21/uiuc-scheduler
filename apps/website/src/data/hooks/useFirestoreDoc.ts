@@ -113,7 +113,6 @@ export default function useFirestoreDoc<T>(
           castDraft(initialData) as T
         );
       }).catch((err) => {
-        // Send the error to Sentry
         const error = new ErrorWithFields({
           message: `an error occurred while initializing account ${name}`,
           source: err,

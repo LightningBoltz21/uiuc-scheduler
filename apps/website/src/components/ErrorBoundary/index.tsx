@@ -15,7 +15,7 @@ type ErrorBoundaryState = {
 /**
  * Wraps hard errors in the component tree, showing a fallback display
  * so that the error doesn't entirely crash the app.
- * Additionally reports the error to Sentry.
+ * Additionally logs the error.
  */
 export default class ErrorBoundary extends React.Component<
   ErrorBoundaryProps,
@@ -31,7 +31,6 @@ export default class ErrorBoundary extends React.Component<
   }
 
   override componentDidCatch(error: Error, info: React.ErrorInfo): void {
-    // Log & report to Sentry
     softError(
       new ErrorWithFields({
         message: 'ErrorBoundary caught error from further in render tree',

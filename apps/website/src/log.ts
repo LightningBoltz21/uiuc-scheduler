@@ -1,4 +1,3 @@
-import * as Sentry from '@sentry/react';
 import fastSafeStringify from 'fast-safe-stringify';
 
 export class ErrorWithFields extends Error {
@@ -92,32 +91,11 @@ export class ErrorWithFields extends Error {
 }
 
 /**
- * Logs an error to the console and reports it to Sentry.
+ * Logs an error to the console.
  * Does not re-throw any errors and can be used when there is reasonable
  * fallback behavior.
  * @param error - an instance of `ErrorWithFields`
  */
 export function softError(error: ErrorWithFields): void {
   error.logToConsole();
-
-  // Report the error to Sentry if in production
-  if (process.env.NODE_ENV === 'production') {
-    // Ensure we don't include `type` in the fields
-    let fields = error.getAllFields();
-    if (Object.keys(fields).includes('type')) {
-      const { type, ...rest } = fields;
-      fields = { __do_not_use_type_in_sentry_it_is_special: type, ...rest };
-    }
-
-    Sentry.captureException(error.getRootError(), {
-      // https://docs.sentry.io/platforms/ruby/enriching-events/context/#structured-context
-      contexts: {
-        fields,
-        error: {
-          message: error.message,
-        },
-      },
-      fingerprint: [error.message],
-    });
-  }
 }

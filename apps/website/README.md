@@ -26,8 +26,6 @@ To implement its goal of facilitating schedule creation and class exploration, U
 
 Once features are merged into the `main` branch, they are automatically built and published to [GitHub Pages](https://pages.github.com/) by the [deploy workflow](../../.github/workflows/deploy-website.yml) at the repository root, which serves the public site at https://uiucscheduler.org/ (fronted by Cloudflare). That workflow also downloads the crawler's JSON output from the `gh-pages` branch into the build, so the term data served alongside the site is refreshed on every deploy.
 
-The website uses [Google Analytics](https://marketingplatform.google.com/about/analytics/) for aggregate analytics and information about how many people are using the app. It also utilizes [Sentry](https://sentry.io/welcome/) for automatic error reporting.
-
 ## 🚀 Running Locally
 
 ### Requisite software
