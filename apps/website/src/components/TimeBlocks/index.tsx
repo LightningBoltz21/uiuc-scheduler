@@ -205,6 +205,9 @@ function MeetingDayBlock({
   );
   const bottom = Math.min((tempStart ?? period.start) + duration, CLOSE);
   const isDraft = color === undefined;
+  // The previews in the list of combinations only have the colors.
+  // Clicking anywhere on them chooses the whole combination.
+  const isPreview = !includeContent;
   const [isHovered, setIsHovered] = React.useState(false);
   const BlockElement = canBeTabFocused ? 'button' : 'div';
 
@@ -232,6 +235,7 @@ function MeetingDayBlock({
         }}
         id={tooltipId}
         onClick={(e: React.MouseEvent): void => {
+          if (isPreview) return;
           e.stopPropagation();
           onSelect(true);
         }}
@@ -254,7 +258,7 @@ function MeetingDayBlock({
         tabIndex={canBeTabFocused ? 0 : -1}
         ref={blockElementRef}
         onMouseDown={(e): void => {
-          if (handleMouseDown) {
+          if (handleMouseDown && !isPreview) {
             handleMouseDown(e, blockElementRef);
           }
         }}

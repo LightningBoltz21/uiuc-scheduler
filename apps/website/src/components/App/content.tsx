@@ -61,9 +61,8 @@ function AppContentBase(): React.ReactElement {
               }
             >
               <div>
-                There was en error somewhere somewhere in the{' '}
-                {NAV_TABS[currentTabIndex] ?? '?'} tab and it can&apos;t
-                continue.
+                Something went wrong in the {NAV_TABS[currentTabIndex] ?? '?'}{' '}
+                tab, and it can&apos;t continue.
               </div>
               <div>Try refreshing the page to see if it fixes the issue.</div>
             </ErrorDisplay>
@@ -75,7 +74,7 @@ function AppContentBase(): React.ReactElement {
           <Suspense
             fallback={
               <SkeletonContent>
-                <LoadingDisplay state={{ type: 'loading' }} name="map" />
+                <LoadingDisplay state={{ type: 'loading' }} name="the map" />
               </SkeletonContent>
             }
           >
