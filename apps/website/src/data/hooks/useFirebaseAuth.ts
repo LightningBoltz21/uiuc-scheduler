@@ -3,7 +3,39 @@ import { useEffect, useRef, useState } from 'react';
 import { AccountContextValue } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
-import { firebase, isAuthEnabled } from '../firebase';
+import { sleep } from '../../utils/misc';
+import { db, firebase, isAuthEnabled } from '../firebase';
+
+// How long signing out waits for the last edits. That's enough on slow
+// connections, and without one, there is no point in waiting longer.
+const SAVE_TIMEOUT_MS = 3000;
+
+/** Waits until the cloud has all edits, or returns `false` if it takes long */
+async function waitUntilSaved(): Promise<boolean> {
+  try {
+    return await Promise.race([
+      db.waitForPendingWrites().then(() => true),
+      sleep({ amount_ms: SAVE_TIMEOUT_MS }).then(() => false),
+    ]);
+  } catch {
+    // Firestore isn't there yet, so there can't be any edits either
+    return true;
+  }
+}
+
+async function signOut(): Promise<void> {
+  // Firebase drops edits that aren't saved yet
+  const canSignOut =
+    (await waitUntilSaved()) ||
+    window.confirm(
+      "Your last changes aren't saved yet. Check your internet connection. " +
+        'Do you want to sign out and lose them?'
+    );
+  if (!canSignOut) return;
+  await firebase.auth().signOut();
+  // don't want to share localStorage between accounts
+  localStorage.clear();
+}
 
 export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
   const [accountState, setAccountState] = useState<AccountContextValue | null>(
@@ -48,21 +80,14 @@ export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
             },
             provider,
             signOut: () => {
-              firebase
-                .auth()
-                .signOut()
-                .then(() => {
-                  // don't want to share localStorage between accounts
-                  localStorage.clear();
-                })
-                .catch((err) => {
-                  softError(
-                    new ErrorWithFields({
-                      message: 'call to firebase.auth().signOut() failed',
-                      source: err,
-                    })
-                  );
-                });
+              signOut().catch((err) => {
+                softError(
+                  new ErrorWithFields({
+                    message: 'signing out failed',
+                    source: err,
+                  })
+                );
+              });
             },
           });
         }
