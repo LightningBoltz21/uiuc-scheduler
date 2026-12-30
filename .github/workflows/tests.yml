@@ -9,6 +9,12 @@ on:
 permissions:
   contents: read
 
+# When several pull requests are merged in a row, only the newest commit is worth
+# testing. It includes the others.
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     name: ${{ matrix.name || matrix.folder }}
