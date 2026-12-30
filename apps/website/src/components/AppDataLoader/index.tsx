@@ -13,10 +13,13 @@ import {
 import {
   AccountContext,
   AccountContextValue,
+  IsViewOnlyContext,
   SignedIn,
 } from '../../contexts/account';
 import { Oscar } from '../../data/beans';
 import { COURSES } from '../../constants';
+import useAccount from '../../data/hooks/useAccount';
+import useCloudSchedules from '../../data/hooks/useCloudSchedules';
 import useDownloadOscarData from '../../data/hooks/useDownloadOscarData';
 import useDownloadSampleOscar from '../../data/hooks/useDownloadSampleOscar';
 import useDownloadTerms from '../../data/hooks/useDownloadTerms';
@@ -25,13 +28,11 @@ import useExtractFriendInfo from '../../data/hooks/useExtractFriendInfo';
 import useExtractFriendTermData from '../../data/hooks/useExtractFriendTermData';
 import useExtractScheduleVersion from '../../data/hooks/useExtractScheduleVersion';
 import useExtractTermScheduleData from '../../data/hooks/useExtractTermScheduleData';
-import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
 import useImmerUpdater, { Updater } from '../../data/hooks/useImmerUpdater';
 import useLoadFirestore from '../../data/hooks/useLoadFirestore';
 import useMigrateScheduleData from '../../data/hooks/useMigrateScheduleData';
 import useRawFriendDataFromFirebase from '../../data/hooks/useRawFriendDataFromFirebase';
 import useRawFriendScheduleDataFromFirebaseFunction from '../../data/hooks/useRawFriendScheduleDataFromFirebaseFunction';
-import useRawScheduleDataFromFirebase from '../../data/hooks/useRawScheduleDataFromFirebase';
 import useRawScheduleDataFromStorage from '../../data/hooks/useRawScheduleDataFromStorage';
 import useSeedSampleSchedule from '../../data/hooks/useSeedSampleSchedule';
 import useUIStateFromStorage from '../../data/hooks/useUIStateFromStorage';
@@ -133,7 +134,7 @@ function TermDataLoader({
 
   return (
     <Stage
-      use={useFirebaseAuth}
+      use={useAccount}
       args={[]}
       renderPending={showSkeleton('account', { termsState })}
     >
@@ -345,14 +346,18 @@ function ScheduleDataLoader({
     >
       {(): React.ReactElement => (
         <Stage
-          use={useRawScheduleDataFromFirebase}
+          use={useCloudSchedules}
           args={[accountState]}
           renderPending={showSkeleton(
             'schedule data from the cloud',
             skeletonProps
           )}
         >
-          {renderNext}
+          {({ isViewOnly, ...result }): React.ReactElement => (
+            <IsViewOnlyContext.Provider value={isViewOnly}>
+              {renderNext(result)}
+            </IsViewOnlyContext.Provider>
+          )}
         </Stage>
       )}
     </Stage>

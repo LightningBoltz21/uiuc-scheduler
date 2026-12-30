@@ -6,6 +6,7 @@ import ErrorDisplay from '../ErrorDisplay';
 import ErrorHeader from '../ErrorHeader';
 import ErrorBoundary from '../ErrorBoundary';
 import HeaderDisplay from '../HeaderDisplay';
+import ConnectingBanner from '../ConnectingBanner';
 import LoadingDisplay from '../LoadingDisplay';
 import SampleCoursesBanner from '../SampleCoursesBanner';
 import {
@@ -44,6 +45,7 @@ function AppContentBase(): React.ReactElement {
         tabs={NAV_TABS}
         captureRef={captureRef}
       />
+      <ConnectingBanner />
       <SampleCoursesBanner />
       <ErrorBoundary
         // Lets the other tab be used if one of them has an error
