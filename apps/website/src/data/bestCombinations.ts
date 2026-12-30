@@ -124,7 +124,8 @@ function getDayRanges(
   const starts = new Float64Array(DAY_COUNT).fill(Infinity);
   const ends = new Float64Array(DAY_COUNT).fill(-Infinity);
   meetings.forEach(({ period, days }) => {
-    if (period === undefined) return;
+    // Some classes with an arranged time (-1) do have days
+    if (period === undefined || period.start < 0) return;
     days.forEach((dayName) => {
       const day = ALL_DAYS.indexOf(dayName);
       if (day === -1) return;

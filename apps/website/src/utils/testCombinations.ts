@@ -143,7 +143,7 @@ export function getScore(
     ...crns.flatMap((crn) => oscar.findSection(crn)?.meetings ?? []),
     ...events,
   ].forEach(({ period, days }) => {
-    if (period === undefined) return;
+    if (period === undefined || period.start < 0) return;
     days.forEach((day) => {
       starts[day] = Math.min(starts[day] ?? Infinity, period.start);
       ends[day] = Math.max(ends[day] ?? -Infinity, period.end);
