@@ -262,11 +262,6 @@ function getBranches(
 
   const getLectureBranch = (lecture: Section, order: number): Branch[] => {
     if (!isPinned(lecture) && !fitsPinned(lecture)) return [];
-    const labGroups = lecture.labGroups
-      .map((labs) => labs.filter(isIncluded))
-      .filter((labs) => labs.length > 0);
-    if (labGroups.length === 0 && lecture.labGroups.length > 0) return [];
-
     // Selected labs that go with another lecture
     const otherPinnedLabs = onlyLabs.filter(
       (lab) => isPinned(lab) && !lecture.labGroups.flat().includes(lab)
@@ -276,6 +271,11 @@ function getBranches(
       // Both are selected, so don't add another lab
       return makeBranch([makeGroup([lecture], order)]);
     }
+
+    const labGroups = lecture.labGroups
+      .map((labs) => labs.filter(isIncluded))
+      .filter((labs) => labs.length > 0);
+    if (labGroups.length === 0 && lecture.labGroups.length > 0) return [];
     return makeBranch([
       makeGroup([lecture], order),
       ...labGroups.map((labs) => {
