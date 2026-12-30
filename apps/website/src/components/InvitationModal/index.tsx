@@ -65,8 +65,8 @@ export function InvitationModalContent(): React.ReactElement {
   const [linkLoading, setLinkLoading] = useState(false);
   const [checkedSchedules, setCheckedSchedules] = useState([currentVersion]);
 
-  // The server adds `#/invite/...` to this. The rest of the address is left out:
-  // it can have another `#`, or a tracking code like `?fbclid=...`.
+  // The server adds `#/invite/...` to this. It leaves out the rest of the
+  // address, like another `#` or a tracking code (`?fbclid=...`).
   const redirectURL = window.location.origin + window.location.pathname;
 
   const getInvitationLink = useCallback(async (): Promise<
