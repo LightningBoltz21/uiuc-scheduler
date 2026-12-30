@@ -17,6 +17,9 @@ import { disableLogging } from '../../utils/tests';
 
 // This loads the sign-in library and isn't used here
 jest.mock('../InvitationModal', () => (): null => null);
+// Working out where the tooltips go takes most of the time in tests, where
+// nothing has a position. On a busy computer, it took too long.
+jest.mock('react-tooltip', () => ({ Tooltip: (): null => null }));
 
 const account = {
   type: 'signedIn',

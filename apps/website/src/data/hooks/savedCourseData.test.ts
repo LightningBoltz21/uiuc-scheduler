@@ -120,12 +120,19 @@ describe('saved course data', () => {
         : state.type;
     const render = (): { current: ReturnType<typeof useDownloadOscarData> } =>
       renderHook(() => useDownloadOscarData('202702')).result;
-
-    it('is shown until the newest data is downloaded', async () => {
+    /** Starts with saved data, and waits until it is shown */
+    const renderSaved = async (): Promise<ReturnType<typeof render>> => {
       save(FILE, OLD_DATA);
       const result = render();
       await waitForDownload(1);
-      expect(getUpdatedAt(result.current)).toBe(OLD_DATA.updatedAt);
+      await waitFor(() =>
+        expect(getUpdatedAt(result.current)).toBe(OLD_DATA.updatedAt)
+      );
+      return result;
+    };
+
+    it('is shown until the newest data is downloaded', async () => {
+      const result = await renderSaved();
       expect(downloads[0]?.etag).toBe('old');
 
       await finishLast({ status: 200, data: NEW_DATA });
@@ -138,9 +145,7 @@ describe('saved course data', () => {
     });
 
     it('stays if it is still the newest', async () => {
-      save(FILE, OLD_DATA);
-      const result = render();
-      await waitForDownload(1);
+      const result = await renderSaved();
       const before = result.current;
       await finishLast({ status: 304 });
       expect(result.current).toBe(before);
@@ -148,9 +153,7 @@ describe('saved course data', () => {
     });
 
     it('stays usable without a connection', async () => {
-      save(FILE, OLD_DATA);
-      const result = render();
-      await waitForDownload(1);
+      const result = await renderSaved();
       await finishLast(new Error('Network Error'));
       // It keeps trying in the background
       await waitForDownload(2);
@@ -203,12 +206,17 @@ describe('saved course data', () => {
         : state.type;
     const render = (): { current: ReturnType<typeof useDownloadTerms> } =>
       renderHook(() => useDownloadTerms()).result;
-
-    it('is shown until the newest list is downloaded', async () => {
+    /** Starts with a saved list, and waits until it is shown */
+    const renderSaved = async (): Promise<ReturnType<typeof render>> => {
       save('index.json', { terms: [SPRING] });
       const result = render();
       await waitForDownload(1);
-      expect(getTerms(result.current)).toBe('202702');
+      await waitFor(() => expect(getTerms(result.current)).toBe('202702'));
+      return result;
+    };
+
+    it('is shown until the newest list is downloaded', async () => {
+      const result = await renderSaved();
       await finishLast({ status: 200, data: { terms: [SPRING, FALL] } });
       await waitFor(() =>
         expect(getTerms(result.current)).toBe('202708,202702')
@@ -216,9 +224,7 @@ describe('saved course data', () => {
     });
 
     it('stays usable without a connection', async () => {
-      save('index.json', { terms: [SPRING] });
-      const result = render();
-      await waitForDownload(1);
+      const result = await renderSaved();
       await finishLast(new Error('Network Error'));
       await waitForDownload(2);
       expect(getTerms(result.current)).toBe('202702');
