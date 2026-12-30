@@ -148,6 +148,12 @@ describe('events in the list', () => {
     ]);
   });
 
+  it('can have another color', () => {
+    click(document.getElementById('1-color'));
+    click(screen.getByLabelText('Dark red'));
+    expect(schedule.colorMap).toEqual({ 1: '#9F0500', 2: '#222222' });
+  });
+
   it('can be copied', () => {
     click(document.getElementById('1-duplicate'));
     expect(schedule.events).toEqual([GYM, WORK, { ...GYM, id: NEW_ID }]);
