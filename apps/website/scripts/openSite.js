@@ -190,7 +190,12 @@ async function openPage(server) {
   clearTimeout(timer);
   chrome.kill('SIGKILL');
   await closed;
-  fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5 });
+  try {
+    fs.rmSync(profile, { recursive: true, force: true });
+  } catch {
+    // Chrome's other processes can still be writing to it. The operating
+    // system cleans it up later, so that's no reason to fail.
+  }
   return answer;
 }
 
