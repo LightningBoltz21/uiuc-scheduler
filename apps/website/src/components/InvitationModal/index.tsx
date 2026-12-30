@@ -47,7 +47,8 @@ export function InvitationModalContent(): React.ReactElement {
   // All choices sent in seconds
   const expirationChoices = useMemo(
     (): Record<string, number> => ({
-      Never: 356 * 24 * 3600,
+      // The server needs a number here, so this is 100 years
+      Never: 100 * 365 * 24 * 3600,
       '1 week': 7 * 24 * 3600,
       '1 day': 24 * 3600,
       '1 hour': 3600,
