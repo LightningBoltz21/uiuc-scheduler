@@ -29,7 +29,17 @@ export default function MapView({
 
   const unknown: MapLocation[] = [];
   const coordsToLocationsMap = new Map<Location, MapLocation[]>();
-  locations.forEach((location) => {
+  // List each class only once, even if it's in the same place several times
+  const classesInPlaces = locations.filter(
+    ({ id, section, coords }, i) =>
+      locations.findIndex(
+        (other) =>
+          other.id === id &&
+          other.section === section &&
+          other.coords === coords
+      ) === i
+  );
+  classesInPlaces.forEach((location) => {
     if (location.coords === null) {
       unknown.push(location);
     } else if (coordsToLocationsMap.has(location.coords)) {
