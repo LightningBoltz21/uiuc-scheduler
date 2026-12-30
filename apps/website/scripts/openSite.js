@@ -22,6 +22,8 @@
  *
  * Usage: node scripts/openSite.js <directory>
  * Chrome is found by itself on GitHub and on a Mac. Otherwise, set CHROME.
+ * With EXPECT_SIGN_IN, it also fails if there is no way to sign in, which is
+ * what happens if the website was built without its Firebase keys.
  */
 const { spawn } = require('child_process');
 const events = require('events');
@@ -204,6 +206,9 @@ function findProblem({ failure, html, term: termName }, data) {
   if (!html.includes('class="Header"')) return 'the page is empty';
   if (html.includes('Something went wrong')) return 'it shows an error';
   if (!html.includes('class="CourseContainer"')) return 'it never loads';
+  if (process.env.EXPECT_SIGN_IN && !html.includes('account-dropdown')) {
+    return 'nobody can sign in';
+  }
 
   const { term } = data['index.json'].terms.find(
     ({ name }) => name === termName

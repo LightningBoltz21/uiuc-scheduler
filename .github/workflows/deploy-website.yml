@@ -99,6 +99,8 @@ jobs:
       # Like the tests, this keeps a broken website from going live
       - name: Open the website in Chrome
         run: node scripts/openSite.js build
+        env:
+          EXPECT_SIGN_IN: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
