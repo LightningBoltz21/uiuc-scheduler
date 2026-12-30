@@ -12,8 +12,22 @@
         }
 
         .firebaseui-input,
+        .firebaseui-input-invalid,
         .mdl-textfield__label {
           color: white;
+        }
+
+        .firebaseui-error {
+          color: #ff9292;
+        }
+
+        // This one has a light background in both themes
+        .firebaseui-info-bar {
+          color: $theme-light-foreground;
+
+          a {
+            color: #9f0500;
+          }
         }
 
         .firebaseui-text {
@@ -37,6 +51,8 @@
 
     .mdl-card {
       @include popup;
+
+      margin-top: 16px;
 
       @include dark {
         background-color: $theme-dark-card-background;
