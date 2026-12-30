@@ -31,6 +31,7 @@ import { AutoFocusInput } from '../Select';
 import { Palette } from '..';
 import { ErrorWithFields, softError } from '../../log';
 import { CLOUD_FUNCTION_BASE_URL } from '../../constants';
+import useDeepCompareEffect from '../../hooks/useDeepCompareEffect';
 import InvitationModal from '../InvitationModal';
 import ComparisonContainerShareBack from '../ComparisonContainerShareBack/ComparisonContainerShareBack';
 import { ScheduleDeletionRequest } from '../../types';
@@ -79,6 +80,10 @@ export default function ComparisonContainer({
   shareBackRemount,
 }: ComparisonContainerProps): React.ReactElement {
   const [selected, setSelected] = useState<string[]>(pinnedSchedules);
+  // Accepting an invite adds the schedules of the friend
+  useDeepCompareEffect(() => {
+    setSelected(pinnedSchedules);
+  }, [pinnedSchedules]);
   const [deleteConfirm, setDeleteConfirm] = useState<DeleteInfo>(null);
   const [editInfo, setEditInfo] = useState<EditInfo>(null);
   const [editValue, setEditValue] = useState('');
