@@ -114,5 +114,5 @@ export interface ScrapedMeeting {
   endTime: number;                // e.g., 530 (8:50 AM in minutes from midnight)
   room: string;                   // e.g., "Siebel Center 1404"
   instructors: string[];          // e.g., ["John Smith (P)"]
-  isOnline: boolean;              // true for online/arranged classes
+  building: string | null;        // e.g., "Siebel Center for Comp Sci", or null if online or not assigned
 }

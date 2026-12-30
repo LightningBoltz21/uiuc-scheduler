@@ -26,13 +26,36 @@ test('reads every building in the list', () => {
   assert.deepEqual(names.filter(name => !buildingCoordinates.has(name)), []);
 });
 
-test('tells the animal and meat science labs apart', () => {
-  assert.deepEqual(findBuildingLocation('150 Animal Sciences Laboratory'), {
+test('knows where buildings are by their name in Course Explorer', () => {
+  assert.deepEqual(findBuildingLocation('Animal Sciences Laboratory'), {
     lat: 40.1038003,
     long: -88.2251345
   });
-  assert.deepEqual(findBuildingLocation('131 Meat Science Laboratory'), {
-    lat: 40.0995003,
-    long: -88.223104
+  assert.ok(findBuildingLocation('Smith Memorial Hall'));
+});
+
+test('never guesses a building from a similar name', () => {
+  assert.equal(findBuildingLocation('Animal Sciences Lab'), null);
+  assert.equal(findBuildingLocation('Undergraduate Library'), null);
+});
+
+test('no two buildings are in the same place', () => {
+  const places = new Map<string, string>();
+  const doubles: string[][] = [];
+  buildingCoordinates.forEach(({ lat, long }, name) => {
+    // About 10 meters
+    const place = `${lat.toFixed(4)},${long.toFixed(4)}`;
+    const other = places.get(place);
+    if (other) doubles.push([other, name]);
+    places.set(place, name);
   });
+  assert.deepEqual(doubles, []);
+});
+
+test('every building is in Champaign or Urbana', () => {
+  const outside = [...buildingCoordinates].filter(
+    ([, { lat, long }]) =>
+      !(lat > 40.08 && lat < 40.13 && long > -88.26 && long < -88.19)
+  );
+  assert.deepEqual(outside, []);
 });

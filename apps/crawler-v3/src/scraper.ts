@@ -162,8 +162,7 @@ function parseSection(
       ...parseTime(end ? `${start} - ${end}` : start),
       room,
       instructors,
-      // `isOnline` tells the writer to skip the building coordinate lookup
-      isOnline: isOnline || hasNoRoom
+      building: isOnline || hasNoRoom ? null : building
     };
   });
 

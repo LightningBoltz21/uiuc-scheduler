@@ -29,7 +29,7 @@ const course = (number: string, times: [number, number][]): ScrapedCourse => ({
           endTime,
           room: 'TBA',
           instructors: [],
-          isOnline: false
+          building: null
         })
       )
     }

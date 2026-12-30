@@ -40,10 +40,12 @@ The output follows the UIUC Scheduler crawler format with tuple-based structures
 
 ### Building Coordinates Data
 
-The `coordinates.csv` file contains building location data for mapping course locations. Building coordinates and addresses were sourced from the [UIUC Campus Building Database](https://answers.uillinois.edu/illinois/57128).
+The `coordinates.csv` file contains building location data for mapping course locations. Building coordinates and addresses were sourced from the [UIUC Campus Building Database](https://answers.uillinois.edu/illinois/57128) and from [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL), which are the rows without a Place ID.
+
+Each crawl ends with a list of the buildings that are missing here. Those classes aren't shown on the map.
 
 CSV Format:
-- **Place ID**: UIUC's internal building identifier
-- **Title**: Building name (must match course location strings for proper mapping)
+- **Place ID**: UIUC's internal building identifier (can be empty)
+- **Title**: Building name, spelled exactly like in Course Explorer ("Sidney Lu Mech Engr Bldg")
 - **Latitude/Longitude**: Geographic coordinates
 - **Address**: Full street address
