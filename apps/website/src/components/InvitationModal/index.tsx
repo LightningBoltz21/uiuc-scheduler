@@ -486,6 +486,7 @@ export default function InvitationModal({
     <Modal
       show={show}
       className="invitation-modal"
+      label="Share Schedule"
       onHide={onHide}
       buttons={[]}
       width={550}
@@ -519,6 +520,7 @@ function RemoveInvitationModal({
     <Modal
       show={showRemove}
       className="remove-invitation-modal"
+      label="Remove Access"
       onHide={(): void => onHideRemove(false)}
       buttons={[
         { label: 'Remove', onClick: () => onHideRemove(true), cancel: true },

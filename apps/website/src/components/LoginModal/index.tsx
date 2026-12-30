@@ -98,6 +98,7 @@ export default function LoginModal({
     <Modal
       show={show}
       onHide={onHide}
+      label="Sign in"
       buttons={[
         { label: 'Cancel', onClick: (): void => onHide(), cancel: true },
       ]}

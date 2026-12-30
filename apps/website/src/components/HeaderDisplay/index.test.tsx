@@ -51,6 +51,8 @@ describe('HeaderDisplay', () => {
     fireEvent.click(deleteIcon);
     expect(screen.getByText(/want to delete/).textContent).toContain('Primary');
 
+    screen.getByRole('dialog', { name: 'Delete confirmation' });
+
     const backdrop = document.querySelector('.modal-backdrop');
     if (backdrop === null) throw new Error('no backdrop');
     fireEvent.click(backdrop);

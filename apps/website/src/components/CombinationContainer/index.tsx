@@ -199,6 +199,7 @@ export default function CombinationContainer({
 
       <Modal
         show={confirmReset}
+        label="Reset confirmation"
         onHide={(): void => setConfirmReset(false)}
         buttons={[
           {
