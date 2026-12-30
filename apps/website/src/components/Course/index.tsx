@@ -145,11 +145,18 @@ export default function Course({
         ].join(' ')}
         actions={
           isSearching
-            ? [{ icon: faPlus, onClick: onAddCourse }]
+            ? [
+                {
+                  icon: faPlus,
+                  onClick: onAddCourse,
+                  'aria-label': `Add ${course.id}`,
+                },
+              ]
             : [
                 {
                   icon: expanded ? faAngleUp : faAngleDown,
                   onClick: (): void => setExpanded(!expanded),
+                  'aria-label': expanded ? 'Hide Sections' : 'Show Sections',
                 },
                 {
                   icon: faPalette,

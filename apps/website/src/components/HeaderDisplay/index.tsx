@@ -94,7 +94,11 @@ export default function HeaderDisplay({
     <div className="Header">
       {/* Menu button, only displayed on mobile */}
       {mobile && (
-        <Button className="nav-menu-button" onClick={onToggleMenu}>
+        <Button
+          className="nav-menu-button"
+          onClick={onToggleMenu}
+          aria-label="Menu"
+        >
           <FontAwesomeIcon className="icon" fixedWidth icon={faBars} />
         </Button>
       )}

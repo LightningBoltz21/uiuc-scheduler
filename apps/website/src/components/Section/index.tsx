@@ -114,11 +114,13 @@ export default function Section({
         {
           icon: pinned ? faTimes : faThumbtack,
           onClick: (): void => pinSection(section),
+          'aria-label': `${pinned ? 'Unselect' : 'Select'} ${section.id}`,
         },
         {
           icon: faChair,
           id: sectionTooltipId,
           href: getCourseExplorerUrl(term, section.course.id),
+          'aria-label': `Open ${section.id} in Course Explorer`,
         },
         {
           icon: faBan,

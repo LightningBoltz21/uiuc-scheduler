@@ -91,10 +91,11 @@
     opacity: 0.5;
     width: 16px;
     height: 16px;
-    cursor: pointer;
+    padding: 0;
 
     &:hover {
       opacity: 0.8;
+      background: none;
     }
   }
 }

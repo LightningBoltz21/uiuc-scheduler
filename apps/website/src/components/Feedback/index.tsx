@@ -18,6 +18,7 @@ export default function Feedback(): React.ReactElement {
         <div className="FeedbackButtonWrapper">
           <Button
             className="FeedbackButton"
+            aria-label="Feedback"
             onClick={(): void => setExpanded(true)}
           >
             <FontAwesomeIcon icon={faCommentAlt} size="2x" />
@@ -28,11 +29,13 @@ export default function Feedback(): React.ReactElement {
         <div>
           <div className="FeedbackForm">
             <div className="container">
-              <FontAwesomeIcon
-                icon={faTimes}
+              <Button
                 className="CloseIcon"
                 onClick={(): void => setExpanded(false)}
-              />
+                aria-label="Close"
+              >
+                <FontAwesomeIcon icon={faTimes} />
+              </Button>
               <h3 className="FeedbackTitle">Feedback</h3>
               <p className="text">Found a bug or have a feature request?</p>
               <Button

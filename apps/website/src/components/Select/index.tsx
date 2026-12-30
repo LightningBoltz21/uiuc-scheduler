@@ -209,6 +209,8 @@ export default function Select<Id extends string | number>({
                     <>
                       <Button
                         className="option__action-button"
+                        id={action.id}
+                        aria-label={action.tooltip}
                         onClick={(e): void => {
                           e.stopPropagation();
 
@@ -218,11 +220,7 @@ export default function Select<Id extends string | number>({
                           action.onClick(optionId);
                         }}
                       >
-                        <FontAwesomeIcon
-                          fixedWidth
-                          id={action.id}
-                          icon={action.icon}
-                        />
+                        <FontAwesomeIcon fixedWidth icon={action.icon} />
                       </Button>
                       {action.tooltip && (
                         <ReactTooltip
@@ -240,6 +238,7 @@ export default function Select<Id extends string | number>({
                         <>
                           <Button
                             className="option__action-button"
+                            aria-label="Save"
                             onClick={(e): void => {
                               e.stopPropagation();
                               tryCommit();
@@ -249,6 +248,7 @@ export default function Select<Id extends string | number>({
                           </Button>
                           <Button
                             className="option__action-button"
+                            aria-label="Cancel"
                             onClick={(e): void => {
                               e.stopPropagation();
                               abandonEdit();
@@ -261,6 +261,8 @@ export default function Select<Id extends string | number>({
                         <>
                           <Button
                             className="option__action-button"
+                            id={action.id}
+                            aria-label={action.tooltip}
                             onClick={(e): void => {
                               e.stopPropagation();
                               // Start a new edit (ignore any in-progress edits)
@@ -269,11 +271,7 @@ export default function Select<Id extends string | number>({
                               setInputEditAction(action);
                             }}
                           >
-                            <FontAwesomeIcon
-                              fixedWidth
-                              icon={action.icon}
-                              id={action.id}
-                            />
+                            <FontAwesomeIcon fixedWidth icon={action.icon} />
                           </Button>
                           {action.tooltip && (
                             <ReactTooltip

@@ -31,7 +31,11 @@ export default function NavDrawer({
       />
       <div className={classes('drawer-outer', open && 'open')}>
         <div className="drawer-header">
-          <Button className="drawer-close" onClick={onClose}>
+          <Button
+            className="drawer-close"
+            onClick={onClose}
+            aria-label="Close Menu"
+          >
             <FontAwesomeIcon className="icon" fixedWidth icon={faTimes} />
           </Button>
         </div>

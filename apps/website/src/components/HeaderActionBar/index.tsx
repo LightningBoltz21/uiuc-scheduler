@@ -88,7 +88,11 @@ export default function HeaderActionBar({
 
   return (
     <div className="header-action-bar">
-      <Button href={DONATE_LINK} className="header-action-bar__button">
+      <Button
+        href={DONATE_LINK}
+        className="header-action-bar__button"
+        aria-label="Tips"
+      >
         <FontAwesomeIcon
           className="header-action-bar__button-icon"
           fixedWidth

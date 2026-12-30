@@ -283,6 +283,7 @@ export function InvitationModalContent(): React.ReactElement {
                         <p className="email-text">{friend.email}</p>
                         <Button
                           className="button-remove"
+                          aria-label={`Remove ${friend.email}`}
                           onClick={(): void => {
                             showRemoveInvitation(v, friendId);
                           }}
@@ -461,7 +462,11 @@ export default function InvitationModal({
       buttons={[]}
       width={550}
     >
-      <Button className="remove-close-button" onClick={onHide}>
+      <Button
+        className="remove-close-button"
+        onClick={onHide}
+        aria-label="Close"
+      >
         <FontAwesomeIcon icon={faXmark} size="xl" />
       </Button>
       <InvitationModalContent />
@@ -495,6 +500,7 @@ function RemoveInvitationModal({
       <Button
         className="remove-close-button"
         onClick={(): void => onHideRemove(false)}
+        aria-label="Close"
       >
         <FontAwesomeIcon icon={faXmark} size="xl" />
       </Button>

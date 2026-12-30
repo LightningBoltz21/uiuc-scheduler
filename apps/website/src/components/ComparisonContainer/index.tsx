@@ -716,7 +716,7 @@ function RowButton({
       onMouseLeave={(): void => setShowTooltip(false)}
       id={id}
     >
-      <Button className="icon" onClick={onClick}>
+      <Button className="icon" onClick={onClick} aria-label={label}>
         <FontAwesomeIcon icon={icon} size="xs" />
       </Button>
       <ReactTooltip
@@ -777,6 +777,7 @@ function ComparisonModal({
     >
       <Button
         className="cancel-button"
+        aria-label="Close"
         onClick={(): void => setDeleteConfirm(null)}
       >
         <FontAwesomeIcon icon={faXmark} size="xl" />
