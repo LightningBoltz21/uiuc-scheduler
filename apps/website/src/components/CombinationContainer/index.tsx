@@ -141,11 +141,15 @@ export default function CombinationContainer({
                             className="combination"
                             onMouseEnter={(): void => setOverlayCrns(crns)}
                             onMouseLeave={(): void => setOverlayCrns([])}
-                            onClick={(): void =>
+                            onClick={(): void => {
+                              // Without this, it stays on the calendar after
+                              // it's reset: choosing one removes the others
+                              // from the list, so `onMouseLeave` never runs
+                              setOverlayCrns([]);
                               patchSchedule({
                                 pinnedCrns: [...pinnedCrns, ...crns],
-                              })
-                            }
+                              });
+                            }}
                           >
                             <div className="number">{index + 1}</div>
                             <Calendar
