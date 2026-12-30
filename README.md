@@ -45,7 +45,7 @@ uiuc-scheduler/
 
 ### Prerequisites
 
-- Node.js 18+ (CI builds the website on 18, the crawler and Firebase functions on 20, and the backend on 24)
+- Node.js 18+ (CI builds the website on 18, the crawler on 20, the Firebase functions on 22, and the backend on 24)
 - Yarn v1 (for website and firebase functions)
 - npm (for crawler and backend)
 - Firebase CLI (`npm install -g firebase-tools`), for Firebase functions
