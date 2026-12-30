@@ -262,6 +262,7 @@ describe('the schedules in the header', () => {
     await visit({ '202702': 'second' });
     openMenu(SCHEDULE);
     click('#third-delete');
+    screen.getByText(/^Are you sure you want to delete schedule “Third”\?$/);
     fireEvent.click(screen.getByText('Delete'));
     expect(getSaved()).toEqual([FIRST, SECOND]);
     expect(getChosen(SCHEDULE)).toBe('Second');

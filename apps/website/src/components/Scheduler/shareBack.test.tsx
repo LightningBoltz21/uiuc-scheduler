@@ -18,7 +18,7 @@ import { sleep } from '../../utils/misc';
 
 // Accepts an invite, and then answers whether to share something back
 
-type ModalProps = { show: boolean };
+type ModalProps = { show: boolean; onHide: () => void };
 jest.mock('..', () => ({
   Button: jest.requireActual<{ default: unknown }>('../Button').default,
   ComparisonPanel: jest.requireActual<{ default: unknown }>(
@@ -36,8 +36,15 @@ jest.mock('../LoginModal', () => (): null => null);
 jest.mock(
   '../InvitationModal',
   () =>
-    function MockInvitationModal({ show }: ModalProps): React.ReactNode {
-      return show && <p>Share dialog</p>;
+    function MockInvitationModal(props: ModalProps): React.ReactNode {
+      const { show, onHide } = props;
+      return (
+        show && (
+          <button type="button" onClick={onHide}>
+            Share dialog
+          </button>
+        )
+      );
     }
 );
 // Working out where they go takes most of the time in tests
@@ -148,6 +155,8 @@ describe('accepting an invite', () => {
     expect(getQuestions()).toEqual(['Ben']);
     await waitForPopup();
     expect(screen.queryByText(/You have successfully added/)).toBeNull();
+    fireEvent.click(screen.getByText('Share dialog'));
+    expect(screen.queryByText('Share dialog')).toBeNull();
   });
 
   it('can share something back later', () => {

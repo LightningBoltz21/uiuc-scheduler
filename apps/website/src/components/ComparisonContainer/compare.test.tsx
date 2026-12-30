@@ -172,10 +172,14 @@ function clickButton(name: string, button: string): void {
     .join();
   fireEvent.click(row.querySelector(selector) as Element);
 }
+/** What it asks before it removes something */
+let asked: string | null | undefined;
 /** Removes a row, and returns what was sent to the server */
 async function remove(name: string): Promise<unknown[]> {
   const post = jest.spyOn(axios, 'post').mockResolvedValue({});
   clickButton(name, 'Remove');
+  const dialog = document.querySelector('.shared-schedule-modal h2');
+  asked = dialog?.parentElement?.textContent;
   await act(async () => {
     fireEvent.click(screen.getByText('Remove', { selector: 'button' }));
     await Promise.resolve();
@@ -233,6 +237,8 @@ describe('comparing schedules', () => {
         owner: false,
       },
     ]);
+    expect(asked).toMatch(/^Remove Schedule.*Schedule: Second plan/);
+    expect(asked).toContain('Owner: Alma');
   });
 
   it('can stop showing everything of a friend', async () => {
@@ -240,6 +246,7 @@ describe('comparing schedules', () => {
     expect(await remove('Alma')).toMatchObject([
       { peerUserId: 'alma', versions: ['alma1', 'alma2'], owner: false },
     ]);
+    expect(asked).toMatch(/^Remove User.*User: Alma/);
     expect(deleteVersion).not.toHaveBeenCalled();
   });
 
@@ -247,6 +254,7 @@ describe('comparing schedules', () => {
     render(<Page shared={[]} />);
     expect(await remove('My backup')).toEqual([]);
     expect(deleteVersion.mock.calls).toEqual([['backup']]);
+    expect(asked).toMatch(/^Delete confirmation.*“My backup”\?$/);
   });
 
   it.each([

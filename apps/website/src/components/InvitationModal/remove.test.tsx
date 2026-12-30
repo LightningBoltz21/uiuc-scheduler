@@ -41,6 +41,10 @@ function TestModal(): React.ReactElement {
 async function removeAlma(): Promise<void> {
   render(<TestModal />);
   fireEvent.click(document.querySelector('.button-remove') as Element);
+  const question = document.querySelector('.remove-invitation-modal-content');
+  expect(question?.textContent).toMatch(
+    /schedule: Primary\?User: alma@example\.com/
+  );
   // This also waits for the answer of the server
   await act(async () => {
     fireEvent.click(screen.getByText('Remove'));

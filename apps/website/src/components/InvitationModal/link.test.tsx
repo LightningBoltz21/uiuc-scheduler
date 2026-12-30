@@ -60,6 +60,8 @@ describe('creating a link', () => {
 
     post.mockResolvedValue({ data: { link: 'https://example.com' } });
     fireEvent.click(retry);
+    // A second click would make another link
+    expect(retry).toHaveProperty('disabled', true);
     await screen.findByText('Link copied!');
     expect(screen.queryByText(ERROR)).toBeNull();
   });

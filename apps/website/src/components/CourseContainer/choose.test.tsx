@@ -121,6 +121,9 @@ function openCourse(id: string): Element {
   return course;
 }
 const EXCLUDE = '[aria-label="Exclude from Combinations"]';
+/** What it says above the list of suggestions */
+const getAdvice = (): string | undefined =>
+  document.querySelector('.combinations-text')?.textContent ?? undefined;
 const getSuggestions = (): (string | null)[] =>
   Array.from(document.querySelectorAll('.combination')).map((suggestion) =>
     suggestion.getAttribute('aria-label')
@@ -172,6 +175,16 @@ describe('courses', () => {
     });
   });
 
+  it('can have another color', async () => {
+    await visit();
+    click(document.getElementById('MATH 257-color'));
+    click(screen.getByLabelText('Dark red'));
+    expect(schedule.colorMap).toEqual({
+      'CS 225': '#111111',
+      'MATH 257': '#9F0500',
+    });
+  });
+
   it('are added next to the others', async () => {
     await visit({ pinnedCrns: ['10001'] });
     const input = screen.getByPlaceholderText(/^Add a course/);
@@ -203,6 +216,14 @@ describe('suggestions', () => {
       events: [{ id: '1', name: 'Work', period: work, days: ['M'] }],
     });
     expect(getSuggestions()).toEqual(['Schedule 1, MATH 257 A']);
+    expect(getAdvice()).toBeUndefined();
+  });
+
+  it('say so if nothing fits', async () => {
+    // Both are at 10 AM
+    await visit({ pinnedCrns: ['10002'], excludedCrns: ['20002'] });
+    expect(getSuggestions()).toEqual([]);
+    expect(getAdvice()).toMatch(/^No combination fits\./);
   });
 
   it('can be sorted in three ways', async () => {
