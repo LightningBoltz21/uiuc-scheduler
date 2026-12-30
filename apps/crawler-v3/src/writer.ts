@@ -66,7 +66,7 @@ function convertCourse(scraped: ScrapedCourse, caches: Caches): Course {
         -1, // finalDateIndex (not implemented)
         -1  // finalTimeIndex (not implemented)
       ]),
-      scraped.creditHours,
+      section.creditHours ?? scraped.creditHours,
       indexIn(caches.scheduleTypes, section.scheduleType),
       0,  // campusIndex (default)
       section.attributes.map(attribute => indexIn(caches.attributes, attribute)),

@@ -4,6 +4,7 @@ import { ScheduleContext, TermsContext } from '../../contexts';
 import HeaderDisplay from '../HeaderDisplay';
 import useHeaderActionBarProps from '../../hooks/useHeaderActionBarProps';
 import { Term } from '../../types';
+import countCredits from '../../utils/credits';
 
 import './stylesheet.scss';
 
@@ -58,24 +59,11 @@ export default function Header({
   ] = useContext(ScheduleContext);
   const terms = useContext(TermsContext);
 
-  const totalCredits = useMemo(() => {
-    // Track which courses we've already counted to avoid double-counting
-    // lecture + lab/discussion sections from the same course
-    const countedCourses = new Set<string>();
-
-    return pinnedCrns.reduce((credits, crn) => {
-      const crnSection = oscar.findSection(crn);
-      if (crnSection == null) return credits;
-
-      const courseId = crnSection.course.id;
-      if (countedCourses.has(courseId)) {
-        return credits; // Already counted this course
-      }
-
-      countedCourses.add(courseId);
-      return credits + crnSection.credits;
-    }, 0);
-  }, [pinnedCrns, oscar]);
+  const totalCredits = useMemo(
+    () =>
+      countCredits(pinnedCrns.flatMap((crn) => oscar.findSection(crn) ?? [])),
+    [pinnedCrns, oscar]
+  );
 
   const headerActionBarProps = useHeaderActionBarProps(captureRef);
   const termsState = useMemo(

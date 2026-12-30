@@ -100,16 +100,12 @@ export function parseSubject($: cheerio.CheerioAPI): ScrapedCourse[] {
       // The ID is like "CS 225"
       const [subject = '', number = ''] = ($(courseEl).attr('id') ?? '').split(' ');
 
-      // Credit hours are like "3 hours." or "1 TO 4 hours."
-      const creditMatch = childText(courseEl, 'creditHours')
-        .match(/(\d+(?:\.\d+)?)\s*hours?/i);
-
       return {
         subject,
         number,
         title: childText(courseEl, 'label'),
         description: childText(courseEl, 'description') || null,
-        creditHours: creditMatch ? parseFloat(creditMatch[1]) : 3,
+        creditHours: parseCredits(childText(courseEl, 'creditHours')) ?? 3,
         sections: $(courseEl)
           .find('detailedSection')
           .toArray()
@@ -172,6 +168,7 @@ function parseSection(
     // the CRN so that they don't all collide under the same empty key.
     sectionId: childText(sectionEl, 'sectionNumber') || crn,
     scheduleType: childText(meetingEls[0], 'type') || 'Lecture',
+    creditHours: parseCredits(childText(sectionEl, 'creditHours')),
     attributes: [],
     dateRange: parseDateRange(
       childText(sectionEl, 'startDate'),
@@ -186,6 +183,12 @@ function parseSection(
 /** Whether a day or building is one of the API's "not assigned" values */
 function isPlaceholder(value: string): boolean {
   return ['', 'n.a.', 'n.a', 'tba', 'location pending'].includes(value.toLowerCase());
+}
+
+/** Reads credits like "3 hours.", or the most of "3 OR 4 hours." */
+function parseCredits(text: string): number | null {
+  const [, credits] = text.match(/(\d+(?:\.\d+)?)\s*hours?/i) ?? [];
+  return credits ? parseFloat(credits) : null;
 }
 
 const MONTHS = [

@@ -20,6 +20,7 @@ const course = (number: string, times: [number, number][]): ScrapedCourse => ({
       crn: `1${number}`,
       sectionId: 'A',
       scheduleType: 'Lecture',
+      creditHours: null,
       attributes: [],
       dateRange: null,
       meetings: times.map(
