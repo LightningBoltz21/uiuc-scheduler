@@ -250,5 +250,9 @@ describe('the header', () => {
     expect(document.querySelector('.Header .credits')?.textContent).toBe(
       '6 Credits'
     );
+    // It has 3, not 6
+    expect(document.querySelector('.Course .credits')?.textContent).toBe(
+      '3 Credits'
+    );
   });
 });
