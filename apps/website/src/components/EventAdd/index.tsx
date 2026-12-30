@@ -229,6 +229,7 @@ export default function EventAdd({
                 <input
                   type="time"
                   aria-label="Start"
+                  className={classes(start === '' && 'empty')}
                   value={start}
                   onChange={(e): void => setStart(e.target.value)}
                   onKeyDown={handleKeyDown}
@@ -245,6 +246,7 @@ export default function EventAdd({
                 <input
                   type="time"
                   aria-label="End"
+                  className={classes(end === '' && 'empty')}
                   value={end}
                   onChange={(e): void => setEnd(e.target.value)}
                   onKeyDown={handleKeyDown}
