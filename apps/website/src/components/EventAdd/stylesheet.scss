@@ -112,9 +112,16 @@
           }
 
           .error {
-            color: #FF9292;
             font-size: small;
             padding: 10px 8px;
+
+            @include dark {
+              color: #FF9292;
+            }
+
+            @include light {
+              color: #9F0500;
+            }
           }
         }
       }
