@@ -7,8 +7,37 @@ type GpaEntry = {
   last: string;
   first: string;
   gpa: number;
+  // How many grades `gpa` is the average of
+  students?: number;
 };
 type GpaData = Record<string, GpaEntry[] | undefined>;
+
+/** Averages all grades, so that a large class counts more than a small one */
+function averageGpa(entries: GpaEntry[]): number {
+  let points = 0;
+  let total = 0;
+  entries.forEach(({ gpa, students = 1 }) => {
+    points += gpa * students;
+    total += students;
+  });
+  return points / total;
+}
+
+// The grade data cuts off longer last names
+const MAX_LAST_NAME_LENGTH = 15;
+
+/** Makes names like "O'Brien, W" and "O'Brien, William P" comparable */
+function normalizeName(
+  last: string,
+  first: string
+): { last: string; first: string } {
+  const normalize = (value: string): string =>
+    value.toLowerCase().replace(/[^a-z]/g, '');
+  return {
+    last: normalize(last.trim().slice(0, MAX_LAST_NAME_LENGTH)),
+    first: normalize(first.trim().split(/\s+/)[0] ?? ''),
+  };
+}
 
 // GPA data that has been downloaded (or is being downloaded) by subject
 const gpaDataBySubject = new Map<string, Promise<GpaData>>();
@@ -238,71 +267,32 @@ export default class Course {
       return {};
     }
 
-    const normalizeToken = (value: string): string =>
-      value.toLowerCase().replace(/[^a-z]/g, '');
-
-    const normalizeName = (name: string): { last: string; first: string } => {
-      const trimmed = name.trim();
-      if (trimmed.includes(',')) {
-        const [lastRaw = '', firstRaw = ''] = trimmed.split(',', 2);
-        const firstToken = firstRaw.trim().split(/\s+/)[0] ?? '';
-        return {
-          last: normalizeToken(lastRaw),
-          first: normalizeToken(firstToken),
-        };
-      }
-
-      const parts = trimmed.split(/\s+/);
-      const firstToken = parts[0] ?? '';
-      const lastToken = parts[parts.length - 1] ?? '';
-      return {
-        last: normalizeToken(lastToken),
-        first: normalizeToken(firstToken),
-      };
-    };
+    const gpaMap: CourseGpa = { averageGpa: averageGpa(entries) };
 
     const normalizedEntries = entries.map((entry) => ({
-      ...entry,
-      norm: normalizeName(`${entry.last}, ${entry.first}`),
+      entry,
+      name: normalizeName(entry.last, entry.first),
     }));
-
-    const gpaMap: CourseGpa = {};
-
-    const validGpas = normalizedEntries
-      .map((entry) => entry.gpa)
-      .filter((gpa) => typeof gpa === 'number' && !Number.isNaN(gpa));
-    if (validGpas.length > 0) {
-      gpaMap.averageGpa =
-        validGpas.reduce((sum, gpa) => sum + gpa, 0) / validGpas.length;
-    }
-
     const instructorNames = new Set(
       this.sections.flatMap((section) => section.instructors)
     );
-
     instructorNames.forEach((instructorName) => {
-      const norm = normalizeName(instructorName);
-      let matches = normalizedEntries.filter(
-        (entry) =>
-          entry.norm.last === norm.last && entry.norm.first === norm.first
+      const [lastRaw = '', firstRaw = ''] = instructorName.split(',');
+      const { last, first } = normalizeName(lastRaw, firstRaw);
+      const sameLast = normalizedEntries.filter(
+        ({ name }) => name.last === last
       );
-
-      if (matches.length === 0 && norm.first.length > 0) {
-        const firstInitial = norm.first[0];
-        if (!firstInitial) {
-          return;
-        }
-        matches = normalizedEntries.filter(
-          (entry) =>
-            entry.norm.last === norm.last &&
-            entry.norm.first.startsWith(firstInitial)
-        );
-      }
+      const sameName = sameLast.filter(({ name }) => name.first === first);
+      // Course Explorer only gives the first letter of the first name
+      const matches =
+        sameName.length > 0 || first === ''
+          ? sameName
+          : sameLast.filter(({ name }) =>
+              name.first.startsWith(first[0] ?? '')
+            );
 
       if (matches.length > 0) {
-        const avg =
-          matches.reduce((sum, entry) => sum + entry.gpa, 0) / matches.length;
-        gpaMap[instructorName] = avg;
+        gpaMap[instructorName] = averageGpa(matches.map(({ entry }) => entry));
       }
     });
 
