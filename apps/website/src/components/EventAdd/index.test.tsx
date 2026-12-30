@@ -78,4 +78,21 @@ describe('EventAdd', () => {
       })
     );
   });
+
+  it('says which day each button is for, and if it was chosen', () => {
+    renderForm();
+    const thursday = screen.getByRole('button', { name: 'Thursday' });
+    expect(thursday.textContent).toBe('R');
+    expect(thursday.getAttribute('aria-pressed')).toBe('false');
+    fireEvent.click(thursday);
+    expect(thursday.getAttribute('aria-pressed')).toBe('true');
+    fireEvent.click(thursday);
+    expect(thursday.getAttribute('aria-pressed')).toBe('false');
+  });
+
+  it('has a name for every field', () => {
+    const { start, end } = renderForm();
+    expect(screen.getByLabelText('Start')).toBe(start);
+    expect(screen.getByLabelText('End')).toBe(end);
+  });
 });
