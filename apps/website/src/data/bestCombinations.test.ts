@@ -32,8 +32,10 @@ const DAYS = ['MWF', 'TR', 'M', 'T', 'W', 'R', 'F', 'MW', 'S'];
 function makeRandom(seed: number): (max: number) => number {
   let state = seed;
   return (max) => {
-    state = (state * 1103515245 + 12345) % 2147483648;
-    return Math.floor((state / 2147483648) * max);
+    // `Math.imul`, because the exact product doesn't fit in a normal number.
+    // Without it, the same 96 schedules came back over and over.
+    state = (Math.imul(state, 1103515245) + 12345) & 0x7fffffff;
+    return Math.floor((state / 0x80000000) * max);
   };
 }
 
@@ -114,6 +116,7 @@ const WORK: Event = {
 describe('findBestCombinations', () => {
   it('matches sorting every combination', () => {
     const random = makeRandom(1);
+    let checkedCount = 0;
     let truncatedCount = 0;
     for (let i = 0; i < 300; i++) {
       const oscar = makeRandomOscar(random, 1 + random(4), 5, i % 2 === 1);
@@ -141,6 +144,10 @@ describe('findBestCombinations', () => {
         excludedCrns,
         events
       );
+      // A few have up to 66,000, which would take longer than all of the others
+      // eslint-disable-next-line no-continue
+      if (all.length > 2000) continue;
+      checkedCount += 1;
       if (all.length > limit) truncatedCount += 1;
       SORTING_OPTIONS.forEach(({ ranking }, sortingOptionIndex) => {
         const scored = all.map((combination) => ({
@@ -173,7 +180,8 @@ describe('findBestCombinations', () => {
         });
       });
     }
-    // Make sure that this covers the interesting case
+    // Make sure that this covers the interesting cases
+    expect(checkedCount).toBeGreaterThan(250);
     expect(truncatedCount).toBeGreaterThan(50);
   });
 
