@@ -87,6 +87,17 @@ describe('Course', () => {
   it('keeps the other sections of someone who teaches with them', async () => {
     await renderSections(['10001', '10002']);
     expect(getSections('Doe, J')).toEqual(['C']);
-    expect(screen.getByText('Roe, K').className).toBe('excluded-instructor');
+    // Everyone teaches this section together, so it's excluded for both
+    screen.getByLabelText('Include A in Combinations');
+
+    fireEvent.click(screen.getByLabelText('Include Roe, K in Combinations'));
+    expect(patchSchedule).toHaveBeenLastCalledWith({ excludedCrns: [] });
+  });
+
+  it('can bring back a single section', async () => {
+    await renderSections(['10002', '10003']);
+    expect(getSections('Doe, J')).toEqual(['A']);
+    fireEvent.click(screen.getByLabelText('Include C in Combinations'));
+    expect(patchSchedule).toHaveBeenLastCalledWith({ excludedCrns: ['10002'] });
   });
 });
