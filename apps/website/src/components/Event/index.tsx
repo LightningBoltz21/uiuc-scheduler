@@ -49,7 +49,10 @@ export default function Event({
 
     patchSchedule({
       events: [...castDraft(events), castDraft(newEvent)],
-      colorMap: { ...colorMap, [eventId]: getRandomColor() },
+      colorMap: {
+        ...colorMap,
+        [eventId]: getRandomColor(Object.values(colorMap)),
+      },
     });
   }, [
     colorMap,
