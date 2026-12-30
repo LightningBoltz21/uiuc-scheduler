@@ -84,7 +84,7 @@ type Choice = {
   members: { order: number; crn: string | null }[];
   section: Section;
   ranges: DayRanges;
-  /** Weekday class time, without any overlaps */
+  /** Class time, without any overlaps */
   intervals: Interval[];
   /** Position in the `blocked` bit sets */
   index: number;
@@ -138,8 +138,7 @@ function getDayRanges(
 
 function getIntervals(section: Section): Interval[] {
   const intervals: Interval[] = [];
-  // Weekends are left out because `hasConflictBetween` ignores them
-  DAYS.forEach((dayName, day) => {
+  ALL_DAYS.forEach((dayName, day) => {
     const periods = section.meetings
       .flatMap(({ period, days }) =>
         period !== undefined && days.includes(dayName) ? [period] : []
