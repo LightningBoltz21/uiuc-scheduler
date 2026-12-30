@@ -52,8 +52,9 @@ export default function EventDrag({
     anchor: number;
   } | null>(null);
 
+  // A tooltip has the details of a block, and its text can be selected
   const BLOCK_SELECTOR =
-    '.meeting, .meeting--dragging, .meeting--clone, [data-meeting], [data-event], .Event';
+    '.meeting, .meeting--dragging, .meeting--clone, [data-meeting], [data-event], .Event, .tooltip';
 
   // Build a SizeInfo object for the draftEvent
   // block so TimeBlocks can render it
