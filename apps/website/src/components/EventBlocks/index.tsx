@@ -10,6 +10,9 @@ import { ThemeContext, ScheduleContext } from '../../contexts';
 
 import './stylesheet.scss';
 
+/** How far the mouse has to move to drag an event, instead of clicking it */
+const DRAG_THRESHOLD_PX = 5;
+
 export interface EventBlockPosition extends TimeBlockPosition {
   rowIndex: number;
   rowSize: number;
@@ -86,6 +89,13 @@ export default function EventBlocks({
 
   const [{ events }, { patchSchedule }] = useContext(ScheduleContext);
 
+  /** Gets the time next to the mouse, in minutes since midnight */
+  const getMouseTime = (e: { clientY: number }): number => {
+    if (!timesRef?.current) return OPEN;
+    const { y, height } = timesRef.current.getBoundingClientRect();
+    return OPEN + ((e.clientY - y) / height) * (CLOSE - OPEN);
+  };
+
   // Start dragging a block. This event handler is passed down to each block
   const handleMouseDown = (
     e: React.MouseEvent,
@@ -93,6 +103,9 @@ export default function EventBlocks({
   ): void => {
     if (!ref.current) return;
     if (!deviceHasHover) return;
+    // These open a menu, and then some browsers never tell the page that the
+    // button was released. The event would keep following the mouse.
+    if (e.button !== 0 || e.ctrlKey) return;
     // Events can't be dragged while comparing schedules. They can also be in
     // another schedule than the one that would be saved.
     if (!timesRef || !daysRef) return;
@@ -118,9 +131,17 @@ export default function EventBlocks({
       ref.current.style.width = '20%';
     }
 
-    // Disabled eslint because it doesn't like the parameter
-    // eslint-disable-next-line
-    const mouseMoveHandler = (e_: MouseEvent): void => handleMouseMove(e_, ref);
+    // Where the event was grabbed, so that it doesn't jump to the mouse
+    const grabbedAt = getMouseTime(e) - event.period.start;
+    let hasMoved = false;
+    const mouseMoveHandler = (e_: MouseEvent): void => {
+      const distance = Math.hypot(
+        e_.clientX - e.clientX,
+        e_.clientY - e.clientY
+      );
+      if (distance >= DRAG_THRESHOLD_PX) hasMoved = true;
+      if (hasMoved) handleMouseMove(e_, ref, grabbedAt);
+    };
 
     const handleMouseUp = (ref_: React.RefObject<HTMLDivElement>): void => {
       if (!ref_.current) return;
@@ -130,6 +151,13 @@ export default function EventBlocks({
       cloneMeeting.remove();
 
       setDragging(false);
+
+      // Clean up the event listeners once done dragging
+      document.removeEventListener('mousemove', mouseMoveHandler);
+      document.removeEventListener('mouseup', documentMouseUp);
+
+      // It was only clicked
+      if (!hasMoved) return;
 
       // Update the event time in firestore/local storage once done dragging
       const newEvents = castDraft(events).map((existingEvent: Event) => {
@@ -148,10 +176,6 @@ export default function EventBlocks({
       });
 
       patchSchedule({ events: newEvents });
-
-      // Clean up the event listeners once done dragging
-      document.removeEventListener('mousemove', mouseMoveHandler);
-      document.removeEventListener('mouseup', documentMouseUp);
     };
 
     // eslint-disable-next-line
@@ -165,27 +189,15 @@ export default function EventBlocks({
   // Calculates and updates the position of the block while dragging
   const handleMouseMove = (
     e: MouseEvent,
-    ref: React.RefObject<HTMLDivElement>
+    ref: React.RefObject<HTMLDivElement>,
+    grabbedAt: number
   ): void => {
     if (!ref.current || !timesRef?.current || !daysRef?.current) return;
 
-    // math which calculates the new start time by calculating mouse
-    // position proportional to calendar size, then we find new time
-    // by rounding to nearest 5
-    let start =
-      Math.round(
-        ((Math.round(
-          e.pageY -
-            timesRef.current.getBoundingClientRect().y -
-            ref.current.offsetHeight / 2
-        ) /
-          timesRef.current.getBoundingClientRect().height) *
-          (CLOSE - OPEN) +
-          OPEN) /
-          5
-      ) * 5;
+    // Round the new start time to the nearest 5 minutes
+    let start = Math.round((getMouseTime(e) - grabbedAt) / 5) * 5;
     const end = start + event.period.end - event.period.start;
-    const left = e.pageX - daysRef.current.getBoundingClientRect().x;
+    const left = e.clientX - daysRef.current.getBoundingClientRect().x;
     const day =
       DAYS[
         Math.floor(
