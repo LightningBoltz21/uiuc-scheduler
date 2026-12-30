@@ -165,7 +165,7 @@ export default function EventDrag({
 
       const next: DraftEvent = { day: pressDay, start, end };
       draftRef.current = next;
-      window.requestAnimationFrame(() => setDraftEvent(next));
+      setDraftEvent(next);
 
       e.preventDefault();
     },
@@ -211,6 +211,14 @@ export default function EventDrag({
     [patchSchedule, events, colorMap, setCourseContainerTab]
   );
 
+  // The browser took over, for example because a touch turned into scrolling.
+  // There won't be a `pointerup`, so the draft would stay on the calendar.
+  const handlePointerCancel = useCallback((): void => {
+    draftRef.current = null;
+    pressRef.current = null;
+    setDraftEvent(null);
+  }, []);
+
   // Scoped pointerdown listener: only inside the calendar root
   useEffect(() => {
     if (!enabled) return;
@@ -255,6 +263,7 @@ export default function EventDrag({
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
+      onPointerCancel={handlePointerCancel}
       onContextMenu={(e): void => {
         e.preventDefault();
       }}
