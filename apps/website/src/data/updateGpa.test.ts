@@ -51,6 +51,33 @@ describe('updateGpa', () => {
     });
   });
 
+  // The scale of the University of Illinois
+  it.each([
+    ['A+', 4],
+    ['A', 4],
+    ['A-', 3.67],
+    ['B+', 3.33],
+    ['B', 3],
+    ['B-', 2.67],
+    ['C+', 2.33],
+    ['C', 2],
+    ['C-', 1.67],
+    ['D+', 1.33],
+    ['D', 1],
+    ['D-', 0.67],
+    ['F', 0],
+    ['W', undefined],
+  ])('counts a grade of %s as %s', (letter, gpa) => {
+    const [row = {}] = parseCsv(
+      [HEADER, makeRow('2024-sp', 'CS 225', 0, 0, 'Doe, Jane')].join('\n')
+    );
+    // 7 students with this grade, and nobody with another one
+    const [entry] =
+      summarizeGrades([{ ...row, W: '0', [letter]: '7' }])['CS']?.['CS 225'] ??
+      [];
+    expect(entry?.gpa).toBe(gpa);
+  });
+
   // Half of the terms were once left out because of this, without any error
   it('stops if a column is missing', () => {
     expect(() => parseCsv(HEADER.replace('Subject', 'Course Subject'))).toThrow(
