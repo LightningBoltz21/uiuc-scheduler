@@ -14,7 +14,8 @@ let mockReport: (doc: {
   metadata: { fromCache: boolean };
 }) => void;
 let mockCreatedDocs = 0;
-const mockSaves: unknown[] = [];
+/** The changed fields and their new values, for each save */
+const mockSaves: [field: string, value: unknown][][] = [];
 
 jest.mock('../firebase', () => {
   const collection = {
@@ -23,13 +24,34 @@ jest.mock('../firebase', () => {
         mockReport = listener;
         return () => undefined;
       },
-      set: (data: unknown): Promise<void> => {
-        mockSaves.push(data);
+      update: (...fieldsAndValues: unknown[]): Promise<void> => {
+        const save: (typeof mockSaves)[number] = [];
+        for (let i = 0; i < fieldsAndValues.length; i += 2) {
+          save.push([String(fieldsAndValues[i]), fieldsAndValues[i + 1]]);
+        }
+        mockSaves.push(save);
         return Promise.resolve();
       },
     }),
   };
+  class FieldPath {
+    path: string;
+
+    constructor(...names: string[]) {
+      this.path = names.join('/');
+    }
+
+    toString(): string {
+      return this.path;
+    }
+  }
+  const FieldValue = {
+    delete: (): string => 'DELETED',
+    arrayUnion: (...items: string[]): unknown => ({ added: items }),
+    arrayRemove: (...items: string[]): unknown => ({ removed: items }),
+  };
   return {
+    firebase: { firestore: { FieldPath, FieldValue } },
     firebaseConfig: {},
     isAuthEnabled: true,
     schedulesCollection: collection,
@@ -120,7 +142,7 @@ describe.each([
     expect(mockSaves).toEqual([]);
   });
 
-  it('saves every edit', () => {
+  it('saves only what each edit changed', () => {
     act(() => edit(addTerm('2')));
     act(() => edit(addTerm('3')));
     act(() => {
@@ -128,11 +150,12 @@ describe.each([
       edit(addTerm('5'));
     });
     expect(shown()).toEqual(['1', '2', '3', '4', '5']);
-    expect(mockSaves.map(termsOf)).toEqual([
-      ['1', '2'],
-      ['1', '2', '3'],
-      ['1', '2', '3', '4'],
-      ['1', '2', '3', '4', '5'],
+    // Another device could have changed the other terms
+    expect(mockSaves).toEqual([
+      [['terms/2', {}]],
+      [['terms/3', {}]],
+      [['terms/4', {}]],
+      [['terms/5', {}]],
     ]);
   });
 });
@@ -145,4 +168,32 @@ it('only creates a document if the server says that there is none', () => {
 
   act(() => reportMissing(false));
   expect(mockCreatedDocs).toBe(1);
+});
+
+it('removes the rest of a schedule that was deleted on another device', () => {
+  mockSaves.length = 0;
+  const complete = { name: 'Plan', createdAt: '2026-12-01', schedule: {} };
+  // This tab was still changing the other one, which only saved its courses
+  const leftover = { schedule: { desiredCourses: ['CS 225'] } };
+  const { result } = renderHook(useSchedules);
+  act(() =>
+    mockReport({
+      data: () => ({ terms: { 1: { versions: { complete, leftover } } } }),
+      metadata: { fromCache: false },
+    })
+  );
+  expect(result.current?.[0]).toEqual({
+    terms: { 1: { versions: { complete } } },
+  });
+  expect(mockSaves).toEqual([[['terms/1/versions/leftover', 'DELETED']]]);
+
+  // Edits don't see it either
+  let edited: Doc | null = null;
+  act(() =>
+    result.current?.[1]((current) => {
+      edited = current;
+      return current;
+    })
+  );
+  expect(edited).toEqual({ terms: { 1: { versions: { complete } } } });
 });

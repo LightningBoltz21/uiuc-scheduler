@@ -6,6 +6,7 @@ import { SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState, LoadingStateError } from '../../types';
 import { db, firebase, isAuthEnabled } from '../firebase';
+import getChanges, { Change } from '../getChanges';
 
 type DocState<T> =
   | { type: 'loading' }
@@ -14,6 +15,26 @@ type DocState<T> =
 
 export type SetDoc<T> = (next: ((current: T | null) => T | null) | T) => void;
 
+/** Turns changes into the arguments of Firestore's `update` */
+function getUpdateArguments(
+  changes: Change[]
+): [firebase.firestore.FieldPath, unknown, ...unknown[]] {
+  const { FieldPath, FieldValue } = firebase.firestore;
+  return changes.flatMap((change) => {
+    const path = new FieldPath(...change.path);
+    switch (change.type) {
+      case 'delete':
+        return [path, FieldValue.delete()];
+      case 'add':
+        return [path, FieldValue.arrayUnion(...change.items)];
+      case 'remove':
+        return [path, FieldValue.arrayRemove(...change.items)];
+      default:
+        return [path, change.value];
+    }
+  }) as [firebase.firestore.FieldPath, unknown, ...unknown[]];
+}
+
 /**
  * Keeps an account's document in a Firestore collection in sync:
  * it loads changes from other devices, and saves the changes made here.
@@ -21,7 +42,7 @@ export type SetDoc<T> = (next: ((current: T | null) => T | null) | T) => void;
  * @param getInitialData - gets the data for an account without a document
  * @param name - what the document holds, for error messages
  */
-export default function useFirestoreDoc<T>(
+export default function useFirestoreDoc<T extends object>(
   account: SignedIn,
   collection: firebase.firestore.CollectionReference<T>,
   getInitialData: (accountId: string) => Immutable<T>,
@@ -71,10 +92,13 @@ export default function useFirestoreDoc<T>(
   const setData = useCallback<SetDoc<T>>(
     (next) => {
       const { current } = latestState;
-      const currentData = current.type === 'exists' ? current.data : null;
-      const nextData = next instanceof Function ? next(currentData) : next;
+      // The setter is only passed on once there is a document
+      if (current.type !== 'exists') return;
+      const nextData = next instanceof Function ? next(current.data) : next;
+      if (nextData === null) return;
+      const changes = getChanges(current.data, nextData);
       // Some callers make an edit that turns out to change nothing
-      if (nextData === null || nextData === currentData) return;
+      if (changes.length === 0) return;
 
       // Eagerly set the data here as well.
       // It would be okay to wait until Firebase updates the state for us,
@@ -82,9 +106,11 @@ export default function useFirestoreDoc<T>(
       // but this allows a window where state can react based on stale state.
       updateState({ type: 'exists', data: nextData });
 
+      // Only save what changed. If this tab was asleep or offline, another
+      // device could have changed the rest, and we may not know about it yet.
       collection
         .doc(account.id)
-        .set(nextData)
+        .update(...getUpdateArguments(changes))
         .catch((err) => {
           softError(
             new ErrorWithFields({
