@@ -44,13 +44,16 @@ export default function useFirestoreDoc<T>(
 
     const removeSnapshotListener = collection.doc(account.id).onSnapshot(
       {
-        // Ignore metadata changes
-        includeMetadataChanges: false,
+        // Says when an answer from the cache is confirmed by the server
+        includeMetadataChanges: true,
       },
       (doc) => {
         const data = doc.data();
         const { current } = latestState;
         if (data == null) {
+          // Without a connection, Firebase says that there is no document,
+          // because it isn't in the cache. Wait for the server's answer.
+          if (doc.metadata.fromCache) return;
           updateState({ type: 'nonExistant' });
         } else if (
           // Firebase also reports our own changes back, as a new object.

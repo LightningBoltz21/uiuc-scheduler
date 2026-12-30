@@ -9,7 +9,11 @@ import useRawScheduleDataFromFirebase from './useRawScheduleDataFromFirebase';
 type Doc = { terms: Record<string, unknown> };
 type Edit = (current: Doc | null) => Doc | null;
 
-let mockReport: (doc: { data: () => unknown }) => void;
+let mockReport: (doc: {
+  data: () => unknown;
+  metadata: { fromCache: boolean };
+}) => void;
+let mockCreatedDocs = 0;
 const mockSaves: unknown[] = [];
 
 jest.mock('../firebase', () => {
@@ -30,6 +34,12 @@ jest.mock('../firebase', () => {
     isAuthEnabled: true,
     schedulesCollection: collection,
     friendsCollection: collection,
+    db: {
+      runTransaction: (): Promise<void> => {
+        mockCreatedDocs += 1;
+        return Promise.resolve();
+      },
+    },
   };
 });
 
@@ -39,7 +49,10 @@ const account = { type: 'signedIn', id: 'user' } as SignedIn;
 const report = (...terms: string[]): void =>
   mockReport({
     data: () => ({ terms: Object.fromEntries(terms.map((t) => [t, {}])) }),
+    metadata: { fromCache: false },
   });
+const reportMissing = (fromCache: boolean): void =>
+  mockReport({ data: () => undefined, metadata: { fromCache } });
 const addTerm =
   (term: string): Edit =>
   (current) => ({ terms: { ...current?.terms, [term]: {} } });
@@ -122,4 +135,14 @@ describe.each([
       ['1', '2', '3', '4', '5'],
     ]);
   });
+});
+
+it('only creates a document if the server says that there is none', () => {
+  const { result } = renderHook(useSchedules);
+  act(() => reportMissing(true));
+  expect(mockCreatedDocs).toBe(0);
+  expect(result.current).toBeNull();
+
+  act(() => reportMissing(false));
+  expect(mockCreatedDocs).toBe(1);
 });
