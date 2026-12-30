@@ -183,7 +183,7 @@ The short version:
 1. **Open an issue** first for anything substantial, so the approach can be agreed on
 2. **Fork the repository** and create a branch named `[your-first-name]/[issue-#]-[slug]`
 3. **Make your changes** in TypeScript, following the existing code style
-4. **Run the checks** for the app you touched — `yarn lint && yarn format:check`, plus `yarn test` for the website. There is no CI, so these only run if you run them.
+4. **Run the checks** for the app you touched — `yarn lint`, `yarn format:check` and `yarn test`. The backend and the crawler use `npm`, and the crawler only has tests. GitHub runs the tests on every pull request too.
 5. **Submit a pull request** against `main` describing what changed and how to test it
 
 `apps/website` and `apps/backend` install Husky pre-commit hooks that lint and format staged files automatically once their dependencies are installed.
