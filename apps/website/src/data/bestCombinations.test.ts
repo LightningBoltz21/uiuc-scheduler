@@ -258,6 +258,77 @@ describe('findBestCombinations', () => {
     ).toEqual({ crnsList: [['10002', '20002']], hasMore: false });
   });
 
+  describe('with sections of one course at the same time', () => {
+    const makeSection = (
+      crn: string,
+      period: string,
+      scheduleType: number
+    ): CrawlerSection => [
+      crn,
+      [[PERIODS.indexOf(period), 'M', '', -1, [], 0, -1, -1]],
+      3,
+      scheduleType,
+      0,
+      [],
+      0,
+    ];
+    const getCrns = (
+      sections: Record<string, CrawlerSection>,
+      pinnedCrns: string[] = []
+    ): string[][] =>
+      makeOscar({
+        'PHYS 211': ['Mechanics', sections, undefined, null],
+      }).getBestCombinations(['PHYS 211'], pinnedCrns, [], [], 0, 10).crnsList;
+
+    const LECTURES = {
+      A1: makeSection('lecture 9', '900 - 950', LECTURE),
+      A2: makeSection('lecture 10', '1000 - 1050', LECTURE),
+    };
+    const DISCUSSIONS = {
+      D1: makeSection('discussion 9', '900 - 950', DISCUSSION),
+      D2: makeSection('discussion 11', '1100 - 1220', DISCUSSION),
+    };
+
+    it('only suggests a discussion that fits the lecture', () => {
+      const crnsList = getCrns({ ...LECTURES, ...DISCUSSIONS });
+      expect(crnsList).toHaveLength(3);
+      expect(crnsList).toEqual(
+        expect.arrayContaining([
+          ['lecture 9', 'discussion 11'],
+          ['lecture 10', 'discussion 9'],
+          ['lecture 10', 'discussion 11'],
+        ])
+      );
+    });
+
+    it('only suggests a lab that fits the discussion', () => {
+      const L1 = makeSection('lab 11', '1100 - 1220', LAB);
+      const L2 = makeSection('lab 14', '1400 - 1550', LAB);
+      expect(getCrns({ A1: LECTURES.A1, D2: DISCUSSIONS.D2, L1, L2 })).toEqual([
+        ['lecture 9', 'discussion 11', 'lab 14'],
+      ]);
+    });
+
+    it('only suggests sections that fit the selected one', () => {
+      const sections = { ...LECTURES, ...DISCUSSIONS };
+      expect(getCrns(sections, ['discussion 9'])).toEqual([['lecture 10']]);
+      expect(getCrns(sections, ['lecture 9'])).toEqual([['discussion 11']]);
+    });
+
+    it('keeps selected sections that overlap', () => {
+      expect(
+        getCrns({ ...LECTURES, ...DISCUSSIONS }, ['lecture 9', 'discussion 9'])
+      ).toEqual([[]]);
+    });
+
+    it('suggests a lecture and its discussion if they always overlap', () => {
+      // Like CS 233, where the discussion is an online version of the lecture
+      expect(getCrns({ A1: LECTURES.A1, D1: DISCUSSIONS.D1 })).toEqual([
+        ['lecture 9', 'discussion 9'],
+      ]);
+    });
+  });
+
   it('lets classes in different halves of the term be at the same time', () => {
     const makeHalfTermCourse = (crn: string, dates: number): CrawlerCourse => [
       'Test',
