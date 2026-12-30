@@ -46,16 +46,33 @@ jobs:
         working-directory: ${{ matrix.folder }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Also gets the commit before it, to see what changed
+          fetch-depth: 2
+
+      # A pull request only needs the tests of the apps that it changes. On main,
+      # everything is tested, but the website's tests are part of its deploy.
+      - id: needed
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            git diff --quiet HEAD^1 HEAD -- . :/.github/workflows && exit
+          elif [ "${{ matrix.folder }}" = apps/website ]; then
+            exit
+          fi
+          echo tests=true >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v4
+        if: steps.needed.outputs.tests
         with:
           node-version: ${{ matrix.node }}
           cache: ${{ matrix.lockfile == 'yarn.lock' && 'yarn' || 'npm' }}
           cache-dependency-path: ${{ matrix.folder }}/${{ matrix.lockfile }}
 
-      - run: ${{ matrix.lockfile == 'yarn.lock' && 'yarn install --frozen-lockfile' || 'npm ci' }}
+      - if: steps.needed.outputs.tests
+        run: ${{ matrix.lockfile == 'yarn.lock' && 'yarn install --frozen-lockfile' || 'npm ci' }}
 
-      - run: ${{ matrix.test }}
+      - if: steps.needed.outputs.tests
+        run: ${{ matrix.test }}
 
   # Who can read and change what in the database
   rules:
