@@ -264,11 +264,23 @@
       }
 
       .link-success {
-        color: #22b531;
+        @include dark {
+          color: #7be886;
+        }
+
+        @include light {
+          color: #116519;
+        }
       }
 
       .link-failure {
-        color: #ff2121;
+        @include dark {
+          color: #ff9292;
+        }
+
+        @include light {
+          color: #9f0500;
+        }
       }
 
       .expiration {
@@ -418,6 +430,7 @@
 
     .modal__button--cancel {
       background-color: #c56e5b !important;
+      color: #ffffff;
 
       &:hover {
         background-color: #e2944b !important;
