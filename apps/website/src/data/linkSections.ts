@@ -43,7 +43,8 @@ export type LinkedSections = {
   others: Section[];
 };
 
-export default function linkSections(sections: Section[]): LinkedSections {
+/** Links the sections of one class */
+function linkClass(sections: Section[]): LinkedSections {
   const labs = sections.filter((section) => getPart(section) !== null);
   const onlyLectures = sections.filter(isOnlyLecture);
 
@@ -110,6 +111,26 @@ export default function linkSections(sections: Section[]): LinkedSections {
     others: sections.filter(
       (section) => !lectures.includes(section) && !labs.includes(section)
     ),
+  };
+}
+
+export default function linkSections(sections: Section[]): LinkedSections {
+  // The topics of a course like CS 498 have their own titles. They're different
+  // classes, so a lab of one topic doesn't go with a lecture of another.
+  const titles = new Set(sections.flatMap(({ title }) => title ?? []));
+  if (titles.size < 2) return linkClass(sections);
+
+  const topics = [...Array.from(titles), undefined].map((topic) =>
+    linkClass(sections.filter(({ title }) => title === topic))
+  );
+  const inOrder = (part: keyof LinkedSections): Section[] => {
+    const found = new Set(topics.flatMap((topic) => topic[part]));
+    return sections.filter((section) => found.has(section));
+  };
+  return {
+    lectures: inOrder('lectures'),
+    labs: inOrder('labs'),
+    others: inOrder('others'),
   };
 }
 
