@@ -28,7 +28,11 @@ const TERM_DATA = {
 describe('useDownloadOscarData', () => {
   // The downloads that haven't finished yet, by file name
   let finish: Record<string, () => void> = {};
+  // It looks for a saved copy first, so downloads don't start right away
+  const waitForDownload = (file: string): Promise<void> =>
+    waitFor(() => expect(finish[file]).toBeDefined());
   const finishDownload = async (file: string): Promise<void> => {
+    await waitForDownload(file);
     await act(async () => {
       finish[file]?.();
       await Promise.resolve();
@@ -60,6 +64,7 @@ describe('useDownloadOscarData', () => {
 
     rerender({ term: '202608' });
     expect(loadedTerm(result.current)).toBe('loading');
+    await waitForDownload('202608.json');
 
     rerender({ term: '202702' });
     await finishDownload('202702.json');

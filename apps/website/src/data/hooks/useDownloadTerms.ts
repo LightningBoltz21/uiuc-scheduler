@@ -1,13 +1,36 @@
 import { useState, useEffect } from 'react';
-import axios from 'axios';
 
 import { softError, ErrorWithFields } from '../../log';
 import { LoadingState, NonEmptyArray, Term } from '../../types';
 import { exponentialBackoff, isAxiosNetworkError } from '../../utils/misc';
 import Cancellable from '../../utils/cancellable';
+import { downloadJson, getSavedJson } from '../../utils/savedJson';
 import { CRAWLER_BASE_URL } from '../../constants';
 
 const CRAWLER_INDEX_URL = `${CRAWLER_BASE_URL}/index.json`;
+
+function sortTerms(terms: Term[]): Term[] {
+  // Sort terms chronologically (latest first)
+  // Winter terms (month 12) occur before spring of the same coded year,
+  // so treat them as belonging to the previous year for sorting
+  const getSortKey = (term: string): string => {
+    const month = term.substring(4, 6);
+    if (month === '12') {
+      // Winter: 202612 -> 202512 for sorting (before spring 2026)
+      const year = parseInt(term.substring(0, 4), 10) - 1;
+      return `${year}12`;
+    }
+    return term;
+  };
+
+  return [...terms].sort((termA, termB) => {
+    const keyA = getSortKey(termA.term);
+    const keyB = getSortKey(termB.term);
+    if (keyA < keyB) return 1; // Descending order (latest first)
+    if (keyA > keyB) return -1;
+    return 0;
+  });
+}
 
 /**
  * Downloads the list of terms that the crawler has valid data for.
@@ -23,35 +46,36 @@ export default function useDownloadTerms(): LoadingState<NonEmptyArray<Term>> {
   useEffect(() => {
     const loadOperation = new Cancellable();
     async function load(): Promise<void> {
+      // Show the terms from the last visit until the newest list is here
+      const savedPromise = getSavedJson<{ terms: Term[] }>(CRAWLER_INDEX_URL);
+      const savedResult = await loadOperation.perform(savedPromise);
+      if (savedResult.cancelled) return;
+      const savedTerms = sortTerms(savedResult.value?.data.terms ?? []);
+      const hasSavedTerms = savedTerms.length > 0;
+      const etag = hasSavedTerms ? savedResult.value?.etag ?? null : null;
+      if (hasSavedTerms) {
+        setState({
+          type: 'loaded',
+          result: savedTerms as NonEmptyArray<Term>,
+        });
+      }
+
       let attemptNumber = 1;
       while (!loadOperation.isCancelled) {
         try {
-          const promise = axios.get<{ terms: Term[] }>(CRAWLER_INDEX_URL);
+          const promise = downloadJson<{ terms: Term[] }>(
+            CRAWLER_INDEX_URL,
+            etag
+          );
           const result = await loadOperation.perform(promise);
           if (result.cancelled) {
             return;
           }
 
-          // Sort terms chronologically (latest first)
-          // Winter terms (month 12) occur before spring of the same coded year,
-          // so treat them as belonging to the previous year for sorting
-          const getSortKey = (term: string): string => {
-            const month = term.substring(4, 6);
-            if (month === '12') {
-              // Winter: 202612 -> 202512 for sorting (before spring 2026)
-              const year = parseInt(term.substring(0, 4), 10) - 1;
-              return `${year}12`;
-            }
-            return term;
-          };
+          // The saved terms are the newest ones
+          if (result.value === null) return;
 
-          const newTerms = result.value.data.terms.sort((termA, termB) => {
-            const keyA = getSortKey(termA.term);
-            const keyB = getSortKey(termB.term);
-            if (keyA < keyB) return 1; // Descending order (latest first)
-            if (keyA > keyB) return -1;
-            return 0;
-          });
+          const newTerms = sortTerms(result.value.data.terms);
 
           // Ensure that there is at least 1 term before continuing
           if (newTerms.length === 0) {
@@ -60,10 +84,12 @@ export default function useDownloadTerms(): LoadingState<NonEmptyArray<Term>> {
             });
           }
 
-          setState({
-            type: 'loaded',
-            result: newTerms as NonEmptyArray<Term>,
-          });
+          if (JSON.stringify(newTerms) !== JSON.stringify(savedTerms)) {
+            setState({
+              type: 'loaded',
+              result: newTerms as NonEmptyArray<Term>,
+            });
+          }
 
           return;
         } catch (err) {
@@ -80,19 +106,22 @@ export default function useDownloadTerms(): LoadingState<NonEmptyArray<Term>> {
             );
           }
 
-          // Flag that an error has occurred
-          setState({
-            type: 'error',
-            error:
-              err instanceof Error
-                ? err
-                : new ErrorWithFields({
-                    message: 'an error occurred while fetching terms',
-                    source: err,
-                  }),
-            stillLoading: true,
-            overview: String(err),
-          });
+          // Flag that an error has occurred,
+          // unless the user can already continue with the saved terms
+          if (!hasSavedTerms) {
+            setState({
+              type: 'error',
+              error:
+                err instanceof Error
+                  ? err
+                  : new ErrorWithFields({
+                      message: 'an error occurred while fetching terms',
+                      source: err,
+                    }),
+              stillLoading: true,
+              overview: String(err),
+            });
+          }
         }
 
         // Sleep for an exponential backoff between each retry
