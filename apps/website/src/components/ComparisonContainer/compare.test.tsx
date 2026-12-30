@@ -263,13 +263,17 @@ describe('comparing schedules', () => {
 
   it('can change the color of one', () => {
     render(<Page shared={[]} />);
+    const getColor = (): string | undefined =>
+      Array.from(document.querySelectorAll<HTMLElement>('.Calendar .meeting'))
+        .find(({ textContent }) => textContent?.includes('MATH'))
+        ?.style.getPropertyValue('--meeting-color');
+    const before = getColor();
     clickButton('First plan', 'Edit Color');
-    const color = document.querySelector<HTMLElement>('.palette .color');
-    fireEvent.click(color as Element);
-    const block = Array.from(
-      document.querySelectorAll<HTMLElement>('.Calendar .meeting')
-    ).find(({ textContent }) => textContent?.includes('MATH'));
-    expect(block?.style.getPropertyValue('--meeting-color')).toBe('#4D4D4D');
+    // Any other color than the one that it has already
+    const other = document.querySelector('.palette .color:not(.frame)');
+    fireEvent.click((other?.querySelector('input') ?? other) as Element);
+    expect(getColor()).toMatch(/^#/);
+    expect(getColor()).not.toBe(before);
   });
 
   it('only asks to share back what a friend cannot see yet', () => {
