@@ -158,7 +158,11 @@ export function AppMobileNavDisplay({
       <NavMenu
         items={NAV_TABS}
         currentItem={currentTabIndex}
-        onChangeItem={setTabIndex}
+        onChangeItem={(next): void => {
+          setTabIndex(next);
+          // It covers most of the screen, and so the tab that was chosen
+          closeDrawer();
+        }}
       />
     </NavDrawer>
   );
