@@ -179,7 +179,28 @@ describe('the website', () => {
       'Combinations',
       'Calendar',
     ]);
+    // Turns on the styles for phones
+    expect(document.querySelector('.App.mobile')).not.toBeNull();
+    fireEvent.click(screen.getByText('Combinations'));
+    await waitForTexts('.CombinationContainer .Select > .text', [
+      'Most Compact',
+    ]);
     fireEvent.click(screen.getByText('Calendar'));
     await waitForClasses(['LAW 794']);
+
+    // There is no room for these in the header
+    const getMenu = (): string[] => getTexts('.drawer-outer.open .nav-button');
+    expect(getMenu()).toEqual([]);
+    expect(screen.queryByLabelText('Export', { selector: '.Header *' })).toBe(
+      null
+    );
+    fireEvent.click(screen.getByLabelText('Menu'));
+    await waitFor(() => expect(getMenu()).toEqual(['Scheduler', 'Map']));
+    fireEvent.click(screen.getByLabelText('Export'));
+    await screen.findByText('Copy CRNs to clipboard');
+
+    fireEvent.click(screen.getByText('Map'));
+    await waitForTexts('.pin-text', ['LAW 794 A4']);
+    expect(getMenu()).toEqual([]);
   });
 });
