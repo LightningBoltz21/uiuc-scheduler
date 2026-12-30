@@ -13,6 +13,11 @@ import {
   ScrapedMeeting
 } from './types';
 import { findBuildingLocation, logMissingLocations } from './locations';
+import { getNameOfTermCode } from './utils';
+
+// Files with fewer courses are from trying out the crawler (`MAX_SUBJECTS`).
+// Even winter terms have more than 50.
+const MIN_COURSES = 20;
 
 /** Returns the position of a value in a list, adding it if it's new */
 function indexIn(list: string[], value: string): number {
@@ -123,6 +128,16 @@ export function writeTermData(termData: TermData, termCode: string, outputDir: s
   logMissingLocations();
 }
 
+/** Counts the courses in a published term file, or none if it's damaged */
+function countCourses(file: string): number {
+  try {
+    const { courses } = JSON.parse(fs.readFileSync(file, 'utf-8')) as TermData;
+    return Object.keys(courses ?? {}).length;
+  } catch {
+    return 0;
+  }
+}
+
 /**
  * Lists the terms in index.json, together with the terms already in it.
  *
@@ -131,6 +146,10 @@ export function writeTermData(termData: TermData, termCode: string, outputDir: s
  * those older terms from the index and make them disappear from the website
  * even though their data files are still there, so any existing term whose
  * `<term>.json` is still present is preserved.
+ *
+ * Terms that are published but not in the index are added back. Until August
+ * 2026, it only had the terms of the last crawl. That hid Spring 2026, and
+ * people couldn't open the schedules they had made for it.
  */
 export function writeIndex(terms: TermInfo[], outputDir: string): void {
   const indexPath = path.join(outputDir, 'index.json');
@@ -148,6 +167,14 @@ export function writeIndex(terms: TermInfo[], outputDir: string): void {
       }
     } catch (error) {
       console.warn(`  ⚠️  Could not read existing index.json, starting fresh:`, error);
+    }
+  }
+  for (const file of fs.readdirSync(outputDir)) {
+    const [, term] = file.match(/^(\d{6})\.json$/) ?? [];
+    const name = term && !names.has(term) && getNameOfTermCode(term);
+    if (name && countCourses(path.join(outputDir, file)) >= MIN_COURSES) {
+      console.log(`  ➕ Adding ${name} back to the index`);
+      names.set(term, name);
     }
   }
   // Terms from this run take precedence (their names may have been corrected)

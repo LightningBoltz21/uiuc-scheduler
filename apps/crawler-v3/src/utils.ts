@@ -140,6 +140,13 @@ export async function discoverLatestTerms(numTerms: number): Promise<Array<{ yea
   return selectedTerms;
 }
 
+const TERM_CODES: Record<string, string> = {
+  spring: '02',
+  summer: '05',
+  fall: '08',
+  winter: '12'
+};
+
 /**
  * Get term code from year and term name
  * @param year - e.g., "2025"
@@ -147,19 +154,20 @@ export async function discoverLatestTerms(numTerms: number): Promise<Array<{ yea
  * @returns Numeric term code like "202508" (Fall 2025)
  */
 export function getTermCode(year: string, term: string): string {
-  const termCodes: Record<string, string> = {
-    spring: '02',
-    summer: '05',
-    fall: '08',
-    winter: '12'
-  };
-  
-  const code = termCodes[term.toLowerCase()];
+  const code = TERM_CODES[term.toLowerCase()];
   if (!code) {
     throw new Error(`Invalid term: ${term}`);
   }
   
   return `${year}${code}`;
+}
+
+/**
+ * Get human-readable name of a term code like "202508", or null if it isn't one
+ */
+export function getNameOfTermCode(code: string): string | null {
+  const term = Object.keys(TERM_CODES).find(name => TERM_CODES[name] === code.slice(4));
+  return term ? getTermName(code.slice(0, 4), term) : null;
 }
 
 /**
