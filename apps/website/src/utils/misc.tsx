@@ -286,9 +286,14 @@ export function exportCoursesToCalendar(
     begin.setHours(startTime / 60, startTime % 60);
     const end = new Date(begin.getTime());
     end.setHours(endTime / 60, endTime % 60);
+    // The end of the last day in Chicago (or an hour earlier in the winter),
+    // which can be another time than the end of the day in this browser
+    const until = new Date(
+      Date.UTC(to.getFullYear(), to.getMonth(), to.getDate() + 1, 4, 59, 59)
+    );
     const rrule = {
       freq: 'WEEKLY',
-      until: to.toISOString(),
+      until: until.toISOString(),
       byday: calendarDays.map(({ ics: icsDay }) => icsDay),
     };
     cal.addEvent(subject, description, location, begin, end, rrule);

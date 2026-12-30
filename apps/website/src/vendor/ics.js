@@ -200,9 +200,8 @@ const ics = (uidDomain, prodId) => {
 
           if (rrule.until) {
             const uDate = new Date(Date.parse(rrule.until)).toISOString();
-            rruleString += `;UNTIL=${uDate
-              .substring(0, uDate.length - 13)
-              .replace(/[-]/g, '')}000000Z`;
+            // Like 20270506T045959Z
+            rruleString += `;UNTIL=${uDate.replace(/[-:]|\.\d+/g, '')}`;
           }
 
           if (rrule.interval) {
