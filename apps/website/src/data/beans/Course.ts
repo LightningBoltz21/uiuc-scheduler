@@ -210,6 +210,7 @@ export default class Course {
     const normalizedEntries = entries.map((entry) => ({
       entry,
       name: normalizeName(entry.last, entry.first),
+      middleNames: entry.first.toLowerCase().trim().split(/\s+/).slice(1),
     }));
     const instructorNames = new Set(
       this.sections.flatMap((section) => section.instructors)
@@ -222,12 +223,18 @@ export default class Course {
       );
       const sameName = sameLast.filter(({ name }) => name.first === first);
       // Course Explorer only gives the first letter of the first name
-      const matches =
-        sameName.length > 0 || first === ''
+      const initial = first.charAt(0);
+      let matches =
+        sameName.length > 0 || initial === ''
           ? sameName
-          : sameLast.filter(({ name }) =>
-              name.first.startsWith(first[0] ?? '')
-            );
+          : sameLast.filter(({ name }) => name.first.startsWith(initial));
+      // "Warnick, T" can be someone who goes by their middle name,
+      // and is "Emerson T" in the grades
+      if (matches.length === 0 && initial !== '') {
+        matches = sameLast.filter(({ middleNames }) =>
+          middleNames.some((name) => name.startsWith(initial))
+        );
+      }
 
       if (matches.length > 0) {
         gpaMap[instructorName] = averageGpa(matches.map(({ entry }) => entry));

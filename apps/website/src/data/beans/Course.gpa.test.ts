@@ -112,6 +112,35 @@ describe('Course.fetchGpa', () => {
     });
   });
 
+  it('finds instructors who go by their middle name', async () => {
+    mockFetch.mockResolvedValue(
+      respond(200, {
+        'BADM 300': [
+          { last: 'Warnick', first: 'Emerson T', gpa: 3.7 },
+          { last: 'Roe', first: 'Emerson T', gpa: 2.7 },
+        ],
+      })
+    );
+    const [first] = makeOscar(['BADM 300'], 'Warnick, T').courses;
+    expect(await first?.fetchGpa()).toEqual({
+      averageGpa: 3.2,
+      'Warnick, T': 3.7,
+    });
+  });
+
+  it('prefers a first name over a middle name', async () => {
+    mockFetch.mockResolvedValue(
+      respond(200, {
+        'FIN 221': [
+          { last: 'Doe', first: 'Emerson T', gpa: 3 },
+          { last: 'Doe', first: 'Taylor', gpa: 4 },
+        ],
+      })
+    );
+    const [first] = makeOscar(['FIN 221'], 'Doe, T').courses;
+    expect((await first?.fetchGpa())?.['Doe, T']).toBe(4);
+  });
+
   it('has no GPA for a subject without a file, and does not ask again', async () => {
     mockFetch.mockResolvedValue(respond(404));
     const [first] = makeOscar(['ZZZ 100']).courses;
