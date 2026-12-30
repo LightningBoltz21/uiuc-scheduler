@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { faTimes } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
@@ -21,6 +21,28 @@ export default function NavDrawer({
   onClose,
   children,
 }: NavDrawerProps): React.ReactElement {
+  const ref = useRef<HTMLDivElement>(null);
+
+  // Lets the keyboard and screen readers start in the menu,
+  // and go back to where they were afterwards
+  useEffect(() => {
+    if (!open) return undefined;
+    const opener = document.activeElement as HTMLElement | null;
+    ref.current?.querySelector<HTMLElement>('.drawer-close')?.focus();
+    return (): void => opener?.focus();
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    const handleKeyDown = (e: KeyboardEvent): void => {
+      if (e.key !== 'Escape' || e.defaultPrevented) return;
+      // Not when a dialog is on top of it
+      if (ref.current?.contains(e.target as Node)) onClose();
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return (): void => document.removeEventListener('keydown', handleKeyDown);
+  }, [open, onClose]);
+
   return (
     <>
       <div
@@ -29,7 +51,7 @@ export default function NavDrawer({
         onClick={onClose}
         role="presentation"
       />
-      <div className={classes('drawer-outer', open && 'open')}>
+      <div className={classes('drawer-outer', open && 'open')} ref={ref}>
         <div className="drawer-header">
           <Button
             className="drawer-close"

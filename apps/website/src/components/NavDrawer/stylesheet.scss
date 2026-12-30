@@ -35,13 +35,17 @@
   box-shadow: 0px 0px 8px 10px rgba(0, 0, 0, 0.08);
 
   transform: translateX(-105%);
+  // The keyboard and screen readers can't get into it while it's closed
+  visibility: hidden;
   // Include theme switch transition in addition to the `transform` transition
-  transition: transform 0.15s ease,
+  transition: transform 0.15s ease, visibility 0s 0.15s,
     color $theme-switch-transition-duration linear,
     background-color $theme-switch-transition-duration linear;
 
   &.open {
     transform: none;
+    visibility: visible;
+    transition-delay: 0s;
   }
 }
 
