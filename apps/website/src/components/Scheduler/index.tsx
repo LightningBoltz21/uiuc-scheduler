@@ -9,6 +9,7 @@ import {
   CourseContainer,
 } from '..';
 import {
+  FriendContext,
   OverlayCrnsContext,
   OverlayCrnsContextValue,
   ScheduleContext,
@@ -36,10 +37,40 @@ export default function Scheduler(): React.ReactElement {
     [setOverlayCrns]
   );
 
-  const [{ currentVersion }] = useContext(ScheduleContext);
+  const [{ allVersionNames, currentVersion }] = useContext(ScheduleContext);
+  const [{ friends }] = useContext(FriendContext);
 
-  const { compare, pinned, pinSelf, expanded, setCompareState } =
-    useCompareStateFromStorage([currentVersion]);
+  const {
+    compare,
+    pinned,
+    pinSelf,
+    expanded,
+    setCompareState: saveCompareState,
+  } = useCompareStateFromStorage([currentVersion]);
+  const setCompareState = useCallback<typeof saveCompareState>(
+    (newCompare, newPinned, newPinSelf, newExpanded) => {
+      // The schedules that were chosen last time can be from another term or
+      // account. Then start with the current one instead of an empty calendar.
+      const isShown = (id: string): boolean =>
+        allVersionNames.some((version) => version.id === id) ||
+        Object.values(friends).some(({ versions }) => id in versions);
+      const showsNothing = newCompare && !compare && !pinned.some(isShown);
+      saveCompareState(
+        newCompare,
+        newPinned ?? (showsNothing ? [...pinned, currentVersion] : undefined),
+        newPinSelf,
+        newExpanded
+      );
+    },
+    [
+      saveCompareState,
+      compare,
+      pinned,
+      allVersionNames,
+      currentVersion,
+      friends,
+    ]
+  );
   const [overlaySchedules, setOverlaySchedules] = useState<string[]>([]);
   const [shareBackRemount, setShareBackRemount] = useState(0);
 
