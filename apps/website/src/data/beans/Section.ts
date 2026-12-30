@@ -48,11 +48,11 @@ export default class Section {
 
   instructors: string[];
 
-  // This field is initialized after construction inside `Course.constructor`
-  associatedLabs: Section[];
-
-  // This field is initialized after construction inside `Course.constructor`
-  associatedLectures: Section[];
+  /**
+   * Groups of labs, discussions and quizzes that go with this section.
+   * One of each group has to be taken with it. Set by `linkSections`.
+   */
+  labGroups: Section[][];
 
   term: string;
 
@@ -94,10 +94,7 @@ export default class Section {
         .reduce((accum, instructors) => [...accum, ...instructors], [])
     );
 
-    // These fields are initialized after construction
-    // inside `Course.constructor`
-    this.associatedLabs = [];
-    this.associatedLectures = [];
+    this.labGroups = [];
   }
 
   async fetchSeating(term: string): Promise<Seating> {

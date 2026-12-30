@@ -133,27 +133,6 @@ function sortSections(sections: readonly Section[]): Section[] {
   return [...sections].sort(compareSections);
 }
 
-/**
- * Groups labs the same way `findBestCombinations` does.
- * The two must agree, or the seeded pins won't collapse
- * to a single combination.
- */
-function groupLabsByScheduleType(labs: Section[]): Section[][] {
-  const groups: Record<string, Section[]> = {};
-  labs.forEach((lab) => {
-    const key = lab.scheduleType || 'unknown';
-    const bucket = groups[key] ?? (groups[key] = []);
-    bucket.push(lab);
-  });
-  // Sort by key so the group order is stable across runs
-  return Object.keys(groups)
-    .sort()
-    .flatMap((key) => {
-      const group = groups[key];
-      return group == null ? [] : [group];
-    });
-}
-
 function conflictsWithAny(
   oscar: Oscar,
   section: Section,
@@ -187,24 +166,13 @@ function selectSectionsFor(
     // should be non-undefined, but we have to check anyways here
     // to satisfy TypeScript
     const onlyLectures = course.onlyLectures ?? [];
-    const onlyLabs = course.onlyLabs ?? [];
     const allInOnes = course.allInOnes ?? [];
 
     const selectWithLabs = (lecture: Section): string[] | null => {
       if (!isAcceptable(lecture)) return null;
       if (conflictsWithAny(oscar, lecture, pinnedCrns)) return null;
 
-      const associatedLabCrns = new Set(
-        lecture.associatedLabs.map((lab) => lab.crn)
-      );
-      const labGroups = groupLabsByScheduleType(onlyLabs).map((group) => {
-        const associated = group.filter((lab) =>
-          associatedLabCrns.has(lab.crn)
-        );
-        return sortSections(associated.length ? associated : group);
-      });
-      if (labGroups.length === 0) return null;
-
+      const labGroups = lecture.labGroups.map(sortSections);
       const selected = [lecture.crn];
       const allSelected = (): string[] => [...pinnedCrns, ...selected];
       const complete = labGroups.every((group) => {
@@ -271,15 +239,15 @@ function branchingOf(course: Course): number {
 function computeBranching(course: Course): number {
   if (course.hasLab) {
     const lectures = (course.onlyLectures ?? []).filter(isDrawable);
-    const labGroups = groupLabsByScheduleType(
-      (course.onlyLabs ?? []).filter(isDrawable)
-    );
-    const labProduct = labGroups.reduce(
-      (product, group) => product * Math.max(1, group.length),
-      1
-    );
     const allInOnes = (course.allInOnes ?? []).filter(isDrawable);
-    return lectures.length * labProduct + allInOnes.length;
+    const withLabs = lectures.map(({ labGroups }) =>
+      labGroups.reduce(
+        (product, group) =>
+          product * Math.max(1, group.filter(isDrawable).length),
+        1
+      )
+    );
+    return withLabs.reduce((sum, count) => sum + count, allInOnes.length);
   }
 
   // Mirrors `Course.distinct`: sections with identical meeting times

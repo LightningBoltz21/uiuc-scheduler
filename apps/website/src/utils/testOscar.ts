@@ -16,6 +16,19 @@ export const PERIODS = [
   'ARRANGED',
 ];
 export const [NINE_AM, TEN_AM, ELEVEN_AM, TBA, ARRANGED] = [0, 1, 2, 3, 4];
+export const SCHEDULE_TYPES = [
+  'Lecture',
+  'Discussion/Recitation',
+  'Laboratory',
+  'Laboratory-Discussion',
+  'Quiz',
+  'Lecture-Discussion',
+  'Online',
+  'Online Lecture',
+  'Online Discussion',
+  'Independent Study',
+  'Online Lecture Discussion',
+];
 export const [LECTURE, DISCUSSION] = [0, 1];
 
 export function makeMeeting(periodIndex: number, days: string): CrawlerMeeting {
@@ -45,7 +58,7 @@ export function makeTermData(
     caches: {
       periods: PERIODS,
       dateRanges: ['Aug 17, 2026 - Dec 10, 2026'],
-      scheduleTypes: ['Lecture', 'Discussion/Recitation'],
+      scheduleTypes: SCHEDULE_TYPES,
       campuses: ['Urbana-Champaign'],
       attributes: [],
       gradeBases: ['Letter Graded'],

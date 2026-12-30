@@ -1,6 +1,6 @@
 import { Oscar, Section } from '.';
 import { CourseGpa, CrawlerCourse, Period } from '../../types';
-import { hasConflictBetween, isLab, isLecture } from '../../utils/misc';
+import linkSections from '../linkSections';
 import { ErrorWithFields, softError } from '../../log';
 
 type GpaEntry = {
@@ -145,76 +145,12 @@ export default class Course {
       }
     );
 
-    const onlyLectures = this.sections.filter(
-      (section) => isLecture(section) && !isLab(section)
-    );
-    const onlyLabs = this.sections.filter(
-      (section) => isLab(section) && !isLecture(section)
-    );
-    this.hasLab = !!onlyLectures.length && !!onlyLabs.length;
+    const { lectures, labs, others } = linkSections(this.sections);
+    this.hasLab = lectures.length > 0;
     if (this.hasLab) {
-      const matchLabFromId = (lab: Section, lecture: Section): boolean =>
-        // note: checking both ways because GT registrar
-        // reversed studio and lecture sections for MATH 1553
-        lecture.id.startsWith(lab.id) || lab.id.startsWith(lecture.id);
-      const matchLabFromInstructors = (
-        lab: Section,
-        lecture: Section
-      ): boolean =>
-        // match lecture and lab sections
-        // if there are *any* matching instructors
-        // fixes issue with PHYS 2211 and 2212
-        // no longer matching section id letters
-        lab.instructors.filter((instructor) =>
-          lecture.instructors.includes(instructor)
-        ).length > 0;
-
-      for (const lecture of onlyLectures) {
-        lecture.associatedLabs = onlyLabs.filter((lab) =>
-          matchLabFromId(lab, lecture)
-        );
-        // if no matching section id letters found, match by profs
-        if (!lecture.associatedLabs.length) {
-          lecture.associatedLabs = onlyLabs.filter(
-            (lab) =>
-              matchLabFromInstructors(lab, lecture) &&
-              !hasConflictBetween(lab, lecture)
-          );
-        }
-      }
-      for (const lab of onlyLabs) {
-        lab.associatedLectures = onlyLectures.filter((lecture) =>
-          matchLabFromId(lab, lecture)
-        );
-        if (!lab.associatedLectures.length) {
-          lab.associatedLectures = onlyLectures.filter(
-            (lecture) =>
-              matchLabFromInstructors(lab, lecture) &&
-              !hasConflictBetween(lecture, lab)
-          );
-        }
-      }
-      const lonelyLectures = onlyLectures.filter(
-        (lecture) => !lecture.associatedLabs.length
-      );
-      const lonelyLabs = onlyLabs.filter(
-        (lab) => !lab.associatedLectures.length
-      );
-      for (const lecture of lonelyLectures) {
-        lecture.associatedLabs = lonelyLabs.filter(
-          (lab) => !hasConflictBetween(lecture, lab)
-        );
-      }
-      for (const lab of lonelyLabs) {
-        lab.associatedLectures = lonelyLectures.filter(
-          (lecture) => !hasConflictBetween(lecture, lab)
-        );
-      }
-      this.onlyLectures = onlyLectures;
-      this.onlyLabs = onlyLabs;
-      this.allInOnes = this.sections.filter(
-        (section) => isLecture(section) && isLab(section)
-      );
+      this.onlyLectures = lectures;
+      this.onlyLabs = labs;
+      this.allInOnes = others;
     } else {
       this.sectionGroups = this.distinct(this.sections);
     }

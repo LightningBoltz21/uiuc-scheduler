@@ -246,25 +246,29 @@ function getBranches(
   const allInOnes = course.allInOnes ?? [];
   if (allInOnes.some(isPinned)) return makeBranch([]);
 
-  const labsByType = new Map<string, Section[]>();
-  onlyLabs.filter(isIncluded).forEach((lab) => {
-    const key = lab.scheduleType || 'unknown';
-    labsByType.set(key, [...(labsByType.get(key) ?? []), lab]);
-  });
   const getLectureBranch = (lecture: Section, order: number): Branch[] => {
-    if (labsByType.size === 0) return [];
     if (!isPinned(lecture) && !fitsPinned(lecture)) return [];
-    const labGroups = Array.from(labsByType.values()).map((labs) => {
-      const associated = labs.filter((lab) =>
-        lecture.associatedLabs.includes(lab)
-      );
-      const candidates = associated.length ? associated : labs;
-      const pinned = candidates.filter(isPinned);
-      return makeGroup(
-        (pinned.length ? pinned : candidates).filter(fitsPinned)
-      );
-    });
-    return makeBranch([makeGroup([lecture], order), ...labGroups]);
+    const labGroups = lecture.labGroups
+      .map((labs) => labs.filter(isIncluded))
+      .filter((labs) => labs.length > 0);
+    if (labGroups.length === 0 && lecture.labGroups.length > 0) return [];
+
+    // Selected labs that go with another lecture
+    const otherPinnedLabs = onlyLabs.filter(
+      (lab) => isPinned(lab) && !lecture.labGroups.flat().includes(lab)
+    );
+    if (otherPinnedLabs.length > 0) {
+      if (!isPinned(lecture)) return [];
+      // Both are selected, so don't add another lab
+      return makeBranch([makeGroup([lecture], order)]);
+    }
+    return makeBranch([
+      makeGroup([lecture], order),
+      ...labGroups.map((labs) => {
+        const pinned = labs.filter(isPinned);
+        return makeGroup((pinned.length ? pinned : labs).filter(fitsPinned));
+      }),
+    ]);
   };
 
   const pinnedLecture = onlyLectures.find(isPinned);
