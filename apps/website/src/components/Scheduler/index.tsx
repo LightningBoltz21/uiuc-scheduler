@@ -16,6 +16,7 @@ import {
 import { DESKTOP_BREAKPOINT } from '../../constants';
 import useCompareStateFromStorage from '../../data/hooks/useCompareStateFromStorage';
 import useScreenWidth from '../../hooks/useScreenWidth';
+import InvitationAcceptModal from '../InvitationAcceptModal/InvitationAcceptModal';
 
 /**
  * Wraps around the root top-level component of the Scheduler tab
@@ -40,6 +41,7 @@ export default function Scheduler(): React.ReactElement {
   const { compare, pinned, pinSelf, expanded, setCompareState } =
     useCompareStateFromStorage([currentVersion]);
   const [overlaySchedules, setOverlaySchedules] = useState<string[]>([]);
+  const [shareBackRemount, setShareBackRemount] = useState(0);
 
   const handleCompareSchedules = useCallback(
     (
@@ -69,9 +71,22 @@ export default function Scheduler(): React.ReactElement {
         pinnedSchedules={pinned}
         compare={compare}
         expanded={expanded}
+        shareBackRemount={shareBackRemount}
       />
     ),
-    [handleCompareSchedules, pinned, compare, expanded]
+    [handleCompareSchedules, pinned, compare, expanded, shareBackRemount]
+  );
+  // Not in the comparison panel, because phones don't show that
+  const invitationAcceptModal = useMemo(
+    () => (
+      <InvitationAcceptModal
+        onClose={(): void => {
+          if (!mobile) setCompareState(true, undefined, undefined, true);
+        }}
+        setShareBackRemount={setShareBackRemount}
+      />
+    ),
+    [mobile, setCompareState]
   );
 
   return (
@@ -105,8 +120,9 @@ export default function Scheduler(): React.ReactElement {
               />
             </div>
           )}
-          {(!mobile || tabIndex === 3) && comparisonPanel}
+          {!mobile && comparisonPanel}
         </div>
+        {invitationAcceptModal}
       </OverlayCrnsContext.Provider>
     </>
   );
