@@ -355,7 +355,7 @@ export function InvitationModalContent(): React.ReactElement {
             <text className={linkButtonClassName}>
               {linkButtonClassName === '' && 'Share with link'}
               {linkButtonClassName === 'link-success' && 'Link copied!'}
-              {linkButtonClassName === 'link-failure' && 'Error occurred'}
+              {linkButtonClassName === 'link-failure' && 'Try again'}
             </text>
           </button>
           <div className="expiration">
@@ -395,6 +395,11 @@ export function InvitationModalContent(): React.ReactElement {
             </div>
           </div>
         </div>
+        {linkButtonClassName === 'link-failure' && (
+          <p role="alert">
+            Could not create the link. Check your connection and try again.
+          </p>
+        )}
       </div>
       <RemoveInvitationModal
         showRemove={removeInvitationOpen}
