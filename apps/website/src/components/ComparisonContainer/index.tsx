@@ -101,19 +101,19 @@ export default function ComparisonContainer({
     allVersionNames.forEach((versionName) => {
       const version = versionName.id;
       if (!(version in newColorMap)) {
-        newColorMap[version] = getRandomColor();
+        newColorMap[version] = getRandomColor(Object.values(newColorMap));
       }
     });
     if (!(currentVersion in newColorMap)) {
-      newColorMap[currentVersion] = getRandomColor();
+      newColorMap[currentVersion] = getRandomColor(Object.values(newColorMap));
     }
     Object.entries(friends).forEach((friend) => {
       if (!(friend[0] in newColorMap)) {
-        newColorMap[friend[0]] = getRandomColor();
+        newColorMap[friend[0]] = getRandomColor(Object.values(newColorMap));
       }
       Object.keys(friend[1].versions).forEach((schedule) => {
         if (!(schedule in newColorMap)) {
-          newColorMap[schedule] = getRandomColor();
+          newColorMap[schedule] = getRandomColor(Object.values(newColorMap));
         }
       });
     });

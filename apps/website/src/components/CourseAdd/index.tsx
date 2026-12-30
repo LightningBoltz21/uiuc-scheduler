@@ -71,7 +71,10 @@ export default function CourseAdd({
       if (desiredCourses.includes(course.id)) return;
       patchSchedule({
         desiredCourses: [...desiredCourses, course.id],
-        colorMap: { ...colorMap, [course.id]: getRandomColor() },
+        colorMap: {
+          ...colorMap,
+          [course.id]: getRandomColor(Object.values(colorMap)),
+        },
       });
       setKeyword('');
       inputRef.current?.focus();

@@ -66,10 +66,18 @@ export const daysToString = (days: readonly string[] | string[]): string => {
   return DAYS.filter((day) => set.has(day)).join('');
 };
 
-export const getRandomColor = (): string => {
-  const colors = PALETTE.flat();
-  const index = (Math.random() * colors.length) | 0;
-  return colors[index] ?? '#333333';
+/**
+ * Picks a color for a new course, event or schedule.
+ * Prefers one that isn't in `usedColors`, and never black, white or gray,
+ * since those include the backgrounds of dark and light mode.
+ */
+export const getRandomColor = (usedColors: readonly string[] = []): string => {
+  // Each row of the palette starts with three grays
+  const colors = PALETTE.flatMap((row) => row.slice(3));
+  const unused = colors.filter((color) => !usedColors.includes(color));
+  const choices = unused.length > 0 ? unused : colors;
+  const index = (Math.random() * choices.length) | 0;
+  return choices[index] ?? '#0062B1';
 };
 
 export const getContentClassName = (color: string | undefined): string => {
