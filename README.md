@@ -47,8 +47,8 @@ uiuc-scheduler/
 ### Prerequisites
 
 - Node.js 18+ (CI builds the website on 18, the crawler and Firebase functions on 20, and the backend on 24)
-- Yarn v1 (for website)
-- npm (for crawler, backend, and firebase functions)
+- Yarn v1 (for website and firebase functions)
+- npm (for crawler and backend)
 - Firebase CLI (`npm install -g firebase-tools`), for Firebase functions
 - Azure Functions Core Tools v4 (`npm install -g azure-functions-core-tools@4`), for the backend
 
@@ -91,10 +91,10 @@ UIUC rate-limits aggressively, so the crawler saves progress as it goes and resu
 cd infra/firebase-conf/functions
 
 # Install dependencies
-npm install
+yarn install
 
 # Build and serve with emulator
-npm run serve
+yarn serve
 ```
 
 Access the emulator UI at http://localhost:4000
