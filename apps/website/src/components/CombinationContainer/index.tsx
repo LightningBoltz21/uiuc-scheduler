@@ -119,7 +119,10 @@ export default function CombinationContainer({
                   <List
                     width={width}
                     height={height}
-                    style={{ outline: 'none' }}
+                    // Each combination can have the focus instead
+                    tabIndex={-1}
+                    aria-label="Schedule Combinations"
+                    containerRole="row"
                     // Without courses, the only combination is an empty one
                     rowCount={hasCourses ? crnsList.length : 0}
                     rowHeight={108}
@@ -135,20 +138,43 @@ export default function CombinationContainer({
                       style,
                     }): React.ReactElement => {
                       const crns = crnsList[index] as string[];
+                      const choose = (): void => {
+                        // Without this, it stays on the calendar after it's
+                        // reset: choosing one removes the others from the list,
+                        // so `onMouseLeave` never runs
+                        setOverlayCrns([]);
+                        patchSchedule({
+                          pinnedCrns: [...pinnedCrns, ...crns],
+                        });
+                      };
+                      const sectionNames = crns.map((crn) => {
+                        const section = oscar.findSection(crn);
+                        return section && `${section.course.id} ${section.id}`;
+                      });
                       return (
-                        <div className="list-item" style={style} key={key}>
+                        <div
+                          className="list-item"
+                          style={style}
+                          key={key}
+                          role="gridcell"
+                        >
                           <div
                             className="combination"
+                            role="button"
+                            tabIndex={0}
+                            aria-label={[
+                              `Schedule ${index + 1}`,
+                              ...sectionNames,
+                            ].join(', ')}
                             onMouseEnter={(): void => setOverlayCrns(crns)}
                             onMouseLeave={(): void => setOverlayCrns([])}
-                            onClick={(): void => {
-                              // Without this, it stays on the calendar after
-                              // it's reset: choosing one removes the others
-                              // from the list, so `onMouseLeave` never runs
-                              setOverlayCrns([]);
-                              patchSchedule({
-                                pinnedCrns: [...pinnedCrns, ...crns],
-                              });
+                            onFocus={(): void => setOverlayCrns(crns)}
+                            onBlur={(): void => setOverlayCrns([])}
+                            onClick={choose}
+                            onKeyDown={(e): void => {
+                              if (e.key !== 'Enter' && e.key !== ' ') return;
+                              e.preventDefault();
+                              choose();
                             }}
                           >
                             <div className="number">{index + 1}</div>
