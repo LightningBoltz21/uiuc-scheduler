@@ -1,5 +1,6 @@
 import { useCallback } from 'react';
-import useLocalStorageState from 'use-local-storage-state';
+
+import useTabState from '../../hooks/useTabState';
 
 export const UI_STATE_LOCAL_STORAGE_KEY = 'ui-state';
 
@@ -35,12 +36,9 @@ type HookResult = {
  * but still have the app resume to the last viewed schedule when opened again.
  */
 export default function useUIStateFromStorage(): HookResult {
-  const [{ currentTerm, versionStates }, setUIState] = useLocalStorageState(
+  const [{ currentTerm, versionStates }, setUIState] = useTabState(
     UI_STATE_LOCAL_STORAGE_KEY,
-    {
-      defaultValue: defaultUIState,
-      storageSync: false,
-    }
+    defaultUIState
   );
 
   const setTerm = useCallback(

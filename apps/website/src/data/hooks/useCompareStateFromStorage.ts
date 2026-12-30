@@ -1,5 +1,6 @@
 import { useCallback } from 'react';
-import useLocalStorageState from 'use-local-storage-state';
+
+import useTabState from '../../hooks/useTabState';
 
 export const COMPARE_STORAGE_KEY = 'compare-panel-state-compareValue';
 
@@ -29,33 +30,18 @@ type HookResult = {
 export default function useCompareStateFromStorage(
   pinDefault: string[]
 ): HookResult {
-  const [compare, setCompare] = useLocalStorageState<boolean>(
-    COMPARE_STORAGE_KEY,
-    {
-      defaultValue: false,
-      storageSync: false,
-    }
-  );
-  const [pinned, setPinned] = useLocalStorageState<string[]>(
+  const [compare, setCompare] = useTabState(COMPARE_STORAGE_KEY, false);
+  const [pinned, setPinned] = useTabState(
     'compare-panel-state-pinnedSchedules',
-    {
-      defaultValue: pinDefault,
-      storageSync: false,
-    }
+    pinDefault
   );
-  const [pinSelf, setPinSelf] = useLocalStorageState<boolean>(
+  const [pinSelf, setPinSelf] = useTabState(
     'compare-panel-state-pinSelfValue',
-    {
-      defaultValue: true,
-      storageSync: false,
-    }
+    true
   );
-  const [expanded, setExpanded] = useLocalStorageState<boolean>(
+  const [expanded, setExpanded] = useTabState(
     'compare-panel-state-expandedValue',
-    {
-      defaultValue: true,
-      storageSync: false,
-    }
+    true
   );
 
   const setCompareState = useCallback(
