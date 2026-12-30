@@ -26,7 +26,7 @@ function getPart({ id, scheduleType }: Section): Part | null {
 
 /** Whether a section is only a lecture, unlike a "Lecture-Discussion" */
 function isOnlyLecture({ scheduleType }: Section): boolean {
-  return /Lecture(?!-Discussion)/.test(scheduleType);
+  return /Lecture(?![- ]Discussion)/.test(scheduleType);
 }
 
 /** Sections with the same letter belong together */
@@ -55,7 +55,7 @@ export default function linkSections(sections: Section[]): LinkedSections {
     if (
       letter === null ||
       lectureLetters.has(letter) ||
-      !/^Online$|Lecture-Discussion/.test(section.scheduleType)
+      !/^Online$|Lecture[- ]Discussion/.test(section.scheduleType)
     ) {
       return false;
     }

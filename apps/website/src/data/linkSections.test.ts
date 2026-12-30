@@ -97,6 +97,8 @@ describe('linkSections', () => {
     [{ AE1: 'Lecture-Discussion', AD1: 'Discussion/Recitation' }, 'AE1 AD1'],
     [{ CL1: 'Online', CQ: 'Online Discussion' }, 'CL1 CQ'],
     [{ D: 'Lecture-Discussion', DA1: 'Discussion/Recitation' }, 'D DA1'],
+    // Both spellings are used
+    [{ AE1: 'Online Lecture Discussion', AB1: 'Laboratory' }, 'AE1 AB1'],
   ])('also pairs sections that are not called a lecture: %j', (types, pair) => {
     expect(getSuggestions(types)).toEqual([pair]);
   });
@@ -123,6 +125,9 @@ describe('linkSections', () => {
     };
     // They have the same (unknown) time, so one stands for all
     expect(getSuggestions(types)).toEqual(['DG']);
+    expect(
+      getSuggestions({ A: 'Online Lecture Discussion', B2: 'Laboratory' })
+    ).toEqual(['A']);
   });
 
   describe('with selected sections', () => {

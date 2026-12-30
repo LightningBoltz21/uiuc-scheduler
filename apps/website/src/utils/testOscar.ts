@@ -27,6 +27,7 @@ export const SCHEDULE_TYPES = [
   'Online Lecture',
   'Online Discussion',
   'Independent Study',
+  'Online Lecture Discussion',
 ];
 export const [LECTURE, DISCUSSION] = [0, 1];
 
