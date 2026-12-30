@@ -89,6 +89,21 @@ export default function useFirestoreDoc<T extends object>(
     return (): void => removeSnapshotListener();
   }, [account.id, collection, updateState]);
 
+  // Firebase keeps edits in memory until the server has them, which can take
+  // a while without a connection. Closing the page before that loses them.
+  const unsavedEdits = useRef(0);
+  useEffect(() => {
+    const askBeforeClosing = (e: BeforeUnloadEvent): void => {
+      if (unsavedEdits.current === 0) return;
+      e.preventDefault();
+      // Chrome and Edge need this as well
+      e.returnValue = true;
+    };
+    window.addEventListener('beforeunload', askBeforeClosing);
+    return (): void =>
+      window.removeEventListener('beforeunload', askBeforeClosing);
+  }, []);
+
   const setData = useCallback<SetDoc<T>>(
     (next) => {
       const { current } = latestState;
@@ -108,6 +123,7 @@ export default function useFirestoreDoc<T extends object>(
 
       // Only save what changed. If this tab was asleep or offline, another
       // device could have changed the rest, and we may not know about it yet.
+      unsavedEdits.current += 1;
       collection
         .doc(account.id)
         .update(...getUpdateArguments(changes))
@@ -121,6 +137,9 @@ export default function useFirestoreDoc<T extends object>(
               },
             })
           );
+        })
+        .finally(() => {
+          unsavedEdits.current -= 1;
         });
     },
     [account.id, collection, updateState]
