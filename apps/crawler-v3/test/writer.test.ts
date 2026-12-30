@@ -67,3 +67,29 @@ test('the index keeps published terms, newest first', () => {
     terms: [spring, winter, fall]
   });
 });
+
+test('the index gets back terms that are published but not listed', () => {
+  const data = fs.mkdtempSync(path.join(folder, 'data-'));
+  const publish = (term: string, courseCount: number): void => {
+    const courses = Array.from({ length: courseCount }, (_, i) => [`CS ${i}`, []]);
+    fs.writeFileSync(
+      path.join(data, `${term}.json`),
+      JSON.stringify({ courses: Object.fromEntries(courses) })
+    );
+  };
+  publish('202602', 4508);
+  publish('202612', 58);
+  publish('202508', 1); // From trying out the crawler
+  publish('202608', 4484);
+  fs.writeFileSync(path.join(data, '202611.json'), 'not a term');
+  const fall = { term: '202608', name: 'Fall 2026' };
+  fs.writeFileSync(path.join(data, 'index.json'), JSON.stringify({ terms: [fall] }));
+
+  writeIndex([fall], data);
+  const { terms } = JSON.parse(fs.readFileSync(path.join(data, 'index.json'), 'utf-8'));
+  assert.deepEqual(terms, [
+    fall,
+    { term: '202602', name: 'Spring 2026' },
+    { term: '202612', name: 'Winter 2025-2026' }
+  ]);
+});
