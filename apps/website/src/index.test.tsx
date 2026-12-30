@@ -21,6 +21,11 @@ jest.mock('axios', () => ({
       : Promise.reject(new Error('Network Error'));
   },
 }));
+// It does nothing in tests, and has a test of its own
+let mockRegistrations = 0;
+jest.mock('./registerServiceWorker', () => (): void => {
+  mockRegistrations += 1;
+});
 type WithChildren = { children?: React.ReactNode };
 jest.mock('mapbox-gl', () => ({}));
 jest.mock('react-map-gl', () => ({
@@ -105,6 +110,7 @@ describe('the website', () => {
     await openSite();
     await waitForClasses(SAMPLES);
     expect(document.body.className).toBe('dark');
+    expect(mockRegistrations).toBe(1);
     expect(getTexts('.Header .semester .text')).toEqual(['Spring 2027']);
     expect(getTexts('.Header .credits')).toEqual(['12 Credits']);
 
