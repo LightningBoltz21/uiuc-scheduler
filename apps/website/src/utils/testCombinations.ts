@@ -53,16 +53,6 @@ export function getAllCombinations(
       const pinnedOnlyLab = onlyLabs.find(isPinned);
       const pinnedAllInOne = allInOnes.find(isPinned);
 
-      const groupLabsByScheduleType = (labs: Section[]): Section[][] => {
-        const groups: Record<string, Section[]> = {};
-        labs.forEach((lab) => {
-          const key = lab.scheduleType || 'unknown';
-          const bucket = groups[key] ?? (groups[key] = []);
-          bucket.push(lab);
-        });
-        return Object.values(groups);
-      };
-
       const addLabGroupCombinations = (
         labGroups: Section[][],
         baseCrns: string[]
@@ -93,18 +83,18 @@ export function getAllCombinations(
       const addLectureWithLabs = (lecture: Section): void => {
         if (!isPinned(lecture) && hasConflict(lecture)) return;
         const lectureCrns = isPinned(lecture) ? crns : [...crns, lecture.crn];
-        const associatedLabSet = new Set(
-          lecture.associatedLabs.map((lab) => lab.crn)
+        // A selected lab of another lecture
+        const isMismatch = onlyLabs.some(
+          (lab) => isPinned(lab) && !lecture.labGroups.flat().includes(lab)
         );
-        const labGroups = groupLabsByScheduleType(
-          onlyLabs.filter(isIncluded)
-        ).map((group) => {
-          const associated = group.filter((lab) =>
-            associatedLabSet.has(lab.crn)
-          );
-          return associated.length ? associated : group;
-        });
-        if (!labGroups.length) return;
+        if (isMismatch) {
+          if (isPinned(lecture)) dfs(courseIndex + 1, lectureCrns);
+          return;
+        }
+        const labGroups = lecture.labGroups
+          .map((group) => group.filter(isIncluded))
+          .filter((group) => group.length > 0);
+        if (lecture.labGroups.length > 0 && labGroups.length === 0) return;
         addLabGroupCombinations(labGroups, lectureCrns);
       };
 

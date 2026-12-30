@@ -85,9 +85,12 @@ function makeRandomOscar(
         sections[`${prefix}${j}`] = [crn, meetings, 3, scheduleType, 0, [], 0];
       }
     };
+    // Sections with the same letter belong together
     addSections(LECTURE, random(2) ? 'A' : 'L');
+    if (random(2)) addSections(LECTURE, 'BL');
     if (random(3) > 0) addSections(DISCUSSION, 'AD');
-    if (random(3) === 0) addSections(LAB, 'AB');
+    if (random(3) === 0) addSections(DISCUSSION, 'BD');
+    if (random(3) === 0) addSections(LAB, random(2) ? 'AB' : 'C');
     courses[`TEST ${i}`] = [`Test ${i}`, sections, undefined, null];
   }
   return makeOscar(courses);

@@ -127,53 +127,6 @@ export function unique<T>(array: T[]): T[] {
   return Array.from(new Set(array));
 }
 
-// Known UIUC schedule type keywords
-// Companion types (pair with lectures): Laboratory, Discussion, Recitation, Studio
-// Lecture types: Lecture, Online Lecture
-// All-in-one (both): Lecture-Discussion, Online Lecture Discussion
-// Standalone (neither, treated as all-in-one): Independent Study, Online, Travel, Seminar, Conference, Practice
-const LAB_KEYWORDS = [
-  'Lab',
-  'Laboratory',
-  'Studio',
-  'Discussion',
-  'Recitation',
-];
-const LECTURE_KEYWORDS = ['Lecture'];
-
-// Check if schedule type matches any known keyword
-const isKnownLabType = (scheduleType: string): boolean =>
-  LAB_KEYWORDS.some((type) => scheduleType.includes(type));
-const isKnownLectureType = (scheduleType: string): boolean =>
-  LECTURE_KEYWORDS.some((type) => scheduleType.includes(type));
-
-// UIUC schedule types that count as "lab" (companion sections to lectures):
-// - Laboratory, Laboratory-Discussion
-// - Discussion/ Recitation, Online Discussion
-// - Studio
-// Unknown types (Independent Study, Online, Travel, Seminar, Conference, Practice) → all-in-one
-export const isLab = (section: Section): boolean => {
-  const { scheduleType } = section;
-  const knownLab = isKnownLabType(scheduleType);
-  const knownLecture = isKnownLectureType(scheduleType);
-  // If it's a known type, check if it's a lab type
-  // If it's unknown (neither lab nor lecture), treat as all-in-one (return true)
-  return knownLab || (!knownLab && !knownLecture);
-};
-
-// UIUC schedule types that count as "lecture":
-// - Lecture, Online Lecture
-// Types that are BOTH (all-in-one): Lecture-Discussion, Online Lecture Discussion
-// Unknown types → all-in-one
-export const isLecture = (section: Section): boolean => {
-  const { scheduleType } = section;
-  const knownLab = isKnownLabType(scheduleType);
-  const knownLecture = isKnownLectureType(scheduleType);
-  // If it's a known type, check if it's a lecture type
-  // If it's unknown (neither lab nor lecture), treat as all-in-one (return true)
-  return knownLecture || (!knownLab && !knownLecture);
-};
-
 // Determines whether an error is an axios network error,
 // which is used when determining whether to log it
 // (since we can't do anything about a client-side NetworkError)--
