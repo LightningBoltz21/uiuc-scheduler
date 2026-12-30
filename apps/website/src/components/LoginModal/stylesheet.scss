@@ -52,7 +52,7 @@
   .underline {
     text-decoration: underline;
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--theme-fg);
   }
 
   .compare-text {
@@ -62,7 +62,7 @@
     font-weight: 600;
     line-height: normal;
     padding: 10px 1px 0px 1px;
-    color: #FFFFFF;
+    color: var(--theme-fg);
   }
 
   .compare-subtext {
@@ -71,7 +71,6 @@
     padding-bottom: 15px;
     font-size: 15px;
     font-weight: 400;
-    color: #FFFFFF;
-    
+    color: var(--theme-fg);
   }
 }
