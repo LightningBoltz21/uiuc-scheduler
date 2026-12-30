@@ -50,6 +50,21 @@ const handleInvite = async (
   return res.data;
 };
 
+/**
+ * The page to go to next. `InvitationAcceptModal` shows the result there,
+ * but only if it gets an email and a status.
+ */
+function getResultPage(
+  inviteId: string | undefined,
+  status: string,
+  { email, term }: Partial<HandleInvitationResponse> = {}
+): string {
+  const params = new URLSearchParams({ inviteId: inviteId ?? '', status });
+  params.set('email', email || 'none');
+  if (term) params.set('term', term);
+  return `/?${params.toString()}`;
+}
+
 export default function InviteBackLink(): React.ReactElement {
   const navigate = useNavigate();
 
@@ -75,22 +90,16 @@ export default function InviteBackLink(): React.ReactElement {
       handleInviteAsync()
         .then((resp) => {
           setState(LoadingState.SUCCESS);
-          navigate(
-            `/?email=${resp?.email ?? ''}&term=${
-              resp?.term ?? ''
-            }&status=success&inviteId=${id ?? ''}`
-          );
+          navigate(getResultPage(id, 'success', resp));
         })
         .catch((err: ServerError) => {
           setState(LoadingState.ERROR);
-          navigate(
-            `/?email=none&status=${err.response?.data.message ?? ''}&inviteId=${
-              id ?? ''
-            }`
-          );
+          // There is no message if the connection dropped or the server crashed
+          const status = err.response?.data?.message || 'unknown-error';
+          navigate(getResultPage(id, status));
         });
     } else if (type === 'loaded' && accountContext.result.type !== 'signedIn') {
-      navigate(`/?email=none&status=not-logged-in&inviteId=${id ?? ''}`);
+      navigate(getResultPage(id, 'not-logged-in'));
     }
   }, [id, navigate, accountContext.type]); // eslint-disable-line react-hooks/exhaustive-deps
 
