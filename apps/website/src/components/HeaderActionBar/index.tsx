@@ -31,6 +31,7 @@ export type HeaderActionBarProps = {
   onExportCalendar?: () => void;
   enableExportCalendar?: boolean;
   onDownloadCalendar?: () => void;
+  /** Leave this out while the schedule is loading */
   enableDownloadCalendar?: boolean;
 };
 
@@ -51,7 +52,7 @@ export default function HeaderActionBar({
   onExportCalendar = (): void => undefined,
   enableExportCalendar = false,
   onDownloadCalendar = (): void => undefined,
-  enableDownloadCalendar = false,
+  enableDownloadCalendar,
 }: HeaderActionBarProps): React.ReactElement {
   // The number of times that the CRNs were copied while the message is shown
   const [copies, setCopies] = useState(0);
@@ -92,6 +93,16 @@ export default function HeaderActionBar({
     });
   }
 
+  if (!enableExport) {
+    exportActions.push({
+      label: (
+        <div className="header-action-bar__export-hint">
+          Select sections or add an event first.
+        </div>
+      ),
+    });
+  }
+
   // On small mobile screens and on large desktop,
   // left-anchor the "Export" dropdown.
   // Otherwise, anchor it to the right.
@@ -119,7 +130,7 @@ export default function HeaderActionBar({
 
       <DropdownMenu
         label={copies > 0 ? 'Copied!' : 'Export'}
-        disabled={!enableExport}
+        disabled={!enableExport && enableDownloadCalendar === undefined}
         items={exportActions}
         menuAnchor={shouldRightAnchorExportDropdown ? 'right' : 'left'}
         className="header-action-bar__button"
