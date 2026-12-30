@@ -20,10 +20,11 @@ export type MapViewProps = {
 export default function MapView({
   locations,
 }: MapViewProps): React.ReactElement {
-  // These initial coordinates start the map looking at the UIUC campus
+  // These initial coordinates start the map looking at the UIUC campus,
+  // so that nearly all classes are on the screen
   const [viewState, setViewState] = useState<ViewState>({
-    latitude: 40.103515,
-    longitude: -88.227966,
+    latitude: 40.1085,
+    longitude: -88.228,
     zoom: 14.32,
   });
 
