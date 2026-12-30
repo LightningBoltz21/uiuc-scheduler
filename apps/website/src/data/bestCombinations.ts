@@ -230,6 +230,22 @@ export function isClash(a: Section, b: Section): boolean {
 }
 
 /**
+ * Whether a section doesn't fit a selected one. If none of the lectures of a
+ * selected lab fit it, they are kept, since there is no other choice.
+ * That's the case for ECE 484 ONL, which is held during its own lecture.
+ */
+export function isClashWithPinned(pinned: Section, section: Section): boolean {
+  if (!isClash(pinned, section)) return false;
+  const lectures = (pinned.course.onlyLectures ?? []).filter((lecture) =>
+    lecture.labGroups.flat().includes(pinned)
+  );
+  return (
+    !lectures.includes(section) ||
+    lectures.some((lecture) => !isClash(pinned, lecture))
+  );
+}
+
+/**
  * Lists every way to take a course, in the same order
  * (and with the same rules) as `getAllCombinations`.
  */
@@ -388,7 +404,7 @@ export default function findBestCombinations({
         !pinnedSections.some(
           (pinned) =>
             !(pinned.course === section.course && pinnedSet.has(section.crn)) &&
-            isClash(pinned, section)
+            isClashWithPinned(pinned, section)
         ) &&
         !events.some((event) =>
           hasConflictBetweenSectionAndEvent(section, event)

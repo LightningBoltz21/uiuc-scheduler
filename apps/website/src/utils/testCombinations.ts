@@ -2,7 +2,7 @@
 
 import { Section } from '../data/beans';
 import Oscar from '../data/beans/Oscar';
-import { isClash, Ranking } from '../data/bestCombinations';
+import { isClash, isClashWithPinned, Ranking } from '../data/bestCombinations';
 import { Event } from '../types';
 import { hasConflictBetweenSectionAndEvent } from './misc';
 
@@ -42,7 +42,9 @@ export function getAllCombinations(
         if (crnSection.course === section.course && isPinned(section)) {
           return false;
         }
-        return isClash(crnSection, section);
+        return isPinned(crnSection)
+          ? isClashWithPinned(crnSection, section)
+          : isClash(crnSection, section);
       }) ||
       events.some((event) => hasConflictBetweenSectionAndEvent(section, event));
     if (course.hasLab) {

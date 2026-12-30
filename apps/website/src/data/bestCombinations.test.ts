@@ -315,6 +315,13 @@ describe('findBestCombinations', () => {
       expect(getCrns(sections, ['lecture 9'])).toEqual([['discussion 11']]);
     });
 
+    it('keeps the lecture if a selected section is always held during it', () => {
+      // Like ECE 484 ONL, an online section that isn't the only choice
+      const sections = { A1: LECTURES.A1, ...DISCUSSIONS };
+      expect(getCrns(sections)).toEqual([['lecture 9', 'discussion 11']]);
+      expect(getCrns(sections, ['discussion 9'])).toEqual([['lecture 9']]);
+    });
+
     it('keeps selected sections that overlap', () => {
       expect(
         getCrns({ ...LECTURES, ...DISCUSSIONS }, ['lecture 9', 'discussion 9'])
