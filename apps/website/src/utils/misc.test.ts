@@ -1,4 +1,4 @@
-import { generateRandomId, getNextVersionName } from './misc';
+import { generateRandomId, getNextVersionName, getRandomColor } from './misc';
 
 describe('getNextVersionName', () => {
   it('returns Primary if the list is empty', () => {
@@ -69,5 +69,23 @@ describe('generateRandomId', () => {
     const length20Ids = array10Elements.map(() => generateRandomId(20));
     const set = new Set(length20Ids);
     expect(set.size).toStrictEqual(10);
+  });
+});
+
+describe('getRandomColor', () => {
+  it('never picks black, white, gray or a color that is used', () => {
+    const colors: string[] = [];
+    for (let i = 0; i < 27; i += 1) colors.push(getRandomColor(colors));
+    expect(new Set(colors).size).toBe(27);
+    colors.forEach((color) => {
+      const [, red, green, blue] = /^#(..)(..)(..)$/.exec(color) ?? [];
+      expect(red === green && green === blue).toBe(false);
+    });
+  });
+
+  it('still picks one when all of them are used', () => {
+    const colors: string[] = [];
+    for (let i = 0; i < 40; i += 1) colors.push(getRandomColor(colors));
+    expect(colors.every((color) => color.startsWith('#'))).toBe(true);
   });
 });
