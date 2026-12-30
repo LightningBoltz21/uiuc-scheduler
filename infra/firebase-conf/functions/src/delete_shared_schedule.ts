@@ -5,7 +5,6 @@ import { apiError } from "./api";
 
 import {
   FriendData,
-  FriendInviteData,
   AnyScheduleData,
   Version3ScheduleData,
   ScheduleDeletionRequest,
@@ -13,10 +12,6 @@ import {
 
 const firestore = admin.firestore();
 const auth = admin.auth();
-
-const invitesCollection = firestore.collection(
-  "friend-invites"
-) as FirebaseFirestore.CollectionReference<FriendInviteData>;
 
 const schedulesCollection = firestore.collection(
   "schedules"
@@ -73,18 +68,8 @@ export const deleteSharedSchedule = functions
         const senderId = owner ? requesterId : peerUserId;
         const friendId = owner ? peerUserId : requesterId;
 
-        // find and delete existing invites for the same sender, friend, term, and version
-        // also deletes friend invites that show up on the sender's invitation modal
         try {
           await firestore.runTransaction(async (transaction) => {
-            // Fetch invite documents
-            const existingInvitesQuery = await invitesCollection
-              .where("sender", "==", senderId)
-              .where("friend", "==", friendId)
-              .where("term", "==", term)
-              .where("versions", "array-contains-any", versions);
-            const existingInvites = await transaction.get(existingInvitesQuery);
-
             // Fetch schedule document
             const scheduleData: Version3ScheduleData | undefined = (
               await transaction.get(schedulesCollection.doc(senderId))
@@ -97,35 +82,6 @@ export const deleteSharedSchedule = functions
 
             const accessibleSchedules =
               friendData?.terms?.[term]?.accessibleSchedules;
-
-            let errorCode = 0;
-
-            for (const doc of existingInvites.docs) {
-              // Do not delete link-type invitations
-              if (doc.get("link")) {
-                continue;
-              }
-
-              // Verify requester ID
-              if (
-                (owner && doc.get("sender") !== requesterId) ||
-                (!owner && doc.get("friendId") !== requesterId)
-              ) {
-                errorCode = 1;
-                break;
-              }
-
-              const currVersions: string[] = doc.get("versions");
-              const newVersions = currVersions.filter(
-                (v) => !versions.includes(v)
-              );
-              if (newVersions.length === 0) {
-                transaction.delete(doc.ref);
-              } else {
-                // Update versions list if entries were deleted or changed but list is not empty
-                transaction.update(doc.ref, { versions: newVersions });
-              }
-            }
 
             versions.forEach((version) => {
               delete scheduleData?.terms[term]?.versions[version]?.friends?.[
@@ -154,16 +110,6 @@ export const deleteSharedSchedule = functions
                 friendsCollection.doc(friendId),
                 friendData
               );
-            }
-
-            if (errorCode) {
-              let errorMsg = "";
-              switch (errorCode) {
-                case 1:
-                  errorMsg =
-                    "Unathorized deletion request - user token does not match invitation creator/recipient";
-              }
-              throw new Error(errorMsg);
             }
           });
         } catch (err) {
