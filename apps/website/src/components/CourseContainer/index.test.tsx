@@ -1,4 +1,4 @@
-import React, { useContext, useState } from 'react';
+import React, { useContext, useMemo, useState } from 'react';
 import { fireEvent, render, screen } from '@testing-library/react';
 
 import CourseContainer from '.';
@@ -32,13 +32,16 @@ function TestCourseContainer({
     ...initial,
   });
   schedule = current;
-  const value: ScheduleContextValue = [
-    { ...state, ...current, oscar },
-    {
-      ...setters,
-      patchSchedule: (patch): void => setCurrent({ ...current, ...patch }),
-    },
-  ];
+  const value = useMemo<ScheduleContextValue>(
+    () => [
+      { ...state, ...current, oscar },
+      {
+        ...setters,
+        patchSchedule: (patch): void => setCurrent({ ...current, ...patch }),
+      },
+    ],
+    [state, setters, current]
+  );
   return (
     <ScheduleContext.Provider value={value}>
       <CourseContainer />
@@ -77,6 +80,22 @@ describe('CourseContainer', () => {
     fireEvent.click(getButtons()[1] as Element);
     expect(schedule.desiredCourses).toEqual(['CS 225']);
     expect(schedule.colorMap).toEqual({ 'CS 225': '#333333' });
+    expect(screen.queryByText(NOTE)).toBeNull();
+  });
+
+  it('says which of the selected sections were cancelled', () => {
+    render(
+      <TestCourseContainer
+        initial={{
+          desiredCourses: ['CS 225'],
+          pinnedCrns: ['10001', '10002'],
+        }}
+      />
+    );
+    screen.getByText('CRN 10002');
+    fireEvent.click(getButtons()[1] as Element);
+
+    expect(schedule.pinnedCrns).toEqual(['10001']);
     expect(screen.queryByText(NOTE)).toBeNull();
   });
 });

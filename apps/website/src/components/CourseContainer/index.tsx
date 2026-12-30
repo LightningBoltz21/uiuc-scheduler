@@ -11,7 +11,7 @@ import './stylesheet.scss';
 
 export default function CourseContainer(): React.ReactElement {
   const [
-    { oscar, events, desiredCourses, colorMap, courseContainerTab },
+    { oscar, events, desiredCourses, pinnedCrns, colorMap, courseContainerTab },
     { setCourseContainerTab, patchSchedule },
   ] = useContext(ScheduleContext);
 
@@ -23,6 +23,9 @@ export default function CourseContainer(): React.ReactElement {
       colorMap: newColorMap,
     });
   };
+
+  const handleRemoveSection = (crn: string): void =>
+    patchSchedule({ pinnedCrns: pinnedCrns.filter((other) => other !== crn) });
 
   return (
     <div className="CourseContainer">
@@ -46,6 +49,15 @@ export default function CourseContainer(): React.ReactElement {
                 />
               )
             )}
+            {pinnedCrns
+              .filter((crn) => oscar.findSection(crn) === undefined)
+              .map((crn) => (
+                <Unlisted
+                  key={crn}
+                  label={`CRN ${crn}`}
+                  onRemove={(): void => handleRemoveSection(crn)}
+                />
+              ))}
           </div>
           <CourseAdd className="course-add" />
         </div>
