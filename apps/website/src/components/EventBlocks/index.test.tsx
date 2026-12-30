@@ -79,22 +79,51 @@ function click(): void {
   fireEvent.click(block);
 }
 
+/** Moves the mouse while holding a button, on a calendar of 500 x 1400 px */
+function drag(from: MouseEventInit, to: MouseEventInit): void {
+  // Elements have no size in tests
+  const box = { x: 0, y: 0, width: 500, height: 1400 } as DOMRect;
+  jest
+    .spyOn(HTMLElement.prototype, 'getBoundingClientRect')
+    .mockReturnValue(box);
+  fireEvent.mouseDown(screen.getByText(/Work/), from);
+  fireEvent.mouseMove(document, to);
+  fireEvent.mouseUp(document);
+}
+
 describe('EventBlocks', () => {
-  it('moves an event that is dragged', () => {
+  // An hour is 100 px, so the event is at 200 px
+  it.each([
+    ['top', 205],
+    ['middle', 250],
+    ['bottom', 295],
+  ])('moves an event that is dragged by its %s', (_, clientY) => {
     render(<TestCalendar compare={false} />);
-    // Elements have no size in tests
-    const box = { x: 0, y: 0, width: 500, height: 1400 } as DOMRect;
-    jest
-      .spyOn(HTMLElement.prototype, 'getBoundingClientRect')
-      .mockReturnValue(box);
-    fireEvent.mouseDown(screen.getByText(/Work/));
-    fireEvent(
-      document,
-      Object.assign(new MouseEvent('mousemove'), { pageX: 150, pageY: 600 })
-    );
-    fireEvent.mouseUp(document);
-    // 600 of 1400 pixels is 6 of the 14 hours after 8 am
-    expect(events).toEqual([makeEvent(TWO, ['T'])]);
+    const from = { clientX: 50, clientY };
+    drag(from, { clientX: 150, clientY });
+    expect(events).toEqual([makeEvent(TEN, ['T'])]);
+  });
+
+  it('moves an event to another time', () => {
+    render(<TestCalendar compare={false} />);
+    drag({ clientX: 50, clientY: 210 }, { clientX: 50, clientY: 610 });
+    expect(events).toEqual([makeEvent(TWO)]);
+  });
+
+  it("doesn't move an event when the mouse shakes during a click", () => {
+    render(<TestCalendar compare={false} />);
+    drag({ clientX: 50, clientY: 205 }, { clientX: 51, clientY: 208 });
+    expect(events).toEqual([makeEvent(TEN)]);
+  });
+
+  it.each([
+    ['the right button', { button: 2 }],
+    ['Ctrl, which is a right-click on a Mac', { ctrlKey: true }],
+  ])("doesn't move an event with %s", (_, init) => {
+    render(<TestCalendar compare={false} />);
+    const from = { clientX: 50, clientY: 205, ...init };
+    drag(from, { clientX: 150, clientY: 605 });
+    expect(events).toEqual([makeEvent(TEN)]);
   });
 
   it("doesn't change an event when its copy is clicked", () => {
