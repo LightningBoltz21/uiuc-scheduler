@@ -8,7 +8,6 @@ import { AccountContext } from '../../contexts/account';
 import { classes } from '../../utils/misc';
 import InvitationModal from '../InvitationModal';
 import LoginModal from '../LoginModal';
-import InvitationAcceptModal from '../InvitationAcceptModal/InvitationAcceptModal';
 
 import './stylesheet.scss';
 
@@ -23,6 +22,7 @@ export type ComparisonPanelProps = {
   pinnedSchedules: string[];
   compare: boolean;
   expanded: boolean;
+  shareBackRemount: number;
 };
 
 export default function ComparisonPanel({
@@ -30,6 +30,7 @@ export default function ComparisonPanel({
   pinnedSchedules,
   compare,
   expanded,
+  shareBackRemount,
 }: ComparisonPanelProps): React.ReactElement {
   const [hover, setHover] = useState(false);
   const [tooltipY, setTooltipY] = useState(0);
@@ -63,14 +64,8 @@ export default function ComparisonPanel({
     }
   }, [type, compare, handleCompareSchedules]);
 
-  const [shareBackRemount, setShareBackRemount] = useState(0);
-
   return (
     <div className="comparison-panel">
-      <InvitationAcceptModal
-        handleCompareSchedules={handleCompareSchedules}
-        setShareBackRemount={setShareBackRemount}
-      />
       <div
         className={classes('drawer', expanded && 'opened')}
         onClick={(): void => {

@@ -43,7 +43,7 @@ const popup = (
     <FriendsStatusContext.Provider value={status}>
       <FriendContext.Provider value={friends}>
         <InvitationAcceptModal
-          handleCompareSchedules={(): void => undefined}
+          onClose={(): void => undefined}
           setShareBackRemount={(): void => undefined}
         />
       </FriendContext.Provider>

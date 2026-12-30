@@ -13,21 +13,18 @@ import Modal from '../Modal';
 import InvitationModal from '../InvitationModal';
 import LoginModal from '../LoginModal';
 import SuccesfulInvitationImage from '../SuccesfulInvitationImage';
+import { DESKTOP_BREAKPOINT } from '../../constants';
+import useScreenWidth from '../../hooks/useScreenWidth';
 
 import './stylesheet.scss';
 
 export type InvitationAcceptModalProps = {
-  handleCompareSchedules: (
-    compare?: boolean,
-    pinnedSchedules?: string[],
-    pinSelf?: boolean,
-    expanded?: boolean
-  ) => void;
+  onClose: () => void;
   setShareBackRemount: React.Dispatch<React.SetStateAction<number>>;
 };
 
 export default function InvitationAcceptModal({
-  handleCompareSchedules,
+  onClose,
   setShareBackRemount,
 }: InvitationAcceptModalProps): React.ReactElement {
   const [modalOpen, setModalOpen] = useState<boolean>(false);
@@ -119,7 +116,7 @@ export default function InvitationAcceptModal({
   const onHide = (): void => {
     setModalOpen(!modalOpen);
     navigate('/');
-    handleCompareSchedules(true, undefined, undefined, true);
+    onClose();
   };
 
   return (
@@ -142,7 +139,11 @@ export default function InvitationAcceptModal({
         show={modalOpen}
         onHide={onHide}
         width={700}
-        buttonPrompt="Would you like to share your schedule back?"
+        buttonPrompt={
+          searchParams.get('status') === 'success'
+            ? 'Would you like to share your schedule back?'
+            : undefined
+        }
         buttons={
           searchParams.get('status') === 'not-logged-in'
             ? [
@@ -210,6 +211,8 @@ function SuccessContent({
   schedulesReceived,
   schedulesSent,
 }: SuccessContentProps): React.ReactElement {
+  const canCompare = useScreenWidth(DESKTOP_BREAKPOINT);
+
   return (
     <div className="invitation-accept-modal-content">
       <div className="heading">
@@ -219,7 +222,8 @@ function SuccessContent({
       <SuccesfulInvitationImage className="modal-image" />
 
       <div className="sub-heading">
-        You will now be able to see {email}&apos;s schedule!
+        You will now be able to see {email}&apos;s schedule
+        {!canCompare && ' when you open UIUC Scheduler on a computer'}!
       </div>
       <div className="sub-heading">
         Schedules {`${name}`} has shared with you:
