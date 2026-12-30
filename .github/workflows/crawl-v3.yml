@@ -104,9 +104,11 @@ jobs:
           rm -rf */subjects */progress.json
           echo "✓ Progress files cleaned"
 
+      # This action isn't from GitHub, and it can write to this repository. So it
+      # is pinned to an exact commit, which nobody can replace, unlike a tag.
       - name: Deploy to GitHub Pages (on success)
         if: steps.crawler.outcome == 'success'
-        uses: JamesIves/github-pages-deploy-action@v4
+        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: gh-pages
@@ -116,7 +118,7 @@ jobs:
 
       - name: Deploy partial progress (on failure)
         if: steps.crawler.outcome == 'failure'
-        uses: JamesIves/github-pages-deploy-action@v4
+        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: gh-pages
