@@ -1,5 +1,8 @@
 @import '../../variables';
 
+// Halfway between the text and the background, so it works in both themes
+$color-closed-handle: #999999;
+
 .comparison-panel {
   display: flex;
   flex-direction: row;
@@ -7,7 +10,7 @@
   .drawer {
     width: 13px;
     border-width: 0px 0px 0px 1px;
-    border-color: rgba(255, 255, 255, 0.5);
+    border-color: $color-closed-handle;
     border-style: solid;
     display: flex;
     flex-direction: column;
@@ -26,7 +29,7 @@
       flex: 1;
       width: 5px;
       border-width: 0px 1px 0px 1px;
-      border-color: rgba(255, 255, 255, 0.5);
+      border-color: $color-closed-handle;
       border-style: solid;
       &.opened {
         border-color: $color-border;
@@ -45,7 +48,7 @@
         width: 10px;
         right: -8px;
         border-width: 0px 2px 2px 0px;
-        border-color: rgba(255, 255, 255, 1);
+        border-color: var(--theme-fg);
         border-style: solid;
         transform: rotate(135deg);
 
