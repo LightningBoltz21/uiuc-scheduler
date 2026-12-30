@@ -26,15 +26,20 @@ const PAGE = page(
 );
 
 let download;
-let course = 0;
+let course = 100;
 
-const lookup = (crn, courseNumber = course) =>
+const request = (parameters) =>
   classSection(
     {
-      url: `https://example.com/api/classSection?term=202702&subject=CS&courseNumber=${courseNumber}&crn=${crn}`,
+      url: `https://example.com/api/classSection?${new URLSearchParams(
+        parameters
+      )}`,
     },
     { error: () => {} }
   );
+
+const lookup = (crn, courseNumber = course) =>
+  request({ term: "202702", subject: "CS", courseNumber, crn });
 
 beforeEach(() => {
   mock.restoreAll();
@@ -106,8 +111,8 @@ test("browsers may keep an answer only until the page expires", async () => {
 });
 
 test("courses are cached separately", async () => {
-  await lookup("11111", "a");
-  await lookup("11111", "b");
+  await lookup("11111", "801");
+  await lookup("11111", "802");
   assert.equal(download.mock.callCount(), 2);
 });
 
@@ -154,12 +159,39 @@ test("a page without sections is not reused", async () => {
 });
 
 test("only the newest 200 courses are kept", async () => {
-  await lookup("11111", "oldest");
-  for (let i = 0; i < 200; i += 1) await lookup("11111", `filler${i}`);
+  await lookup("11111", "900");
+  for (let i = 300; i < 500; i += 1) await lookup("11111", i);
   download.mock.resetCalls();
 
-  await lookup("11111", "filler199");
+  await lookup("11111", "499");
   assert.equal(download.mock.callCount(), 0);
-  await lookup("11111", "oldest");
+  await lookup("11111", "900");
   assert.equal(download.mock.callCount(), 1);
+});
+
+test("only looks up what could be a section", async () => {
+  const valid = {
+    term: "202702",
+    subject: "CS",
+    courseNumber: `${course}`,
+    crn: "11111",
+  };
+  const invalid = {
+    term: ["", "2027", "2027-2", "20270202"],
+    subject: ["", "C", "C/S", "CS?", "..", "COMPSCI"],
+    courseNumber: ["", "12", "1245", "124/", "12a", "../"],
+    crn: ["", "1111", "111111", "abcde"],
+  };
+  for (const [name, values] of Object.entries(invalid)) {
+    for (const value of values) {
+      const answer = await request({ ...valid, [name]: value });
+      assert.equal(answer.status, 400, `${name}: ${value}`);
+      assert.match(answer.jsonBody.message, new RegExp(`: ${name}$`));
+    }
+  }
+  const answer = await request({});
+  assert.match(answer.jsonBody.message, /term, subject, courseNumber, crn$/);
+  assert.equal(download.mock.callCount(), 0);
+
+  assert.equal((await request(valid)).status, 200);
 });
