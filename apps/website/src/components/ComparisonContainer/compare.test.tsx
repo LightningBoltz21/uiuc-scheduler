@@ -70,6 +70,9 @@ const versions = {
   mine: makeVersion('My plan', '10001', 'Work'),
   backup: makeVersion('My backup', '10001', 'Work'),
 };
+const renameVersion = jest.fn();
+const deleteVersion = jest.fn();
+const renameFriend = jest.fn();
 const friends = [
   {
     friends: {
@@ -83,7 +86,7 @@ const friends = [
       },
     },
   },
-  {},
+  { renameFriend },
 ] as unknown as FriendContextValue;
 const account = {
   type: 'signedIn',
@@ -122,6 +125,8 @@ function Page({ shared }: { shared: string[] }): React.ReactElement {
         ...setters,
         patchSchedule: (patch): void => setColorMap(patch.colorMap ?? colorMap),
         updateSchedule: (): void => undefined,
+        renameVersion,
+        deleteVersion,
       },
     ],
     [state, setters, colorMap, shared]
@@ -158,6 +163,28 @@ const getBlocks = (): (string | undefined)[] =>
     .sort();
 const getRow = (name: string): Element =>
   screen.getByText(name).closest('.schedule-row') as Element;
+/** Uses a button of a row, like "Edit" or "Remove" */
+function clickButton(name: string, button: string): void {
+  const row = getRow(name).querySelector('.checkbox-container') as Element;
+  fireEvent.mouseEnter(row);
+  const selector = [button, `${button}: ${name}`]
+    .map((label) => `[aria-label="${label}"]`)
+    .join();
+  fireEvent.click(row.querySelector(selector) as Element);
+}
+/** Removes a row, and returns what was sent to the server */
+async function remove(name: string): Promise<unknown[]> {
+  const post = jest.spyOn(axios, 'post').mockResolvedValue({});
+  clickButton(name, 'Remove');
+  await act(async () => {
+    fireEvent.click(screen.getByText('Remove', { selector: 'button' }));
+    await Promise.resolve();
+  });
+  return post.mock.calls.map(([address, body]) => {
+    expect(address).toMatch(/\/deleteSharedSchedule$/);
+    return JSON.parse(String(body).replace('data=', '')) as unknown;
+  });
+}
 
 const MINE = ['CS 225 A', 'Work'];
 const ALMA1 = ['Choir', 'MATH 257 B'];
@@ -195,25 +222,54 @@ describe('comparing schedules', () => {
   });
 
   it('can stop showing one that a friend shared', async () => {
-    const post = jest.spyOn(axios, 'post').mockResolvedValue({});
     render(<Page shared={[]} />);
-    const row = getRow('Second plan').querySelector('.checkbox-container');
-    fireEvent.mouseEnter(row as Element);
-    fireEvent.click(row?.querySelector('[aria-label^="Remove"]') as Element);
-    await act(async () => {
-      fireEvent.click(screen.getByText('Remove', { selector: 'button' }));
-      await Promise.resolve();
-    });
-    const [[address, body] = []] = post.mock.calls;
-    expect(address).toMatch(/\/deleteSharedSchedule$/);
-    expect(JSON.parse(String(body).replace('data=', ''))).toEqual({
-      IDToken: 'my token',
-      peerUserId: 'alma',
-      term: '202708',
-      versions: ['alma2'],
-      // Alma's, and not one that I shared with her
-      owner: false,
-    });
+    expect(await remove('Second plan')).toEqual([
+      {
+        IDToken: 'my token',
+        peerUserId: 'alma',
+        term: '202708',
+        versions: ['alma2'],
+        // Alma's, and not one that I shared with her
+        owner: false,
+      },
+    ]);
+  });
+
+  it('can stop showing everything of a friend', async () => {
+    render(<Page shared={[]} />);
+    expect(await remove('Alma')).toMatchObject([
+      { peerUserId: 'alma', versions: ['alma1', 'alma2'], owner: false },
+    ]);
+    expect(deleteVersion).not.toHaveBeenCalled();
+  });
+
+  it('can delete one of your own', async () => {
+    render(<Page shared={[]} />);
+    expect(await remove('My backup')).toEqual([]);
+    expect(deleteVersion.mock.calls).toEqual([['backup']]);
+  });
+
+  it.each([
+    ['My backup', renameVersion, 'backup'],
+    ['Alma', renameFriend, 'alma'],
+  ])('can rename "%s"', (name, rename, id) => {
+    render(<Page shared={[]} />);
+    clickButton(name, 'Edit');
+    const input = screen.getByPlaceholderText(name);
+    fireEvent.change(input, { target: { value: ' New name ' } });
+    fireEvent.keyDown(input, { key: 'Enter' });
+    expect(rename.mock.calls).toEqual([[id, 'New name']]);
+  });
+
+  it('can change the color of one', () => {
+    render(<Page shared={[]} />);
+    clickButton('First plan', 'Edit Color');
+    const color = document.querySelector<HTMLElement>('.palette .color');
+    fireEvent.click(color as Element);
+    const block = Array.from(
+      document.querySelectorAll<HTMLElement>('.Calendar .meeting')
+    ).find(({ textContent }) => textContent?.includes('MATH'));
+    expect(block?.style.getPropertyValue('--meeting-color')).toBe('#4D4D4D');
   });
 
   it('only asks to share back what a friend cannot see yet', () => {
