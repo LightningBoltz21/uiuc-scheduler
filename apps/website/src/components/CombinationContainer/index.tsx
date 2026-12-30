@@ -48,6 +48,7 @@ export default function CombinationContainer({
     setConfirmReset(true);
   }, []);
 
+  const hasCourses = desiredCourses.length > 0;
   const { crnsList, hasMore } = useMemo(
     () =>
       oscar.getBestCombinations(
@@ -91,6 +92,11 @@ export default function CombinationContainer({
             >
               Reset Sections
             </Button>
+            {!hasCourses && (
+              <div className="combinations-text">
+                Add your courses to see all the schedules that are possible.
+              </div>
+            )}
             {crnsList.length === 0 && (
               <div className="combinations-text">
                 {hasMore
@@ -114,7 +120,8 @@ export default function CombinationContainer({
                     width={width}
                     height={height}
                     style={{ outline: 'none' }}
-                    rowCount={crnsList.length}
+                    // Without courses, the only combination is an empty one
+                    rowCount={hasCourses ? crnsList.length : 0}
                     rowHeight={108}
                     /*
                     List.rowRenderer is a normal render prop,
