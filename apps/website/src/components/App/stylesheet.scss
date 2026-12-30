@@ -10,6 +10,9 @@
   width: 100%;
   height: 100%;
   overflow: hidden;
+  // With only `hidden`, finding text in the page (Cmd+F) in Safari scrolls to
+  // the invisible calendar of the image export, and nobody can scroll back
+  overflow: clip;
 
   // Include theme switch transition
   transition-duration: $theme-switch-transition-duration;
