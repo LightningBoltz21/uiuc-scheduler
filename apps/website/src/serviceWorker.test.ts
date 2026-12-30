@@ -1,6 +1,8 @@
 import fs from 'fs';
 import path from 'path';
 
+import { openNewVersion } from './utils/newVersion';
+
 const SITE = 'https://example.com/';
 const code = fs.readFileSync(
   path.join(__dirname, '../public/service-worker.js'),
@@ -46,6 +48,7 @@ type FetchEvent = {
 function startServiceWorker(site: Record<string, Answer>): {
   saved: Map<string, string>;
   downloads: string[];
+  caches: { open: (name: string) => Promise<unknown> };
   install: () => Promise<void>;
   open: (
     url: string,
@@ -83,8 +86,8 @@ function startServiceWorker(site: Record<string, Answer>): {
     },
     keys: (): Promise<{ url: string }[]> =>
       Promise.resolve(Array.from(saved.keys(), (url) => ({ url }))),
-    delete: ({ url }: { url: string }): Promise<boolean> =>
-      Promise.resolve(saved.delete(url)),
+    delete: (request: FakeRequest): Promise<boolean> =>
+      Promise.resolve(saved.delete(new URL(getUrl(request), SITE).href)),
   };
   const self = {
     registration: { scope: SITE },
@@ -96,7 +99,15 @@ function startServiceWorker(site: Record<string, Answer>): {
       listeners[type] = listener;
     },
   };
-  const caches = { open: (): Promise<typeof cache> => Promise.resolve(cache) };
+  // A cache with another name than the one of the service worker is empty
+  let cacheName: string | undefined;
+  const emptyCache = { delete: (): Promise<boolean> => Promise.resolve(false) };
+  const caches = {
+    open: (name: string): Promise<unknown> => {
+      cacheName ??= name;
+      return Promise.resolve(name === cacheName ? cache : emptyCache);
+    },
+  };
   // eslint-disable-next-line no-new-func, @typescript-eslint/no-implied-eval
   const run = new Function('self', 'caches', 'fetch', 'Response', code);
   run(self, caches, fakeFetch, FakeResponse);
@@ -123,6 +134,7 @@ function startServiceWorker(site: Record<string, Answer>): {
   return {
     saved,
     downloads,
+    caches,
     install: async (): Promise<void> => {
       await dispatch('install', { method: 'GET', mode: '', url: '' });
     },
@@ -161,6 +173,26 @@ describe('service worker', () => {
 
     // The new version was saved in the meantime
     expect(await worker.open(SITE)).toBe(makePage('v2'));
+  });
+
+  it("doesn't open the old version again after an update", async () => {
+    const site = makeSite('v1');
+    const worker = startServiceWorker(site);
+    await worker.install();
+    Object.assign(site, makeSite('v2'));
+    // Slow enough for the saved page, which would ask for an update again
+    site[SITE] = { body: makePage('v2'), delay: 400 };
+
+    const { location } = window;
+    Object.assign(window, { caches: worker.caches });
+    const opened = new Promise((resolve) => {
+      const reload = (): void => resolve(worker.open(SITE));
+      Reflect.deleteProperty(window, 'location');
+      Object.assign(window, { location: { pathname: '/', reload } });
+    });
+    await openNewVersion();
+    expect(await opened).toBe(makePage('v2'));
+    Object.assign(window, { location });
   });
 
   it.each<[string, Answer]>([

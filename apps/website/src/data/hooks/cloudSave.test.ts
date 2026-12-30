@@ -3,7 +3,13 @@ import cloneDeep from 'lodash/cloneDeep';
 import set from 'lodash/set';
 
 import { SignedIn } from '../../contexts/account';
-import { docs, report, reportUser } from '../../utils/testFirestore';
+import {
+  docs,
+  firebaseStandIn,
+  report,
+  reportUser,
+} from '../../utils/testFirestore';
+import { disableLogging } from '../../utils/tests';
 import { saveAccount } from '../savedAccount';
 import { defaultSchedule, Schedule, ScheduleData } from '../types';
 import useAccount from './useAccount';
@@ -117,6 +123,22 @@ describe('the schedules of an account', () => {
     await settle();
     expect(docs[MINE]).toEqual(makeData(['1']));
   });
+});
+
+it('says so if a new account cannot be saved', async () => {
+  disableLogging();
+  delete docs[MINE];
+  jest
+    .spyOn(firebaseStandIn.db, 'runTransaction')
+    .mockRejectedValue(new Error('permission-denied'));
+  const { result } = renderHook(() => useRawScheduleDataFromFirebase(ann));
+  act(() => report(MINE));
+  await settle();
+  expect(result.current).toMatchObject({
+    type: 'error',
+    overview: 'Error: permission-denied',
+  });
+  jest.restoreAllMocks();
 });
 
 describe('signing out leaves nothing in the browser', () => {
