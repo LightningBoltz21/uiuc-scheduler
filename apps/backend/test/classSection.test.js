@@ -2,8 +2,13 @@
 const { test, beforeEach, mock } = require("node:test");
 const assert = require("node:assert/strict");
 const axios = require("axios");
+const { app } = require("@azure/functions");
 
+// What the website can ask for, which is registered as the file loads
+const register = mock.method(app, "http", () => {});
 const { classSection } = require("../dist/classSection/index.js");
+
+const [route] = register.mock.calls.map((call) => call.arguments);
 
 const MINUTE = 60 * 1000;
 
@@ -194,4 +199,86 @@ test("only looks up what could be a section", async () => {
   assert.equal(download.mock.callCount(), 0);
 
   assert.equal((await request(valid)).status, 200);
+});
+
+test("anyone can ask, at the address that the website uses", () => {
+  assert.equal(route[0], "classSection");
+  assert.equal(route[1].authLevel, "anonymous");
+  assert.deepEqual(route[1].methods, ["GET"]);
+});
+
+test("asks Course Explorer for the right term and course", async () => {
+  for (const term of ["202702", "202705", "202708", "202712"]) {
+    await request({ term, subject: "CS", courseNumber: "225", crn: "11111" });
+  }
+  assert.deepEqual(
+    download.mock.calls.map(({ arguments: [url] }) => url),
+    ["spring", "summer", "fall", "winter"].map(
+      (season) => `https://courses.illinois.edu/schedule/2027/${season}/CS/225`
+    )
+  );
+});
+
+// The columns of a real course page. Most of them only have a label.
+const realRow = (crn, icon, ...details) => `
+  <tr>
+    <td aria-label="hide or show section details"></td>
+    <td><i role="img" aria-label="Section ${icon}"><span>4</span></i></td>
+    <td><a aria-label="Add this Section to a list."><i></i></a></td>
+    <td><div>${crn}</div></td>
+    <td><div>Lecture</div></td>
+    <td><dl>${details
+      .map(([name, text]) => `<dt>${name}</dt> <dd> ${text} </dd>`)
+      .join("")}</dl></td>
+  </tr>`;
+const realPage = (...rows) => `
+  <table id="schedule-course-table">
+    <caption>CS 225 class schedule data for spring 2027</caption>
+    <thead>
+      <tr>
+        <th aria-label="section details toggle control"></th>
+        <th aria-label="Status: Activate to sort">Status</th>
+        <th aria-label="Favorites: Activate to sort"><i></i></th>
+        <th aria-label="CRN: Activate to sort"></th>
+        <th aria-label="Type: Activate to sort">Type</th>
+        <th aria-label="Section Details"></th>
+      </tr>
+    </thead>
+    <tbody>${rows.join("")}</tbody>
+  </table>`;
+
+test("reads a real course page", async () => {
+  const details = [
+    ["Availability:", "CrossListOpen (Restricted)"],
+    ["Part of Term:", "1"],
+    ["Restriction(s):", "Restricted to Computer Science major(s)."],
+  ];
+  const html = realPage(
+    realRow("31208", "CrossListOpen (Restricted)", ...details),
+    realRow("35917", "Open", ["Availability:", "Open"]),
+    realRow("31213", "Closed", ["Availability:", "CrossListOpen (Closed)"]),
+    realRow("31224", "Open", ["Availability:", "Open (Reserved)"]),
+    // Without details, there is still the icon
+    realRow("31230", "Closed")
+  );
+  download.mock.mockImplementation(async () => ({ data: html }));
+  const answers = [];
+  for (const crn of ["31208", "35917", "31213", "31224", "31230"]) {
+    const { status, jsonBody } = await lookup(crn);
+    assert.equal(status, 200, crn);
+    const { availability, restrictions } = jsonBody;
+    answers.push([jsonBody.crn, jsonBody.status, availability, restrictions]);
+  }
+  assert.deepEqual(answers, [
+    [
+      "31208",
+      "restricted",
+      "CrossListOpen (Restricted)",
+      "Restricted to Computer Science major(s).",
+    ],
+    ["35917", "open", "Open", ""],
+    ["31213", "closed", "CrossListOpen (Closed)", ""],
+    ["31224", "restricted", "Open (Reserved)", ""],
+    ["31230", "closed", "Closed", ""],
+  ]);
 });
