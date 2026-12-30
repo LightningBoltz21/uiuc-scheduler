@@ -9,6 +9,7 @@ import {
   CourseContainer,
 } from '..';
 import {
+  AccountContext,
   FriendContext,
   OverlayCrnsContext,
   OverlayCrnsContextValue,
@@ -39,14 +40,18 @@ export default function Scheduler(): React.ReactElement {
 
   const [{ allVersionNames, currentVersion }] = useContext(ScheduleContext);
   const [{ friends }] = useContext(FriendContext);
+  const { type: accountType } = useContext(AccountContext);
 
   const {
-    compare,
+    compare: savedCompare,
     pinned,
     pinSelf,
     expanded,
     setCompareState: saveCompareState,
   } = useCompareStateFromStorage([currentVersion]);
+  // It can still be on from before, or because of an invite link. But without
+  // an account or on a narrow screen, there is no way to turn it off again.
+  const compare = savedCompare && accountType === 'signedIn' && !mobile;
   const setCompareState = useCallback<typeof saveCompareState>(
     (newCompare, newPinned, newPinSelf, newExpanded) => {
       // The schedules that were chosen last time can be from another term or
