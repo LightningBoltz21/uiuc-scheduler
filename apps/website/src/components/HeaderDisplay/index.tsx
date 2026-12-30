@@ -206,7 +206,8 @@ function VersionSelector({ state }: VersionSelectorProps): React.ReactElement {
             type: 'edit',
             icon: faPencilAlt,
             onCommit: (newName: string) => {
-              state.renameVersion(version.id, newName);
+              // An empty field shows the old name, so keep that
+              if (newName !== '') state.renameVersion(version.id, newName);
               return true;
             },
             id: `${version.id}-edit`,
