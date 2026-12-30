@@ -3,6 +3,10 @@
 .mapbox {
   height: 100%;
   width: 100%;
+  // Leave room for the list of days, instead of reaching out of the page
+  flex-shrink: 1;
+  min-height: 0;
+  min-width: 0;
 
   .pin-text {
     // right: svg width
@@ -50,7 +54,8 @@
 
   .navigation {
     position: absolute;
-    bottom: 30px;
+    // Above the feedback button
+    bottom: 40px;
     right: 10px;
   }
 }
