@@ -2,9 +2,9 @@
 
 import { Section } from '../data/beans';
 import Oscar from '../data/beans/Oscar';
-import { Ranking } from '../data/bestCombinations';
+import { isClash, Ranking } from '../data/bestCombinations';
 import { Event } from '../types';
-import { hasConflictBetween, hasConflictBetweenSectionAndEvent } from './misc';
+import { hasConflictBetweenSectionAndEvent } from './misc';
 
 /**
  * Gets every single combination, with the same rules as
@@ -34,17 +34,15 @@ export function getAllCombinations(
       !excludedCrns.includes(section.crn);
     const isPinned = (section: Section): boolean =>
       pinnedCrns.includes(section.crn);
-    // Sections of the same course are never treated as conflicting with
-    // each other: UIUC lists some lectures and their discussions/labs in
-    // the same time slot (CS 233, PHYS 211), and unpinned sections of a
-    // course are not checked against each other either. Checking only the
-    // pinned ones made pinning a suggested combination leave zero results.
-    const hasConflict = (section: Section): boolean =>
-      [...pinnedCrns, ...crns].some((crn) => {
+    const hasConflict = (section: Section, pickedCrns = crns): boolean =>
+      [...pinnedCrns, ...pickedCrns].some((crn) => {
         const crnSection = oscar.findSection(crn);
         if (crnSection === undefined) return false;
-        if (crnSection.course === section.course) return false;
-        return hasConflictBetween(crnSection, section);
+        // Selected sections of the same course are kept even if they overlap
+        if (crnSection.course === section.course && isPinned(section)) {
+          return false;
+        }
+        return isClash(crnSection, section);
       }) ||
       events.some((event) => hasConflictBetweenSectionAndEvent(section, event));
     if (course.hasLab) {
@@ -73,7 +71,7 @@ export function getAllCombinations(
           );
 
           options.forEach((lab) => {
-            if (hasConflict(lab)) return;
+            if (hasConflict(lab, nextCrns)) return;
             const updatedCrns = isPinned(lab)
               ? nextCrns
               : [...nextCrns, lab.crn];
