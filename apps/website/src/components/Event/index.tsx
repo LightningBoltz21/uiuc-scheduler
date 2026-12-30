@@ -146,7 +146,7 @@ export default function Event({
                   patchSchedule({ colorMap: { ...colorMap, [event.id]: col } })
                 }
                 color={color ?? null}
-                onMouseLeave={(): void => setPaletteShown(false)}
+                onClose={(): void => setPaletteShown(false)}
               />
             )}
           </ActionRow>
