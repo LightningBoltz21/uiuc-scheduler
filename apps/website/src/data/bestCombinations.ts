@@ -207,6 +207,44 @@ function calculateScore(ranking: Ranking, { starts, ends }: DayRanges): number {
   return dayCount === 0 ? Infinity : total / dayCount;
 }
 
+/** Whether every choice of a lab for this lecture is at the same time as it */
+function isAlwaysAtSameTime(lecture: Section, lab: Section): boolean {
+  return lecture.labGroups.some(
+    (labs) =>
+      labs.includes(lab) &&
+      labs.every((other) => hasConflictBetween(lecture, other))
+  );
+}
+
+/**
+ * Whether the times of two sections don't fit together. A lecture and its lab
+ * are only fine at the same time if there is no other lab for it. That's the
+ * case in ME 470, where students get an exception to register for both.
+ */
+export function isClash(a: Section, b: Section): boolean {
+  return (
+    hasConflictBetween(a, b) &&
+    !isAlwaysAtSameTime(a, b) &&
+    !isAlwaysAtSameTime(b, a)
+  );
+}
+
+/**
+ * Whether a section doesn't fit a selected one. If none of the lectures of a
+ * selected lab fit it, they are kept, since there is no other choice.
+ * That's the case for ECE 484 ONL, which is held during its own lecture.
+ */
+export function isClashWithPinned(pinned: Section, section: Section): boolean {
+  if (!isClash(pinned, section)) return false;
+  const lectures = (pinned.course.onlyLectures ?? []).filter((lecture) =>
+    lecture.labGroups.flat().includes(pinned)
+  );
+  return (
+    !lectures.includes(section) ||
+    lectures.some((lecture) => !isClash(pinned, lecture))
+  );
+}
+
 /**
  * Lists every way to take a course, in the same order
  * (and with the same rules) as `getAllCombinations`.
@@ -239,7 +277,11 @@ function getBranches(
         .slice(i + 1)
         .some((otherGroup) =>
           group.some((a) =>
-            otherGroup.some((b) => areAtSameTime(a.section, b.section))
+            otherGroup.some(
+              (b) =>
+                areAtSameTime(a.section, b.section) &&
+                !isClash(a.section, b.section)
+            )
           )
         )
     );
@@ -357,14 +399,12 @@ export default function findBestCombinations({
       course,
       (section) => pinnedSet.has(section.crn),
       (section) => !excludedSet.has(section.crn),
-      // Sections of the same course never conflict with each other:
-      // UIUC lists some lectures and their discussions/labs in the same
-      // time slot (CS 233, PHYS 211)
+      // Selected sections of the same course are kept even if they overlap
       (section) =>
         !pinnedSections.some(
           (pinned) =>
-            pinned.course !== section.course &&
-            hasConflictBetween(pinned, section)
+            !(pinned.course === section.course && pinnedSet.has(section.crn)) &&
+            isClashWithPinned(pinned, section)
         ) &&
         !events.some((event) =>
           hasConflictBetweenSectionAndEvent(section, event)
@@ -403,9 +443,11 @@ export default function findBestCombinations({
   const coursesSharingTime = new Set<Course>();
   unpinnedChoices.forEach((a, i) => {
     unpinnedChoices.slice(i + 1).forEach((b) => {
-      if (a.section.course === b.section.course) return;
-      if (!hasConflictBetween(a.section, b.section)) {
-        if (areAtSameTime(a.section, b.section)) {
+      if (!isClash(a.section, b.section)) {
+        if (
+          a.section.course !== b.section.course &&
+          areAtSameTime(a.section, b.section)
+        ) {
           coursesSharingTime.add(a.section.course).add(b.section.course);
         }
         return;
