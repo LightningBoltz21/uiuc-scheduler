@@ -9,6 +9,7 @@ import { SCHEDULE_DATA_LOCAL_STORAGE_KEY } from './useRawScheduleDataFromStorage
 let mockReportUser: (user: unknown) => void;
 let mockReportDoc: (doc: unknown) => void;
 let mockSaves = 0;
+let mockCloudHasEdits: Promise<void>;
 
 jest.mock('../firebase', () => {
   class FieldPath {}
@@ -36,6 +37,7 @@ jest.mock('../firebase', () => {
     firebaseConfig: {},
     isAuthEnabled: true,
     schedulesCollection: { doc: (): unknown => doc },
+    db: { waitForPendingWrites: (): Promise<void> => mockCloudHasEdits },
   };
 });
 
@@ -60,10 +62,26 @@ const makeData = (id: string, course: string): ScheduleData => ({
 
 const user = { uid: 'user', providerData: [] };
 
+/** Lets the page find out that the cloud has its edits */
+const settle = (): Promise<void> => act(() => Promise.resolve());
+
+const makeGuestSchedule = (): void =>
+  window.localStorage.setItem(
+    SCHEDULE_DATA_LOCAL_STORAGE_KEY,
+    JSON.stringify(makeData('guest', 'CS 225'))
+  );
+
 /** Signs in after being signed out, or starts out signed in */
-function getAccount({ wasSignedOut }: { wasSignedOut: boolean }): SignedIn {
+function getAccount({
+  wasSignedOut,
+  whileSignedOut,
+}: {
+  wasSignedOut: boolean;
+  whileSignedOut?: () => void;
+}): SignedIn {
   const { result } = renderHook(useFirebaseAuth);
   if (wasSignedOut) act(() => mockReportUser(null));
+  whileSignedOut?.();
   act(() => mockReportUser(user));
   if (result.current.type !== 'loaded') throw new Error('not signed in');
   return result.current.result as SignedIn;
@@ -91,10 +109,9 @@ function loadSchedules(account: SignedIn): string[] {
 describe('signing in', () => {
   beforeEach(() => {
     mockSaves = 0;
-    window.localStorage.setItem(
-      SCHEDULE_DATA_LOCAL_STORAGE_KEY,
-      JSON.stringify(makeData('guest', 'CS 225'))
-    );
+    mockCloudHasEdits = Promise.resolve();
+    window.localStorage.clear();
+    makeGuestSchedule();
   });
 
   it('keeps the schedule that was made before, but only adds it once', () => {
@@ -105,6 +122,44 @@ describe('signing in', () => {
     // It could have been deleted since then
     expect(loadSchedules(account)).toEqual(['cloud']);
     expect(mockSaves).toBe(1);
+  });
+
+  it('keeps it if the page was closed while it was still connecting', async () => {
+    getAccount({ wasSignedOut: true });
+
+    const nextVisit = getAccount({ wasSignedOut: false });
+    expect(loadSchedules(nextVisit)).toEqual(['cloud', 'guest']);
+    expect(mockSaves).toBe(1);
+    await settle();
+
+    // It could have been deleted since then
+    const thirdVisit = getAccount({ wasSignedOut: false });
+    expect(loadSchedules(thirdVisit)).toEqual(['cloud']);
+    expect(mockSaves).toBe(1);
+  });
+
+  it('keeps it if the page was closed before the cloud had it', async () => {
+    mockCloudHasEdits = new Promise(() => {
+      // Never, like without a connection
+    });
+    const account = getAccount({ wasSignedOut: true });
+    expect(loadSchedules(account)).toEqual(['cloud', 'guest']);
+    await settle();
+
+    const nextVisit = getAccount({ wasSignedOut: false });
+    expect(loadSchedules(nextVisit)).toEqual(['cloud', 'guest']);
+  });
+
+  it('keeps it if it was made after signing out on the same page', () => {
+    const account = getAccount({
+      wasSignedOut: true,
+      whileSignedOut: () => {
+        // Signing out does this
+        window.localStorage.clear();
+        makeGuestSchedule();
+      },
+    });
+    expect(loadSchedules(account)).toEqual(['cloud', 'guest']);
   });
 
   it('ignores old schedules in this browser on later visits', () => {
