@@ -44,8 +44,10 @@
         display: flex;
         align-items: center;
         p {
-          padding: 0px 2px 2px 12px;
-          text-align: center;
+          flex-shrink: 1;
+          padding: 0px 12px 2px 12px;
+          text-overflow: ellipsis;
+          white-space: nowrap;
         }
       }
 
@@ -121,6 +123,7 @@
 
             p {
               text-overflow: ellipsis;
+              white-space: nowrap;
             }
           }
 

@@ -386,7 +386,7 @@ export default function ComparisonContainer({
                       handleNameEditOnBlur={handleNameEditOnBlur}
                     />
                     <div className="friend-email">
-                      <p>{friend.email}</p>
+                      <p title={friend.email}>{friend.email}</p>
                     </div>
                     {Object.entries(friend.versions).map(
                       ([scheduleId, schedule]) => {
@@ -625,7 +625,7 @@ function ScheduleRow({
                   type !== 'User' && 'schedule-name'
                 )}
               >
-                <p>{name}</p>
+                <p title={name}>{name}</p>
               </div>
               {hasTooltip && email !== name && (
                 <ReactTooltip
