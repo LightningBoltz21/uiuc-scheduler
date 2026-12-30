@@ -3,16 +3,20 @@ import { useEffect, useCallback } from 'react';
 
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
+import { PRIMARY_VERSION_NAME } from '../../utils/misc';
 import {
   ScheduleData,
   TermScheduleData,
-  defaultTermScheduleData,
+  defaultSchedule,
+  generateScheduleVersionId,
 } from '../types';
 
 /**
  * Gets the current term schedule data based on the current term.
  * If the term schedule data for the current term doesn't exist,
- * then this hook also initializes it to an empty value.
+ * then this hook also starts it with an empty schedule called 'Primary'.
+ * It never saves a term without schedules. Another device may have made some
+ * that aren't here yet, and that would replace them.
  */
 export default function useExtractTermScheduleData({
   currentTerm,
@@ -40,17 +44,20 @@ export default function useExtractTermScheduleData({
 }> {
   // Ensure that there is a valid term schedule data object for the term
   useEffect(() => {
-    const currentTermScheduleData = scheduleData.terms[currentTerm];
-    const correctedTermScheduleData =
-      currentTermScheduleData === undefined
-        ? defaultTermScheduleData
-        : currentTermScheduleData;
-
-    if (correctedTermScheduleData !== currentTermScheduleData) {
-      updateScheduleData((draft) => {
-        draft.terms[currentTerm] = castDraft(correctedTermScheduleData);
-      });
-    }
+    if (scheduleData.terms[currentTerm] !== undefined) return;
+    updateScheduleData((draft) => {
+      if (draft.terms[currentTerm] !== undefined) return;
+      draft.terms[currentTerm] = {
+        versions: {
+          [generateScheduleVersionId()]: {
+            name: PRIMARY_VERSION_NAME,
+            friends: {},
+            createdAt: new Date().toISOString(),
+            schedule: castDraft(defaultSchedule),
+          },
+        },
+      };
+    });
   }, [currentTerm, scheduleData.terms, updateScheduleData]);
 
   const currentTermScheduleData = scheduleData.terms[currentTerm];

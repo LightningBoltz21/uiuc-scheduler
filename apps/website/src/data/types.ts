@@ -43,10 +43,6 @@ export const defaultFriendScheduleData: Immutable<FriendScheduleData> = {
   //
 };
 
-export const defaultTermScheduleData: Immutable<TermScheduleData> = {
-  versions: {},
-};
-
 export const defaultSchedule: Immutable<Schedule> = {
   desiredCourses: [],
   pinnedCrns: [],
