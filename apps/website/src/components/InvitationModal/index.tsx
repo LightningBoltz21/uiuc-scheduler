@@ -25,6 +25,7 @@ import Button from '../Button';
 import { AccountContext, SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
 import Spinner from '../Spinner';
+import useMenuKeys from '../Select/useMenuKeys';
 import { ScheduleDeletionRequest } from '../../types';
 import useDeepCompareEffect from '../../hooks/useDeepCompareEffect';
 
@@ -44,6 +45,15 @@ export function InvitationModalContent(): React.ReactElement {
   const [expirationDropdownVisible, setExpirationDropdownVisible] =
     useState(false);
   const [selectedExpiration, setSelectedExpiration] = useState('Never');
+  const otherSchedulesMenu = useMenuKeys(
+    otherSchedulesVisible,
+    setOtherSchedulesVisible
+  );
+  const expirationMenu = useMenuKeys(
+    expirationDropdownVisible,
+    setExpirationDropdownVisible,
+    '.expiration-option'
+  );
 
   // All choices sent in seconds
   const expirationChoices = useMemo(
@@ -210,7 +220,11 @@ export function InvitationModalContent(): React.ReactElement {
           link can view your selected schedule(s) in their UIUC Scheduler
           account.
         </p>
-        <div className="share-schedule-checkboxes">
+        <div
+          className="share-schedule-checkboxes"
+          role="group"
+          aria-label="Schedules to share"
+        >
           {allVersionNames.slice(0, 3).map((v) => (
             <ShareScheduleCheckbox
               checkedSchedules={checkedSchedules}
@@ -220,9 +234,13 @@ export function InvitationModalContent(): React.ReactElement {
             />
           ))}
           {allVersionNames.length > 3 && (
-            <div className="other-schedules">
+            <div
+              className="other-schedules"
+              {...otherSchedulesMenu.containerProps}
+            >
               <div
                 className="other-schedules-button"
+                {...otherSchedulesMenu.triggerProps}
                 onClick={(): void =>
                   setOtherSchedulesVisible(!otherSchedulesVisible)
                 }
@@ -358,11 +376,13 @@ export function InvitationModalContent(): React.ReactElement {
               {linkButtonClassName === 'link-failure' && 'Try again'}
             </text>
           </button>
-          <div className="expiration">
+          <div className="expiration" {...expirationMenu.containerProps}>
             <div className="expiration-display">
               <text>Link expires:</text>
               <div
                 className="current-expiration"
+                aria-label={`Link expires: ${selectedExpiration}`}
+                {...expirationMenu.triggerProps}
                 onClick={(): void => {
                   setExpirationDropdownVisible(!expirationDropdownVisible);
                 }}
@@ -382,7 +402,8 @@ export function InvitationModalContent(): React.ReactElement {
             <div className="expiration-select">
               {expirationDropdownVisible &&
                 Object.keys(expirationChoices).map((exp) => (
-                  <text
+                  <Button
+                    key={exp}
                     className="expiration-option"
                     onClick={(): void => {
                       setSelectedExpiration(exp);
@@ -390,7 +411,7 @@ export function InvitationModalContent(): React.ReactElement {
                     }}
                   >
                     {exp}
-                  </text>
+                  </Button>
                 ))}
             </div>
           </div>
@@ -532,6 +553,16 @@ function ShareScheduleCheckbox({
   version,
   isOther,
 }: ShareScheduleCheckboxProps): React.ReactElement {
+  const handleToggle = (): void => {
+    const newChecked = checkedSchedules;
+    if (!newChecked.includes(version.id)) {
+      newChecked.push(version.id);
+    } else if (newChecked.length > 1) {
+      newChecked.splice(newChecked.indexOf(version.id), 1);
+    }
+    setCheckedSchedules([...newChecked]);
+  };
+
   return (
     <div
       className={
@@ -539,14 +570,14 @@ function ShareScheduleCheckbox({
           ? classes('checkbox-and-label', 'other-checkbox-and-label')
           : 'checkbox-and-label'
       }
-      onClick={(): void => {
-        const newChecked = checkedSchedules;
-        if (!newChecked.includes(version.id)) {
-          newChecked.push(version.id);
-        } else if (newChecked.length > 1) {
-          newChecked.splice(newChecked.indexOf(version.id), 1);
-        }
-        setCheckedSchedules([...newChecked]);
+      role="checkbox"
+      aria-checked={checkedSchedules.includes(version.id)}
+      tabIndex={0}
+      onClick={handleToggle}
+      onKeyDown={(e): void => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        e.preventDefault();
+        handleToggle();
       }}
     >
       <FontAwesomeIcon

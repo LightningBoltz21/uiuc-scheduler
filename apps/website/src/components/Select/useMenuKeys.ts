@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useCallback, useEffect, useRef } from 'react';
 
 type HookResult = {
   containerProps: Pick<
@@ -20,22 +20,26 @@ type HookResult = {
  */
 export default function useMenuKeys(
   opened: boolean,
-  setOpened: (next: boolean) => void
+  setOpened: (next: boolean) => void,
+  optionSelector = '.option__button'
 ): HookResult {
   const containerRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLDivElement>(null);
   const shouldFocusOption = useRef(false);
 
-  const getOptions = (): HTMLElement[] =>
-    Array.from(
-      containerRef.current?.querySelectorAll<HTMLElement>('.option__button') ??
-        []
-    );
+  const getOptions = useCallback(
+    (): HTMLElement[] =>
+      Array.from(
+        containerRef.current?.querySelectorAll<HTMLElement>(optionSelector) ??
+          []
+      ),
+    [optionSelector]
+  );
 
   useEffect(() => {
     if (opened && shouldFocusOption.current) getOptions()[0]?.focus();
     shouldFocusOption.current = false;
-  }, [opened]);
+  }, [opened, getOptions]);
 
   const close = (): void => {
     setOpened(false);
@@ -59,6 +63,8 @@ export default function useMenuKeys(
       const index = options.indexOf(target) + (e.key === 'ArrowDown' ? 1 : -1);
       options[Math.max(0, Math.min(index, options.length - 1))]?.focus();
     } else if (e.key === 'Escape') {
+      // Only close the menu, not also the dialog that it's in
+      e.preventDefault();
       close();
     } else if (e.key === 'Enter' || e.key === ' ') {
       // By now, the option itself has already handled this
@@ -73,10 +79,12 @@ export default function useMenuKeys(
     currentTarget,
     relatedTarget,
   }: React.FocusEvent<HTMLDivElement>): void => {
-    // Close it when the focus moves on to the rest of the page
+    // Close it when the focus moves on to the rest of the page or dialog,
+    // but not when an option opens another dialog
     if (!opened || relatedTarget === null) return;
     if (currentTarget.contains(relatedTarget)) return;
-    if (relatedTarget.closest('[role=dialog]') === null) setOpened(false);
+    const dialog = currentTarget.closest('[role=dialog]');
+    if (relatedTarget.closest('[role=dialog]') === dialog) setOpened(false);
   };
 
   return {
