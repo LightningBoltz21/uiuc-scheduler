@@ -20,7 +20,7 @@ export type LoadingDisplayProps = {
 /**
  * Renders a `LoadingState<T>` value,
  * showing a spinner if the state is loading,
- * and an error otherwise if an error ocurred.
+ * and an error otherwise if an error occurred.
  */
 export default function LoadingDisplay({
   state,
@@ -53,11 +53,12 @@ export default function LoadingDisplay({
           }
         >
           <div>
-            An error ocurred while loading {name}: {state.overview}
+            We couldn&apos;t load {name} yet. Please check your internet
+            connection.
           </div>
           <div>
-            The application is retrying in the background, so the issue may
-            resolve itself. If it doesn&apos;t, try refreshing the page.
+            We keep trying, so this may fix itself. If it doesn&apos;t, try
+            refreshing the page.
           </div>
         </ErrorDisplay>
       </>
@@ -76,8 +77,8 @@ export default function LoadingDisplay({
           }
         >
           <div>
-            An unrecoverable error ocurred while loading {name}:{' '}
-            {state.overview}
+            Something went wrong while loading {name}, and UIUC Scheduler
+            can&apos;t continue.
           </div>
           <div>Try refreshing the page to see if it fixes the issue.</div>
         </ErrorDisplay>

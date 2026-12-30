@@ -78,13 +78,13 @@ export default function DataLoader({
     <Stage
       use={useDownloadTerms}
       args={[]}
-      renderPending={showSkeleton('list of current terms')}
+      renderPending={showSkeleton('the list of terms')}
     >
       {(terms): React.ReactElement => (
         <Stage
           use={useEnsureValidTerm}
           args={[{ terms, setTerm, currentTermRaw: uiState.currentTerm }]}
-          renderPending={showSkeleton('current term')}
+          renderPending={showSkeleton('the current term')}
         >
           {({ currentTerm }): React.ReactElement => (
             <TermDataLoader
@@ -136,7 +136,7 @@ function TermDataLoader({
     <Stage
       use={useAccount}
       args={[]}
-      renderPending={showSkeleton('account', { termsState })}
+      renderPending={showSkeleton('your account', { termsState })}
     >
       {(accountState): React.ReactElement => {
         const skeletonProps = { termsState, accountState };
@@ -150,7 +150,7 @@ function TermDataLoader({
                 use={useExtractTermScheduleData}
                 args={[{ currentTerm, scheduleData, updateScheduleData }]}
                 renderPending={showSkeleton(
-                  'schedule data for the current term',
+                  'your schedules for this term',
                   skeletonProps
                 )}
               >
@@ -170,7 +170,7 @@ function TermDataLoader({
                           termScheduleData
                         )}
                         renderPending={showSkeleton(
-                          'Course Explorer data for the current term',
+                          'the courses for this term',
                           skeletonProps
                         )}
                       >
@@ -186,7 +186,7 @@ function TermDataLoader({
                               },
                             ]}
                             renderPending={showSkeleton(
-                              'current schedule version',
+                              'your current schedule',
                               skeletonProps
                             )}
                           >
@@ -207,7 +207,7 @@ function TermDataLoader({
                                   },
                                 ]}
                                 renderPending={showSkeleton(
-                                  'sample courses',
+                                  'the sample courses',
                                   skeletonProps
                                 )}
                               >
@@ -323,10 +323,7 @@ function ScheduleDataLoader({
       args={[
         { rawScheduleData: castDraft(rawScheduleData), setRawScheduleData },
       ]}
-      renderPending={showSkeleton(
-        'schema migrations to schedule data',
-        skeletonProps
-      )}
+      renderPending={showSkeleton('your saved schedules', skeletonProps)}
     >
       {({ scheduleData, updateScheduleData }): React.ReactNode =>
         children(scheduleData, updateScheduleData)
@@ -340,7 +337,7 @@ function ScheduleDataLoader({
       use={useLoadFirestore}
       args={[]}
       renderPending={showSkeleton(
-        'schedule data from the cloud',
+        'your schedules from the cloud',
         skeletonProps
       )}
     >
@@ -349,7 +346,7 @@ function ScheduleDataLoader({
           use={useCloudSchedules}
           args={[accountState]}
           renderPending={showSkeleton(
-            'schedule data from the cloud',
+            'your schedules from the cloud',
             skeletonProps
           )}
         >
@@ -366,7 +363,10 @@ function ScheduleDataLoader({
       key="local"
       use={useRawScheduleDataFromStorage}
       args={[]}
-      renderPending={showSkeleton('local schedule data', skeletonProps)}
+      renderPending={showSkeleton(
+        'your schedules from this browser',
+        skeletonProps
+      )}
     >
       {renderNext}
     </Stage>
