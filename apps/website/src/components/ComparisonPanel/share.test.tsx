@@ -14,19 +14,31 @@ jest.mock('..', () => ({
   ComparisonContainer: (): null => null,
 }));
 // These load the sign-in library
-type ModalProps = { show: boolean };
+type ModalProps = { show: boolean; onHide: () => void };
 jest.mock(
   '../LoginModal',
   () =>
-    function ({ show }: ModalProps): React.ReactNode {
-      return <p>{show && 'Sign-in form'}</p>;
+    function ({ show, onHide }: ModalProps): React.ReactNode {
+      return (
+        show && (
+          <button type="button" onClick={onHide}>
+            Sign-in form
+          </button>
+        )
+      );
     }
 );
 jest.mock(
   '../InvitationModal',
   () =>
-    function ({ show }: ModalProps): React.ReactNode {
-      return <p>{show && 'Share dialog'}</p>;
+    function ({ show, onHide }: ModalProps): React.ReactNode {
+      return (
+        show && (
+          <button type="button" onClick={onHide}>
+            Share dialog
+          </button>
+        )
+      );
     }
 );
 
@@ -54,8 +66,10 @@ it.each([
   renderWith(type);
   expect(screen.queryByText(right)).toBeNull();
   fireEvent.click(screen.getByText('Share Schedule'));
-  screen.getByText(right);
   expect(screen.queryByText(wrong)).toBeNull();
+  // It can be closed again
+  fireEvent.click(screen.getByText(right));
+  expect(screen.queryByText(right)).toBeNull();
 });
 
 it('turns off comparing', () => {
