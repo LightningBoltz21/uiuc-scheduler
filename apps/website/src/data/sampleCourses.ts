@@ -134,7 +134,7 @@ function sortSections(sections: readonly Section[]): Section[] {
 }
 
 /**
- * Groups labs the same way `Oscar.getCombinations` does.
+ * Groups labs the same way `findBestCombinations` does.
  * The two must agree, or the seeded pins won't collapse
  * to a single combination.
  */
@@ -238,7 +238,7 @@ function selectSectionsFor(
   }
 
   // For a course without labs, pinning any single section is enough:
-  // `Oscar.getCombinations` short-circuits on `course.sections.some(isPinned)`
+  // `findBestCombinations` doesn't add sections to a course with a pinned one
   for (const section of sortSections(course.sections)) {
     if (
       isAcceptable(section) &&

@@ -8,6 +8,7 @@ import {
 
 import { Button, Calendar, Select } from '..';
 import { OverlayCrnsContext, ScheduleContext } from '../../contexts';
+import { SORTING_OPTIONS } from '../../data/bestCombinations';
 import Modal from '../Modal';
 
 import 'react-virtualized/styles.css';
@@ -81,10 +82,7 @@ export default function CombinationContainer({
                 patchSchedule({ sortingOptionIndex: newSortingOptionIndex })
               }
               current={sortingOptionIndex}
-              options={oscar.sortingOptions.map((sortingOption, i) => ({
-                id: i,
-                label: sortingOption.label,
-              }))}
+              options={SORTING_OPTIONS.map(({ label }, id) => ({ id, label }))}
             />
             <Button
               className="reset"

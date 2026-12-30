@@ -51,12 +51,14 @@ describe('buildSampleSchedule', () => {
     // and collapses the combination list down to that one schedule
     expect(sampleSchedule?.crns).toHaveLength(2);
     expect(
-      oscar.getCombinations(
+      oscar.getBestCombinations(
         sampleSchedule?.courseIds ?? [],
         sampleSchedule?.crns ?? [],
         [],
-        []
-      )
+        [],
+        0,
+        10
+      ).crnsList
     ).toHaveLength(1);
   });
 
