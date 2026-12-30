@@ -109,9 +109,7 @@ export const isAtSameTime = (
 ): boolean | undefined =>
   meeting1.period &&
   meeting2.period &&
-  DAYS.some(
-    (day) => meeting1.days.includes(day) && meeting2.days.includes(day)
-  ) &&
+  meeting1.days.some((day) => meeting2.days.includes(day)) &&
   meeting1.period.start < meeting2.period.end &&
   meeting2.period.start < meeting1.period.end;
 

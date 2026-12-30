@@ -77,6 +77,10 @@ describe.each([
     ['MW 0900 - 0950', 'R 1400 - 1650'],
     CLASH,
   ],
+  // Like EPOL 536 and 542, although the calendar doesn't show weekends
+  ['on a Saturday', 'S 0900 - 1200', ['T 1730 - 2130', 'S 0900 - 1200'], CLASH],
+  ['on a Sunday', 'U 0900 - 1040', ['FSU 0900 - 1159'], CLASH],
+  ['on both days of a weekend', 'S 0900 - 1040', ['U 0900 - 1040'], FIT],
   ['with an unknown time', 'MWF 1000 - 1050', ['MWF TBA'], FIT],
 ])('classes %s', (_, time, otherTimes, expected) => {
   const isFit = (suggestions: string[]): string =>

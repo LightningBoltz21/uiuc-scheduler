@@ -68,22 +68,30 @@ const FALL = ['2026/fall.xml', '2026/fall/CS.xml?mode=cascade'];
 
 let now = Date.now();
 
-/** Runs the crawler once, and returns its exit code and what it asked for */
+/**
+ * Runs the crawler once, and returns its exit code, what it asked for, and how
+ * long it waited before each of those requests
+ */
 async function crawl(
   t: TestContext,
   pages: Pages,
   env: Record<string, string> = { SPECIFIED_TERMS: '2027/spring,2026/fall' }
-): Promise<{ exitCode: unknown; requests: string[] }> {
+): Promise<{ exitCode: unknown; requests: string[]; waits: number[] }> {
   const requests: string[] = [];
+  const waits: number[] = [];
   t.mock.method(axios, 'get', async (url: string) => {
     const page = url.replace(/^.*\/schedule\/?/, '');
     requests.push(page);
+    waits[requests.length - 1] ??= 0;
     const answer = pages[page] ?? new Error(`No page for ${page}`);
     if (answer instanceof Error) throw answer;
     return { data: answer };
   });
   // Don't wait between requests, but don't do everything in the same moment
-  t.mock.method(globalThis, 'setTimeout', (run: () => void) => setImmediate(run));
+  t.mock.method(globalThis, 'setTimeout', (run: () => void, wait: number) => {
+    waits[requests.length] = (waits[requests.length] ?? 0) + wait;
+    return setImmediate(run);
+  });
   t.mock.method(Date, 'now', () => (now += 1));
   const finished = new Promise(resolve => {
     // It never waits for anything after one of these messages
@@ -105,7 +113,7 @@ async function crawl(
   const { exitCode } = process;
   process.exitCode = undefined;
   t.mock.restoreAll();
-  return { exitCode: exitCode ?? 0, requests };
+  return { exitCode: exitCode ?? 0, requests, waits };
 }
 
 const readJson = (file: string): any =>
@@ -160,6 +168,17 @@ test('publishes the finished terms next to the older ones', async t => {
     'coordinates.csv',
     'index.json'
   ]);
+});
+
+test('waits before it asks for a subject, so that it is not blocked', async t => {
+  const env = { SPECIFIED_TERMS: '2027/spring' };
+  // The waits are up to 30% shorter or longer, at random
+  const { waits } = await crawl(t, PAGES, env);
+  assert.equal(waits.length, SPRING.length);
+  waits.slice(1).forEach(wait => assert.ok(wait >= 350 && wait <= 650, `${wait} ms`));
+
+  const slower = await crawl(t, PAGES, { ...env, REQUEST_DELAY_MS: '3000' });
+  slower.waits.slice(1).forEach(wait => assert.ok(wait >= 2100, `${wait} ms`));
 });
 
 test('saves each class the way that the website reads it', async t => {
@@ -247,6 +266,17 @@ test('stops when it is blocked, and goes on from there the next time', async t =
     ['202608', 3],
     ['202605', 1]
   ]);
+});
+
+test('goes on with the next term after a failed request', async t => {
+  const pages = { ...PAGES, [SPRING[1]!]: new Error('socket hang up') };
+  const failed = await crawl(t, pages);
+  assert.equal(failed.exitCode, 1);
+  assert.deepEqual(failed.requests, [...SPRING.slice(0, 2), ...FALL]);
+  // The next run comes soon, and then publishes both
+  assert.deepEqual(getPublished(), BEFORE);
+  await crawl(t, PAGES);
+  assert.equal(countSections('202702'), 6);
 });
 
 for (const [name, pages] of Object.entries<Pages>({

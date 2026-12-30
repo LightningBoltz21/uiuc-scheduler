@@ -211,7 +211,7 @@ const termListing = (...paths: string[]): string =>
 
 const PAGES: Record<string, string> = {
   '/schedule': termListing('2027', '2026'),
-  '/schedule/2027': termListing('2027/spring', '2027/winter'),
+  '/schedule/2027': termListing('2027/winter', '2027/spring'),
   '/schedule/2026': termListing('2026/fall', '2026/summer', '2026/spring')
 };
 
