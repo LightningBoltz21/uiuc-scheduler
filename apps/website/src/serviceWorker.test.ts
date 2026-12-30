@@ -185,6 +185,33 @@ describe('service worker', () => {
     expect(worker.saved.get(SITE)).toBe(makePage('v1'));
   });
 
+  it('never saves a missing file or its page', async () => {
+    const site = makeSite('v1');
+    const worker = startServiceWorker(site);
+    await worker.install();
+    Object.assign(site, makeSite('v2'));
+    // For a moment, a deploy can have the page without all of its files
+    const scriptUrl = `${SITE}static/js/main.v2.js`;
+    delete site[scriptUrl];
+    await worker.open(SITE);
+    await worker.open(scriptUrl, { mode: 'no-cors' });
+    expect(worker.saved.get(SITE)).toBe(makePage('v1'));
+
+    // Otherwise the page would stay white, even after this
+    site[scriptUrl] = { body: 'script v2' };
+    expect(await worker.open(scriptUrl, { mode: 'no-cors' })).toBe('script v2');
+  });
+
+  it('never saves an error page, even if it looks like the website', async () => {
+    const site = makeSite('v1');
+    const worker = startServiceWorker(site);
+    await worker.install();
+    Object.assign(site, makeSite('v2'));
+    site[SITE] = { body: makePage('v2'), status: 404 };
+    await worker.open(SITE);
+    expect(worker.saved.get(SITE)).toBe(makePage('v1'));
+  });
+
   it('never saves a page that is not the website', async () => {
     const site = makeSite('v1');
     const worker = startServiceWorker(site);
