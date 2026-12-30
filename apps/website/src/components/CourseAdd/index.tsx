@@ -29,6 +29,7 @@ export default function CourseAdd({
   const [keyword, setKeyword] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
   const inputRef = useRef<HTMLInputElement | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   const handleChangeKeyword = useCallback(
     (e: ChangeEvent<HTMLInputElement>) => {
@@ -81,6 +82,14 @@ export default function CourseAdd({
 
   const handleKeyDown = useCallback(
     (e: KeyboardEvent<HTMLInputElement>) => {
+      const choose = (index: number): void => {
+        setActiveIndex(index);
+        // Keep it on the screen, or the text box if it's the first one
+        const course = containerRef.current?.querySelectorAll('.Course')[index];
+        (index === 0 ? inputRef.current : course)?.scrollIntoView({
+          block: 'nearest',
+        });
+      };
       switch (e.key) {
         case 'Enter': {
           const course = courses[activeIndex];
@@ -90,10 +99,10 @@ export default function CourseAdd({
           break;
         }
         case 'ArrowDown':
-          setActiveIndex(Math.min(activeIndex + 1, courses.length - 1));
+          choose(Math.min(activeIndex + 1, courses.length - 1));
           break;
         case 'ArrowUp':
-          setActiveIndex(Math.max(activeIndex - 1, 0));
+          choose(Math.max(activeIndex - 1, 0));
           break;
         default:
           return;
@@ -125,7 +134,7 @@ export default function CourseAdd({
   };
 
   return (
-    <div className={classes('CourseAdd', className)}>
+    <div className={classes('CourseAdd', className)} ref={containerRef}>
       <div className="add">
         <div className="primary">
           <FontAwesomeIcon
@@ -135,7 +144,8 @@ export default function CourseAdd({
           />
           <div className="keyword-wrapper">
             {activeCourse && (
-              <div className={classes('keyword', 'autocomplete')}>
+              // Screen readers read this out whenever it changes
+              <div className={classes('keyword', 'autocomplete')} role="status">
                 {activeCourse.id}
               </div>
             )}
