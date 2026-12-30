@@ -10,6 +10,7 @@ import { classes, simplifyName, unique } from '../../utils/misc';
 import { Section as SectionBean } from '../../data/beans';
 import { ActionRow, Section } from '..';
 import { ScheduleContext } from '../../contexts';
+import Excluded from '../Excluded';
 
 import './stylesheet.scss';
 
@@ -111,19 +112,13 @@ export default function Instructor({
               />
             );
           })}
-          {excludedSections.length > 0 && (
-            <div className="excluded-section-container">
-              {excludedSections.map((section) => (
-                <span
-                  className="excluded-section"
-                  key={section.id}
-                  onClick={(): void => includeSection(section)}
-                >
-                  {section.id}
-                </span>
-              ))}
-            </div>
-          )}
+          <Excluded
+            names={excludedSections.map((section) => section.id)}
+            onInclude={(id): void => {
+              const section = excludedSections.find((other) => other.id === id);
+              if (section !== undefined) includeSection(section);
+            }}
+          />
         </div>
       )}
     </div>

@@ -11,6 +11,7 @@ import { classes, getContentClassName } from '../../utils/misc';
 import Cancellable from '../../utils/cancellable';
 import countCredits from '../../utils/credits';
 import { ActionRow, Instructor, Palette } from '..';
+import Excluded from '../Excluded';
 import { ScheduleContext } from '../../contexts';
 import { Course as CourseBean, Section } from '../../data/beans';
 import { CourseGpa } from '../../types';
@@ -232,23 +233,12 @@ export default function Course({
               />
             );
           })}
-          {excludedInstructors.length > 0 && (
-            <div className="excluded-instructor-container">
-              {excludedInstructors.map((name) => (
-                <span
-                  className="excluded-instructor"
-                  key={name}
-                  onClick={(): void => {
-                    const instructorSections = instructorMap[name];
-                    if (instructorSections == null) return;
-                    handleIncludeSections(instructorSections);
-                  }}
-                >
-                  {name}
-                </span>
-              ))}
-            </div>
-          )}
+          <Excluded
+            names={excludedInstructors}
+            onInclude={(name): void =>
+              handleIncludeSections(instructorMap[name] ?? [])
+            }
+          />
         </div>
       )}
     </div>
