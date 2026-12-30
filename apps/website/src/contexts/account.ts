@@ -12,6 +12,8 @@ export type SignedIn = {
   provider: string | null;
   email: string | null;
   id: string;
+  /** Whether they signed in just now, instead of on an earlier visit */
+  hasJustSignedIn?: boolean;
 };
 
 export type AccountContextValue = SignedOut | SignedIn;

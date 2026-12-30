@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 import { AccountContextValue } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
@@ -9,6 +9,7 @@ export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
   const [accountState, setAccountState] = useState<AccountContextValue | null>(
     null
   );
+  const wasSignedOut = useRef(false);
 
   // Listen to the Firebase Auth state and set the local state.
   useEffect(() => {
@@ -18,6 +19,7 @@ export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
       .auth()
       .onAuthStateChanged((user) => {
         if (user === null) {
+          wasSignedOut.current = true;
           setAccountState({ type: 'signedOut' });
         } else {
           let provider: string | null = null;
@@ -32,6 +34,7 @@ export default function useFirebaseAuth(): LoadingState<AccountContextValue> {
             name: user.displayName,
             email: user.email,
             id: user.uid,
+            hasJustSignedIn: wasSignedOut.current,
             getToken: (): Promise<string> => {
               const { currentUser } = firebase.auth();
               if (!currentUser) {
