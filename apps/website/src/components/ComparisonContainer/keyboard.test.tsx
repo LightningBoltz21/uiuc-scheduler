@@ -12,6 +12,8 @@ import { defaultSchedule } from '../../data/types';
 
 // This loads the sign-in library and isn't used here
 jest.mock('../InvitationModal', () => (): null => null);
+// Working out where they go takes most of the time in tests
+jest.mock('react-tooltip', () => ({ Tooltip: (): null => null }));
 
 const friends = [
   {
