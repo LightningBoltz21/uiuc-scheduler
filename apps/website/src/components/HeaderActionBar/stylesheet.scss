@@ -27,6 +27,10 @@
     }
   }
 
+  &__export-hint {
+    width: 200px;
+  }
+
   &__button {
     @media (max-width: $desktop-breakpoint) {
       padding-left: 18px;
