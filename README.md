@@ -25,9 +25,8 @@ uiuc-scheduler/
 │   ├── website/          # React frontend (SPA)
 │   ├── backend/          # Section availability checker (Azure Functions)
 │   └── crawler-v3/       # Course data scraper
-├── infra/
-│   └── firebase-conf/    # Firebase Functions & Firestore config
-└── gpa_stuff/            # GPA data processing utilities
+└── infra/
+    └── firebase-conf/    # Firebase Functions & Firestore config
 ```
 
 ## Technology Stack
