@@ -1,5 +1,5 @@
 import { Oscar, Section } from '.';
-import { CourseGpa, CrawlerCourse, Period } from '../../types';
+import { CourseGpa, CrawlerCourse, DateRange, Period } from '../../types';
 import { hasConflictBetween, isLab, isLecture } from '../../utils/misc';
 import { ErrorWithFields, softError } from '../../log';
 
@@ -69,6 +69,7 @@ function getGpaData(subject: string): Promise<GpaData> {
 interface SectionGroupMeeting {
   days: string[];
   period: Period | undefined;
+  dateRange: DateRange | null;
 }
 
 interface SectionGroup {
@@ -224,9 +225,10 @@ export default class Course {
     const groups: Record<string, SectionGroup> = {};
     sections.forEach((section) => {
       const sectionGroupMeetings = section.meetings.map<SectionGroupMeeting>(
-        ({ days, period }) => ({
+        ({ days, period, dateRange }) => ({
           days,
           period,
+          dateRange,
         })
       );
       const sectionGroupHash = JSON.stringify(sectionGroupMeetings);

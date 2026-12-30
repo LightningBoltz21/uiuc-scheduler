@@ -82,7 +82,20 @@ export const getContentClassName = (color: string | undefined): string => {
     : 'dark-content';
 };
 
-export const hasConflictBetweenMeetings = (
+/** Whether there are weeks with both, unlike in the two halves of a term */
+const isInSameWeeks = (
+  meeting1: Meeting | Immutable<Event>,
+  meeting2: Meeting | Immutable<Event>
+): boolean => {
+  const range1 = 'dateRange' in meeting1 ? meeting1.dateRange : null;
+  const range2 = 'dateRange' in meeting2 ? meeting2.dateRange : null;
+  // Events and classes without dates are assumed to last the whole term
+  if (range1 == null || range2 == null) return true;
+  return range1.from <= range2.to && range2.from <= range1.to;
+};
+
+/** Whether two meetings are at the same time of the week */
+export const isAtSameTime = (
   meeting1: Meeting | Immutable<Event>,
   meeting2: Meeting | Immutable<Event>
 ): boolean | undefined =>
@@ -93,6 +106,12 @@ export const hasConflictBetweenMeetings = (
   ) &&
   meeting1.period.start < meeting2.period.end &&
   meeting2.period.start < meeting1.period.end;
+
+export const hasConflictBetweenMeetings = (
+  meeting1: Meeting | Immutable<Event>,
+  meeting2: Meeting | Immutable<Event>
+): boolean | undefined =>
+  isAtSameTime(meeting1, meeting2) && isInSameWeeks(meeting1, meeting2);
 
 export const hasConflictBetween = (
   section1: Section,
