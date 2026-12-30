@@ -14,6 +14,7 @@ import {
 
 // MATH 531 and section 10002 were cancelled after they were added
 const oscar = makeOscar({
+  'JS 399': makeCourse('Thesis', {}),
   'CS 225': makeCourse('Data Structures', {
     A: makeSection('10001', [makeMeeting(NINE_AM, 'MWF')]),
   }),
@@ -81,6 +82,16 @@ describe('CourseContainer', () => {
     expect(schedule.desiredCourses).toEqual(['CS 225']);
     expect(schedule.colorMap).toEqual({ 'CS 225': '#333333' });
     expect(screen.queryByText(NOTE)).toBeNull();
+  });
+
+  it('says which courses have no sections', () => {
+    render(
+      <TestCourseContainer initial={{ desiredCourses: ['CS 225', 'JS 399'] }} />
+    );
+    const notes = screen.getAllByText('No sections this term');
+    expect(notes.map((note) => note.closest('.Course')?.textContent)).toEqual([
+      expect.stringContaining('JS 399'),
+    ]);
   });
 
   it('says which of the selected sections were cancelled', () => {
