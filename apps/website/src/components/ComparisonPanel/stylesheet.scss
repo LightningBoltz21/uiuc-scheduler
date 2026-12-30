@@ -76,7 +76,7 @@
     flex-direction: column;
     align-items: stretch;
     width: 256px;
-    transition: width 0.15s;
+    transition: width 0.15s, visibility 0.15s;
     overflow-y: auto;
 
     .comparison-header {
@@ -106,8 +106,13 @@
         width: 43px;
       }
 
+      // Covers the switch, so that the keyboard and screen readers find it
       .switch input {
-        display: none;
+        height: 100%;
+        margin: 0;
+        opacity: 0;
+        position: absolute;
+        width: 100%;
       }
 
       .slider {
@@ -138,6 +143,11 @@
         background-color: #589bd5;
       }
 
+      input:focus-visible + .slider {
+        outline: 2px solid var(--theme-fg);
+        outline-offset: 2px;
+      }
+
       input.checked + .slider:before {
         transform: translateX(24px);
       }
@@ -145,6 +155,8 @@
 
     &.closed {
       width: 0px;
+      // Keeps the Tab key out of it
+      visibility: hidden;
     }
 
     .combination {

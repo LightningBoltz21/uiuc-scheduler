@@ -64,13 +64,24 @@ export default function ComparisonPanel({
     }
   }, [type, compare, handleCompareSchedules]);
 
+  const handleToggleExpanded = useCallback(() => {
+    handleCompareSchedules(undefined, undefined, undefined, !expanded);
+    setHover(false);
+  }, [expanded, handleCompareSchedules]);
+
   return (
     <div className="comparison-panel">
       <div
         className={classes('drawer', expanded && 'opened')}
-        onClick={(): void => {
-          handleCompareSchedules(undefined, undefined, undefined, !expanded);
-          setHover(false);
+        role="button"
+        tabIndex={0}
+        aria-label={expanded ? 'Collapse' : 'Expand for More Options'}
+        aria-expanded={expanded}
+        onClick={handleToggleExpanded}
+        onKeyDown={(e): void => {
+          if (e.key !== 'Enter' && e.key !== ' ') return;
+          e.preventDefault();
+          handleToggleExpanded();
         }}
         onMouseEnter={(e: React.MouseEvent): void => {
           handleHover(e);
@@ -117,7 +128,10 @@ export default function ComparisonPanel({
               className={classes(compare && 'checked')}
               type="checkbox"
               id="comparison-checkbox"
-              onClick={(): void => handleTogglePanel()}
+              role="switch"
+              aria-label="Compare Schedules"
+              checked={compare}
+              onChange={handleTogglePanel}
             />
             <div className="slider round" />
           </label>
