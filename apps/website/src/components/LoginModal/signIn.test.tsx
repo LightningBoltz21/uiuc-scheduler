@@ -1,6 +1,8 @@
 import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 
+import { AccountContextValue } from '../../contexts/account';
+
 // Signs in with the real sign-in library. Every other test has a stand-in for
 // it. Nothing is sent to Google: its server and its script are pretend ones.
 
@@ -114,6 +116,7 @@ const fakeGoogleScript = {
 };
 
 let Page: () => React.ReactElement;
+let account: AccountContextValue | undefined;
 
 const waitUntilSignedOut = (): Promise<void> =>
   waitFor(() =>
@@ -150,6 +153,7 @@ describe('signing in', () => {
     const { default: useAccount } = await import('../../data/hooks/useAccount');
     Page = function Account(): React.ReactElement {
       const state = useAccount();
+      account = state.type === 'loaded' ? state.result : undefined;
       return (
         <AccountDropdown
           state={state.type === 'loaded' ? state.result : { type: 'loading' }}
@@ -192,6 +196,9 @@ describe('signing in', () => {
     expect(document.getElementById('signed-in-label')?.textContent).toBe(
       'Signed in as:Ann Lee (ann@example.com) via password'
     );
+    // The server only shares schedules with this
+    if (account?.type !== 'signedIn') throw new Error('not signed in');
+    expect(await account.getToken()).toBe(TOKENS.idToken);
     expect(await getUserOfNextVisit()).toBe(ANN.email);
 
     fireEvent.click(screen.getByText('Sign out'));
