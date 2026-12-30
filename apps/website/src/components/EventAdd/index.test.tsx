@@ -79,6 +79,24 @@ describe('EventAdd', () => {
     );
   });
 
+  it('can be used with Enter', () => {
+    patchSchedule.mockClear();
+    const { start, end } = renderForm();
+    const name = screen.getByPlaceholderText('Event Name');
+    // This is `false` if the browser doesn't also send the form, which would
+    // open the page again
+    const pressEnter = (): boolean => fireEvent.keyDown(name, { key: 'Enter' });
+    fill(name, 'Gym');
+    fill(start, '10:00');
+    fireEvent.click(screen.getByText('M'));
+    expect(pressEnter()).toBe(false);
+    expect(patchSchedule).not.toHaveBeenCalled();
+
+    fill(end, '11:00');
+    expect(pressEnter()).toBe(false);
+    expect(patchSchedule).toHaveBeenCalledTimes(1);
+  });
+
   it('says which day each button is for, and if it was chosen', () => {
     renderForm();
     const thursday = screen.getByRole('button', { name: 'Thursday' });
