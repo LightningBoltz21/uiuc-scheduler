@@ -140,6 +140,10 @@ describe('linkSections', () => {
     it('adds nothing to a pair that was selected before', () => {
       // The site used to suggest lectures with any discussion
       expect(getSuggestions(COURSE, ['AL1', 'BDA'])).toEqual(['AL1 BDA']);
+      // Even if the lecture's own discussions are excluded
+      expect(getSuggestions(COURSE, ['AL1', 'BDA'], ['ADA', 'ADB'])).toEqual([
+        'AL1 BDA',
+      ]);
     });
 
     it('has no suggestion if every discussion of a lecture is excluded', () => {
