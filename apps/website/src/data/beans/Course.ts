@@ -69,6 +69,7 @@ function getGpaData(subject: string): Promise<GpaData> {
 interface SectionGroupMeeting {
   days: string[];
   period: Period | undefined;
+  dateRange: Section['meetings'][number]['dateRange'];
 }
 
 interface SectionGroup {
@@ -160,9 +161,10 @@ export default class Course {
     const groups: Record<string, SectionGroup> = {};
     sections.forEach((section) => {
       const sectionGroupMeetings = section.meetings.map<SectionGroupMeeting>(
-        ({ days, period }) => ({
+        ({ days, period, dateRange }) => ({
           days,
           period,
+          dateRange,
         })
       );
       const sectionGroupHash = JSON.stringify(sectionGroupMeetings);

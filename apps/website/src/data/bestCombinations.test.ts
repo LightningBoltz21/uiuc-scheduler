@@ -20,6 +20,12 @@ const PERIODS = [
   'TBA',
   'ARRANGED',
 ];
+// The whole term, and its two halves
+const DATE_RANGES = [
+  'Jan 19, 2027 - May 5, 2027',
+  'Jan 19, 2027 - Mar 12, 2027',
+  'Mar 15, 2027 - May 5, 2027',
+];
 const DAYS = ['MWF', 'TR', 'M', 'T', 'W', 'R', 'F', 'MW', 'S'];
 
 /** Random numbers that are the same every time that the tests run */
@@ -37,7 +43,7 @@ function makeOscar(courses: Record<string, CrawlerCourse>): Oscar {
       courses,
       caches: {
         periods: PERIODS,
-        dateRanges: ['Jan 19, 2027 - May 5, 2027'],
+        dateRanges: DATE_RANGES,
         scheduleTypes: SCHEDULE_TYPES,
         campuses: ['Urbana-Champaign'],
         attributes: [],
@@ -57,7 +63,8 @@ function makeOscar(courses: Record<string, CrawlerCourse>): Oscar {
 function makeRandomOscar(
   random: (max: number) => number,
   courseCount: number,
-  maxSections: number
+  maxSections: number,
+  hasHalfTerms = false
 ): Oscar {
   const courses: Record<string, CrawlerCourse> = {};
   let sectionCount = 0;
@@ -67,6 +74,7 @@ function makeRandomOscar(
     const addSections = (scheduleType: number, prefix: string): void => {
       const count = 1 + random(maxSections);
       for (let j = 0; j < count; j++) {
+        const dateRange = hasHalfTerms ? random(DATE_RANGES.length) : 0;
         const meetings = Array.from(
           { length: random(4) === 0 ? 2 : 1 },
           (): CrawlerSection[1][number] => [
@@ -75,7 +83,7 @@ function makeRandomOscar(
             'Somewhere 101',
             -1,
             [],
-            0,
+            dateRange,
             -1,
             -1,
           ]
@@ -108,7 +116,7 @@ describe('findBestCombinations', () => {
     const random = makeRandom(1);
     let truncatedCount = 0;
     for (let i = 0; i < 300; i++) {
-      const oscar = makeRandomOscar(random, 1 + random(4), 5);
+      const oscar = makeRandomOscar(random, 1 + random(4), 5, i % 2 === 1);
       const desiredCourses = oscar.courses.map(({ id }) => id);
       const crns = Object.keys(oscar.crnMap);
       const pickCrns = (count: number): string[] =>
@@ -205,6 +213,36 @@ describe('findBestCombinations', () => {
         10
       )
     ).toEqual({ crnsList: [['10002', '20002']], hasMore: false });
+  });
+
+  it('lets classes in different halves of the term be at the same time', () => {
+    const makeHalfTermCourse = (crn: string, dates: number): CrawlerCourse => [
+      'Test',
+      {
+        A: [
+          crn,
+          [[0, 'MWF', 'Somewhere 101', -1, [], dates, -1, -1]],
+          3,
+          LECTURE,
+          0,
+          [],
+          0,
+        ],
+      },
+      undefined,
+      null,
+    ];
+    const oscar = makeOscar({
+      'TEST 0': makeHalfTermCourse('10001', 0),
+      'TEST 1': makeHalfTermCourse('10002', 1),
+      'TEST 2': makeHalfTermCourse('10003', 2),
+    });
+    const getCrns = (...courses: string[]): string[][] =>
+      oscar.getBestCombinations(courses, [], [], [], 0, 10).crnsList;
+    expect(getCrns('TEST 1', 'TEST 2')).toEqual([['10002', '10003']]);
+    // This one is in the whole term
+    expect(getCrns('TEST 0', 'TEST 1')).toEqual([]);
+    expect(getCrns('TEST 0', 'TEST 2')).toEqual([]);
   });
 
   it('puts combinations without any class times last', () => {

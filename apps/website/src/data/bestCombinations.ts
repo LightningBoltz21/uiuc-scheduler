@@ -5,6 +5,7 @@ import { Event, Meeting } from '../types';
 import {
   hasConflictBetween,
   hasConflictBetweenSectionAndEvent,
+  isAtSameTime,
 } from '../utils/misc';
 import type { Course, Oscar, Section } from './beans';
 
@@ -71,7 +72,10 @@ type DayRanges = { starts: Float64Array; ends: Float64Array };
 
 type Interval = { day: number; start: number; end: number };
 
-/** Sections that are interchangeable, since they meet at the same times */
+/**
+ * Sections that are interchangeable,
+ * since they meet at the same times and in the same weeks
+ */
 type Choice = {
   /**
    * The position of each section among its alternatives, and its CRN
@@ -98,6 +102,7 @@ type Branch = {
 };
 
 type CourseOptions = {
+  course: Course;
   branches: Branch[];
   /** Where the sections of this course go in `Result.path` */
   firstSlot: number;
@@ -152,13 +157,21 @@ function getIntervals(section: Section): Interval[] {
 
 function getTimeKey(section: Section): string {
   return section.meetings
-    .flatMap(({ period, days }) =>
-      period === undefined
-        ? []
-        : days.map((day) => `${day}${period.start}-${period.end}`)
-    )
+    .flatMap(({ period, days, dateRange }) => {
+      if (period === undefined) return [];
+      const dates = dateRange ? [dateRange.from, dateRange.to].map(Number) : [];
+      return days.map((day) =>
+        [`${day}${period.start}-${period.end}`, ...dates].join('/')
+      );
+    })
     .sort()
     .join();
+}
+
+function areAtSameTime(a: Section, b: Section): boolean {
+  return a.meetings.some((meetingA) =>
+    b.meetings.some((meetingB) => isAtSameTime(meetingA, meetingB))
+  );
 }
 
 function comparePaths(a: readonly number[], b: readonly number[]): number {
@@ -226,7 +239,7 @@ function getBranches(
         .slice(i + 1)
         .some((otherGroup) =>
           group.some((a) =>
-            otherGroup.some((b) => hasConflictBetween(a.section, b.section))
+            otherGroup.some((b) => areAtSameTime(a.section, b.section))
           )
         )
     );
@@ -335,29 +348,27 @@ export default function findBestCombinations({
   let slotCount = 0;
   for (const courseId of desiredCourses) {
     const course = oscar.findCourse(courseId);
-    const branches =
-      course === undefined
-        ? []
-        : getBranches(
-            course,
-            (section) => pinnedSet.has(section.crn),
-            (section) => !excludedSet.has(section.crn),
-            // Sections of the same course never conflict with each other:
-            // UIUC lists some lectures and their discussions/labs in the same
-            // time slot (CS 233, PHYS 211)
-            (section) =>
-              !pinnedSections.some(
-                (pinned) =>
-                  pinned.course !== section.course &&
-                  hasConflictBetween(pinned, section)
-              ) &&
-              !events.some((event) =>
-                hasConflictBetweenSectionAndEvent(section, event)
-              ),
-            registerChoice
-          );
+    if (course === undefined) return { crnsList: [], hasMore: false };
+    const branches = getBranches(
+      course,
+      (section) => pinnedSet.has(section.crn),
+      (section) => !excludedSet.has(section.crn),
+      // Sections of the same course never conflict with each other:
+      // UIUC lists some lectures and their discussions/labs in the same
+      // time slot (CS 233, PHYS 211)
+      (section) =>
+        !pinnedSections.some(
+          (pinned) =>
+            pinned.course !== section.course &&
+            hasConflictBetween(pinned, section)
+        ) &&
+        !events.some((event) =>
+          hasConflictBetweenSectionAndEvent(section, event)
+        ),
+      registerChoice
+    );
     if (branches.length === 0) return { crnsList: [], hasMore: false };
-    courses.push({ branches, firstSlot: slotCount });
+    courses.push({ course, branches, firstSlot: slotCount });
     slotCount += Math.max(...branches.map(({ groups }) => groups.length));
   }
   // Start with the courses that have the fewest options,
@@ -383,10 +394,18 @@ export default function findBestCombinations({
   const unpinnedChoices = choices.filter(
     ({ section }) => !pinnedSet.has(section.crn)
   );
+  // Courses with classes that are at the same time as those of another course
+  // without a conflict, because they are in different halves of the term
+  const coursesSharingTime = new Set<Course>();
   unpinnedChoices.forEach((a, i) => {
     unpinnedChoices.slice(i + 1).forEach((b) => {
       if (a.section.course === b.section.course) return;
-      if (!hasConflictBetween(a.section, b.section)) return;
+      if (!hasConflictBetween(a.section, b.section)) {
+        if (areAtSameTime(a.section, b.section)) {
+          coursesSharingTime.add(a.section.course).add(b.section.course);
+        }
+        return;
+      }
       setBit(conflicts[a.index] as Int32Array, b.index);
       setBit(conflicts[b.index] as Int32Array, a.index);
     });
@@ -526,19 +545,27 @@ export default function findBestCombinations({
     ranges: DayRanges,
     blocked: Int32Array
   ): number => {
-    // Classes of different courses are never at the same time,
+    // Classes of different courses are usually never at the same time,
     // so the time that each of them adds to the total span can be summed up.
+    // Of the ones that can share a time, only the longest one counts.
     // For averages, all we know is that every course has to fit in somehow.
-    const combine = (a: number, b: number): number =>
-      ranking === 'totalSpan' ? a + b : Math.max(a, b);
     let best =
       ranking === 'totalSpan'
         ? calculateScore(ranking, ranges)
         : getBestAverage(ranges, ranges);
+    let sharedCost = 0;
+    const addCost = (course: Course, cost: number): void => {
+      if (ranking !== 'totalSpan') best = Math.max(best, cost);
+      else if (!coursesSharingTime.has(course)) best += cost;
+      else if (cost > sharedCost) {
+        best += cost - sharedCost;
+        sharedCost = cost;
+      }
+    };
     const getFloor = (): number => (ranking === 'totalSpan' ? 0 : best);
     if (branch !== null) {
-      best = combine(
-        best,
+      addCost(
+        (courses[courseIndex] as CourseOptions).course,
         getBranchCost(branch, groupIndex, ranges, blocked, getFloor())
       );
     }
@@ -546,7 +573,7 @@ export default function findBestCombinations({
     for (let i = nextCourse; i < courses.length; i++) {
       if (best > scoreLimit) return best;
       const floor = getFloor();
-      const { branches } = courses[i] as CourseOptions;
+      const { course, branches } = courses[i] as CourseOptions;
       let courseCost = Infinity;
       for (let j = 0; j < branches.length && courseCost > floor; j++) {
         courseCost = Math.min(
@@ -554,7 +581,7 @@ export default function findBestCombinations({
           getBranchCost(branches[j] as Branch, 0, ranges, blocked, floor)
         );
       }
-      best = combine(best, courseCost);
+      addCost(course, courseCost);
     }
     return best;
   };
