@@ -16,6 +16,7 @@ const PERIODS = [
   '1100 - 1220',
   '1300 - 1350',
   '1400 - 1550',
+  '1430 - 1650',
   '1700 - 1950',
   'TBA',
   'ARRANGED',
@@ -28,8 +29,10 @@ const DATE_RANGES = [
 ];
 const DAYS = ['MWF', 'TR', 'M', 'T', 'W', 'R', 'F', 'MW', 'S'];
 
+type Random = (max: number) => number;
+
 /** Random numbers that are the same every time that the tests run */
-function makeRandom(seed: number): (max: number) => number {
+function makeRandom(seed: number): Random {
   let state = seed;
   return (max) => {
     // `Math.imul`, because the exact product doesn't fit in a normal number.
@@ -63,10 +66,11 @@ function makeOscar(courses: Record<string, CrawlerCourse>): Oscar {
 }
 
 function makeRandomOscar(
-  random: (max: number) => number,
+  random: Random,
   courseCount: number,
   maxSections: number,
-  hasHalfTerms = false
+  hasHalfTerms = false,
+  days = DAYS
 ): Oscar {
   const courses: Record<string, CrawlerCourse> = {};
   let sectionCount = 0;
@@ -81,7 +85,7 @@ function makeRandomOscar(
           { length: random(4) === 0 ? 2 : 1 },
           (): CrawlerSection[1][number] => [
             random(PERIODS.length),
-            DAYS[random(DAYS.length)] as string,
+            days[random(days.length)] as string,
             'Somewhere 101',
             -1,
             [],
@@ -113,77 +117,108 @@ const WORK: Event = {
   days: ['M', 'W'],
 };
 
-describe('findBestCombinations', () => {
-  it('matches sorting every combination', () => {
-    const random = makeRandom(1);
-    let checkedCount = 0;
-    let truncatedCount = 0;
-    for (let i = 0; i < 300; i++) {
-      const oscar = makeRandomOscar(random, 1 + random(4), 5, i % 2 === 1);
-      const desiredCourses = oscar.courses.map(({ id }) => id);
-      const crns = Object.keys(oscar.crnMap);
-      const pickCrns = (count: number): string[] =>
-        Array.from({ length: count }, () => crns[random(crns.length)] ?? '');
-      // Selected sections can overlap, so sometimes select every first lecture
-      const lectureCrns = oscar.courses.map(
-        ({ sections }) => sections[0]?.crn ?? ''
-      );
-      const pinnedCrns = Array.from(
-        new Set(random(4) === 0 ? lectureCrns : pickCrns(random(3)))
-      );
-      const excludedCrns = pickCrns(random(4)).filter(
-        (crn) => !pinnedCrns.includes(crn)
-      );
-      const events = random(3) === 0 ? [WORK] : [];
-      const limit = [1, 7, 100][random(3)] as number;
+type RandomCourses = {
+  name: string;
+  seed: number;
+  count: number;
+  makeNext: (random: Random, i: number) => Oscar;
+};
+const RANDOM_COURSES: RandomCourses[] = [
+  {
+    name: 'courses of all sizes',
+    seed: 1,
+    count: 300,
+    makeNext: (random, i) =>
+      makeRandomOscar(random, 1 + random(4), 5, i % 2 === 1),
+  },
+  {
+    // Many of these are at the same time, in different halves of the term
+    name: 'small courses on the same day',
+    seed: 13,
+    count: 4000,
+    makeNext: (random) => makeRandomOscar(random, 3, 2, true, ['M', 'MW']),
+  },
+];
 
-      const all = getAllCombinations(
-        oscar,
-        desiredCourses,
-        pinnedCrns,
-        excludedCrns,
-        events
-      );
-      // A few have up to 66,000, which would take longer than all of the others
-      // eslint-disable-next-line no-continue
-      if (all.length > 2000) continue;
-      checkedCount += 1;
-      if (all.length > limit) truncatedCount += 1;
-      SORTING_OPTIONS.forEach(({ ranking }, sortingOptionIndex) => {
-        const scored = all.map((combination) => ({
-          combination,
-          score: getScore(
-            oscar,
-            [...pinnedCrns, ...combination],
-            events,
-            ranking
-          ),
-        }));
-        // Averages aren't defined for combinations without any days,
-        // so there is no right order to compare to
-        if (scored.some(({ score }) => Number.isNaN(score))) return;
-        const sorted = scored
-          .sort((a, b) => a.score - b.score)
-          .map(({ combination }) => combination);
-        expect(
-          oscar.getBestCombinations(
-            desiredCourses,
-            pinnedCrns,
-            excludedCrns,
-            events,
-            sortingOptionIndex,
-            limit
-          )
-        ).toEqual({
-          crnsList: sorted.slice(0, limit),
-          hasMore: all.length > limit,
-        });
+/** Compares the search to sorting every combination of random courses */
+function checkSearch({ seed, count, makeNext }: RandomCourses): void {
+  const random = makeRandom(seed);
+  let checkedCount = 0;
+  let truncatedCount = 0;
+  for (let i = 0; i < count; i++) {
+    const oscar = makeNext(random, i);
+    const desiredCourses = oscar.courses.map(({ id }) => id);
+    const crns = Object.keys(oscar.crnMap);
+    const pickCrns = (length: number): string[] =>
+      Array.from({ length }, () => crns[random(crns.length)] ?? '');
+    // Selected sections can overlap, so sometimes select every first lecture
+    const lectureCrns = oscar.courses.map(
+      ({ sections }) => sections[0]?.crn ?? ''
+    );
+    const pinnedCrns = Array.from(
+      new Set(random(4) === 0 ? lectureCrns : pickCrns(random(3)))
+    );
+    const excludedCrns = pickCrns(random(4)).filter(
+      (crn) => !pinnedCrns.includes(crn)
+    );
+    const events = random(3) === 0 ? [WORK] : [];
+    const limit = [1, 7, 100][random(3)] as number;
+
+    const all = getAllCombinations(
+      oscar,
+      desiredCourses,
+      pinnedCrns,
+      excludedCrns,
+      events
+    );
+    // A few have tens of thousands, which would take longer than all others
+    // eslint-disable-next-line no-continue
+    if (all.length > 2000) continue;
+    checkedCount += 1;
+    if (all.length > limit) truncatedCount += 1;
+    SORTING_OPTIONS.forEach(({ ranking }, sortingOptionIndex) => {
+      const scored = all.map((combination) => ({
+        combination,
+        score: getScore(
+          oscar,
+          [...pinnedCrns, ...combination],
+          events,
+          ranking
+        ),
+      }));
+      // Averages aren't defined for combinations without any days,
+      // so there is no right order to compare to
+      if (scored.some(({ score }) => Number.isNaN(score))) return;
+      const sorted = scored
+        .sort((a, b) => a.score - b.score)
+        .map(({ combination }) => combination);
+      expect(
+        oscar.getBestCombinations(
+          desiredCourses,
+          pinnedCrns,
+          excludedCrns,
+          events,
+          sortingOptionIndex,
+          limit
+        )
+      ).toEqual({
+        crnsList: sorted.slice(0, limit),
+        // If the list is exactly full, there only "may be" more
+        hasMore:
+          all.length === limit ? expect.any(Boolean) : all.length > limit,
       });
-    }
-    // Make sure that this covers the interesting cases
-    expect(checkedCount).toBeGreaterThan(250);
-    expect(truncatedCount).toBeGreaterThan(50);
-  });
+    });
+  }
+  // Make sure that this covers the interesting cases
+  expect(checkedCount).toBeGreaterThan(count * 0.9);
+  expect(truncatedCount).toBeGreaterThan(count * 0.1);
+}
+
+describe('findBestCombinations', () => {
+  it.each(RANDOM_COURSES.map((courses) => [courses.name, courses] as const))(
+    'matches sorting every combination of %s',
+    (_, courses) => checkSearch(courses)
+  );
 
   it('fills in the rest around selected lectures that overlap', () => {
     // Both courses have a lecture at the same time, and a lab at another time
