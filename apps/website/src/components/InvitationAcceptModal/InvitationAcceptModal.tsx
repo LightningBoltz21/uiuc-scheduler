@@ -180,7 +180,11 @@ export default function InvitationAcceptModal({
             : []
         }
       >
-        <Button className="remove-close-button" onClick={onHide}>
+        <Button
+          className="remove-close-button"
+          onClick={onHide}
+          aria-label="Close"
+        >
           <FontAwesomeIcon icon={faXmark} size="xl" />
         </Button>
         {searchParams.get('status') === 'success' ? (

@@ -96,6 +96,9 @@ export default function DaySelection({
                   icon: date === activeDay ? faAngleUp : faAngleDown,
                   onClick: (): void =>
                     date !== activeDay ? setActiveDay(date) : setActiveDay(''),
+                  'aria-label': `${date === activeDay ? 'Hide' : 'Show'} ${
+                    daysOfTheWeek[i] ?? ''
+                  }`,
                 },
               ]}
             />

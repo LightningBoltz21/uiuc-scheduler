@@ -110,6 +110,7 @@ export default function Event({
               {
                 icon: faPencil,
                 onClick: (): void => setFormShown(true),
+                'aria-label': 'Edit Event',
               },
               {
                 icon: faPalette,

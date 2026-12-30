@@ -72,6 +72,7 @@ export default function Instructor({
           {
             icon: expanded ? faAngleUp : faAngleDown,
             onClick: (): void => setExpanded(!expanded),
+            'aria-label': expanded ? 'Hide Sections' : 'Show Sections',
           },
           !['TBA', 'Not Assigned', 'Unassigned Instructor'].includes(name)
             ? {

@@ -58,13 +58,19 @@ export default function ActionRow({
                 },
                 i
               ) => (
-                <>
-                  <Button className="action" {...rest} key={i}>
+                <React.Fragment key={i}>
+                  {/* The ID is for the tooltip, which listens for the focus.
+                  On the icon, that would add a second stop for the Tab key. */}
+                  <Button
+                    className="action"
+                    id={id}
+                    aria-label={tooltip}
+                    {...rest}
+                  >
                     <Icon
                       fixedWidth
                       style={styling}
                       icon={icon}
-                      id={id}
                       onMouseEnter={onMouseEnter}
                       onMouseLeave={onMouseLeave}
                     />
@@ -74,7 +80,7 @@ export default function ActionRow({
                       {tooltip}
                     </Tooltip>
                   )}
-                </>
+                </React.Fragment>
               )
             )}
         </div>

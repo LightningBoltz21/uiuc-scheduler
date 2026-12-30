@@ -20,8 +20,8 @@ describe('Instructor', () => {
         <Instructor color="" name="Doe, J" sections={[]} gpa="3.50" />
       </>
     );
-    const ids = Array.from(container.querySelectorAll('svg[id]')).map(
-      (icon) => icon.id
+    const ids = Array.from(container.querySelectorAll('[id]')).map(
+      (button) => button.id
     );
     expect(ids).toHaveLength(4);
     expect(new Set(ids).size).toBe(4);
