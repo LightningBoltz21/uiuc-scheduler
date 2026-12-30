@@ -9,7 +9,6 @@ export interface FriendInviteData {
   created: Timestamp;
   link: boolean; // is this invite a link ?
   validFor?: number; // in seconds
-  friend?: string;
 }
 
 export type CreateInviteRequestData = {
