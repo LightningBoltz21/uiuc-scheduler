@@ -4,7 +4,9 @@ import set from 'lodash/set';
 
 import { SignedIn } from '../../contexts/account';
 import { docs, report, reportUser } from '../../utils/testFirestore';
+import { saveAccount } from '../savedAccount';
 import { defaultSchedule, Schedule, ScheduleData } from '../types';
+import useAccount from './useAccount';
 import useFirebaseAuth from './useFirebaseAuth';
 import useRawScheduleDataFromFirebase from './useRawScheduleDataFromFirebase';
 import { SCHEDULE_DATA_LOCAL_STORAGE_KEY } from './useRawScheduleDataFromStorage';
@@ -117,13 +119,30 @@ describe('the schedules of an account', () => {
   });
 });
 
-it('leaves nothing in the browser after signing out', async () => {
-  saveInBrowser(makeData(['5']));
-  const { result } = renderHook(useFirebaseAuth);
-  act(() => reportUser({ uid: ann.id, providerData: [] }));
-  if (result.current.type !== 'loaded') throw new Error('not signed in');
-  const { signOut } = result.current.result as SignedIn;
-  act(() => signOut());
-  await settle();
-  expect(window.localStorage).toHaveLength(0);
+describe('signing out leaves nothing in the browser', () => {
+  beforeEach(() => {
+    window.localStorage.clear();
+    saveInBrowser(makeData(['5']));
+    saveAccount(ann, makeData(['1']));
+  });
+
+  it('for the next person', async () => {
+    const { result } = renderHook(useFirebaseAuth);
+    act(() => reportUser({ uid: ann.id, providerData: [] }));
+    if (result.current.type !== 'loaded') throw new Error('not signed in');
+    const { signOut } = result.current.result as SignedIn;
+    act(() => signOut());
+    await settle();
+    expect(window.localStorage).toHaveLength(0);
+  });
+
+  it('even while it is still connecting to the account', async () => {
+    const { result } = renderHook(useAccount);
+    if (result.current.type !== 'loaded') throw new Error('not shown');
+    const { id, signOut } = result.current.result as SignedIn;
+    expect(id).toBe(ann.id);
+    act(() => signOut());
+    await settle();
+    expect(window.localStorage).toHaveLength(0);
+  });
 });
