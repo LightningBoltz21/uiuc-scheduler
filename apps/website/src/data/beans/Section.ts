@@ -128,11 +128,12 @@ export default class Section {
       const { data } = response;
 
       // Since UIUC doesn't provide seat counts, we use status as
-      // a boolean indicator: Open = 1/1, Closed = 0/1
-      const isOpen = data.status === 'open' ? 1 : 0;
+      // an indicator: Open = 1/1, Closed = 0/1. Most sections are neither,
+      // but "Open (Restricted)", so they have seats for some students.
+      const openSeats = { open: 1, closed: 0 }[data.status] ?? 0.5;
 
       this.seating = [
-        [isOpen, 1, 0, 0], // [current, total, waitlistCurrent, waitlistTotal]
+        [openSeats, 1, 0, 0], // [current, total, waitlistCurrent, waitlistTotal]
         currDate,
       ];
 
