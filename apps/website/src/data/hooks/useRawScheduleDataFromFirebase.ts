@@ -1,11 +1,17 @@
-import { Immutable } from 'immer';
+import produce, { castDraft, Immutable } from 'immer';
+import { useCallback, useEffect, useMemo } from 'react';
 
 import { SignedIn } from '../../contexts/account';
 import { ErrorWithFields, softError } from '../../log';
 import { LoadingState } from '../../types';
 import { schedulesCollection } from '../firebase';
 import migrateScheduleData from '../migrations';
-import { AnyScheduleData, defaultScheduleData, ScheduleData } from '../types';
+import {
+  AnyScheduleData,
+  defaultSchedule,
+  defaultScheduleData,
+  ScheduleData,
+} from '../types';
 import useFirestoreDoc, { SetDoc } from './useFirestoreDoc';
 import { getCurrentRawScheduleFromStorage } from './useRawScheduleDataFromStorage';
 
@@ -29,13 +35,51 @@ export default function useRawScheduleDataFromFirebase(
     getLocalScheduleData,
     'schedule data'
   );
-  if (state.type !== 'loaded') return state;
+  const result = state.type === 'loaded' ? state.result : null;
+  const data = result?.data ?? null;
+  const setData = result?.setData;
 
-  const { data, setData } = state.result;
+  const cleanData = useMemo(() => data && withoutLeftovers(data), [data]);
+  const setCleanData = useCallback<SetDoc<AnyScheduleData>>(
+    (next) =>
+      setData?.((current) => {
+        if (!(next instanceof Function)) return next;
+        return next(current && castDraft(withoutLeftovers(current)));
+      }),
+    [setData]
+  );
+  useEffect(() => {
+    // An edit without changes, which only saves the clean data
+    if (cleanData !== data) setCleanData((current) => current);
+  }, [cleanData, data, setCleanData]);
+
+  if (state.type !== 'loaded') return state;
   return {
     type: 'loaded',
-    result: { rawScheduleData: data, setRawScheduleData: setData },
+    result: { rawScheduleData: cleanData, setRawScheduleData: setCleanData },
   };
+}
+
+/**
+ * Removes what's left of schedules that were deleted on another device while
+ * they were still being edited here. Only the edited fields are saved then,
+ * so the rest of the schedule is missing.
+ */
+function withoutLeftovers(
+  data: Immutable<AnyScheduleData>
+): Immutable<AnyScheduleData> {
+  return produce(data, ({ terms }) => {
+    Object.values(terms).forEach(({ versions = {} }) => {
+      Object.entries(versions).forEach(([id, version]) => {
+        const isComplete =
+          version.name !== undefined &&
+          version.schedule !== undefined &&
+          Object.keys(defaultSchedule).every((key) => key in version.schedule);
+        // Every schedule gets this when it's created, and it never changes
+        if (version.createdAt === undefined && !isComplete) delete versions[id];
+      });
+    });
+  });
 }
 
 function getLocalScheduleData(accountId: string): Immutable<ScheduleData> {
