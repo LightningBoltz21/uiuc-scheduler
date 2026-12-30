@@ -57,6 +57,7 @@ export default function Map(): React.ReactElement {
         courseDateMap={courseDateMap}
         activeDay={activeDay}
         setActiveDay={setActiveDay}
+        hasSections={pinnedCrns.length > 0}
       />
       <MapView locations={activeDay === '' ? [] : courseDateMap[activeDay]} />
     </div>

@@ -110,7 +110,7 @@ describe('Map', () => {
       'CS 225 AL1'
     );
     expect(
-      screen.getByText('Undetermined').parentElement?.textContent
+      screen.getByText('Not on the map').parentElement?.textContent
     ).toContain('CS 233 AL2');
   });
 
@@ -140,5 +140,19 @@ describe('Map', () => {
     screen.getByText('W ARRANGED');
     open('Tuesday');
     expect(getPins()).toEqual([]);
+    screen.getByText('No classes this day!');
+  });
+
+  it('says what to do when no section is selected', () => {
+    const value = [
+      { oscar, pinnedCrns: [] },
+    ] as unknown as ScheduleContextValue;
+    render(
+      <ScheduleContext.Provider value={value}>
+        <Map />
+      </ScheduleContext.Provider>
+    );
+    screen.getByText('Select sections in the Scheduler tab to see them here.');
+    expect(screen.queryByText('No classes this week!')).toBeNull();
   });
 });

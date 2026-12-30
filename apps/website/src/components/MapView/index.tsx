@@ -85,7 +85,7 @@ export default function MapView({
         )}
         {unknown.length > 0 && (
           <div className="unknown-container">
-            <b>Undetermined</b>
+            <b>Not on the map</b>
             {unknown.map((location, i) => (
               <div className="class" key={i}>
                 {location.id} {location.section}
