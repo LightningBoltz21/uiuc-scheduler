@@ -62,7 +62,8 @@ export default function CourseAdd({
         (course) =>
           course.subject === subject && course.number.startsWith(number)
       )
-      .filter((course) => !desiredCourses.includes(course.id));
+      .filter((course) => !desiredCourses.includes(course.id))
+      .sort((a, b) => a.number.localeCompare(b.number));
   }, [oscar, keyword, desiredCourses]);
 
   const handleAddCourse = useCallback(
