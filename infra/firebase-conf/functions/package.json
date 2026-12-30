@@ -7,7 +7,7 @@
     "format:check": "prettier \"**/*.{js,jsx,ts,tsx,json}\" -l",
     "build": "tsc",
     "build:watch": "tsc -w",
-    "test": "tsc && node --test test/fetch_friend_schedules.test.js",
+    "test": "tsc && node --test test/*.test.js",
     "serve": "npm run build && firebase emulators:start --project dev --only functions",
     "serve:debug": "npm run build && firebase emulators:start --project dev --only functions --inspect-functions",
     "shell": "npm run build && firebase functions:shell --project dev",
