@@ -171,10 +171,11 @@ describe('the "Export" menu', () => {
   });
 
   it('saves the picture of the calendar', async () => {
-    const picture = new Blob(['picture']);
     // eslint-disable-next-line jest/unbound-method
-    asMockFunction(domtoimage.toBlob).mockResolvedValue(picture);
+    asMockFunction(domtoimage.toBlob).mockResolvedValue(new Blob(['picture']));
     await exportAs('Download image', { crns: ['31208'] });
-    expect(saved).toEqual([{ name: 'schedule.png', file: picture }]);
+    // Not the files themselves: Jest runs out of memory when it prints one
+    expect(saved.map(({ name }) => name)).toEqual(['schedule.png']);
+    expect(await readText(saved[0]?.file as Blob)).toBe('picture');
   });
 });
