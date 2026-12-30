@@ -53,74 +53,26 @@ export const handleFriendInvitation = functions
           return response.status(401).json(apiError("user-not-found"));
         }
 
-        // Get the invite record from the invites collection
+        const friendId = friendToken.uid;
+
         const inviteDoc = await invitesCollection.doc(inviteId).get();
-
-        if (!inviteDoc.exists) {
-          return response.status(400).json(
-            apiError("invalid-invite") // This link has either expired or has already been used
-          );
-        }
-
-        const inviteData: FriendInviteData | undefined = inviteDoc.data();
-
+        const inviteData = inviteDoc.data();
         if (!inviteData) {
-          return response.status(401).json(apiError("invalid-invite")); // Could not find the record for this link
+          return response.status(400).json(apiError("invalid-invite"));
         }
+        const { sender, term, versions } = inviteData;
 
-        // if the invite type is email, verify that it was meant for provided token
-        if (!inviteData.link && inviteData.friend !== friendToken.uid) {
-          return response.status(400).json(apiError("friend-mismatch"));
-        }
-
-        // Get the sender's schedule - it has to be version 3 (an invite was sent from this user)
-        const senderSchedule: Version3ScheduleData | undefined = (
-          await schedulesCollection.doc(inviteData.sender).get()
-        ).data() as Version3ScheduleData | undefined;
-
-        if (!senderSchedule) {
-          return response.status(400).json(apiError("invalid-invite")); // The sender's account has been deleted
-        }
-
-        Object.keys(senderSchedule.terms).forEach((t) => {
-          Object.keys(senderSchedule.terms[t].versions).forEach((v) => {
-            if (!senderSchedule.terms[t].versions[v].friends) {
-              senderSchedule.terms[t].versions[v].friends = {};
-            }
-          });
-        });
-
-        // Check if link hasn't expired by calculating the difference between the current time and the time the link was created
+        // Check if the link has expired
         const defaultValidDuration = 7 * 24 * 60 * 60;
         const validDuration = inviteData.validFor ?? defaultValidDuration;
         const diffInSecs =
           (new Date().getTime() - inviteData.created.toDate().getTime()) / 1000;
-
         if (diffInSecs >= validDuration) {
-          // Check if invite link is for a specific friend
-          if (inviteData.friend) {
-            // Delete the invite from the user's schedule if friend (non-link) invite is expired
-            inviteData.versions.forEach(
-              (idx) =>
-                delete senderSchedule.terms[inviteData.term].versions[idx]
-                  .friends[inviteData.friend!]
-            );
-          }
-          // Delete the invite from the invites collection
           await inviteDoc.ref.delete();
-          await schedulesCollection.doc(inviteData.sender).set(senderSchedule);
-          return response.status(400).json(apiError("invite-expired")); // The invitation link has expired
+          return response.status(400).json(apiError("invite-expired"));
         }
 
-        // If the link is not expired, update the sender's schedule in the schedules collection and the friend's record in the friends collection
-        const friendId = inviteData.link
-          ? friendToken?.uid
-          : inviteData?.friend;
-        if (!friendId) {
-          return response.status(400).json(apiError("invalid-invite")); // Invalid friend ID
-        }
-
-        if (inviteData.sender === friendId) {
+        if (sender === friendId) {
           return response.status(400).json(apiError("accepting-self-schedule"));
         }
 
@@ -128,76 +80,63 @@ export const handleFriendInvitation = functions
         if (!friendEmail) {
           return response.status(400).json(apiError("friend-not-found"));
         }
+        const senderUser = await auth.getUser(sender);
+        const senderEmail = senderUser.email ?? "";
 
-        let acceptedAll = true;
+        // This writes the sender's whole schedule, and they may be editing it
+        // right now. The transaction makes sure that no edit gets lost.
+        const error = await firestore.runTransaction(async (transaction) => {
+          const senderRef = schedulesCollection.doc(sender);
+          const friendRef = friendsCollection.doc(friendId);
+          // It has to be version 3, because an invite was sent from it
+          const senderSchedule = (await transaction.get(senderRef)).data() as
+            | Version3ScheduleData
+            | undefined;
+          const friendRecord: FriendData = (
+            await transaction.get(friendRef)
+          ).data() ?? { terms: {}, info: {} };
 
-        inviteData.versions.forEach((idx) => {
-          if (
-            !senderSchedule.terms[inviteData.term].versions[idx].friends[
-              friendId
-            ] ||
-            senderSchedule.terms[inviteData.term].versions[idx].friends[
-              friendId
-            ].status !== "Accepted"
-          ) {
-            acceptedAll = false;
+          // The sender may have deleted some of the schedules since
+          const senderVersions = senderSchedule?.terms[term]?.versions ?? {};
+          const sharedVersions = versions.filter((id) => senderVersions[id]);
+          if (!senderSchedule || sharedVersions.length === 0) {
+            return "invalid-invite";
           }
-          senderSchedule.terms[inviteData.term].versions[idx].friends[
-            friendId
-          ] = {
-            email: friendEmail,
-            status: "Accepted",
-          };
-        });
+          if (
+            sharedVersions.every(
+              (id) =>
+                senderVersions[id].friends?.[friendId]?.status === "Accepted"
+            )
+          ) {
+            return "already-accepted-all";
+          }
 
-        if (acceptedAll) {
-          return response.status(400).json(apiError("already-accepted-all"));
-        }
+          sharedVersions.forEach((id) => {
+            senderVersions[id].friends = {
+              ...senderVersions[id].friends,
+              [friendId]: { email: friendEmail, status: "Accepted" },
+            };
+          });
 
-        let friendRecord: FriendData | undefined = (
-          await friendsCollection.doc(friendId).get()
-        ).data();
-
-        // If the friend record doesn't exist, create it
-        if (!friendRecord) {
-          friendRecord = { terms: {}, info: {} };
-        }
-        if (!friendRecord.terms[inviteData.term]) {
-          friendRecord.terms[inviteData.term] = { accessibleSchedules: {} };
-        }
-        const friendArr =
-          friendRecord.terms[inviteData.term].accessibleSchedules[
-            inviteData.sender
-          ] ?? [];
-        friendArr.push(
-          ...inviteData.versions.filter((v) => !friendArr.includes(v))
-        );
-
-        friendRecord.terms[inviteData.term].accessibleSchedules[
-          inviteData.sender
-        ] = friendArr;
-
-        const senderUserObject = await auth.getUser(inviteData.sender);
-
-        const senderEmail = senderUserObject.email ?? "";
-        const senderName = senderUserObject.displayName ?? "";
-        if (!(inviteData.sender in friendRecord.info)) {
-          friendRecord.info[inviteData.sender] = {
+          friendRecord.terms[term] ??= { accessibleSchedules: {} };
+          const { accessibleSchedules } = friendRecord.terms[term];
+          accessibleSchedules[sender] = Array.from(
+            new Set([...(accessibleSchedules[sender] ?? []), ...sharedVersions])
+          );
+          friendRecord.info[sender] ??= {
             email: senderEmail,
-            name: senderName,
+            name: senderUser.displayName ?? "",
           };
+
+          transaction.set(friendRef, friendRecord);
+          transaction.set(senderRef, senderSchedule);
+          return null;
+        });
+        if (error !== null) {
+          return response.status(400).json(apiError(error));
         }
 
-        // Update relevant docs
-        await friendsCollection.doc(friendId).set(friendRecord);
-        await schedulesCollection.doc(inviteData.sender).set(senderSchedule);
-        if (!inviteData.link) {
-          await inviteDoc.ref.delete();
-        }
-        return response.status(202).send({
-          email: senderEmail,
-          term: inviteData.term,
-        });
+        return response.status(202).send({ email: senderEmail, term });
       } catch (err) {
         console.log(err);
         return response.status(400).json(apiError("unkown-error"));
