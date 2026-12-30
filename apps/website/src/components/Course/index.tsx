@@ -110,11 +110,15 @@ export default function Course({
 
   const instructorMap: Record<string, Section[] | undefined> = {};
   course.sections.forEach((section) => {
-    const [primaryInstructor = 'Not Assigned'] = section.instructors;
-
-    const instructorSections = instructorMap[primaryInstructor] ?? [];
-    instructorSections.push(section);
-    instructorMap[primaryInstructor] = instructorSections;
+    // Under each instructor, since Course Explorer sorts them by name and
+    // doesn't say who the main one is
+    const names =
+      section.instructors.length > 0 ? section.instructors : ['Not Assigned'];
+    names.forEach((name) => {
+      const instructorSections = instructorMap[name] ?? [];
+      instructorSections.push(section);
+      instructorMap[name] = instructorSections;
+    });
   });
 
   const instructors = Object.keys(instructorMap);
