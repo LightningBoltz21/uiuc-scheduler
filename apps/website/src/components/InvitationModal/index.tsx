@@ -65,10 +65,9 @@ export function InvitationModalContent(): React.ReactElement {
   const [linkLoading, setLinkLoading] = useState(false);
   const [checkedSchedules, setCheckedSchedules] = useState([currentVersion]);
 
-  const redirectURL = useMemo(
-    () => window.location.href.split('/#')[0] ?? '/',
-    []
-  );
+  // The server adds `#/invite/...` to this. The rest of the address is left out:
+  // it can have another `#`, or a tracking code like `?fbclid=...`.
+  const redirectURL = window.location.origin + window.location.pathname;
 
   const getInvitationLink = useCallback(async (): Promise<
     AxiosResponse<{ link: string }>
