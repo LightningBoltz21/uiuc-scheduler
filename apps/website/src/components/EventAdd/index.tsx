@@ -138,8 +138,9 @@ export default function EventAdd({
 
         e.preventDefault();
       }
+      if (e.key === 'Escape') setFormShown?.(false);
     },
-    [onSubmit, submitDisabled]
+    [onSubmit, submitDisabled, setFormShown]
   );
 
   const nameInputRef = useRef<HTMLInputElement>(null);
@@ -243,6 +244,14 @@ export default function EventAdd({
                 >
                   {event?.id ? 'Save' : 'Add'}
                 </Button>
+                {setFormShown && (
+                  <Button
+                    className="button cancel"
+                    onClick={(): void => setFormShown(false)}
+                  >
+                    Cancel
+                  </Button>
+                )}
                 {error && (
                   <div className="error" role="alert">
                     {error}
