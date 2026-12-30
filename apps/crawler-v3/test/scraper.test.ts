@@ -61,6 +61,7 @@ test('reads a course and a normal section', () => {
         crn: '31018',
         sectionId: 'AL1',
         scheduleType: 'Lecture',
+        creditHours: null,
         attributes: [],
         dateRange: 'Jan 19, 2027 - May 5, 2027',
         meetings: [
@@ -139,6 +140,24 @@ test('saves each date range once, and -1 for sections without dates', () => {
     'Jan 19, 2027 - May 5, 2027',
     'Mar 15, 2027 - May 5, 2027'
   ]);
+});
+
+test('uses the credits of a section, or else the most the course can have', () => {
+  const [course] = parse(
+    `<cascadingCourse id="CS 411">
+      <label>Database Systems</label>
+      <creditHours>3 OR 4 hours.</creditHours>
+      <detailedSections>
+        <detailedSection id="1"><creditHours>3 hours</creditHours></detailedSection>
+        <detailedSection id="2"><creditHours>4 hours</creditHours></detailedSection>
+        <detailedSection id="3"></detailedSection>
+      </detailedSections>
+    </cascadingCourse>`
+  );
+  assert.ok(course);
+  const { courses } = buildTermData([course]);
+  const credits = Object.values(courses['CS 411']![1]).map(section => section[2]);
+  assert.deepEqual(credits, [3, 4, 4]);
 });
 
 test('a blocked page has no courses', () => {

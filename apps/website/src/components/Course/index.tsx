@@ -9,6 +9,7 @@ import {
 
 import { classes, getContentClassName } from '../../utils/misc';
 import Cancellable from '../../utils/cancellable';
+import countCredits from '../../utils/credits';
 import { ActionRow, Instructor, Palette } from '..';
 import { ScheduleContext } from '../../contexts';
 import { Course as CourseBean, Section } from '../../data/beans';
@@ -129,9 +130,7 @@ export default function Course({
   const pinnedSections = course.sections.filter((section) =>
     pinnedCrns.includes(section.crn)
   );
-  // UIUC fix: Count credits once per course, not per section
-  // (e.g., MATH 103 has lecture+lab sections that share the same 4 credits)
-  const totalCredits = pinnedSections[0]?.credits ?? 0;
+  const totalCredits = countCredits(pinnedSections);
 
   return (
     <div

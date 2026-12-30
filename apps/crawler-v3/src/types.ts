@@ -103,6 +103,7 @@ export interface ScrapedSection {
   crn: string;
   sectionId: string;              // e.g., "A", "B", "AL1"
   scheduleType: string;           // e.g., "Lecture", "Lab"
+  creditHours: number | null;     // null if it only says how many the course has
   attributes: string[];
   dateRange: string | null;       // e.g., "Jan 19, 2027 - May 5, 2027"
   meetings: ScrapedMeeting[];
