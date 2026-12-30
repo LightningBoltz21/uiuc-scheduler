@@ -107,16 +107,17 @@ describe('linkSections', () => {
   });
 
   it('suggests complete sections alone', () => {
-    // An online lecture without a lab (CS 307),
-    // and a class for City Scholars in Chicago (CS 341)
-    expect(
-      getSuggestions({
-        AL1: 'Lecture',
-        ADA: 'Laboratory-Discussion',
-        ONL: 'Online Lecture',
-        CSP: 'Discussion/Recitation',
-      })
-    ).toEqual(['AL1 ADA', 'ONL', 'CSP']);
+    const types = {
+      AL1: 'Lecture',
+      ADA: 'Laboratory-Discussion',
+      // An online lecture without a lab (CS 307)
+      ONL: 'Online Lecture',
+      // A class for City Scholars in Chicago (CS 341), which
+      // is only suggested if the others are excluded
+      CSP: 'Discussion/Recitation',
+    };
+    expect(getSuggestions(types)).toEqual(['AL1 ADA', 'ONL']);
+    expect(getSuggestions(types, [], ['AL1', 'ADA', 'ONL'])).toEqual(['CSP']);
   });
 
   it('leaves unrelated sections of a topics course alone', () => {

@@ -14,6 +14,7 @@ import findBestCombinations, {
   BestCombinations,
   SORTING_OPTIONS,
 } from '../bestCombinations';
+import findProgramSections from '../programSections';
 
 // `new Oscar(...)` gets the entirety of the crawler JSON data from Course Explorer
 type OscarConstructionDate = CrawlerTermData;
@@ -168,11 +169,16 @@ export default class Oscar {
         },
       });
     }
+    const programSections = findProgramSections(
+      desiredCourses.flatMap((courseId) => this.findCourse(courseId) ?? []),
+      pinnedCrns.flatMap((crn) => this.findSection(crn) ?? []),
+      excludedCrns
+    );
     return findBestCombinations({
       oscar: this,
       desiredCourses,
       pinnedCrns,
-      excludedCrns,
+      excludedCrns: [...excludedCrns, ...programSections.map(({ crn }) => crn)],
       events,
       ranking: sortingOption.ranking,
       limit,
