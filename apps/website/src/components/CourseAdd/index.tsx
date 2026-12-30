@@ -12,7 +12,7 @@ import { faPlus } from '@fortawesome/free-solid-svg-icons';
 
 import { Course } from '..';
 import { classes, getRandomColor } from '../../utils/misc';
-import { ScheduleContext } from '../../contexts';
+import { IsViewOnlyContext, ScheduleContext } from '../../contexts';
 import { Course as CourseBean } from '../../data/beans';
 
 import './stylesheet.scss';
@@ -26,6 +26,7 @@ export default function CourseAdd({
 }: CourseAddProps): React.ReactElement {
   const [{ oscar, desiredCourses, colorMap }, { patchSchedule }] =
     useContext(ScheduleContext);
+  const isViewOnly = useContext(IsViewOnlyContext);
   const [keyword, setKeyword] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
   const inputRef = useRef<HTMLInputElement | null>(null);
@@ -68,6 +69,8 @@ export default function CourseAdd({
 
   const handleAddCourse = useCallback(
     (course: CourseBean) => {
+      // Keeps the text, since nothing can be saved until it's connected
+      if (isViewOnly) return;
       if (desiredCourses.includes(course.id)) return;
       patchSchedule({
         desiredCourses: [...desiredCourses, course.id],
@@ -76,7 +79,7 @@ export default function CourseAdd({
       setKeyword('');
       inputRef.current?.focus();
     },
-    [desiredCourses, colorMap, inputRef, patchSchedule]
+    [isViewOnly, desiredCourses, colorMap, inputRef, patchSchedule]
   );
 
   const handleKeyDown = useCallback(
