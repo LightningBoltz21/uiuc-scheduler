@@ -7,7 +7,6 @@ This guide explains how to set up Azure Cloud Functions for real-time course ava
 The Azure Function fetches live course availability status from UIUC Course Explorer:
 - **Open/Closed/Restricted** status for each course section
 - **5-minute caching** to reduce load on UIUC servers
-- **Free tier eligible** - First 1M requests/month free
 
 **Note:** UIUC Course Explorer does NOT provide numeric seat counts (enrolled/capacity). Only availability status is available.
 
@@ -48,57 +47,26 @@ az functionapp create \
 
 ## Step 2: Configure CORS
 
-Allow your GitHub Pages site to call the Azure Function:
+Allow the website to call the Azure Function, and `localhost` if you want to test with a local website:
 
 ```bash
 az functionapp cors add \
   --name uiuc-scheduler-functions \
   --resource-group uiuc-scheduler-rg \
-  --allowed-origins https://lightningboltz21.github.io
+  --allowed-origins https://uiucscheduler.org http://localhost:3000
 ```
 
-If you also want to test locally, add localhost:
+## Step 3: Connect GitHub Actions
 
-```bash
-az functionapp cors add \
-  --name uiuc-scheduler-functions \
-  --resource-group uiuc-scheduler-rg \
-  --allowed-origins http://localhost:3000
-```
+`.github/workflows/main_uiuc-scheduler-functions.yml` deploys the function. It signs in to Azure with three repository secrets, whose names start with `AZUREAPPSERVICE_CLIENTID_`, `AZUREAPPSERVICE_TENANTID_` and `AZUREAPPSERVICE_SUBSCRIPTIONID_`.
 
-## Step 3: Get Publish Profile for GitHub Actions
+The Azure portal creates them: open the function app, go to **Deployment Center**, choose **GitHub**, and pick this repository and the `main` branch. For a new function app, the names of the secrets are different, so change them in the workflow.
 
-```bash
-# Download publish profile
-az functionapp deployment list-publishing-profiles \
-  --name uiuc-scheduler-functions \
-  --resource-group uiuc-scheduler-rg \
-  --xml > publish-profile.xml
+## Step 4: Deploy
 
-# Display the content
-cat publish-profile.xml
-```
+The function deploys automatically when changes under `apps/backend/` are pushed to `main`.
 
-Copy the entire XML content from this file.
-
-## Step 4: Add GitHub Secret
-
-1. Go to your GitHub repository: https://github.com/lightningboltz21/uiuc-scheduler
-2. Click **Settings** → **Secrets and variables** → **Actions**
-3. Click **New repository secret**
-4. Name: `AZURE_FUNCTIONAPP_PUBLISH_PROFILE`
-5. Value: Paste the XML content from `publish-profile.xml`
-6. Click **Add secret**
-
-## Step 5: Deploy
-
-The Azure Function will automatically deploy when you push changes to the `apps/backend/` directory on the `main` branch.
-
-To deploy manually:
-
-1. Go to **Actions** tab in your GitHub repo
-2. Select **Deploy Azure Function** workflow
-3. Click **Run workflow** → **Run workflow**
+To deploy manually, open the **Actions** tab on GitHub, select **Build and deploy Node.js project to Azure Function App**, and click **Run workflow**.
 
 ## Testing
 
@@ -121,17 +89,17 @@ npm run build
 func start
 
 # Test in another terminal
-curl "http://localhost:7071/api/classSection?term=202602&subject=CS&courseNumber=225&crn=30107"
+curl "http://localhost:7071/api/classSection?term=202702&subject=CS&courseNumber=225&crn=31208"
 ```
 
 Expected response:
 ```json
 {
-  "crn": "30107",
+  "crn": "31208",
   "availability": "Open",
   "status": "open",
   "restrictions": "",
-  "lastUpdated": "2026-01-17T..."
+  "lastUpdated": "2026-12-29T..."
 }
 ```
 
@@ -140,18 +108,19 @@ Expected response:
 After deployment completes:
 
 ```bash
-curl "https://uiuc-scheduler-functions.azurewebsites.net/api/classSection?term=202602&subject=CS&courseNumber=225&crn=30107"
+curl "https://uiuc-scheduler-functions.azurewebsites.net/api/classSection?term=202702&subject=CS&courseNumber=225&crn=31208"
 ```
 
-### Test Frontend Integration
+### Test with the Website
+
+Start the function with `func start --cors http://localhost:3000`, so that the browser may call it. Then:
 
 ```bash
 cd apps/website
-npm start
+REACT_APP_AZURE_FUNCTION_URL=http://localhost:7071/api yarn start
 
-# Open http://localhost:3000
-# Hover over a course section
-# You should see availability status (Open/Closed/Restricted)
+# Open http://localhost:3000 and hover over a course section.
+# You should see its status (Open/Closed/Restricted).
 ```
 
 ## Monitoring
@@ -172,14 +141,6 @@ az functionapp show \
 ```
 
 Then open: https://portal.azure.com and navigate to your function app.
-
-## Cost Considerations
-
-**Azure Functions Consumption Plan:**
-- ✅ **Free Tier**: 1,000,000 requests/month free
-- ✅ **Expected Usage**: ~5,000 requests/day = 150,000/month
-- ✅ **Well Within Free Tier**: You should not incur any charges
-- ⚡ **5-minute caching**: Reduces actual requests significantly
 
 ## Troubleshooting
 
@@ -208,23 +169,3 @@ Check deployment logs in GitHub Actions:
 - Go to **Actions** tab
 - Click on the failed workflow run
 - Review the logs for error messages
-
-## Cleanup (Optional)
-
-To delete all Azure resources and stop any charges:
-
-```bash
-az group delete --name uiuc-scheduler-rg --yes
-```
-
-**Warning:** This will permanently delete all resources in the resource group.
-
-## Alternative: Firebase Functions
-
-If Azure setup is too complex, you could also use Firebase Functions which is already configured in this project. However, Azure was chosen for the free student credits.
-
-## Support
-
-For issues or questions:
-- Create an issue at: https://github.com/lightningboltz21/uiuc-scheduler/issues
-- Check Azure documentation: https://docs.microsoft.com/azure/azure-functions/
