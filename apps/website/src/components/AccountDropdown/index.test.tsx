@@ -69,6 +69,20 @@ describe('the account menu', () => {
     expect(signOut).toHaveBeenCalledTimes(1);
   });
 
+  it.each([
+    ['Ann Lee', 'AL'],
+    ["Conor O'Brien", 'COB'],
+    ['Élodie Martin', 'ÉM'],
+    ['José Núñez', 'JN'],
+    ['张伟', '张'],
+    ['Нина Петрова', 'НП'],
+    // Accounts without a name show their email address
+    [null, 'aec'],
+  ])('shows the initials of %s', (name, initials) => {
+    render(<Page state={{ ...ANN, name }} />);
+    expect(screen.getByLabelText('Account').textContent).toBe(initials);
+  });
+
   it('shows the sign-in form until someone has signed in', async () => {
     openMenu({ type: 'signedOut' });
     expect(screen.queryByText('Sign-in form')).toBeNull();

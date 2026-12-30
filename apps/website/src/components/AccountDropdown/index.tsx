@@ -160,10 +160,9 @@ function getInitials(displayName: string): string {
   const doc = new DOMParser().parseFromString(displayName, 'text/html');
   const dangerousDisplayName = doc.documentElement.textContent ?? '';
 
-  const regex = /\b\w/g;
-  const matches = dangerousDisplayName.match(regex);
-  if (matches === null) return '';
-  return matches.join('');
+  // Not `\w`, which only knows the letters A to Z
+  const words = dangerousDisplayName.split(/[\s!-/:-@[-`{-~]+/);
+  return words.map((word) => Array.from(word)[0] ?? '').join('');
 }
 
 type SignedInLabelProps = {
