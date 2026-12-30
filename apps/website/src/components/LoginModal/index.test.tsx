@@ -6,6 +6,7 @@ import { LoginModalContent } from '.';
 jest.mock('react-firebaseui/FirebaseAuth', () => (): null => null);
 jest.mock('../../data/firebase', () => ({
   firebase: { auth: (): null => null },
+  firebaseConfig: {},
   authProviders: [],
 }));
 
