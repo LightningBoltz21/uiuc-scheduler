@@ -39,6 +39,7 @@ export function InvitationModalContent(): React.ReactElement {
     version: { id: '', name: '' },
     friendId: '',
   });
+  const [removeError, setRemoveError] = useState('');
   const [otherSchedulesVisible, setOtherSchedulesVisible] = useState(false);
   const [expirationDropdownVisible, setExpirationDropdownVisible] =
     useState(false);
@@ -139,19 +140,15 @@ export function InvitationModalContent(): React.ReactElement {
         versions: [versionId],
         owner: true,
       } as ScheduleDeletionRequest);
-      axios
-        .post(
-          `${CLOUD_FUNCTION_BASE_URL}/deleteSharedSchedule`,
-          `data=${data}`,
-          {
-            headers: {
-              'Content-Type': 'application/x-www-form-urlencoded',
-            },
-          }
-        )
-        .catch((err) => {
-          throw err;
-        });
+      await axios.post(
+        `${CLOUD_FUNCTION_BASE_URL}/deleteSharedSchedule`,
+        `data=${data}`,
+        {
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+          },
+        }
+      );
     },
     [accountContext, term]
   );
@@ -169,25 +166,30 @@ export function InvitationModalContent(): React.ReactElement {
     (confirm: boolean) => {
       setRemoveInvitationOpen(false);
       if (confirm) {
-        handleDelete(toRemoveInfo.version.id, toRemoveInfo.friendId).catch(
-          (err) => {
-            softError(
-              new ErrorWithFields({
-                message: 'delete friend record from sender failed',
-                source: err,
-                fields: {
-                  user: (accountContext as SignedIn).id,
-                  friend: toRemoveInfo.friendId,
-                  term,
-                  version: toRemoveInfo.version.id,
-                },
-              })
-            );
-          }
-        );
+        const { version, friendId } = toRemoveInfo;
+        setRemoveError('');
+        handleDelete(version.id, friendId).catch((err) => {
+          const email = allFriends[version.id]?.[friendId]?.email ?? '';
+          setRemoveError(
+            `That didn't work. ${email} may still see "${version.name}". ` +
+              'Check your connection and try again.'
+          );
+          softError(
+            new ErrorWithFields({
+              message: 'delete friend record from sender failed',
+              source: err,
+              fields: {
+                user: (accountContext as SignedIn).id,
+                friend: friendId,
+                term,
+                version: version.id,
+              },
+            })
+          );
+        });
       }
     },
-    [toRemoveInfo, handleDelete, accountContext, term]
+    [toRemoveInfo, handleDelete, accountContext, allFriends, term]
   );
 
   // show a fake loader when options change
@@ -254,6 +256,7 @@ export function InvitationModalContent(): React.ReactElement {
         </div>
       </div>
       <hr className="divider" />
+      {removeError !== '' && <p role="alert">{removeError}</p>}
       <div className="invited-users">
         {allVersionNames.map((v) => {
           return (
