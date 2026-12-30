@@ -21,8 +21,9 @@ export default function lazyWithRetry<Props>(
       } catch {
         if (await isOutdated()) {
           await openNewVersion();
-          // Keep showing the fallback until the page is gone
-          await new Promise(() => undefined);
+          await new Promise(() => {
+            // Never done, to keep showing the fallback until the page is gone
+          });
         }
         await exponentialBackoff(attempt, { startingDelay: 1000 });
       }
