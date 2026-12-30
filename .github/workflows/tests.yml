@@ -32,7 +32,7 @@ jobs:
             lockfile: package-lock.json
             test: npm run build && npm test
           - folder: infra/firebase-conf/functions
-            node: 20
+            node: 22
             lockfile: yarn.lock
             test: yarn lint && yarn test
     defaults:
