@@ -1,5 +1,5 @@
 import { Oscar, Section } from '.';
-import { CourseGpa, CrawlerCourse, DateRange, Period } from '../../types';
+import { CourseGpa, CrawlerCourse, Period } from '../../types';
 import { hasConflictBetween, isLab, isLecture } from '../../utils/misc';
 import { ErrorWithFields, softError } from '../../log';
 
@@ -69,7 +69,7 @@ function getGpaData(subject: string): Promise<GpaData> {
 interface SectionGroupMeeting {
   days: string[];
   period: Period | undefined;
-  dateRange: DateRange | null;
+  dateRange: Section['meetings'][number]['dateRange'];
 }
 
 interface SectionGroup {
