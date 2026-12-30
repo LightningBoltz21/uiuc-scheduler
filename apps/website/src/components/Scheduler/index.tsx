@@ -137,7 +137,16 @@ export default function Scheduler(): React.ReactElement {
       )}
       <OverlayCrnsContext.Provider value={overlayContextValue}>
         <div className="main">
-          {(!mobile || tabIndex === 0) && courseContainer}
+          {/* On phones, this is only hidden behind the other tabs. Otherwise
+          a look at the calendar would close the course that was opened,
+          scroll back to the top and clear a half-typed event. */}
+          <div
+            style={{
+              display: !mobile || tabIndex === 0 ? 'contents' : 'none',
+            }}
+          >
+            {courseContainer}
+          </div>
           {mobile && tabIndex === 1 && combinationContainer}
           {(!mobile || tabIndex === 2) && (
             <div className="calendar-container">
