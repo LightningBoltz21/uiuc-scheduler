@@ -116,18 +116,3 @@ export interface ScrapedMeeting {
   instructors: string[];          // e.g., ["John Smith (P)"]
   isOnline: boolean;              // true for online/arranged classes
 }
-
-// ===== Cache Builder Utilities =====
-
-export interface CacheBuilder {
-  periods: Map<string, number>;
-  dateRanges: Map<string, number>;
-  scheduleTypes: Map<string, number>;
-  campuses: Map<string, number>;
-  attributes: Map<string, number>;
-  restrictions: Map<string, number>;
-  gradeBases: Map<string, number>;
-  locations: Map<string, number>;
-  finalDates: Map<string, number>;
-  finalTimes: Map<string, number>;
-}
