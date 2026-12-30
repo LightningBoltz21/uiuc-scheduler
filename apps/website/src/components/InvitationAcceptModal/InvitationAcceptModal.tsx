@@ -9,7 +9,9 @@ import {
   FriendsStatusContext,
   IsViewOnlyContext,
   ScheduleContext,
+  TermsContext,
 } from '../../contexts';
+import { isValidTerm } from '../../data/hooks/useEnsureValidTerm';
 import Button from '../Button';
 import Modal from '../Modal';
 import InvitationModal from '../InvitationModal';
@@ -36,6 +38,7 @@ export default function InvitationAcceptModal({
   const [friendID, setFriendID] = useState<string>();
 
   const [searchParams] = useSearchParams();
+  const terms = useContext(TermsContext);
 
   const navigate = useNavigate();
 
@@ -106,14 +109,13 @@ export default function InvitationAcceptModal({
       setModalOpen(true);
     }
 
-    if (
-      searchParams.get('status') === 'success' &&
-      searchParams.get('term') !== null
-    ) {
-      // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-      setTerm(searchParams.get('term')!);
+    // The app starts over to correct a term that it doesn't have (any more),
+    // which would bring us back here, over and over
+    const term = searchParams.get('term') ?? '';
+    if (searchParams.get('status') === 'success' && isValidTerm(term, terms)) {
+      setTerm(term);
     }
-  }, [searchParams, friends, friendsStatus, setTerm]);
+  }, [searchParams, friends, friendsStatus, setTerm, terms]);
 
   // Someone who had to sign in first has done that now. The link is still in
   // the address, so accept it instead of asking them to open it again.
