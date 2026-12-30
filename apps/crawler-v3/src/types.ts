@@ -118,4 +118,5 @@ export interface ScrapedMeeting {
   room: string;                   // e.g., "Siebel Center 1404"
   instructors: string[];          // e.g., ["John Smith (P)"]
   building: string | null;        // e.g., "Siebel Center for Comp Sci", or null if online or not assigned
+  dateRange: string | null;       // e.g., "Mar 5, 2027 - Mar 5, 2027", or null if it's the section's
 }

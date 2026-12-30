@@ -72,7 +72,8 @@ test('reads a course and a normal section', () => {
             endTime: 830,
             room: 'AUD Foellinger Auditorium',
             instructors: ['Fowler, M'],
-            building: 'Foellinger Auditorium'
+            building: 'Foellinger Auditorium',
+            dateRange: null
           }
         ]
       }
@@ -153,6 +154,30 @@ test('saves each date range once, and -1 for sections without dates', () => {
   assert.deepEqual(caches.dateRanges, [
     'Jan 19, 2027 - May 5, 2027',
     'Mar 15, 2027 - May 5, 2027'
+  ]);
+});
+
+test('uses the dates of a single meeting, if it has its own', () => {
+  const on = (dates: string): string =>
+    meeting(`<meetingDateRange>${dates}</meetingDateRange>`);
+  const { courses, caches } = buildTermData([
+    parseSections(
+      `<detailedSection id="1">
+        <startDate>01-19-27Z</startDate><endDate>05-05-27Z</endDate>
+        <meetings>${meeting('')}${on('03/05/27')}${on('01/25/27-03/01/27')}</meetings>
+      </detailedSection>
+      <detailedSection id="2">
+        <meetings>${meeting('')}${on('03/05/27')}${on('soon')}</meetings>
+      </detailedSection>`
+    )
+  ]);
+  const dates = Object.values(courses['CS 101']![1]).map(([, meetings]) =>
+    meetings.map(m => caches.dateRanges[m[5]])
+  );
+  const oneDay = 'Mar 5, 2027 - Mar 5, 2027';
+  assert.deepEqual(dates, [
+    ['Jan 19, 2027 - May 5, 2027', oneDay, 'Jan 25, 2027 - Mar 1, 2027'],
+    [undefined, oneDay, undefined]
   ]);
 });
 

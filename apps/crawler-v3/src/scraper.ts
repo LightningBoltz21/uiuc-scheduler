@@ -158,7 +158,8 @@ function parseSection(
       ...parseTime(end ? `${start} - ${end}` : start),
       room,
       instructors,
-      building: isOnline || hasNoRoom ? null : building
+      building: isOnline || hasNoRoom ? null : building,
+      dateRange: parseMeetingDates(childText(meetingEl, 'meetingDateRange'))
     };
   });
 
@@ -208,6 +209,12 @@ function parseDateRange(startDate: string, endDate: string): string | null {
     return monthName && `${monthName} ${Number(day)}, 20${year}`;
   });
   return start && end ? `${start} - ${end}` : null;
+}
+
+/** Reads the dates of a single meeting, like "01/25/27-03/01/27" or "03/05/27" */
+function parseMeetingDates(text: string): string | null {
+  const [start = '', end = start] = text.replace(/\//g, '-').match(/\d+-\d+-\d+/g) ?? [];
+  return parseDateRange(start, end);
 }
 
 function parseTimeToMinutes(timeStr: string): number {

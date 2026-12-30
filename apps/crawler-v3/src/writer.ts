@@ -9,7 +9,8 @@ import {
   Meeting,
   Caches,
   CacheLocation,
-  ScrapedCourse
+  ScrapedCourse,
+  ScrapedMeeting
 } from './types';
 import { findBuildingLocation, logMissingLocations } from './locations';
 
@@ -50,9 +51,11 @@ function convertCourse(scraped: ScrapedCourse, caches: Caches): Course {
   const sections: Record<string, Section> = {};
 
   for (const section of scraped.sections) {
-    const dateRangeIndex = section.dateRange
-      ? indexIn(caches.dateRanges, section.dateRange)
-      : -1;
+    // Some sections, mostly in Law, only meet on one day or for a few weeks
+    const getDateRangeIndex = (meeting: ScrapedMeeting): number => {
+      const dateRange = meeting.dateRange ?? section.dateRange;
+      return dateRange ? indexIn(caches.dateRanges, dateRange) : -1;
+    };
 
     sections[section.sectionId] = [
       section.crn,
@@ -62,7 +65,7 @@ function convertCourse(scraped: ScrapedCourse, caches: Caches): Course {
         meeting.room,
         getLocationIndex(caches.locations, meeting.building),
         meeting.instructors,
-        dateRangeIndex,
+        getDateRangeIndex(meeting),
         -1, // finalDateIndex (not implemented)
         -1  // finalTimeIndex (not implemented)
       ]),
