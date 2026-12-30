@@ -93,6 +93,9 @@ export default function EventBlocks({
   ): void => {
     if (!ref.current) return;
     if (!deviceHasHover) return;
+    // Events can't be dragged while comparing schedules. They can also be in
+    // another schedule than the one that would be saved.
+    if (!timesRef || !daysRef) return;
     e.preventDefault();
     // Save style of the block
     savedStyleRef.current = ref.current.style.cssText;
