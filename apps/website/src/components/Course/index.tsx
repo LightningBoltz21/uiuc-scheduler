@@ -184,6 +184,11 @@ export default function Course({
             {pinnedSections.map((section) => section.crn).join(', ')}
           </span>
         </div>
+        {course.sections.length === 0 && (
+          <div className="course-row">
+            <span>No sections this term</span>
+          </div>
+        )}
         {!isSearching && (
           <div className="course-row">
             <span className="gpa">
