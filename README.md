@@ -127,6 +127,8 @@ Schedules themselves are read and written directly from the browser to Firestore
 
 The website automatically deploys to GitHub Pages when changes under `apps/website/` are pushed to the `main` branch. The workflow also downloads the crawler's JSON output from the `gh-pages` branch into the build, so the term data served with the site is refreshed on each deploy, and purges the Cloudflare cache afterward.
 
+Browsers keep a copy of the page, its scripts and its styles, so that the site opens quickly on slow connections. New versions still show up right away, unless the connection takes longer than 0.3 seconds to answer; then they show up on the next visit. [service-worker.js](apps/website/public/service-worker.js) does this, and explains how to turn it off.
+
 ### Backend Deployment
 
 The Azure Function deploys automatically when changes under `apps/backend/` are pushed to `main`.

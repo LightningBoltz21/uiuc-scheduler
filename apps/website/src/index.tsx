@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 
 import RouterComponent from './components/RouterComponent';
 import { ErrorWithFields } from './log';
+import registerServiceWorker from './registerServiceWorker';
 
 import 'normalize.css';
 import 'react-tooltip/dist/react-tooltip.css';
@@ -16,3 +17,5 @@ if (container === null) {
 }
 const root = createRoot(container);
 root.render(<RouterComponent />);
+
+registerServiceWorker();
