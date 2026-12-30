@@ -50,7 +50,7 @@ function TestCalendar({ crns }: { crns: string[] }): React.ReactElement {
   );
 }
 
-const NOTE = /Sections not shown in view/;
+const NOTE = /Not fully on the calendar/;
 
 describe('Calendar', () => {
   it('shows a class on each of its days', () => {
