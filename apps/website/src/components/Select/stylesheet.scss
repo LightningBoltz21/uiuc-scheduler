@@ -133,9 +133,10 @@ $max-item-width: 320px;
     }
   }
 
-  // Make the action buttons visible when hovered
-  // or inputting.
+  // Make the action buttons visible when hovered,
+  // focused with the keyboard or inputting.
   &:hover,
+  &:focus-within,
   &--inputting {
     #{$this}__action-button {
       display: flex;

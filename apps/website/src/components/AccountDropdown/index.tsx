@@ -108,6 +108,7 @@ export default function AccountDropdown({
   return (
     <>
       <DropdownMenu
+        label="Account"
         disabled={disabled}
         menuAnchor="right"
         items={items}
