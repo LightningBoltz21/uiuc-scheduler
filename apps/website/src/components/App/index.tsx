@@ -45,8 +45,8 @@ export default function App(): React.ReactElement {
                     }
                   >
                     <div>
-                      There was en error somewhere in the core application logic
-                      and it can&apos;t continue.
+                      Something went wrong, and UIUC Scheduler can&apos;t
+                      continue.
                     </div>
                     <div>
                       Try refreshing the page to see if it fixes the issue.

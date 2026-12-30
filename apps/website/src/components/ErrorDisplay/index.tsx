@@ -33,9 +33,8 @@ export default function ErrorDisplay({
         addition to what you were doing when the error occurred.
       </div>
       <div>
-        The error has already been logged, but filing an issue lets you provide
-        more information about what happened and makes it a lot easier for us to
-        fix the bug. Thanks ❤
+        We don&apos;t find out about errors by ourselves, so an issue makes it a
+        lot easier for us to fix the bug. Thanks ❤
       </div>
       <ExpandableCard label="Error Details">{errorDetails}</ExpandableCard>
     </div>
