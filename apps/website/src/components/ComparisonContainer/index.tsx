@@ -84,10 +84,11 @@ export default function ComparisonContainer({
   const [editValue, setEditValue] = useState('');
   const [paletteInfo, setPaletteInfo] = useState<string>();
   const [invitationModalOpen, setInvitationModalOpen] = useState(false);
+  const [hasRemoveFailed, setHasRemoveFailed] = useState(false);
 
   const [
     { allVersionNames, currentVersion, colorMap, term },
-    { deleteVersion, renameVersion, patchSchedule },
+    { deleteVersion, renameVersion, patchSchedule, updateSchedule },
   ] = useContext(ScheduleContext);
 
   const [{ friends }, { renameFriend }] = useContext(FriendContext);
@@ -156,6 +157,7 @@ export default function ComparisonContainer({
 
   const deleteSchedulesFromInvitee = useCallback(
     async (senderId: string, versions: string[]) => {
+      setHasRemoveFailed(false);
       const data = JSON.stringify({
         IDToken: await (accountContext as SignedIn).getToken(),
         peerUserId: senderId,
@@ -164,37 +166,24 @@ export default function ComparisonContainer({
         owner: false,
       } as ScheduleDeletionRequest);
 
-      const friend = friends[senderId];
-      if (friend) {
-        axios
-          .post(
-            `${CLOUD_FUNCTION_BASE_URL}/deleteSharedSchedule`,
-            `data=${data}`,
-            {
-              headers: {
-                'Content-Type': 'application/x-www-form-urlencoded',
-              },
-            }
-          )
-          .then(() => {
-            const newColorMap = { ...colorMap };
-            versions.forEach((schedule) => {
-              delete newColorMap[schedule];
-            });
-            setSelected(
-              selected.filter(
-                (selectedId: string) =>
-                  !Object.keys(friend.versions).includes(selectedId)
-              )
-            );
-            patchSchedule({ colorMap: newColorMap });
-          })
-          .catch((err) => {
-            throw err;
-          });
-      }
+      await axios.post(
+        `${CLOUD_FUNCTION_BASE_URL}/deleteSharedSchedule`,
+        `data=${data}`,
+        {
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+          },
+        }
+      );
+      // These use the newest state, since it can change during the request
+      setSelected((current) => current.filter((id) => !versions.includes(id)));
+      updateSchedule((draft) => {
+        versions.forEach((id) => {
+          delete draft.colorMap[id];
+        });
+      });
     },
-    [accountContext, term, colorMap, friends, patchSchedule, selected]
+    [accountContext, term, updateSchedule]
   );
 
   // remove all versions of a particular friend from user (invitee) view
@@ -204,8 +193,8 @@ export default function ComparisonContainer({
       if (friend) {
         const versions = Object.keys(friend.versions);
 
-        // eslint-disable-next-line @typescript-eslint/no-floating-promises
         deleteSchedulesFromInvitee(ownerId, versions).catch((err) => {
+          setHasRemoveFailed(true);
           softError(
             new ErrorWithFields({
               message: 'Failed to delete user schedule',
@@ -227,6 +216,7 @@ export default function ComparisonContainer({
   const handleRemoveSchedule = useCallback(
     (id: string, ownerId: string) => {
       deleteSchedulesFromInvitee(ownerId, [id]).catch((err) => {
+        setHasRemoveFailed(true);
         softError(
           new ErrorWithFields({
             message: 'Failed to delete user schedule',
@@ -355,6 +345,11 @@ export default function ComparisonContainer({
           </div>
           <div className="shared-schedules">
             <p className="content-title shared-with">Shared with me</p>
+            {hasRemoveFailed && (
+              <p role="alert">
+                Could not remove that. Check your connection and try again.
+              </p>
+            )}
             {Object.keys(friends).length !== 0 ? (
               sortedFriendsArray.map(([friendId, friend]) => {
                 return (
