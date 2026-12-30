@@ -153,6 +153,7 @@ export default function InvitationAcceptModal({
 
       <Modal
         show={modalOpen}
+        label="Schedule invite"
         onHide={onHide}
         width={700}
         buttonPrompt={

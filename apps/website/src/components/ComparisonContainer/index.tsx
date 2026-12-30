@@ -747,6 +747,7 @@ function ComparisonModal({
     <Modal
       className="shared-schedule-modal"
       show={deleteConfirm != null}
+      label="Remove confirmation"
       onHide={(): void => setDeleteConfirm(null)}
       buttons={[
         {

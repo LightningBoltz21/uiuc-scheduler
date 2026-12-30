@@ -259,6 +259,7 @@ function VersionSelector({ state }: VersionSelectorProps): React.ReactElement {
 
       <Modal
         show={showModal}
+        label="Delete confirmation"
         onHide={(): void => setShowModal(false)}
         buttons={[
           {

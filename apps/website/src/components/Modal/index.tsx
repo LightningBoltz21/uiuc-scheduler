@@ -25,6 +25,8 @@ export type ModalProps = {
   buttons?: ModalButtonProps[];
   show: boolean;
   onHide: () => void;
+  /** What screen readers call the dialog when it opens */
+  label: string;
   width?: number;
   className?: string;
   style?: React.CSSProperties;
@@ -60,6 +62,7 @@ export default function Modal({
   buttons = [],
   show,
   onHide,
+  label,
   width = 480,
   className,
   style,
@@ -87,6 +90,7 @@ export default function Modal({
       show={show}
       onHide={onHide}
       onBackdropClick={onHide}
+      aria-label={label}
       className="modal-positioner"
       renderBackdrop={(props): React.ReactElement => (
         <div {...props} className="modal-backdrop" />
