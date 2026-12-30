@@ -151,6 +151,20 @@ export default function EventAdd({
     [onSubmit, submitDisabled, setFormShown]
   );
 
+  // The event can be dragged on the calendar while it's being edited.
+  // This only takes over what changed, and keeps the rest of what was typed.
+  const savedStart = event?.period.start;
+  const savedEnd = event?.period.end;
+  const savedDays = event?.days.join('');
+  useEffect(() => {
+    if (savedStart === undefined || savedEnd === undefined) return;
+    setStart(timeToString(savedStart, false, true));
+    setEnd(timeToString(savedEnd, false, true));
+  }, [savedStart, savedEnd]);
+  useEffect(() => {
+    if (savedDays !== undefined) setSelectedTags(savedDays.split(''));
+  }, [savedDays]);
+
   const nameInputRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
     nameInputRef.current?.focus();
