@@ -214,12 +214,12 @@ describe('the schedules in the header', () => {
   });
 
   it('only change the open one when adding a course', async () => {
-    await visit({ '202702': 'second' });
+    await visit({ '202702': 'third' });
     click('#add-course');
     expect(getSaved()).toEqual([
       FIRST,
-      'Second: CS 173 RHET 105 (CRN of CS 173) ann ben',
-      THIRD,
+      SECOND,
+      'Third: CS 225 RHET 105 (CRN of CS 225) ann ben',
     ]);
   });
 
