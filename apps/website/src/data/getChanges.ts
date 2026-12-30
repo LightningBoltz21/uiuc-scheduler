@@ -13,6 +13,12 @@ export type Change = { path: string[] } & (
 const isFields = (value: unknown): value is Fields =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
 
+/** Whether it only holds other parts, like the schedules of a term by ID */
+const isGroup = (value: unknown): boolean => {
+  const parts = isFields(value) ? Object.values(value) : [];
+  return parts.length > 0 && parts.every(isFields);
+};
+
 const isStringList = (value: unknown): value is string[] =>
   Array.isArray(value) && value.every((item) => typeof item === 'string');
 
@@ -47,8 +53,11 @@ export default function getChanges(
     const value = (after as Fields)[key];
     if (isEqual(oldValue, value)) return [];
     if (value === undefined) return [{ path, type: 'delete' }];
-    if (isFields(oldValue) && isFields(value)) {
-      return getChanges(oldValue, value, path);
+    // A new group may only be new here, if another device already added to it.
+    // So this doesn't set the group itself, but each part of it.
+    const oldFields = oldValue === undefined && isGroup(value) ? {} : oldValue;
+    if (isFields(oldFields) && isFields(value)) {
+      return getChanges(oldFields, value, path);
     }
     if (isStringList(oldValue) && isStringList(value)) {
       const listChange = getListChange(oldValue, value);

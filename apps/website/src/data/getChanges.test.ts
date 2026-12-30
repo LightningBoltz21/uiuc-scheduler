@@ -79,6 +79,14 @@ describe('getChanges', () => {
     });
   });
 
+  it('adds the first schedule of a term next to those from elsewhere', () => {
+    const phone = { terms: { 202608: { versions: { theirs: schedule } } } };
+    const laptop = { terms: { 202608: { versions: { mine: { schedule } } } } };
+    expect(applyChanges(phone, getChanges({ terms: {} }, laptop))).toEqual({
+      terms: { 202608: { versions: { theirs: schedule, mine: { schedule } } } },
+    });
+  });
+
   it('always leads to the same document as the edit', () => {
     let seed = 1;
     const random = (max: number): number => {
