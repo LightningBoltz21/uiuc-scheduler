@@ -46,6 +46,7 @@
           &::placeholder {
             font-weight: normal;
             color: $color-neutral;
+            text-transform: none;
           }
 
           &.autocomplete {
@@ -68,9 +69,13 @@
     }
   }
 
-  .disclaimer {
-    color: $color-neutral;
+  .disclaimer,
+  .empty-message {
     padding: 4px;
     font-size: .8em;
+  }
+
+  .disclaimer {
+    color: $color-neutral;
   }
 }

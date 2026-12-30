@@ -104,6 +104,25 @@ export default function CourseAdd({
 
   const activeCourse = courses[activeIndex];
 
+  /** Explains why there are no courses for what was typed */
+  const getEmptyMessage = (): string => {
+    if (oscar.isPartial) return 'Loading the list of courses...';
+
+    const text = keyword.toUpperCase();
+    const added = desiredCourses.filter(
+      (id) => text.includes(' ') && id.startsWith(text)
+    );
+    if (added.length > 0) {
+      return `Already in your schedule: ${added.join(', ')}`;
+    }
+
+    const hint = 'Type a subject and a number, like CS 225.';
+    const isStartOfSubject = oscar.courses.some(({ subject }) =>
+      subject.startsWith(text)
+    );
+    return isStartOfSubject ? hint : `No courses found this term. ${hint}`;
+  };
+
   return (
     <div className={classes('CourseAdd', className)}>
       <div className="add">
@@ -125,7 +144,7 @@ export default function CourseAdd({
               value={keyword}
               onChange={handleChangeKeyword}
               className="keyword"
-              placeholder="XX 0000"
+              placeholder="Add a course, like CS 225"
               onKeyDown={handleKeyDown}
             />
           </div>
@@ -140,13 +159,15 @@ export default function CourseAdd({
             onAddCourse={(): void => handleAddCourse(course)}
           />
         ))
+      ) : keyword !== '' ? (
+        <div className="empty-message" role="status">
+          {getEmptyMessage()}
+        </div>
       ) : (
         <div className="disclaimer">
-          {oscar.isPartial && keyword !== ''
-            ? 'Loading the list of courses...'
-            : 'Disclaimer: UIUC Scheduler should be used as general reference ' +
-              'only, and users are solely responsible for ensuring any ' +
-              'information including registration restrictions.'}
+          Disclaimer: UIUC Scheduler should be used as general reference only,
+          and users are solely responsible for ensuring any information
+          including registration restrictions.
         </div>
       )}
     </div>
