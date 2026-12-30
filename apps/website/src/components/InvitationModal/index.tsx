@@ -220,7 +220,7 @@ export function InvitationModalContent(): React.ReactElement {
             />
           ))}
           {allVersionNames.length > 3 && (
-            <div>
+            <div className="other-schedules">
               <div
                 className="other-schedules-button"
                 onClick={(): void =>

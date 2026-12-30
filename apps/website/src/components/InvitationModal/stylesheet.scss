@@ -44,8 +44,16 @@
         display: flex;
         flex-direction: row;
         align-items: center;
+        // Long names continue on the next line instead of outside the dialog
+        flex-wrap: wrap;
         gap: 15px;
         padding: 15px 0px 15px 2px;
+
+        // At the right edge, so that the list below fits in the dialog
+        .other-schedules {
+          margin-left: auto;
+          position: relative;
+        }
 
         .other-schedules-button {
           display: flex;
@@ -70,8 +78,10 @@
           padding: 2px 0px;
           z-index: 2;
           position: absolute;
-          max-width: 150px;
-          overflow-x: auto;
+          right: 0;
+          width: max-content;
+          max-width: 300px;
+          overflow-x: hidden;
           overflow-y: auto;
           max-height: 300px;
           @include dark {
@@ -353,6 +363,7 @@
     margin-right: 8px;
     padding: 1px;
     color: var(--theme-bg);
+    flex-shrink: 0;
   }
 
   .schedule-checked {
@@ -362,6 +373,8 @@
   .checkbox-label {
     font-size: 14px;
     margin: 0px;
+    overflow-wrap: anywhere;
+    text-align: left;
   }
 }
 
