@@ -184,6 +184,7 @@ export default function Select<Id extends string | number>({
       {opened && (
         <div
           className="option-container"
+          ref={keepOnScreen}
           style={desiredItemWidth != null ? { width: desiredItemWidth } : {}}
         >
           {options.map(({ id: optionId, label: optionLabel, actions = [] }) => (
@@ -429,6 +430,21 @@ export function DropdownMenu({
       )}
     </div>
   );
+}
+
+// Private helpers
+
+/**
+ * Moves a menu to the left if it reaches past the right edge of the screen,
+ * since phones can't scroll to the part that is outside.
+ */
+function keepOnScreen(menu: HTMLDivElement | null): void {
+  if (menu === null) return;
+  const { right } = menu.getBoundingClientRect();
+  const { clientWidth } = document.documentElement;
+  const margin = 8;
+  if (right > clientWidth)
+    menu.style.left = `${clientWidth - margin - right}px`;
 }
 
 // Private sub-components
