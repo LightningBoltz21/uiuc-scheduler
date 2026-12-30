@@ -65,9 +65,9 @@ export default function useHeaderActionBarProps(
     }
   }, [captureRef, theme, pinnedCrns, oscar.term]);
 
-  const handleCopyCrns = useCallback(() => {
+  const handleCopyCrns = useCallback((): boolean => {
     try {
-      copy(pinnedCrns.join(', '));
+      return copy(pinnedCrns.join(', '));
     } catch (err) {
       softError(
         new ErrorWithFields({
@@ -78,6 +78,7 @@ export default function useHeaderActionBarProps(
           },
         })
       );
+      return false;
     }
   }, [pinnedCrns, oscar.term]);
 
