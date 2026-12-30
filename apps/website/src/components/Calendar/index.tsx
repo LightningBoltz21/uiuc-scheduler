@@ -484,11 +484,10 @@ export default function Calendar({
       />
       {!preview && hiddenSections.length > 0 && (
         <div className="hidden-sections">
-          *Sections not shown in view:{' '}
+          Not fully on the calendar (no set time, or on a weekend):{' '}
           {hiddenSections
             .map((section) => `${section.course.id} (${section.id})`)
-            .join(', ')
-            .trim()}
+            .join(', ')}
         </div>
       )}
     </div>

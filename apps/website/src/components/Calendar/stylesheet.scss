@@ -91,16 +91,21 @@
     }
   }
 
+  // Moves the note below the calendar
+  .meetings {
+    height: 100%;
+  }
+
   .hidden-sections {
-    max-width: fit-content;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    align-self: self-start;
-    display: flex !important;
-    flex-wrap: wrap;
+    // Also next to the hours, so that it doesn't look like it belongs to one
+    margin-left: -$time-width;
+    padding: 10px 4px 10px $time-width;
     font-size: .8em;
-    position: relative !important;
-    top: 100% !important;
+    background-color: var(--theme-bg);
+    border-top: 1px solid $color-border;
+    // Always on the screen, since the calendar is usually taller
+    position: sticky;
+    bottom: 0;
   }
 }
 
