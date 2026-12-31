@@ -5,6 +5,7 @@ import axios, { AxiosError, AxiosResponse } from 'axios';
 import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
 import { CLOUD_FUNCTION_BASE_URL } from '../../constants';
 import { SignedIn } from '../../contexts';
+import wakeServer from '../../utils/wakeServer';
 import Spinner from '../Spinner';
 
 import './stylesheet.scss';
@@ -72,6 +73,13 @@ export default function InviteBackLink(): React.ReactElement {
   const [state, setState] = useState(LoadingState.LOADING);
 
   const accountContext = useFirebaseAuth();
+
+  // Many people have to sign in first, so these have time to wake up
+  useEffect(() => {
+    wakeServer(url);
+    // For the friend's schedule, which is shown after that
+    wakeServer(`${CLOUD_FUNCTION_BASE_URL}/fetchFriendSchedules`);
+  }, []);
 
   useEffect(() => {
     const handleInviteAsync = async (): Promise<

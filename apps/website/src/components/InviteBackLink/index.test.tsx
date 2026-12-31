@@ -4,14 +4,21 @@ import { render, screen } from '@testing-library/react';
 import axios from 'axios';
 
 import InviteBackLink from '.';
+import { SignedIn } from '../../contexts';
+import useFirebaseAuth from '../../data/hooks/useFirebaseAuth';
+import { asMockFunction } from '../../utils/tests';
 
-jest.mock('../../data/hooks/useFirebaseAuth', () => ({
-  __esModule: true,
-  default: (): unknown => ({
+jest.mock('../../data/hooks/useFirebaseAuth');
+beforeEach(() => {
+  const account = {
+    type: 'signedIn',
+    getToken: (): Promise<string> => Promise.resolve('token'),
+  };
+  asMockFunction(useFirebaseAuth).mockReturnValue({
     type: 'loaded',
-    result: { type: 'signedIn', getToken: () => Promise.resolve('token') },
-  }),
-}));
+    result: account as SignedIn,
+  });
+});
 
 /** What `InvitationAcceptModal` gets to see */
 function Result(): React.ReactElement {
@@ -43,6 +50,21 @@ describe('InviteBackLink', () => {
       status: 'success',
       inviteId: 'abc',
     });
+  });
+
+  it('wakes the servers before it knows who is signed in', () => {
+    // The first test above has woken them already
+    const later = Date.now() + 60 * 60 * 1000;
+    jest.spyOn(Date, 'now').mockReturnValue(later);
+    const fetch = jest.fn().mockResolvedValue({});
+    window.fetch = fetch;
+    asMockFunction(useFirebaseAuth).mockReturnValue({ type: 'loading' });
+    render(<InviteBackLink />, { wrapper: MemoryRouter });
+    const urls = fetch.mock.calls.map(([url]) => url as string);
+    expect(urls.map((url) => url.split('/').pop())).toEqual([
+      'handleFriendInvitation',
+      'fetchFriendSchedules',
+    ]);
   });
 
   it('passes on why an invite failed', async () => {

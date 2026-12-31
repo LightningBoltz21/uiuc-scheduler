@@ -1,4 +1,10 @@
-import React, { useCallback, useContext, useState, useMemo } from 'react';
+import React, {
+  useCallback,
+  useContext,
+  useEffect,
+  useState,
+  useMemo,
+} from 'react';
 import { Tooltip as ReactTooltip } from 'react-tooltip';
 import {
   faAngleDown,
@@ -20,6 +26,7 @@ import { ScheduleContext } from '../../contexts';
 import { DESKTOP_BREAKPOINT, CLOUD_FUNCTION_BASE_URL } from '../../constants';
 import useScreenWidth from '../../hooks/useScreenWidth';
 import { classes } from '../../utils/misc';
+import wakeServer from '../../utils/wakeServer';
 import Modal from '../Modal';
 import Button from '../Button';
 import { AccountContext, SignedIn } from '../../contexts/account';
@@ -30,6 +37,8 @@ import { ScheduleDeletionRequest } from '../../types';
 import useDeepCompareEffect from '../../hooks/useDeepCompareEffect';
 
 import './stylesheet.scss';
+
+const CREATE_LINK_URL = `${CLOUD_FUNCTION_BASE_URL}/createFriendInvitationLink`;
 
 /**
  * Inner content of the invitation modal.
@@ -91,15 +100,11 @@ export function InvitationModalContent(): React.ReactElement {
       redirectURL,
       validFor: expirationChoices[selectedExpiration],
     });
-    return axios.post(
-      `${CLOUD_FUNCTION_BASE_URL}/createFriendInvitationLink`,
-      `data=${data}`,
-      {
-        headers: {
-          'Content-Type': 'application/x-www-form-urlencoded',
-        },
-      }
-    );
+    return axios.post(CREATE_LINK_URL, `data=${data}`, {
+      headers: {
+        'Content-Type': 'application/x-www-form-urlencoded',
+      },
+    });
   }, [
     accountContext,
     term,
@@ -108,6 +113,8 @@ export function InvitationModalContent(): React.ReactElement {
     expirationChoices,
     selectedExpiration,
   ]);
+
+  useEffect(() => wakeServer(CREATE_LINK_URL), []);
 
   const createLink = useCallback(async (): Promise<void> => {
     setLinkLoading(true);

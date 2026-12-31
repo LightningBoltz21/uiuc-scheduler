@@ -48,6 +48,17 @@ const enabledButton = async (name: string): Promise<HTMLElement> => {
 const ERROR = /^Could not create the link/;
 
 describe('creating a link', () => {
+  it('wakes the server as soon as the window opens', () => {
+    const fetch = jest.fn().mockResolvedValue({});
+    window.fetch = fetch;
+    render(<TestModal />);
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch).toHaveBeenCalledWith(
+      expect.stringMatching(/\/createFriendInvitationLink$/),
+      { method: 'HEAD', mode: 'no-cors' }
+    );
+  });
+
   it('says what to do if it fails, until it works', async () => {
     disableLogging();
     const post = jest
