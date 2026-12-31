@@ -1,6 +1,7 @@
 import axios, { AxiosPromise } from 'axios';
 import { useState, useRef } from 'react';
 import { Immutable } from 'immer';
+import isEqual from 'lodash/isEqual';
 import useLocalStorageState from 'use-local-storage-state';
 
 import { auth } from '../firebase';
@@ -158,12 +159,13 @@ export default function useRawFriendScheduleDataFromFirebaseFunction({
 
           const json = result.value.data;
 
-          // If the data is the same as the currently loaded data,
-          // skip loading it
+          // If a refresh gets the same data as the currently loaded data,
+          // skip loading it, so that nothing is drawn again
           if (
+            !initialLoad &&
             loadedFriendScheduleRef.current !== null &&
-            loadedFriendScheduleRef.current.friendScheduleData === json &&
-            loadedFriendScheduleRef.current.term === currentTerm
+            loadedFriendScheduleRef.current.term === currentTerm &&
+            isEqual(loadedFriendScheduleRef.current.friendScheduleData, json)
           ) {
             // Skip this update
             return;
