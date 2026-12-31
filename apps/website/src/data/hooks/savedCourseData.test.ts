@@ -5,7 +5,8 @@ import axios, { AxiosRequestConfig } from 'axios';
 import '../beans/Oscar';
 import useDownloadOscarData from './useDownloadOscarData';
 import useDownloadTerms from './useDownloadTerms';
-import { exponentialBackoff } from '../../utils/misc';
+import { Term } from '../../types';
+import { exponentialBackoff, sleep } from '../../utils/misc';
 import { asMockFunction } from '../../utils/tests';
 
 jest.mock('axios');
@@ -55,6 +56,7 @@ describe('saved course data', () => {
   const saved = new Map<string, FakeResponse>();
   /** The downloads that were started, from first to last */
   let downloads: {
+    file: string;
     etag: string | undefined;
     finish: (response: unknown) => void;
     fail: (error: Error) => void;
@@ -78,11 +80,12 @@ describe('saved course data', () => {
     });
     // eslint-disable-next-line jest/unbound-method
     asMockFunction(axios.get).mockImplementation(
-      (_, config?: AxiosRequestConfig) =>
+      (url: string, config?: AxiosRequestConfig) =>
         new Promise((resolve, reject) => {
           const headers = config?.headers as Record<string, string>;
           const etag = headers['If-None-Match'];
-          downloads.push({ etag, finish: resolve, fail: reject });
+          const file = getFileName(url);
+          downloads.push({ file, etag, finish: resolve, fail: reject });
         })
     );
     asMockFunction(exponentialBackoff).mockResolvedValue(undefined);
@@ -150,6 +153,48 @@ describe('saved course data', () => {
       await finishLast({ status: 304 });
       expect(result.current).toBe(before);
       expect(await saved.get(FILE)?.json()).toEqual(OLD_DATA);
+    });
+
+    describe('with a hash', () => {
+      const renderHashed = async (): Promise<ReturnType<typeof render>> => {
+        save(FILE, { ...OLD_DATA, hash: 'old' });
+        const result = render();
+        await waitForDownload(1);
+        expect(downloads[0]?.file).toBe('index.json');
+        return result;
+      };
+      const getTerms = (hash: string): { terms: Term[] } => ({
+        terms: [
+          { ...FALL, hash: 'other' },
+          { ...SPRING, hash },
+        ],
+      });
+
+      it('is not downloaded again if the list has the same one', async () => {
+        const result = await renderHashed();
+        await finishLast({ status: 200, data: getTerms('old') });
+        await act(() => sleep({ amount_ms: 20 }));
+        expect(downloads).toHaveLength(1);
+        expect(getUpdatedAt(result.current)).toBe(OLD_DATA.updatedAt);
+      });
+
+      it('is downloaded if the list has another one', async () => {
+        const result = await renderHashed();
+        await finishLast({ status: 200, data: getTerms('new') });
+        await waitForDownload(2);
+        expect(downloads[1]).toMatchObject({ file: FILE, etag: 'old' });
+        await finishLast({ status: 200, data: { ...NEW_DATA, hash: 'new' } });
+        await waitFor(() =>
+          expect(getUpdatedAt(result.current)).toBe(NEW_DATA.updatedAt)
+        );
+      });
+
+      it('is checked itself if there is no list', async () => {
+        await renderHashed();
+        await finishLast(new Error('Network Error'));
+        await waitForDownload(2);
+        expect(downloads[1]).toMatchObject({ file: FILE, etag: 'old' });
+      });
     });
 
     it('stays usable without a connection', async () => {

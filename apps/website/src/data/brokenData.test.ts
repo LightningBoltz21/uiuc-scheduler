@@ -5,7 +5,7 @@ import path from 'path';
 import { renderHook, waitFor } from '@testing-library/react';
 import axios from 'axios';
 
-import { CrawlerSection, CrawlerTermData } from '../types';
+import { CrawlerSection, CrawlerTermData, Term } from '../types';
 import { exponentialBackoff } from '../utils/misc';
 import {
   makeCourse,
@@ -34,6 +34,11 @@ describe('preparing the course data for the website', () => {
   const read = (file: string): string =>
     fs.readFileSync(path.join(folder, file), 'utf-8');
 
+  // Like the deploy workflow does it
+  const prepare = (): void => {
+    execFileSync(process.execPath, ['scripts/slimCourseData.js', folder]);
+  };
+
   it('shrinks each term and adds the sample courses', () => {
     const data = makeTermData({
       'CS 225': makeCourse('Data Structures', { A: section('10001') }),
@@ -49,20 +54,51 @@ describe('preparing the course data for the website', () => {
       JSON.stringify(data, null, 2)
     );
 
-    // Like the deploy workflow does it
-    execFileSync(process.execPath, ['scripts/slimCourseData.js', folder]);
+    prepare();
 
     expect(fs.readdirSync(folder).sort()).toEqual([
       '202702.json',
       '202702.sample.json',
       'index.json',
     ]);
-    expect(read('index.json')).toBe(index);
     expect(read('202702.json')).not.toMatch(/description|\n/);
     const getCourses = (file: string): string[] =>
       Object.keys((JSON.parse(read(file)) as CrawlerTermData).courses);
     expect(getCourses('202702.json')).toEqual(['CS 225', 'CS 591']);
     expect(getCourses('202702.sample.json')).toEqual(['CS 225']);
+  });
+
+  it('says which terms have new data', () => {
+    const terms = [
+      { term: '202702', name: 'Spring' },
+      { term: '202608', name: 'Fall' },
+    ];
+    const write = (file: string, data: unknown): void =>
+      fs.writeFileSync(path.join(folder, file), JSON.stringify(data));
+    const makeData = (title: string): CrawlerTermData => ({
+      ...makeTermData({ 'CS 591': makeCourse(title, {}) }),
+      updatedAt: '2026-12-28T00:00:00.000Z',
+    });
+    const deploy = (springTitle: string): Term[] => {
+      write('index.json', { terms });
+      write('202702.json', makeData(springTitle));
+      write('202608.json', makeData('Seminar'));
+      prepare();
+      return (JSON.parse(read('index.json')) as { terms: Term[] }).terms;
+    };
+    const getHash = (file: string): string | undefined =>
+      (JSON.parse(read(file)) as CrawlerTermData).hash;
+
+    const first = deploy('Seminar');
+    expect(first).toMatchObject(terms);
+    expect(first[0]?.hash).toMatch(/^[0-9a-f]{16}$/);
+    expect(first[0]?.hash).toBe(getHash('202702.json'));
+    // The website was changed, but not the data
+    expect(deploy('Seminar')).toEqual(first);
+    const second = deploy('Seminar on Databases');
+    expect(second[0]?.hash).toBe(getHash('202702.json'));
+    expect(second[0]?.hash).not.toBe(first[0]?.hash);
+    expect(second[1]).toEqual(first[1]);
   });
 });
 
