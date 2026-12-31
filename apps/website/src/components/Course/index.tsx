@@ -10,14 +10,19 @@ import {
 import { classes, getContentClassName } from '../../utils/misc';
 import Cancellable from '../../utils/cancellable';
 import countCredits from '../../utils/credits';
+import wakeServer from '../../utils/wakeServer';
 import { ActionRow, Instructor, Palette } from '..';
 import Excluded from '../Excluded';
 import { ScheduleContext } from '../../contexts';
 import { Course as CourseBean, Section } from '../../data/beans';
+import { AZURE_FUNCTION_BASE_URL } from '../../constants';
 import { CourseGpa } from '../../types';
 import { ErrorWithFields, softError } from '../../log';
 
 import './stylesheet.scss';
+
+// The server's home page, so that no function runs
+const SEAT_CHECK_URL = new URL('/', AZURE_FUNCTION_BASE_URL).href;
 
 export type CourseProps = {
   className?: string;
@@ -160,7 +165,11 @@ export default function Course({
             : [
                 {
                   icon: expanded ? faAngleUp : faAngleDown,
-                  onClick: (): void => setExpanded(!expanded),
+                  onClick: (): void => {
+                    setExpanded(!expanded);
+                    // Each section has an icon that shows if it's open
+                    if (!expanded) wakeServer(SEAT_CHECK_URL);
+                  },
                   'aria-label': expanded ? 'Hide Sections' : 'Show Sections',
                 },
                 {
