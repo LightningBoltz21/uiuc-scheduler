@@ -2,7 +2,7 @@ import { useEffect, useState, useRef } from 'react';
 
 import { Oscar } from '../beans';
 import { ErrorWithFields, softError } from '../../log';
-import { CrawlerTermData, LoadingState } from '../../types';
+import { CrawlerTermData, LoadingState, Term } from '../../types';
 import {
   exponentialBackoff,
   isAxiosNetworkError,
@@ -12,6 +12,7 @@ import Cancellable from '../../utils/cancellable';
 import { downloadJson, getSavedJson } from '../../utils/savedJson';
 import waitUntilVisible from '../../utils/waitUntilVisible';
 import { CRAWLER_BASE_URL } from '../../constants';
+import { CRAWLER_INDEX_URL } from './useDownloadTerms';
 
 const constructTermDataUrl = (term: string): string =>
   `${CRAWLER_BASE_URL}/${term}.json`;
@@ -46,6 +47,7 @@ export default function useDownloadOscarData(
     const url = constructTermDataUrl(term);
     // Identifies the version of the data that is currently shown
     let etag: string | null = null;
+    let hash: string | undefined;
     async function loadAndRefresh(): Promise<void> {
       // Show the data from the last visit until the newest data is here
       let isFirst = !(await loadSaved());
@@ -56,7 +58,7 @@ export default function useDownloadOscarData(
         // a background refresh from showing an error screen
         // in the middle of a session.
         // `load` will return early if it is cancelled
-        await load({ initialLoad: isFirst });
+        if (!(await isNewest())) await load({ initialLoad: isFirst });
         if (loadOperation.isCancelled) return;
 
         // Sleep for the refresh interval, and then until the tab is visible,
@@ -83,9 +85,30 @@ export default function useDownloadOscarData(
         setState({ type: 'loaded', result: oscar });
         loadedOscarRef.current = oscar;
         etag = result.value.etag;
+        hash = result.value.data.hash;
         return true;
       } catch {
         // An older version of the website could have used another format
+        return false;
+      }
+    }
+
+    /**
+     * Whether the data that we have is still the newest, going by the list of
+     * terms. That's a tiny file. Asking for the data itself sends all of it
+     * again after each deploy of the website, because that changes the ETag.
+     */
+    async function isNewest(): Promise<boolean> {
+      if (hash === undefined) return false;
+      try {
+        const index = await downloadJson<{ terms: Term[] }>(
+          CRAWLER_INDEX_URL,
+          null
+        );
+        const newest = index?.data.terms.find((item) => item.term === term);
+        return newest?.hash === hash;
+      } catch {
+        // `load` keeps trying until there is a connection
         return false;
       }
     }
@@ -124,6 +147,7 @@ export default function useDownloadOscarData(
           if (result.value === null) return;
           const json = result.value.data;
           etag = result.value.etag;
+          hash = json.hash;
 
           // If the data is the same as the currently loaded data,
           // skip loading it
@@ -149,6 +173,7 @@ export default function useDownloadOscarData(
           if (!isAxiosNetworkError(err)) {
             // The data could be broken, so don't count it as something we have
             etag = null;
+            hash = undefined;
             softError(
               new ErrorWithFields({
                 message: 'error fetching crawler data',

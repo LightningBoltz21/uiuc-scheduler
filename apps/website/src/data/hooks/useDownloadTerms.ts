@@ -7,7 +7,7 @@ import Cancellable from '../../utils/cancellable';
 import { downloadJson, getSavedJson } from '../../utils/savedJson';
 import { CRAWLER_BASE_URL } from '../../constants';
 
-const CRAWLER_INDEX_URL = `${CRAWLER_BASE_URL}/index.json`;
+export const CRAWLER_INDEX_URL = `${CRAWLER_BASE_URL}/index.json`;
 
 function sortTerms(terms: Term[]): Term[] {
   // Sort terms chronologically (latest first)
