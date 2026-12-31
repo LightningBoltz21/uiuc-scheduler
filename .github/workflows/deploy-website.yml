@@ -14,14 +14,16 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
-
+# When several pull requests are merged in a row, only the newest commit goes
+# live, because it includes the others. It stops the tests and the build of an
+# older one, but never a deploy that has already started.
 jobs:
   # Runs next to the build. The website stays as it is if a test fails.
   test:
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-test
+      cancel-in-progress: true
     defaults:
       run:
         working-directory: apps/website
@@ -44,6 +46,9 @@ jobs:
 
   build:
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-build
+      cancel-in-progress: true
     defaults:
       run:
         working-directory: apps/website
@@ -113,6 +118,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: [test, build]
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
