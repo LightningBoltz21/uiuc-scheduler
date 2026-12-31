@@ -72,10 +72,19 @@ jobs:
         if: steps.needed.outputs.tests
         with:
           node-version: ${{ matrix.node }}
-          cache: ${{ matrix.lockfile == 'yarn.lock' && 'yarn' || 'npm' }}
-          cache-dependency-path: ${{ matrix.folder }}/${{ matrix.lockfile }}
 
-      - if: steps.needed.outputs.tests
+      # Unpacking the packages of an earlier run is faster than installing them.
+      # The website's are saved by its deploy, so the path and key are the same.
+      - id: packages
+        uses: actions/cache@v4
+        if: steps.needed.outputs.tests
+        with:
+          path: |
+            ${{ matrix.folder }}/node_modules/*
+            !${{ matrix.folder }}/node_modules/.cache
+          key: ${{ matrix.folder }}-node${{ matrix.node }}-${{ hashFiles(format('{0}/package.json', matrix.folder), format('{0}/{1}', matrix.folder, matrix.lockfile)) }}
+
+      - if: steps.needed.outputs.tests && steps.packages.outputs.cache-hit != 'true'
         run: ${{ matrix.lockfile == 'yarn.lock' && 'yarn install --frozen-lockfile' || 'npm ci' }}
 
       - if: steps.needed.outputs.tests
