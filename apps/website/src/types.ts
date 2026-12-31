@@ -81,6 +81,8 @@ export interface Event {
 export interface Term {
   term: string;
   name: string;
+  /** The `hash` of the newest data for this term */
+  hash?: string;
 }
 
 export interface CourseGpa {
@@ -299,6 +301,11 @@ export interface CrawlerTermData {
    * Version number for the term data
    */
   version: number;
+  /**
+   * Changes when anything else in here does.
+   * Added by `scripts/slimCourseData.js` when the website is deployed.
+   */
+  hash?: string;
 }
 
 export type ScheduleDeletionRequest = {

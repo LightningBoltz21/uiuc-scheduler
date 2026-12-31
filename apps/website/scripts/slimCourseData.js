@@ -21,8 +21,13 @@
  * the courses that a first-time visitor's schedule can start with. The website
  * shows those while the whole term is still downloading.
  *
+ * And it adds a hash of each term's data to its file and to `index.json`, so
+ * that the website can tell if the copy it saved is still the newest one.
+ * ETags can't do that, because each deploy changes them.
+ *
  * Usage: node scripts/slimCourseData.js <directory>
  */
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const sampleCourseIds = require('../src/data/sampleCourseIds.json');
@@ -49,7 +54,19 @@ function sampleTermData(termData) {
   return { ...termData, courses };
 }
 
+/** Adds the hash of each term's data to the list of terms */
+function addHashes(directory, hashes) {
+  const filePath = path.join(directory, 'index.json');
+  const index = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+  const terms = index.terms.map((term) => ({
+    ...term,
+    hash: hashes[term.term],
+  }));
+  fs.writeFileSync(filePath, JSON.stringify({ ...index, terms }), 'utf-8');
+}
+
 function slimDirectory(directory) {
+  const hashes = {};
   fs.readdirSync(directory)
     // Term files are named by their term code, like `202702.json`
     .filter((file) => /^\d{6}\.json$/.test(file))
@@ -57,7 +74,13 @@ function slimDirectory(directory) {
       const filePath = path.join(directory, file);
       const before = fs.readFileSync(filePath, 'utf-8');
       const termData = slimTermData(JSON.parse(before));
-      const after = JSON.stringify(termData);
+      const hash = crypto
+        .createHash('sha256')
+        .update(JSON.stringify(termData))
+        .digest('hex')
+        .slice(0, 16);
+      hashes[path.parse(file).name] = hash;
+      const after = JSON.stringify({ ...termData, hash });
       fs.writeFileSync(filePath, after, 'utf-8');
       fs.writeFileSync(
         filePath.replace(/json$/, 'sample.json'),
@@ -69,6 +92,7 @@ function slimDirectory(directory) {
       // eslint-disable-next-line no-console
       console.log(`${file}: ${toKb(before)} KB -> ${toKb(after)} KB`);
     });
+  addHashes(directory, hashes);
 }
 
 module.exports = { slimTermData, sampleTermData, slimDirectory };
