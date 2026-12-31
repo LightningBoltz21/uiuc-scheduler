@@ -108,7 +108,22 @@ function neededFirestoreLastTime(): boolean {
   }
 }
 
+/**
+ * Opens the connection to Firestore's server while the account is still being
+ * checked. Firestore only starts after that, and connecting takes a few round
+ * trips, which can be seconds. Nothing can be edited until then.
+ */
+function connectToFirestore(): void {
+  const link = document.createElement('link');
+  link.rel = 'preconnect';
+  link.href = 'https://firestore.googleapis.com';
+  // Don't add `crossOrigin`. Firestore's requests allow cookies,
+  // and browsers don't use the same connection for those that don't.
+  document.head.append(link);
+}
+
 if (isAuthEnabled && neededFirestoreLastTime()) {
+  connectToFirestore();
   // If this fails, `useLoadFirestore` tries again
   loadFirestore().catch(() => undefined);
 }
