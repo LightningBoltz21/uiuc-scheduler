@@ -1,6 +1,7 @@
 import { act, renderHook } from '@testing-library/react';
 import axios from 'axios';
 
+import { COMPARE_STORAGE_KEY } from './useCompareStateFromStorage';
 import useRawFriendScheduleDataFromFirebaseFunction from './useRawFriendScheduleDataFromFirebaseFunction';
 import { asMockFunction, disableLogging } from '../../utils/tests';
 
@@ -19,6 +20,8 @@ const FRIENDS: Record<string, Record<string, string[]>> = {
 type Request = { method: string; url: string; headers: object; data: string };
 let requests: { term: string }[] = [];
 let isOnline = true;
+// What friends added since the website was opened
+let added: string[] = [];
 // Every term that was drawn with friends, even for a moment
 let drawn: [string, unknown][] = [];
 
@@ -33,7 +36,7 @@ const answer = async ({ data }: Request): Promise<unknown> => {
   if (!isOnline) throw new Error('Network Error');
   const friends = Object.entries(request.friends).map(([id, versions]) => [
     id,
-    versions.map((version) => `${version} in ${request.term}`),
+    [...versions, ...added].map((version) => `${version} in ${request.term}`),
   ]);
   return { data: Object.fromEntries(friends) as unknown };
 };
@@ -85,6 +88,7 @@ beforeEach(() => {
   requests = [];
   drawn = [];
   isOnline = true;
+  added = [];
   asMockFunction(
     axios as unknown as (request: Request) => Promise<unknown>
   ).mockImplementation(answer);
@@ -135,6 +139,47 @@ describe("friends' schedules", () => {
     await pass(10);
     expect(getFriends()).toEqual(SPRING);
     close();
+  });
+
+  it('are only drawn again when a friend changed something', async () => {
+    window.localStorage.setItem(COMPARE_STORAGE_KEY, 'true');
+    const { getFriends, close } = open('202702');
+    await pass(0);
+    const before = drawn.length;
+    await pass(5 * 60);
+    await pass(5 * 60);
+    expect(requests).toHaveLength(3);
+    expect(drawn).toHaveLength(before);
+
+    added = ['new'];
+    await pass(5 * 60);
+    expect(getFriends()).toEqual({
+      alma: [...SPRING.alma, 'new in 202702'],
+    });
+    close();
+  });
+
+  it('come back after the list of friends changes', async () => {
+    asMockFunction(
+      axios as unknown as () => Promise<unknown>
+    ).mockImplementation(() => Promise.resolve({ data: { ...SPRING } }));
+    const { result, rerender, unmount } = renderHook(
+      (termFriendData: Record<string, string[]>) =>
+        useRawFriendScheduleDataFromFirebaseFunction({
+          currentTerm: '202702',
+          termFriendData,
+        }),
+      {
+        initialProps: { alma: ['plan', 'backup'] } as Record<string, string[]>,
+      }
+    );
+    await pass(0);
+    // A new friend, whose schedules don't exist anymore
+    rerender({ alma: ['plan', 'backup'], ben: ['gone'] });
+    expect(result.current.type).toBe('loading');
+    await pass(0);
+    expect(result.current.type).toBe('loaded');
+    unmount();
   });
 
   // Each request costs money
