@@ -2,6 +2,14 @@
 
 .login-modal-content {
   &__firebase-ui {
+    // The library's own font would have to be downloaded, and is removed by
+    // `scripts/removeGoogleFont.js`
+    .firebaseui-container,
+    .firebaseui-dialog,
+    .mdl-button {
+      font-family: inherit;
+    }
+
     .firebaseui-container {
       @include dark {
         color: white;
