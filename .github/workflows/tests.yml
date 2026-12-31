@@ -27,8 +27,9 @@ jobs:
             name: apps/website in Chrome
             node: 18
             lockfile: yarn.lock
-            # Without course data in `build`, this makes up some
-            test: CI=false yarn build && node scripts/openSite.js build
+            # Without course data in `build`, this makes up some. Nobody debugs
+            # this build, so it doesn't need source maps.
+            test: CI=false GENERATE_SOURCEMAP=false yarn build && node scripts/openSite.js build
           - folder: apps/backend
             node: 24
             lockfile: package-lock.json
