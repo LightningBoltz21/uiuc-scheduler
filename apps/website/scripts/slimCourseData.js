@@ -5,7 +5,8 @@
      @typescript-eslint/no-unsafe-assignment,
      @typescript-eslint/no-unsafe-call,
      @typescript-eslint/no-unsafe-member-access,
-     @typescript-eslint/no-unsafe-return */
+     @typescript-eslint/no-unsafe-return,
+     @typescript-eslint/restrict-template-expressions */
 
 /**
  * Shrinks the crawled course data before it is published with the website.
@@ -30,11 +31,76 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+
 const sampleCourseIds = require('../src/data/sampleCourseIds.json');
 
 // Position of the first field in a crawled course that the website doesn't use:
 // [title, sections, prerequisites, description, corequisites]
 const FIRST_UNUSED_COURSE_FIELD = 3;
+
+// Matches `SAMPLE_SCHEDULE_LOCAL_STORAGE_KEY` in `src/data/sampleSchedule.ts`
+const FIRST_VISIT_STORAGE_KEY = 'sample-schedule-v1';
+const EARLY_SCRIPT_ID = 'early-course-data';
+const EARLY_SCRIPT_TAG = new RegExp(
+  `<script id="${EARLY_SCRIPT_ID}">[\\s\\S]*?<\\/script>`
+);
+
+/** Same newest-first order as `useDownloadTerms` (winter precedes spring) */
+function getNewestTerm(terms) {
+  const sortKey = (term) =>
+    term.endsWith('12') ? `${Number(term.slice(0, 4)) - 1}12` : term;
+  const newest = [...terms]
+    .map((entry) => entry.term)
+    .filter((term) => /^\d{6}$/.test(term))
+    .sort((a, b) => sortKey(b).localeCompare(sortKey(a)))[0];
+  return newest ?? null;
+}
+
+/**
+ * Builds the small inline script that starts downloading `index.json` and the
+ * newest term's sample courses while the main script is still downloading.
+ * Returning visitors already have saved data and skip these requests.
+ */
+function buildEarlyFetchScript(newestTerm) {
+  const files = newestTerm
+    ? ['index.json', `${newestTerm}.sample.json`]
+    : ['index.json'];
+  const entries = files
+    .map((file) => `${JSON.stringify(file)}:f(${JSON.stringify(file)})`)
+    .join(',');
+  return (
+    `<script id="${EARLY_SCRIPT_ID}">` +
+    '(function(){try{' +
+    `if(location.hash.indexOf('#/invite/')===0||localStorage.getItem(${JSON.stringify(
+      FIRST_VISIT_STORAGE_KEY
+    )}))return;` +
+    'var f=function(u){return fetch(u).catch(function(){return null})};' +
+    `window.earlyCourseData={${entries}}` +
+    '}catch(e){}})()' +
+    '</script>'
+  );
+}
+
+/** Adds the early-fetch script to `index.html`, if it is in the directory */
+function addEarlyFetchToPage(directory, terms) {
+  const htmlPath = path.join(directory, 'index.html');
+  if (!fs.existsSync(htmlPath)) return;
+  const newest = getNewestTerm(terms);
+  const sampleExists =
+    newest !== null &&
+    fs.existsSync(path.join(directory, `${newest}.sample.json`));
+  const script = buildEarlyFetchScript(sampleExists ? newest : null);
+  const html = fs.readFileSync(htmlPath, 'utf-8');
+  let nextHtml;
+  if (EARLY_SCRIPT_TAG.test(html)) {
+    nextHtml = html.replace(EARLY_SCRIPT_TAG, script);
+  } else if (html.includes('</head>')) {
+    nextHtml = html.replace('</head>', `${script}</head>`);
+  } else {
+    return;
+  }
+  fs.writeFileSync(htmlPath, nextHtml, 'utf-8');
+}
 
 function slimTermData(termData) {
   const courses = {};
@@ -63,6 +129,7 @@ function addHashes(directory, hashes) {
     hash: hashes[term.term],
   }));
   fs.writeFileSync(filePath, JSON.stringify({ ...index, terms }), 'utf-8');
+  return terms;
 }
 
 function slimDirectory(directory) {
@@ -92,10 +159,17 @@ function slimDirectory(directory) {
       // eslint-disable-next-line no-console
       console.log(`${file}: ${toKb(before)} KB -> ${toKb(after)} KB`);
     });
-  addHashes(directory, hashes);
+  const terms = addHashes(directory, hashes);
+  addEarlyFetchToPage(directory, terms);
 }
 
-module.exports = { slimTermData, sampleTermData, slimDirectory };
+module.exports = {
+  slimTermData,
+  sampleTermData,
+  slimDirectory,
+  getNewestTerm,
+  buildEarlyFetchScript,
+};
 
 if (require.main === module) {
   const directory = process.argv[2];
