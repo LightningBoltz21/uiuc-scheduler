@@ -91,3 +91,49 @@ it('only downloads a file again if it changed', async () => {
   await expect(downloadJson(url, '"b"')).rejects.toThrow('404');
   expect(await getSavedJson(url)).toEqual(copy);
 });
+
+it('reuses an early download from index.html once and saves it', async () => {
+  const before = requests.length;
+  const earlyStore = window as Window & {
+    earlyCourseData?: Record<string, Promise<Response | null>>;
+  };
+  const makeEarlyResponse = (body: string, etag: string, ok = true): Response =>
+    ({
+      ok,
+      text: (): Promise<string> => Promise.resolve(body),
+      headers: new Map([['ETag', etag]]),
+    } as unknown as Response);
+
+  earlyStore.earlyCourseData = {
+    [url]: Promise.resolve(makeEarlyResponse('{"terms":1}', '"early"')),
+  };
+  expect(await downloadJson(url, null)).toEqual({
+    data: { terms: 1 },
+    etag: '"early"',
+  });
+  expect(requests).toHaveLength(before);
+  expect(await getSavedJson(url)).toEqual({
+    data: { terms: 1 },
+    etag: '"early"',
+  });
+
+  // It is only used once, and skipped when we already have an ETag
+  file = { text: '{"terms":2}', etag: '"server"' };
+  earlyStore.earlyCourseData = {
+    [url]: Promise.resolve(makeEarlyResponse('{"terms":99}', '"unused"')),
+  };
+  expect(await downloadJson(url, '"early"')).toEqual({
+    data: { terms: 2 },
+    etag: '"server"',
+  });
+  expect(requests).toHaveLength(before + 1);
+
+  // If the early download failed, it falls back to a normal request
+  earlyStore.earlyCourseData = { [url]: Promise.resolve(null) };
+  expect(await downloadJson(url, null)).toEqual({
+    data: { terms: 2 },
+    etag: '"server"',
+  });
+  expect(requests).toHaveLength(before + 2);
+  delete earlyStore.earlyCourseData;
+});

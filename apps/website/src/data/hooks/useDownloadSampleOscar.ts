@@ -11,6 +11,7 @@ import {
 } from '../sampleSchedule';
 import { CRAWLER_BASE_URL } from '../../constants';
 import { CrawlerTermData } from '../../types';
+import takeEarlyResponse from '../../utils/earlyCourseData';
 
 /**
  * Downloads only the courses that a first-time visitor's schedule can start
@@ -34,9 +35,22 @@ export default function useDownloadSampleOscar(term: string): Oscar | null {
     if (!isFirstVisit) return undefined;
 
     let isCancelled = false;
-    axios
-      .get<CrawlerTermData>(`${CRAWLER_BASE_URL}/${term}.sample.json`)
-      .then(({ data }) => {
+    const sampleUrl = `${CRAWLER_BASE_URL}/${term}.sample.json`;
+    const loadSample = async (): Promise<CrawlerTermData> => {
+      const early = await takeEarlyResponse(sampleUrl);
+      if (early !== null) {
+        try {
+          return (await early.json()) as CrawlerTermData;
+        } catch {
+          // Fall back to a normal download
+        }
+      }
+      const { data } = await axios.get<CrawlerTermData>(sampleUrl);
+      return data;
+    };
+
+    loadSample()
+      .then((data) => {
         const oscar = new Oscar(data, term, true);
         if (isCancelled || buildSampleSchedule(oscar) === null) return;
         setSampleOscar(oscar);

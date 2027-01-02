@@ -1,5 +1,7 @@
 import axios from 'axios';
 
+import takeEarlyResponse from './earlyCourseData';
+
 // The website shouldn't make anyone wait to hear that nothing has changed
 // since their last visit. So it keeps its own copy of the files it downloads,
 // shows that right away, and only then checks if there is a newer version.
@@ -59,6 +61,22 @@ export async function downloadJson<T>(
   url: string,
   etag: string | null
 ): Promise<SavedJson<T> | null> {
+  if (etag === null) {
+    const early = await takeEarlyResponse(url);
+    if (early !== null) {
+      try {
+        const text = await early.text();
+        const data = JSON.parse(text) as T;
+        const newEtag = early.headers.get('ETag');
+        // Don't wait for this, since the data can be used already
+        saveJson(url, text, newEtag).catch(() => undefined);
+        return { data, etag: newEtag };
+      } catch {
+        // Fall back to a normal download
+      }
+    }
+  }
+
   const response = await axios.get<T>(url, {
     headers: etag === null ? {} : { 'If-None-Match': etag },
     validateStatus: (status) =>

@@ -4,6 +4,7 @@ import axios from 'axios';
 
 import AppDataLoader from '.';
 import { ScheduleContext } from '../../contexts';
+import { CRAWLER_BASE_URL } from '../../constants';
 import { SAMPLE_SCHEDULE_LOCAL_STORAGE_KEY } from '../../data/sampleSchedule';
 import { asMockFunction } from '../../utils/tests';
 import {
@@ -212,5 +213,34 @@ describe('a first visit', () => {
     screen.getByText('skeleton');
     await answerWholeTerm();
     await screen.findByText('202702: 5 courses (all), schedule: AAA 101');
+  });
+
+  it('uses downloads that index.html already started', async () => {
+    const makeResponse = (data: unknown): Response =>
+      ({
+        ok: true,
+        text: (): Promise<string> => Promise.resolve(JSON.stringify(data)),
+        json: (): Promise<unknown> => Promise.resolve(data),
+        headers: new Map<string, string>(),
+      } as unknown as Response);
+    const earlyStore = window as Window & {
+      earlyCourseData?: Record<string, Promise<Response | null>>;
+    };
+    earlyStore.earlyCourseData = {
+      [`${CRAWLER_BASE_URL}/index.json`]: Promise.resolve(makeResponse(TERMS)),
+      [`${CRAWLER_BASE_URL}/202702.sample.json`]: Promise.resolve(
+        makeResponse(makeTermData(SAMPLE_COURSES))
+      ),
+    };
+
+    try {
+      render(app);
+      await screen.findByText(
+        `202702: 4 courses (only the samples), ${SEEDED}`
+      );
+      expect(Object.keys(downloads)).toEqual(['202702.json']);
+    } finally {
+      delete earlyStore.earlyCourseData;
+    }
   });
 });
